@@ -1,0 +1,70 @@
+import glob
+import os
+import subprocess
+from datetime import datetime
+
+html_files = sorted(glob.glob('*.html'))
+print(f"Total HTML files to process for sitemap: {len(html_files)}")
+
+# Exclude 404.html
+indexable_files = [f for f in html_files if f != '404.html']
+print(f"Total indexable pages: {len(indexable_files)}")
+
+def get_git_lastmod(fpath):
+    try:
+        cmd = f'git log -1 --format="%ad" --date=short -- "{fpath}"'
+        res = subprocess.check_output(cmd, shell=True).decode().strip()
+        if res and len(res) == 10:
+            return res
+    except Exception:
+        pass
+    # Fallback to filesystem mtime or 2026-10-22
+    return "2026-10-22"
+
+url_entries = []
+
+for fpath in indexable_files:
+    if fpath == 'index.html':
+        loc = "https://www.calculatorship.in/"
+        priority = "1.0"
+        freq = "weekly"
+    elif fpath in ['blog.html', 'about.html', 'contact.html', 'disclaimer.html', 'privacy.html', 'terms.html', 'cookies.html', 'sitemap.html']:
+        clean_slug = fpath.replace('.html', '')
+        loc = f"https://www.calculatorship.in/{clean_slug}"
+        priority = "0.7" if fpath in ['disclaimer.html', 'privacy.html', 'terms.html', 'cookies.html'] else "0.9"
+        freq = "monthly"
+    elif fpath.endswith('-calculator.html') or fpath in ['lumpsum.html', 'step-up.html', 'goal.html', 'budget-planner.html']:
+        clean_slug = fpath.replace('.html', '')
+        loc = f"https://www.calculatorship.in/{clean_slug}"
+        priority = "0.9"
+        freq = "weekly"
+    else:
+        # Guide/article
+        clean_slug = fpath.replace('.html', '')
+        loc = f"https://www.calculatorship.in/{clean_slug}"
+        priority = "0.8"
+        freq = "monthly"
+
+    lastmod = get_git_lastmod(fpath)
+    url_entries.append({
+        'loc': loc,
+        'lastmod': lastmod,
+        'changefreq': freq,
+        'priority': priority
+    })
+
+xml_content = '<?xml version="1.0" encoding="UTF-8"?>\n'
+xml_content += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+for u in url_entries:
+    xml_content += f'''  <url>
+    <loc>{u['loc']}</loc>
+    <lastmod>{u['lastmod']}</lastmod>
+    <changefreq>{u['changefreq']}</changefreq>
+    <priority>{u['priority']}</priority>
+  </url>\n'''
+xml_content += '</urlset>\n'
+
+with open('sitemap.xml', 'w', encoding='utf-8') as f_out:
+    f_out.write(xml_content)
+
+print(f"Generated clean sitemap.xml with {len(url_entries)} clean canonical URLs.")
