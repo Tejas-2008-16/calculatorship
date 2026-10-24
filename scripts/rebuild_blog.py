@@ -3,8 +3,8 @@ import re
 import os
 import json
 from bs4 import BeautifulSoup
+from datetime import datetime
 
-# Category list and colors
 CATEGORIES = [
     "All",
     "SIP & Mutual Funds",
@@ -22,13 +22,15 @@ CALC_FILES = {
     'fd-calculator.html', 'budget-planner.html', 'income-tax-calculator.html'
 }
 
-SPECIAL_PAGES = {'about.html', 'contact.html', 'privacy.html', 'cookies.html', 'terms.html', 'disclaimer.html', '404.html', 'sitemap.html', 'blog.html'}
+SPECIAL_PAGES = {
+    'about.html', 'contact.html', 'privacy.html', 'cookies.html',
+    'terms.html', 'disclaimer.html', '404.html', 'sitemap.html', 'blog.html'
+}
 
 all_html = sorted(glob.glob('*.html'))
 guide_files = [f for f in all_html if f not in CALC_FILES and f not in SPECIAL_PAGES]
 print(f"Total guide files for blog index: {len(guide_files)}")
 
-# Category keyword rules
 cat_rules = {
     'SIP & Mutual Funds': ['sip', 'mutual-fund', 'nav', 'cagr', 'etf', 'ratio', 'compounding', 'averaging', 'factor', 'index-fund', 'small-cap', 'flexi-cap', 'arbitrage'],
     'Tax & Financial Planning': ['tax', 'itr', '80c', '80d', '80e', '80g', '80t', '89', 'regime', 'capital-gain', 'tds', 'tcs', 'gift-tax', 'dividend', 'freelancer', 'presumptive', 'hra', 'leave-encashment'],
@@ -40,7 +42,6 @@ cat_rules = {
 }
 
 def determine_category(fpath, soup):
-    # Check meta-cat or json-ld first
     mcat = soup.find(class_='meta-cat')
     if mcat and mcat.get_text().strip() in CATEGORIES:
         return mcat.get_text().strip()
@@ -52,12 +53,45 @@ def determine_category(fpath, soup):
                 return cat
     return 'Personal Finance & Budgeting'
 
+MONTH_MAP = {
+    'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'may': 5, 'jun': 6,
+    'jul': 7, 'aug': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12
+}
+
+def parse_date_to_timestamp(date_iso, date_str):
+    if date_iso:
+        clean_iso = date_iso.split('T')[0]
+        try:
+            parts = [int(p) for p in clean_iso.split('-')]
+            if len(parts) == 3:
+                return datetime(parts[0], parts[1], parts[2]).timestamp()
+        except Exception:
+            pass
+
+    if date_str:
+        m_day_month_yr = re.search(r'(\d{1,2})\s+([a-zA-Z]+)\s+(\d{4})', date_str)
+        if m_day_month_yr:
+            day = int(m_day_month_yr.group(1))
+            month_s = m_day_month_yr.group(2)[:3].lower()
+            month = MONTH_MAP.get(month_s, 10)
+            year = int(m_day_month_yr.group(3))
+            return datetime(year, month, day).timestamp()
+
+        m_month_yr = re.search(r'([a-zA-Z]+)\s+(\d{4})', date_str)
+        if m_month_yr:
+            month_s = m_month_yr.group(1)[:3].lower()
+            month = MONTH_MAP.get(month_s, 10)
+            year = int(m_month_yr.group(2))
+            return datetime(year, month, 1).timestamp()
+
+    return datetime(2026, 1, 1).timestamp()
+
 cards_data = []
-cat_counts = {c: 0 for c in CATEGORIES}
 
 for fpath in guide_files:
     with open(fpath, 'r', encoding='utf-8', errors='ignore') as fp:
-        soup = BeautifulSoup(fp.read(), 'html.parser')
+        raw_html = fp.read()
+        soup = BeautifulSoup(raw_html, 'html.parser')
 
     # Title
     t_tag = soup.find('h1')
@@ -70,15 +104,39 @@ for fpath in guide_files:
     
     # Category
     cat = determine_category(fpath, soup)
-    cat_counts[cat] = cat_counts.get(cat, 0) + 1
-    cat_counts['All'] += 1
 
-    # Date
+    # Date from JSON-LD
+    date_iso = ''
+    for sc in soup.find_all('script', type='application/ld+json'):
+        if sc.string and 'datePublished' in sc.string:
+            m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', sc.string)
+            if m:
+                date_iso = m.group(1)
+                break
+
+    # Date string from visible tag
     d_tag = soup.find(class_=re.compile(r'article-date|date-tag|byline', re.I))
-    date_str = d_tag.get_text().strip() if d_tag else 'October 2026'
+    date_str = d_tag.get_text().strip() if d_tag else ''
     date_str = re.sub(r'^(Published:\s*|Last updated:\s*)', '', date_str).strip()
-    if not date_str or len(date_str) < 4:
+    
+    if not date_str and date_iso:
+        iso_clean = date_iso.split('T')[0]
+        p = iso_clean.split('-')
+        if len(p) == 3:
+            inv_map = {1:'Jan',2:'Feb',3:'Mar',4:'Apr',5:'May',6:'Jun',7:'Jul',8:'Aug',9:'Sep',10:'Oct',11:'Nov',12:'Dec'}
+            date_str = f"{int(p[2]):02d} {inv_map.get(int(p[1]), 'Oct')} {p[0]}"
+    
+    if not date_str:
         date_str = 'October 2026'
+
+    timestamp = parse_date_to_timestamp(date_iso, date_str)
+
+    # Check if this is an Oct 22 article
+    is_oct_22 = False
+    if date_iso and date_iso.startswith('2026-10-22'):
+        is_oct_22 = True
+    elif '22 oct 2026' in date_str.lower() or '22 october 2026' in date_str.lower():
+        is_oct_22 = True
 
     # Read time
     text = soup.get_text()
@@ -94,24 +152,52 @@ for fpath in guide_files:
         'description': desc,
         'category': cat,
         'date': date_str,
+        'date_iso': date_iso,
+        'timestamp': timestamp,
+        'is_oct_22': is_oct_22,
         'read_time': read_time
     })
 
-print(f"Generated data for {len(cards_data)} cards across categories: {cat_counts}")
+# Sorting logic:
+# 1. 22 Oct 2026 articles always at top (priority = 0)
+# 2. Other newest articles next (descending by timestamp)
+# 3. Oldest articles down at bottom
+def sort_key(item):
+    priority = 0 if item['is_oct_22'] else 1
+    return (priority, -item['timestamp'])
 
-# Build blog.html HTML
+cards_data.sort(key=sort_key)
+
+print(f"Top 5 articles after sorting:")
+for idx, c in enumerate(cards_data[:5]):
+    print(f" {idx+1}. [{c['date']}] (NEW: {c['is_oct_22']}) {c['title'][:60]} -> {c['link']}")
+
+cat_counts = {c: 0 for c in CATEGORIES}
+for item in cards_data:
+    cat_counts[item['category']] = cat_counts.get(item['category'], 0) + 1
+    cat_counts['All'] += 1
+
+# Generate pills
 pills_html = '<div class="blog-filter-pills" id="categoryFilterBar">\n'
 for cat in CATEGORIES:
     active_cls = ' active' if cat == 'All' else ''
     pills_html += f'  <button class="filter-pill-btn{active_cls}" data-category="{cat}">{cat} ({cat_counts[cat]})</button>\n'
 pills_html += '</div>'
 
+# Generate cards
 cards_html = '<div id="articlesGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(360px, 1fr)); gap:28px;">\n'
 for item in cards_data:
+    new_badge = ''
+    if item['is_oct_22']:
+        new_badge = '<span style="background:var(--emerald); color:#fff; font-size:0.72rem; font-weight:800; padding:2px 8px; border-radius:4px; text-transform:uppercase; letter-spacing:0.5px; margin-left:6px;">NEW</span>'
+
     cards_html += f'''  <article class="calc-link-card article-card-item" data-category="{item['category']}" style="padding:32px; display:flex; flex-direction:column; justify-content:space-between;">
     <div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; gap:8px; flex-wrap:wrap;">
-        <span class="meta-cat">{item['category']}</span>
+        <div style="display:flex; align-items:center;">
+          <span class="meta-cat">{item['category']}</span>
+          {new_badge}
+        </div>
         <span class="article-date-tag">{item['date']}</span>
       </div>
       <h2 style="font-size:1.24rem; font-weight:800; line-height:1.4; margin-bottom:12px;">
@@ -315,4 +401,4 @@ blog_template = f'''<!DOCTYPE html>
 with open('blog.html', 'w', encoding='utf-8') as f_out:
     f_out.write(blog_template)
 
-print("Successfully rebuilt blog.html with all published guides.")
+print("Successfully rebuilt blog.html with chronologically sorted cards (22 Oct at top with NEW badges).")
