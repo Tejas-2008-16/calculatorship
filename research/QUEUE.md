@@ -7,26 +7,26 @@
 | (a) Calculator | step-up.html | step up | verified | 02b2779 |
 | (a) Calculator | goal.html | goal | verified | 02b2779 |
 | (a) Calculator | ppf-calculator.html | ppf calculator | verified | 02b2779 |
-| (a) Calculator | swp-calculator.html | swp calculator | todo | - |
-| (a) Calculator | emi-calculator.html | emi calculator | todo | - |
-| (a) Calculator | fd-calculator.html | fd calculator | todo | - |
-| (a) Calculator | budget-planner.html | budget planner | todo | - |
-| (a) Calculator | income-tax-calculator.html | income tax calculator | todo | - |
+| (a) Calculator | swp-calculator.html | swp calculator | verified | f2af6d3 |
+| (a) Calculator | emi-calculator.html | emi calculator | verified | f2af6d3 |
+| (a) Calculator | fd-calculator.html | fd calculator | verified | f2af6d3 |
+| (a) Calculator | budget-planner.html | budget planner | verified | f2af6d3 |
+| (a) Calculator | income-tax-calculator.html | income tax calculator | verified | f2af6d3 |
 | (b) Guide | 50000-salary-how-much-save-invest-spend.html | 50000 salary how much save invest spend | todo | - |
 | (b) Guide | 50-30-20-rule-india.html | 50 30 20 rule india | todo | - |
 | (b) Guide | 5-common-sip-mistakes-to-avoid.html | 5 common sip mistakes to avoid | todo | - |
-| (b) Guide | 80c-deductions-guide.html | 80c deductions guide | todo | - |
-| (b) Guide | 80tta-vs-80ttb-interest-exemption-guide.html | 80tta vs 80ttb interest exemption guide | todo | - |
+| (b) Guide | 80c-deductions-guide.html | 80c deductions guide | verified | pending-batch-3 |
+| (b) Guide | 80tta-vs-80ttb-interest-exemption-guide.html | 80tta vs 80ttb interest exemption guide | verified | pending-batch-3 |
 | (b) Guide | 8th-pay-commission-salary-calculator-fitment-factor.html | 8th pay commission salary calculator fitment factor | todo | - |
 | (b) Guide | active-vs-passive-mutual-funds.html | active vs passive mutual funds | todo | - |
-| (b) Guide | advance-tax-india-guide.html | advance tax india guide | todo | - |
+| (b) Guide | advance-tax-india-guide.html | advance tax india guide | verified | pending-batch-3 |
 | (b) Guide | arbitrage-funds-india-complete-guide.html | arbitrage funds india complete guide | todo | - |
 | (b) Guide | atal-pension-yojana-apy-guide.html | atal pension yojana apy guide | todo | - |
 | (b) Guide | best-sip-amount-calculator-guide.html | best sip amount calculator guide | todo | - |
 | (b) Guide | best-sip-date-mutual-fund-india.html | best sip date mutual fund india | todo | - |
 | (b) Guide | budget-2026-ltcg-stcg-tax-sip-impact.html | budget 2026 ltcg stcg tax sip impact | todo | - |
 | (b) Guide | cagr-vs-xirr-vs-absolute-return-guide-india.html | cagr vs xirr vs absolute return guide india | todo | - |
-| (b) Guide | capital-gains-tax-india.html | capital gains tax india | todo | - |
+| (b) Guide | capital-gains-tax-india.html | capital gains tax india | verified | pending-batch-3 |
 | (b) Guide | car-loan-emi-calculator-guide-india.html | car loan emi calculator guide india | todo | - |
 | (b) Guide | child-education-planning.html | child education planning | todo | - |
 | (b) Guide | cibil-credit-score-improvement-guide.html | cibil credit score improvement guide | todo | - |
@@ -99,7 +99,7 @@
 | (b) Guide | nps-vatsalya-scheme-complete-guide.html | nps vatsalya scheme complete guide | todo | - |
 | (b) Guide | nps-vs-mutual-funds.html | nps vs mutual funds | todo | - |
 | (b) Guide | nri-investment-rules-india.html | nri investment rules india | todo | - |
-| (b) Guide | old-vs-new-tax-regime.html | old vs new tax regime | todo | - |
+| (b) Guide | old-vs-new-tax-regime.html | old vs new tax regime | verified | pending-batch-3 |
 | (b) Guide | pmjjby-pmsby-jan-suraksha-scheme-guide.html | pmjjby pmsby jan suraksha scheme guide | todo | - |
 | (b) Guide | portfolio-rebalancing-guide-india.html | portfolio rebalancing guide india | todo | - |
 | (b) Guide | post-office-monthly-income-scheme-pomis-guide.html | post office monthly income scheme pomis guide | todo | - |
