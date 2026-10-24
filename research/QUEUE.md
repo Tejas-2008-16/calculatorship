@@ -70,7 +70,7 @@
 | (b) Guide | how-to-start-sip.html | how to start sip | todo | - |
 | (b) Guide | how-to-start-your-first-sip-step-by-step.html | how to start your first sip step by step | todo | - |
 | (b) Guide | how-to-use-sip-calculator-complete-guide.html | how to use sip calculator complete guide | todo | - |
-| (b) Guide | hra-exemption-calculation-india.html | hra exemption calculation india | todo | - |
+| (b) Guide | hra-exemption-calculation-india.html | hra exemption calculation india | verified | pending-batch-6 |
 | (b) Guide | hra-exemption-rent-paid-to-parents-india.html | hra exemption rent paid to parents india | todo | - |
 | (b) Guide | income-tax-act-2025-old-vs-new-section-mapping-guide.html | income tax act 2025 old vs new section mapping guide | todo | - |
 | (b) Guide | income-tax-slabs-india-2026.html | income tax slabs india 2026 | todo | - |
@@ -119,14 +119,14 @@
 | (b) Guide | rupee-cost-averaging-explained.html | rupee cost averaging explained | todo | - |
 | (b) Guide | salary-hike-investment-strategy-india.html | salary hike investment strategy india | todo | - |
 | (b) Guide | scss-vs-fixed-deposit.html | scss vs fixed deposit | todo | - |
-| (b) Guide | section-54ec-capital-gains-bonds-guide.html | section 54ec capital gains bonds guide | todo | - |
-| (b) Guide | section-54f-capital-gains-tax-exemption-guide.html | section 54f capital gains tax exemption guide | todo | - |
-| (b) Guide | section-80ccd2-corporate-nps-guide.html | section 80ccd2 corporate nps guide | todo | - |
+| (b) Guide | section-54ec-capital-gains-bonds-guide.html | section 54ec capital gains bonds guide | verified | pending-batch-6 |
+| (b) Guide | section-54f-capital-gains-tax-exemption-guide.html | section 54f capital gains tax exemption guide | verified | pending-batch-6 |
+| (b) Guide | section-80ccd2-corporate-nps-guide.html | section 80ccd2 corporate nps guide | verified | pending-batch-6 |
 | (b) Guide | section-80ddb-medical-treatment-tax-deduction-guide.html | section 80ddb medical treatment tax deduction guide | todo | - |
 | (b) Guide | section-80dd-disability-dependent-tax-deduction-guide.html | section 80dd disability dependent tax deduction guide | todo | - |
 | (b) Guide | section-80e-education-loan-tax-deduction-guide.html | section 80e education loan tax deduction guide | todo | - |
 | (b) Guide | section-80g-donations-tax-deduction-guide.html | section 80g donations tax deduction guide | todo | - |
-| (b) Guide | section-80gg-rent-deduction-without-hra-guide.html | section 80gg rent deduction without hra guide | todo | - |
+| (b) Guide | section-80gg-rent-deduction-without-hra-guide.html | section 80gg rent deduction without hra guide | verified | pending-batch-6 |
 | (b) Guide | section-89-relief-form-10e-arrears-tax-guide.html | section 89 relief form 10e arrears tax guide | todo | - |
 | (b) Guide | senior-citizen-fd-rates.html | senior citizen fd rates | todo | - |
 | (b) Guide | silver-etf-vs-gold-etf-india-tax-guide.html | silver etf vs gold etf india tax guide | todo | - |
