@@ -77,10 +77,10 @@
 | (b) Guide | index-funds-vs-active-funds.html | index funds vs active funds | todo | - |
 | (b) Guide | index-funds-vs-nifty50-etf-india.html | index funds vs nifty50 etf india | todo | - |
 | (b) Guide | inflation-impact-on-savings-india.html | inflation impact on savings india | todo | - |
-| (b) Guide | itr-u-updated-return-section-139-8a-guide.html | itr u updated return section 139 8a guide | todo | - |
+| (b) Guide | itr-u-updated-return-section-139-8a-guide.html | itr u updated return section 139 8a guide | verified | pending-batch-9 |
 | (b) Guide | joint-home-loan-tax-benefits-india-guide.html | joint home loan tax benefits india guide | todo | - |
 | (b) Guide | kisan-vikas-patra-kvp-guide.html | kisan vikas patra kvp guide | verified | pending-batch-4 |
-| (b) Guide | leave-encashment-tax-exemption-guide.html | leave encashment tax exemption guide | todo | - |
+| (b) Guide | leave-encashment-tax-exemption-guide.html | leave encashment tax exemption guide | verified | pending-batch-9 |
 | (b) Guide | life-insurance-tax-deduction-india-guide.html | life insurance tax deduction india guide | todo | - |
 | (b) Guide | liquid-funds-vs-savings-account-emergency-fund.html | liquid funds vs savings account emergency fund | todo | - |
 | (b) Guide | mahila-samman-savings-certificate-mssc-guide.html | mahila samman savings certificate mssc guide | todo | - |
@@ -98,7 +98,7 @@
 | (b) Guide | nps-guide.html | nps guide | verified | pending-batch-5 |
 | (b) Guide | nps-vatsalya-scheme-complete-guide.html | nps vatsalya scheme complete guide | todo | - |
 | (b) Guide | nps-vs-mutual-funds.html | nps vs mutual funds | todo | - |
-| (b) Guide | nri-investment-rules-india.html | nri investment rules india | todo | - |
+| (b) Guide | nri-investment-rules-india.html | nri investment rules india | verified | pending-batch-9 |
 | (b) Guide | old-vs-new-tax-regime.html | old vs new tax regime | verified | pending-batch-3 |
 | (b) Guide | pmjjby-pmsby-jan-suraksha-scheme-guide.html | pmjjby pmsby jan suraksha scheme guide | todo | - |
 | (b) Guide | portfolio-rebalancing-guide-india.html | portfolio rebalancing guide india | todo | - |
@@ -122,8 +122,8 @@
 | (b) Guide | section-54ec-capital-gains-bonds-guide.html | section 54ec capital gains bonds guide | verified | pending-batch-6 |
 | (b) Guide | section-54f-capital-gains-tax-exemption-guide.html | section 54f capital gains tax exemption guide | verified | pending-batch-6 |
 | (b) Guide | section-80ccd2-corporate-nps-guide.html | section 80ccd2 corporate nps guide | verified | pending-batch-6 |
-| (b) Guide | section-80ddb-medical-treatment-tax-deduction-guide.html | section 80ddb medical treatment tax deduction guide | todo | - |
-| (b) Guide | section-80dd-disability-dependent-tax-deduction-guide.html | section 80dd disability dependent tax deduction guide | todo | - |
+| (b) Guide | section-80ddb-medical-treatment-tax-deduction-guide.html | section 80ddb medical treatment tax deduction guide | verified | pending-batch-9 |
+| (b) Guide | section-80dd-disability-dependent-tax-deduction-guide.html | section 80dd disability dependent tax deduction guide | verified | pending-batch-9 |
 | (b) Guide | section-80e-education-loan-tax-deduction-guide.html | section 80e education loan tax deduction guide | todo | - |
 | (b) Guide | section-80g-donations-tax-deduction-guide.html | section 80g donations tax deduction guide | todo | - |
 | (b) Guide | section-80gg-rent-deduction-without-hra-guide.html | section 80gg rent deduction without hra guide | verified | pending-batch-6 |
