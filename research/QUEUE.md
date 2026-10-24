@@ -1,12 +1,12 @@
-﻿# Research & Rewrite Work Queue
+# Research & Rewrite Work Queue
 
 | Priority | File | Topic | Status | Last Commit |
 |---|---|---|---|---|
-| (a) Calculator | index.html | index | verified | - |
-| (a) Calculator | lumpsum.html | lumpsum | verified | - |
-| (a) Calculator | step-up.html | step up | verified | - |
-| (a) Calculator | goal.html | goal | verified | - |
-| (a) Calculator | ppf-calculator.html | ppf calculator | verified | - |
+| (a) Calculator | index.html | index | verified | 02b2779 |
+| (a) Calculator | lumpsum.html | lumpsum | verified | 02b2779 |
+| (a) Calculator | step-up.html | step up | verified | 02b2779 |
+| (a) Calculator | goal.html | goal | verified | 02b2779 |
+| (a) Calculator | ppf-calculator.html | ppf calculator | verified | 02b2779 |
 | (a) Calculator | swp-calculator.html | swp calculator | todo | - |
 | (a) Calculator | emi-calculator.html | emi calculator | todo | - |
 | (a) Calculator | fd-calculator.html | fd calculator | todo | - |
