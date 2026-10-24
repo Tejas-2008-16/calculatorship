@@ -48,12 +48,12 @@
 | (b) Guide | fire-movement-india.html | fire movement india | todo | - |
 | (b) Guide | fire-retire-at-50-sip-calculation-india.html | fire retire at 50 sip calculation india | todo | - |
 | (b) Guide | form-16-tds-on-salary-guide-india.html | form 16 tds on salary guide india | verified | pending-batch-7 |
-| (b) Guide | form-26as-vs-ais-vs-tis-guide.html | form 26as vs ais vs tis guide | todo | - |
-| (b) Guide | freelancer-tax-guide-india.html | freelancer tax guide india | todo | - |
-| (b) Guide | gift-tax-rules-india-section-56-guide.html | gift tax rules india section 56 guide | todo | - |
+| (b) Guide | form-26as-vs-ais-vs-tis-guide.html | form 26as vs ais vs tis guide | verified | pending-batch-8 |
+| (b) Guide | freelancer-tax-guide-india.html | freelancer tax guide india | verified | pending-batch-8 |
+| (b) Guide | gift-tax-rules-india-section-56-guide.html | gift tax rules india section 56 guide | verified | pending-batch-8 |
 | (b) Guide | gold-vs-mutual-funds.html | gold vs mutual funds | todo | - |
 | (b) Guide | got-first-salary-investing-guide-india.html | got first salary investing guide india | todo | - |
-| (b) Guide | gratuity-calculation-tax-exemption-india.html | gratuity calculation tax exemption india | todo | - |
+| (b) Guide | gratuity-calculation-tax-exemption-india.html | gratuity calculation tax exemption india | verified | pending-batch-8 |
 | (b) Guide | health-insurance-80d-tax-deduction-guide.html | health insurance 80d tax deduction guide | verified | pending-batch-7 |
 | (b) Guide | home-loan-balance-transfer-guide-india.html | home loan balance transfer guide india | todo | - |
 | (b) Guide | home-loan-prepayment-vs-sip-strategy.html | home loan prepayment vs sip strategy | todo | - |
@@ -71,7 +71,7 @@
 | (b) Guide | how-to-start-your-first-sip-step-by-step.html | how to start your first sip step by step | todo | - |
 | (b) Guide | how-to-use-sip-calculator-complete-guide.html | how to use sip calculator complete guide | todo | - |
 | (b) Guide | hra-exemption-calculation-india.html | hra exemption calculation india | verified | pending-batch-6 |
-| (b) Guide | hra-exemption-rent-paid-to-parents-india.html | hra exemption rent paid to parents india | todo | - |
+| (b) Guide | hra-exemption-rent-paid-to-parents-india.html | hra exemption rent paid to parents india | verified | pending-batch-8 |
 | (b) Guide | income-tax-act-2025-old-vs-new-section-mapping-guide.html | income tax act 2025 old vs new section mapping guide | verified | pending-batch-7 |
 | (b) Guide | income-tax-slabs-india-2026.html | income tax slabs india 2026 | verified | pending-batch-7 |
 | (b) Guide | index-funds-vs-active-funds.html | index funds vs active funds | todo | - |
