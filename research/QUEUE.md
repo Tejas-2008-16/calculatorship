@@ -47,20 +47,20 @@
 | (b) Guide | fd-vs-mutual-funds-india.html | fd vs mutual funds india | todo | - |
 | (b) Guide | fire-movement-india.html | fire movement india | todo | - |
 | (b) Guide | fire-retire-at-50-sip-calculation-india.html | fire retire at 50 sip calculation india | todo | - |
-| (b) Guide | form-16-tds-on-salary-guide-india.html | form 16 tds on salary guide india | todo | - |
+| (b) Guide | form-16-tds-on-salary-guide-india.html | form 16 tds on salary guide india | verified | pending-batch-7 |
 | (b) Guide | form-26as-vs-ais-vs-tis-guide.html | form 26as vs ais vs tis guide | todo | - |
 | (b) Guide | freelancer-tax-guide-india.html | freelancer tax guide india | todo | - |
 | (b) Guide | gift-tax-rules-india-section-56-guide.html | gift tax rules india section 56 guide | todo | - |
 | (b) Guide | gold-vs-mutual-funds.html | gold vs mutual funds | todo | - |
 | (b) Guide | got-first-salary-investing-guide-india.html | got first salary investing guide india | todo | - |
 | (b) Guide | gratuity-calculation-tax-exemption-india.html | gratuity calculation tax exemption india | todo | - |
-| (b) Guide | health-insurance-80d-tax-deduction-guide.html | health insurance 80d tax deduction guide | todo | - |
+| (b) Guide | health-insurance-80d-tax-deduction-guide.html | health insurance 80d tax deduction guide | verified | pending-batch-7 |
 | (b) Guide | home-loan-balance-transfer-guide-india.html | home loan balance transfer guide india | todo | - |
 | (b) Guide | home-loan-prepayment-vs-sip-strategy.html | home loan prepayment vs sip strategy | todo | - |
 | (b) Guide | how-gold-price-is-decided-in-india-guide.html | how gold price is decided in india guide | todo | - |
 | (b) Guide | how-to-apply-ipo-india-upi-asba-guide.html | how to apply ipo india upi asba guide | todo | - |
 | (b) Guide | how-to-build-1-crore-corpus-30000-salary-india.html | how to build 1 crore corpus 30000 salary india | todo | - |
-| (b) Guide | how-to-file-itr-1-online-salaried-guide.html | how to file itr 1 online salaried guide | todo | - |
+| (b) Guide | how-to-file-itr-1-online-salaried-guide.html | how to file itr 1 online salaried guide | verified | pending-batch-7 |
 | (b) Guide | how-to-pick-your-first-mutual-fund-india.html | how to pick your first mutual fund india | todo | - |
 | (b) Guide | how-to-read-a-mutual-fund-factsheet.html | how to read a mutual fund factsheet | todo | - |
 | (b) Guide | how-to-read-mutual-fund-factsheet.html | how to read mutual fund factsheet | todo | - |
@@ -72,8 +72,8 @@
 | (b) Guide | how-to-use-sip-calculator-complete-guide.html | how to use sip calculator complete guide | todo | - |
 | (b) Guide | hra-exemption-calculation-india.html | hra exemption calculation india | verified | pending-batch-6 |
 | (b) Guide | hra-exemption-rent-paid-to-parents-india.html | hra exemption rent paid to parents india | todo | - |
-| (b) Guide | income-tax-act-2025-old-vs-new-section-mapping-guide.html | income tax act 2025 old vs new section mapping guide | todo | - |
-| (b) Guide | income-tax-slabs-india-2026.html | income tax slabs india 2026 | todo | - |
+| (b) Guide | income-tax-act-2025-old-vs-new-section-mapping-guide.html | income tax act 2025 old vs new section mapping guide | verified | pending-batch-7 |
+| (b) Guide | income-tax-slabs-india-2026.html | income tax slabs india 2026 | verified | pending-batch-7 |
 | (b) Guide | index-funds-vs-active-funds.html | index funds vs active funds | todo | - |
 | (b) Guide | index-funds-vs-nifty50-etf-india.html | index funds vs nifty50 etf india | todo | - |
 | (b) Guide | inflation-impact-on-savings-india.html | inflation impact on savings india | todo | - |
