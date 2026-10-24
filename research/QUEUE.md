@@ -79,7 +79,7 @@
 | (b) Guide | inflation-impact-on-savings-india.html | inflation impact on savings india | todo | - |
 | (b) Guide | itr-u-updated-return-section-139-8a-guide.html | itr u updated return section 139 8a guide | todo | - |
 | (b) Guide | joint-home-loan-tax-benefits-india-guide.html | joint home loan tax benefits india guide | todo | - |
-| (b) Guide | kisan-vikas-patra-kvp-guide.html | kisan vikas patra kvp guide | todo | - |
+| (b) Guide | kisan-vikas-patra-kvp-guide.html | kisan vikas patra kvp guide | verified | pending-batch-4 |
 | (b) Guide | leave-encashment-tax-exemption-guide.html | leave encashment tax exemption guide | todo | - |
 | (b) Guide | life-insurance-tax-deduction-india-guide.html | life insurance tax deduction india guide | todo | - |
 | (b) Guide | liquid-funds-vs-savings-account-emergency-fund.html | liquid funds vs savings account emergency fund | todo | - |
@@ -93,7 +93,7 @@
 | (b) Guide | mutual-fund-portfolio-guide.html | mutual fund portfolio guide | todo | - |
 | (b) Guide | mutual-fund-taxation-india-complete-guide.html | mutual fund taxation india complete guide | todo | - |
 | (b) Guide | mutual-fund-types-beginner-guide.html | mutual fund types beginner guide | todo | - |
-| (b) Guide | national-savings-certificate-nsc-guide.html | national savings certificate nsc guide | todo | - |
+| (b) Guide | national-savings-certificate-nsc-guide.html | national savings certificate nsc guide | verified | pending-batch-4 |
 | (b) Guide | nifty-50-index-fund-guide-india.html | nifty 50 index fund guide india | todo | - |
 | (b) Guide | nps-guide.html | nps guide | todo | - |
 | (b) Guide | nps-vatsalya-scheme-complete-guide.html | nps vatsalya scheme complete guide | todo | - |
@@ -102,8 +102,8 @@
 | (b) Guide | old-vs-new-tax-regime.html | old vs new tax regime | verified | pending-batch-3 |
 | (b) Guide | pmjjby-pmsby-jan-suraksha-scheme-guide.html | pmjjby pmsby jan suraksha scheme guide | todo | - |
 | (b) Guide | portfolio-rebalancing-guide-india.html | portfolio rebalancing guide india | todo | - |
-| (b) Guide | post-office-monthly-income-scheme-pomis-guide.html | post office monthly income scheme pomis guide | todo | - |
-| (b) Guide | post-office-time-deposit-potd-guide.html | post office time deposit potd guide | todo | - |
+| (b) Guide | post-office-monthly-income-scheme-pomis-guide.html | post office monthly income scheme pomis guide | verified | pending-batch-4 |
+| (b) Guide | post-office-time-deposit-potd-guide.html | post office time deposit potd guide | verified | pending-batch-4 |
 | (b) Guide | ppf-rules-benefits-wealth-guide.html | ppf rules benefits wealth guide | todo | - |
 | (b) Guide | ppf-vs-elss-vs-nps-india-2026.html | ppf vs elss vs nps india 2026 | todo | - |
 | (b) Guide | presumptive-taxation-44ada-india.html | presumptive taxation 44ada india | todo | - |
@@ -140,7 +140,7 @@
 | (b) Guide | sovereign-gold-bond-guide-india.html | sovereign gold bond guide india | todo | - |
 | (b) Guide | sovereign-gold-bond-sgb-guide-india.html | sovereign gold bond sgb guide india | todo | - |
 | (b) Guide | step-up-sip-guide.html | step up sip guide | todo | - |
-| (b) Guide | sukanya-samriddhi-yojana-ssy-guide.html | sukanya samriddhi yojana ssy guide | todo | - |
+| (b) Guide | sukanya-samriddhi-yojana-ssy-guide.html | sukanya samriddhi yojana ssy guide | verified | pending-batch-4 |
 | (b) Guide | swp-for-retirement-income-guide.html | swp for retirement income guide | todo | - |
 | (b) Guide | swp-systematic-withdrawal-plan-guide.html | swp systematic withdrawal plan guide | todo | - |
 | (b) Guide | systematic-transfer-plan-stp-guide.html | systematic transfer plan stp guide | todo | - |
