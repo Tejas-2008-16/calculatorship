@@ -1,0 +1,9 @@
+# Research Keyword Map
+
+| File | Primary Keyword | Secondary Keywords | Questions (PAA) | Search Intent |
+|---|---|---|---|---|
+| index.html | sip calculator | monthly sip calculation, mutual fund sip returns india, rupee cost averaging, sip compounding formula, ltcg tax sip | What is an SIP and how does it work?, What expected return should I assume?, How is SIP taxed in FY 2026-27?, What is rupee cost averaging?, Can I pause my SIP? | Calculator & Informational |
+| lumpsum.html | lumpsum calculator | mutual fund lumpsum returns, lumpsum vs sip compounding, lumpsum investment india, lumpsum future value formula | What is lumpsum mutual fund investing?, When is the right time to make a lumpsum?, How is an STP better than a lumpsum?, How are equity lumpsums taxed? | Calculator & Comparison |
+| step-up.html | step up sip calculator | top up sip calculator, annual increase sip, step up vs regular sip returns, step up sip formula | What is a step-up SIP?, How does a 10% annual increase accelerate compounding?, How is step-up automated via NACH?, How are FIFO capital gains taxed? | Calculator & Strategy |
+| goal.html | goal planner calculator | reverse sip calculator, goal based investing india, target corpus calculation, inflation adjusted goal planner | What is goal-based investing?, How do I calculate inflation-adjusted future targets?, What monthly SIP is required for 1 crore?, When to de-risk equity to debt? | Calculator & Strategy |
+| ppf-calculator.html | ppf calculator | public provident fund india, ppf interest rate 2026, ppf maturity calculation, ppf 15 year compounding table, ppf eee tax exemption | What is the current PPF interest rate?, How does the 5th-day interest rule work?, Is PPF 100% tax-free under EEE?, How do 5-year block extensions work? | Calculator & Informational |
