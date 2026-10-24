@@ -21,7 +21,7 @@
 | (b) Guide | active-vs-passive-mutual-funds.html | active vs passive mutual funds | todo | - |
 | (b) Guide | advance-tax-india-guide.html | advance tax india guide | verified | pending-batch-3 |
 | (b) Guide | arbitrage-funds-india-complete-guide.html | arbitrage funds india complete guide | todo | - |
-| (b) Guide | atal-pension-yojana-apy-guide.html | atal pension yojana apy guide | todo | - |
+| (b) Guide | atal-pension-yojana-apy-guide.html | atal pension yojana apy guide | verified | pending-batch-5 |
 | (b) Guide | best-sip-amount-calculator-guide.html | best sip amount calculator guide | todo | - |
 | (b) Guide | best-sip-date-mutual-fund-india.html | best sip date mutual fund india | todo | - |
 | (b) Guide | budget-2026-ltcg-stcg-tax-sip-impact.html | budget 2026 ltcg stcg tax sip impact | todo | - |
@@ -40,7 +40,7 @@
 | (b) Guide | elss-tax-saving.html | elss tax saving | todo | - |
 | (b) Guide | emergency-fund-guide-india.html | emergency fund guide india | todo | - |
 | (b) Guide | emi-vs-sip-extra-money-india.html | emi vs sip extra money india | todo | - |
-| (b) Guide | epf-vs-ppf-vs-vpf.html | epf vs ppf vs vpf | todo | - |
+| (b) Guide | epf-vs-ppf-vs-vpf.html | epf vs ppf vs vpf | verified | pending-batch-5 |
 | (b) Guide | epf-withdrawal-rules-25-percent-minimum-balance.html | epf withdrawal rules 25 percent minimum balance | todo | - |
 | (b) Guide | fd-laddering-strategy.html | fd laddering strategy | todo | - |
 | (b) Guide | fd-vs-debt-mutual-funds.html | fd vs debt mutual funds | todo | - |
@@ -95,7 +95,7 @@
 | (b) Guide | mutual-fund-types-beginner-guide.html | mutual fund types beginner guide | todo | - |
 | (b) Guide | national-savings-certificate-nsc-guide.html | national savings certificate nsc guide | verified | pending-batch-4 |
 | (b) Guide | nifty-50-index-fund-guide-india.html | nifty 50 index fund guide india | todo | - |
-| (b) Guide | nps-guide.html | nps guide | todo | - |
+| (b) Guide | nps-guide.html | nps guide | verified | pending-batch-5 |
 | (b) Guide | nps-vatsalya-scheme-complete-guide.html | nps vatsalya scheme complete guide | todo | - |
 | (b) Guide | nps-vs-mutual-funds.html | nps vs mutual funds | todo | - |
 | (b) Guide | nri-investment-rules-india.html | nri investment rules india | todo | - |
@@ -104,7 +104,7 @@
 | (b) Guide | portfolio-rebalancing-guide-india.html | portfolio rebalancing guide india | todo | - |
 | (b) Guide | post-office-monthly-income-scheme-pomis-guide.html | post office monthly income scheme pomis guide | verified | pending-batch-4 |
 | (b) Guide | post-office-time-deposit-potd-guide.html | post office time deposit potd guide | verified | pending-batch-4 |
-| (b) Guide | ppf-rules-benefits-wealth-guide.html | ppf rules benefits wealth guide | todo | - |
+| (b) Guide | ppf-rules-benefits-wealth-guide.html | ppf rules benefits wealth guide | verified | pending-batch-5 |
 | (b) Guide | ppf-vs-elss-vs-nps-india-2026.html | ppf vs elss vs nps india 2026 | todo | - |
 | (b) Guide | presumptive-taxation-44ada-india.html | presumptive taxation 44ada india | todo | - |
 | (b) Guide | rbi-floating-rate-savings-bonds-guide.html | rbi floating rate savings bonds guide | todo | - |
@@ -153,7 +153,7 @@
 | (b) Guide | treasury-bills-india-guide.html | treasury bills india guide | todo | - |
 | (b) Guide | ulips-vs-mutual-funds-india.html | ulips vs mutual funds india | todo | - |
 | (b) Guide | understanding-expense-ratio.html | understanding expense ratio | todo | - |
-| (b) Guide | unified-pension-scheme-ups-guide.html | unified pension scheme ups guide | todo | - |
+| (b) Guide | unified-pension-scheme-ups-guide.html | unified pension scheme ups guide | verified | pending-batch-5 |
 | (b) Guide | us-stocks-india-tax-schedule-fa-guide.html | us stocks india tax schedule fa guide | todo | - |
 | (b) Guide | wedding-budget-planning.html | wedding budget planning | todo | - |
 | (b) Guide | what-happens-if-you-miss-sip-payment.html | what happens if you miss sip payment | todo | - |
