@@ -15,6 +15,8 @@
 - Phase 2: Created `tools/check-links.py` (added `tools/` to `.vercelignore`) and verified 0 broken links, 0 redirected links, 0 missing sitemap pages, and 0 orphan sitemap URLs.
 - Phase 3: Created `docs/content-audit.csv` auditing all 154 live pages with real GSC Performance export data (84 KEEP, 8 IMPROVE, 60 MERGE INTO, 2 DELETE; 92 pages after consolidation [74 core calculators/guides + 12 utility/hubs + 6 legal], 62 redirects to add).
 - Phase 3 Execution: Merged unique content from 60 pages into 36 winning pages, deleted 62 consolidated/obsolete HTML files, added 62 single-hop 301 redirects in `vercel.json` (flattened existing chains so 0 chains remain), updated 502 internal links across 73 HTML files, rebuilt `sitemap.xml` (92 live canonical URLs), and filtered `search-index.json` (91 entries).
+- Phase 4: Rewrote `/about`, `/author`, and `/contact` in plain honest tone with AI/verification disclosures and `[AUTHOR TO ADD: ...]` placeholders; created `docs/AUTHOR-TODO.md`; upgraded all remaining pages in 9 batches of 10 (shortened top/removed repeated footer disclaimers, removed all 24 pages' fictional character names and 27 "Illustrative example, not a real person" notes, added `Key numbers & verification` + `Last verified: 2026-11-30`, `How to Read Your Result` on calculators, and `Updates and corrections` on guides/calculators).
+
 
 
 
