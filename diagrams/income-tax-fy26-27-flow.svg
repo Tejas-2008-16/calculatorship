@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img" aria-label="FY 2026-27 New Tax Regime Section 87A zero-tax flow for ₹12,75,000 salaried gross income">
+  <rect width="720" height="270" rx="8" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B2545">FY 2026-27 New Tax Regime: Salaried ₹12.75 Lakh Zero-Tax Flow</text>
+  <rect x="28" y="64" width="150" height="90" rx="6" fill="#FFFFFF" stroke="#0E4D7B" stroke-width="1.5"/>
+  <text x="42" y="90" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#526273">Gross Salary</text>
+  <text x="42" y="118" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#0D1B2A">₹12,75,000</text>
+  <text x="42" y="140" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#334155">Salaried individual</text>
+  <path d="M182 109 L204 109" stroke="#0E4D7B" stroke-width="2"/>
+  <rect x="208" y="64" width="150" height="90" rx="6" fill="#FFFFFF" stroke="#0E4D7B" stroke-width="1.5"/>
+  <text x="222" y="90" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#526273">Std. Deduction</text>
+  <text x="222" y="118" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#0E4D7B">− ₹75,000</text>
+  <text x="222" y="140" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#334155">Sec 16(ia) New Regime</text>
+  <path d="M362 109 L384 109" stroke="#0E4D7B" stroke-width="2"/>
+  <rect x="388" y="64" width="150" height="90" rx="6" fill="#FFFFFF" stroke="#0E4D7B" stroke-width="1.5"/>
+  <text x="402" y="90" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#526273">Taxable Income</text>
+  <text x="402" y="118" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#0D1B2A">₹12,00,000</text>
+  <text x="402" y="140" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#334155">Sec 87A rebate limit</text>
+  <path d="M542 109 L564 109" stroke="#047857" stroke-width="2"/>
+  <rect x="568" y="64" width="124" height="90" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="2"/>
+  <text x="582" y="90" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#065F46">Final Tax</text>
+  <text x="582" y="118" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#047857">₹0</text>
+  <text x="582" y="140" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#065F46">Full Sec 87A rebate</text>
+  <text x="28" y="196" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#526273">Note: Special-rate incomes (e.g., LTCG u/s 112A, STCG u/s 111A) are excluded from the Sec 87A rebate.</text>
+  <text x="28" y="216" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#526273">Above ₹12,00,000 taxable income, marginal relief caps tax at the excess over ₹12L until slab parity.</text>
+</svg>
