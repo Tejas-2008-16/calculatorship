@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Direct vs Regular mutual fund 20-year TER impact: ₹10,000/month SIP grows to ₹99,91,479 at 12% Direct vs ₹87,35,731 at 11% Regular">
+  <rect width="720" height="300" rx="8" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B2545">20-Year Expense Ratio (TER) Impact (Illustrative: ₹10,000/mo SIP)</text>
+  <text x="28" y="54" font-family="Inter, Arial, sans-serif" font-size="12" fill="#526273">Total Invested Capital: ₹24,00,000 | Assumed 12.0% Direct vs 11.0% Regular (1.0% TER gap)</text>
+  <text x="28" y="96" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#065F46">Direct Plan (12.0% net)</text>
+  <rect x="28" y="106" width="540" height="36" rx="4" fill="#047857"/>
+  <text x="42" y="129" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">₹99,91,479</text>
+  <text x="28" y="172" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0E4D7B">Regular Plan (11.0% net)</text>
+  <rect x="28" y="182" width="472" height="36" rx="4" fill="#0E4D7B"/>
+  <text x="42" y="205" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">₹87,35,731</text>
+  <rect x="28" y="234" width="664" height="44" rx="6" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="42" y="261" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#92400E">Compounded Fee Gap Over 20 Years: ₹12,55,748 (pre-tax illustrative comparison)</text>
+</svg>
