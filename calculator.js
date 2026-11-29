@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   "use strict";
 
   /* ============ Helpers ============ */
@@ -316,13 +316,18 @@
 
     const ctx = canvas.getContext("2d");
     const dpr = window.devicePixelRatio || 1;
-    const rect = canvas.getBoundingClientRect();
-    const w = Math.max(rect.width, 280);
+    // Batch DOM read from parent container to avoid forced synchronous reflow
+    const containerW = canvas.parentElement ? canvas.parentElement.clientWidth : 280;
+    const w = Math.max(containerW, 280);
     const h = 220;
 
-    canvas.width = w * dpr;
-    canvas.height = h * dpr;
-    canvas.style.height = h + "px";
+    const targetWidth = Math.round(w * dpr);
+    const targetHeight = Math.round(h * dpr);
+    if (canvas.width !== targetWidth || canvas.height !== targetHeight) {
+      canvas.width = targetWidth;
+      canvas.height = targetHeight;
+      canvas.style.height = h + "px";
+    }
     
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
@@ -495,6 +500,14 @@
   }
 
   /* ============ Execution & Sync Engine ============ */
+  let updateDebounceTimer = null;
+  function scheduleUpdateCycle() {
+    if (updateDebounceTimer) cancelAnimationFrame(updateDebounceTimer);
+    updateDebounceTimer = requestAnimationFrame(() => {
+      runUpdateCycle();
+    });
+  }
+
   function runUpdateCycle() {
     recalculateData();
     updateSummaryBox();
@@ -507,11 +520,12 @@
   function syncInputs(slider, text, min, max, parser, formatter) {
     if (!slider || !text) return;
 
-    // Slide updates text field
+    // Slide updates text field with debounced calculation engine (~50ms / rAF)
     slider.addEventListener("input", () => {
       text.value = formatter ? formatter(slider.value) : slider.value;
+      updateSliderFill(slider);
       readInputsFromDOM();
-      runUpdateCycle();
+      scheduleUpdateCycle();
     });
 
     // Manual typing validation
@@ -519,6 +533,9 @@
       const value = parser(text.value);
       const clamp = clampVal(value, min, max);
       slider.value = clamp;
+      updateSliderFill(slider);
+      readInputsFromDOM();
+      scheduleUpdateCycle();
     });
 
     // Blur formatting
@@ -527,6 +544,7 @@
       const clamp = clampVal(value, min, max);
       text.value = formatter ? formatter(clamp) : clamp;
       slider.value = clamp;
+      updateSliderFill(slider);
       readInputsFromDOM();
       runUpdateCycle();
     });
@@ -584,6 +602,19 @@
   }
 
   // Progressive Slider Fill (Chrome/Safari — no native ::-moz-range-progress)
+  let cachedTrackColors = null;
+  function getTrackColors() {
+    if (!cachedTrackColors) {
+      const styles = getComputedStyle(document.documentElement);
+      cachedTrackColors = {
+        emerald: styles.getPropertyValue("--emerald").trim() || "#006B47",
+        gold: styles.getPropertyValue("--gold").trim() || "#D97706",
+        steel: styles.getPropertyValue("--steel").trim() || "#2563EB"
+      };
+    }
+    return cachedTrackColors;
+  }
+
   function updateSliderFill(slider) {
     if (!slider) return;
     const min = parseFloat(slider.min) || 0;
@@ -591,15 +622,12 @@
     const val = parseFloat(slider.value) || 0;
     const pct = ((val - min) / (max - min)) * 100;
 
-    let trackColor;
-    if (slider.classList.contains("slider-emerald")) {
-      trackColor = getComputedStyle(document.documentElement).getPropertyValue("--emerald").trim() || "#10B981";
-    } else if (slider.classList.contains("slider-gold")) {
-      trackColor = getComputedStyle(document.documentElement).getPropertyValue("--gold").trim() || "#F59E0B";
+    const colors = getTrackColors();
+    let trackColor = colors.emerald;
+    if (slider.classList.contains("slider-gold")) {
+      trackColor = colors.gold;
     } else if (slider.classList.contains("slider-steel")) {
-      trackColor = getComputedStyle(document.documentElement).getPropertyValue("--steel").trim() || "#60A5FA";
-    } else {
-      trackColor = getComputedStyle(document.documentElement).getPropertyValue("--emerald").trim() || "#10B981";
+      trackColor = colors.steel;
     }
 
     slider.style.background = `linear-gradient(to right, ${trackColor} 0%, ${trackColor} ${pct}%, var(--bg-elevated) ${pct}%, var(--bg-elevated) 100%)`;
@@ -608,11 +636,12 @@
   // Initialize fill on all sliders
   $$(".slider").forEach(function (s) {
     updateSliderFill(s);
-    s.addEventListener("input", function () { updateSliderFill(s); });
+    s.addEventListener("input", function () { updateSliderFill(s); }, { passive: true });
   });
 
   // Re-fill on theme change
   window.addEventListener("themechange", function () {
+    cachedTrackColors = null;
     $$(".slider").forEach(updateSliderFill);
   });
 
