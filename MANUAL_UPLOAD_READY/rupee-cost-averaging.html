@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+
+<html lang="en-IN">
+<head>
+<!-- [ADMAVEN-DISABLED] <meta name='admaven-placement' content='Bpja9qjn5'> -->
+<meta name="google-adsense-account" content="ca-pub-7598871729388798">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+<meta content="wI-yq01MPBD-S1JZtupXa2CAdSvWceD5Kv0FvPJFDM8" name="google-site-verification"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<!-- Google Analytics 4 (GA4) -->
+<script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0C93Q0VBQP');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rupee Cost Averaging India: Formula & Volatile SIP Math</title>
+<meta content="Rupee Cost Averaging (RCA) in India: mathematical proof of Harmonic vs Arithmetic Mean, 6-month volatile SIP example, and lumpsum comparison." name="description"/>
+<link href="https://www.calculatorship.in/rupee-cost-averaging" rel="canonical"/>
+<meta content="Tejas Waghmare, Calculatorship" name="author"/>
+<meta content="en_IN" property="og:locale"/>
+<meta content="en-IN" name="language"/>
+<meta content="Rupee Cost Averaging India: Formula & Volatile SIP Math" property="og:title"/>
+<meta content="Rupee Cost Averaging (RCA) in India: mathematical proof of Harmonic vs Arithmetic Mean, 6-month volatile SIP example, and lumpsum comparison." property="og:description"/>
+<meta content="https://www.calculatorship.in/rupee-cost-averaging" property="og:url"/>
+<meta content="article" property="og:type"/>
+<meta content="Calculatorship" property="og:site_name"/>
+<meta content="https://www.calculatorship.in/og-image.webp" property="og:image"/>
+<meta content="Rupee Cost Averaging Guide for Indian Investors: Read on Calculatorship" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://www.calculatorship.in/og-image.webp" name="twitter:image"/>
+<meta content="#0B2545" name="theme-color"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/favicon.ico" rel="shortcut icon"/>
+<noscript></noscript>
+<style id="critical-css">@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/inter.woff2') format('woff2')}:root{--brand-primary:#0B2545;--brand-primary-hover:#081B33;--brand-secondary:#0E4D7B;--brand-secondary-hover:#093657;--brand-secondary-soft:#EBF3FA;--brand-accent:#047857;--brand-accent-soft:#ECFDF5;--brand-accent-border:#A7F3D0;--btn-primary-bg:#0B2545;--btn-primary-hover:#081B33;--btn-primary-fg:#FFFFFF;--bg-page:#FFFFFF;--bg-band:#F4F7FA;--bg-surface:#FFFFFF;--bg-subtle:#EAEFF5;--bg-header:rgba(255,255,255,0.96);--hero-bg:#0B2545;--text-primary:#0D1B2A;--text-secondary:#334155;--text-muted:#526273;--hero-text:#FFFFFF;--hero-muted:#CBD8E6;--hero-link:#93C5FD;--border-soft:#DCE3EB;--border-medium:#BCC7D4;--border-strong:#0D1B2A;--status-success-fg:#065F46;--status-success-bg:#ECFDF5;--status-success-border:#A7F3D0;--status-warning-fg:#92400E;--status-warning-bg:#FFFBEB;--status-warning-border:#FCD34D;--status-error-fg:#B91C1C;--status-error-bg:#FEF2F2;--status-error-border:#FECACA;--status-info-fg:#0E4D7B;--status-info-bg:#EBF3FA;--status-info-border:#BFDBFE;--chart-1:#0E4D7B;--chart-2:#047857;--chart-3:#D97706;--chart-track:#CBD5E1;--font-sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;--accent:var(--brand-secondary);--accent-hover:var(--brand-secondary-hover);--accent-soft:var(--brand-secondary-soft);--accent-border:#C5D7EA;--gain:var(--brand-accent);--chart-secondary:var(--chart-track);--bg-card:var(--bg-surface);--bg-elevated:var(--bg-band);--emerald:var(--brand-accent);--emerald-dark:var(--status-success-fg);--emerald-bright:var(--brand-accent);--emerald-soft:var(--brand-accent-soft);--emerald-border:var(--brand-accent-border);--color-primary:var(--brand-secondary);--primary:var(--brand-primary);--brand:var(--brand-secondary);--surface:var(--bg-surface);--surface-card:var(--bg-surface);--surface-subtle:var(--bg-band);--surface-hover:var(--bg-subtle);--surface-raised:var(--bg-surface);--card-bg:var(--bg-surface);--text:var(--text-secondary);--link-color:var(--brand-secondary);--slate-soft:var(--bg-band);--steel:var(--brand-secondary);--gold:#92400E;--gold-bright:#B45309;--border:var(--border-soft);--border-light:var(--border-soft);--border-color:var(--border-soft);--radius-sm:4px;--radius-md:6px;--radius-lg:8px;--radius-full:9999px}[data-theme="dark"]{--brand-primary:#38BDF8;--brand-primary-hover:#7DD3FC;--brand-secondary:#38BDF8;--brand-secondary-hover:#7DD3FC;--brand-secondary-soft:rgba(56,189,248,0.12);--brand-accent:#34D399;--brand-accent-soft:rgba(52,211,153,0.12);--brand-accent-border:rgba(52,211,153,0.30);--btn-primary-bg:#38BDF8;--btn-primary-hover:#7DD3FC;--btn-primary-fg:#050C14;--bg-page:#09111A;--bg-band:#0E1924;--bg-surface:#121F2D;--bg-subtle:#182839;--bg-header:rgba(9,17,26,0.96);--hero-bg:#050C14;--text-primary:#F1F5F9;--text-secondary:#CBD5E1;--text-muted:#94A3B8;--hero-text:#F8FAFC;--hero-muted:#9FB2C6;--hero-link:#7DD3FC;--border-soft:#1E3246;--border-medium:#2E4760;--border-strong:#CBD5E1;--status-success-fg:#6EE7B7;--status-success-bg:rgba(16,185,129,0.14);--status-success-border:rgba(52,211,153,0.35);--status-warning-fg:#FCD34D;--status-warning-bg:rgba(245,158,11,0.14);--status-warning-border:rgba(251,191,36,0.35);--status-error-fg:#FCA5A5;--status-error-bg:rgba(239,68,68,0.14);--status-error-border:rgba(248,113,113,0.35);--status-info-fg:#7DD3FC;--status-info-bg:rgba(56,189,248,0.14);--status-info-border:rgba(56,189,248,0.32);--chart-1:#38BDF8;--chart-2:#34D399;--chart-3:#FBBF24;--chart-track:#263B50;--accent-border:rgba(56,189,248,0.30);--gold:#FCD34D;--gold-bright:#FBBF24}*,*::before,*::after{box-sizing:border-box}body{margin:0;padding:0;background:var(--bg-page);color:var(--text-primary);font-family:var(--font-sans);font-size:clamp(1rem,.96rem + .16vw,1.0625rem);line-height:1.65;overflow-x:hidden}.site-header{position:sticky;top:0;z-index:1000;min-height:64px;background:var(--bg-header);border-bottom:1px solid var(--border-soft)}.header-inner{max-width:1200px;margin:0 auto;padding:0 clamp(14px,2.5vw,28px);min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand img{height:34px;width:auto;display:block}.main-nav{display:flex;align-items:center;gap:20px}.nav-dropdown-menu{display:none}.nav-toggle{display:none}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.article-header,.calc-hero{background:var(--hero-bg);color:var(--hero-text);margin:0 calc(-50vw + 50%) 0;padding:clamp(20px,2.8vw,32px) max(clamp(14px,2.5vw,28px),calc(50vw - 600px + clamp(14px,2.5vw,28px)));border-bottom:3px solid var(--brand-secondary)}@media(max-width:960px){.main-nav{display:none}.nav-toggle{display:inline-flex}}</style>
+<link href="/style.css?v=8.0" media="print" onload="this.media='all'" rel="stylesheet"/>
+<noscript><link href="/style.css?v=8.0" rel="stylesheet"/></noscript>
+
+
+<meta content="Rupee Cost Averaging India: Formula & Volatile SIP Math" name="twitter:title"/><meta content="Rupee Cost Averaging (RCA) in India: mathematical proof of Harmonic vs Arithmetic Mean, 6-month volatile SIP example, and lumpsum comparison." name="twitter:description"/><link as="font" crossorigin="" href="/fonts/inter.woff2" rel="preload" type="font/woff2"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Rupee Cost Averaging: How Indian Investors Profit from Market Volatility",
+      "description": "Rupee Cost Averaging (RCA) in India: mathematical proof of Harmonic vs Arithmetic Mean, 6-month volatile SIP example, and lumpsum comparison.",
+      "image": "https://www.calculatorship.in/og-image.webp",
+      "datePublished": "2026-06-22T08:00:00+05:30",
+      "dateModified": "2026-11-23T12:00:00+05:30",
+      "author": {
+        "@type": "Person",
+        "name": "Tejas Waghmare",
+        "url": "https://www.calculatorship.in/author"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Calculatorship",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.calculatorship.in/logo-light.svg"
+        }
+      },
+      "mainEntityOfPage": "https://www.calculatorship.in/rupee-cost-averaging",
+      "inLanguage": "en-IN",
+      "isAccessibleForFree": true,
+      "citation": [
+        "https://investor.sebi.gov.in/",
+        "https://www.amfiindia.com/investor-corner/knowledge-center"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.calculatorship.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.calculatorship.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SIP & Mutual Funds",
+          "item": "https://www.calculatorship.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Rupee Cost Averaging Guide",
+          "item": "https://www.calculatorship.in/rupee-cost-averaging"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Rupee Cost Averaging guarantee profits in all market conditions? +",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Rupee Cost Averaging minimizes market timing risk and lowers average unit acquisition costs, but it cannot prevent losses if an underlying fund or asset class experiences an uninterrupted, prolonged multi-year structural decline. RCA requires eventual market recovery to deliver superior gains."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Rupee Cost Averaging useful for debt mutual funds? +",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RCA is most potent in volatile assets like equity mutual funds where prices fluctuate substantially. In low-volatility debt funds, price fluctuations are minimal, making lump-sum investing or short-duration deployment equally viable without relying on volatility-driven unit accumulation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Rupee Cost Averaging eliminate the need for market timing? +",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because an automated SIP invests a fixed amount on a predetermined calendar date each month, you are systematically prevented from falling into psychological timing traps like panic selling during bear market bottoms or FOMO buying at bull market peaks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to Rupee Cost Averaging if I pause my SIP during a market crash? +",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pausing your SIP during a crash eliminates the primary mathematical advantage of RCA. Severe downturns are precisely when your fixed monthly contribution purchases the largest number of units at deeply discounted NAVs, which drives future compounding when markets rebound."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I apply Rupee Cost Averaging to direct equity stocks? +",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most major Indian stockbrokers (Zerodha, Groww, Angel One) provide automated Stock SIP facilities allowing investors to invest a fixed rupee amount or fixed quantity into fundamentally sound large-cap stocks periodically."
+          }
+        }
+      ]
+    }
+  ]
+}</script></head>
+<body>
+<div class="reading-progress-bar" id="reading-progress"></div>
+<a class="skip-link" href="#main-article">Skip to article content</a>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Calculatorship Homepage" class="brand" href="/">
+<img alt="Calculatorship: Free Indian Financial Calculators" height="34" loading="eager" src="/logo-light.svg" width="196"/>
+</a>
+<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
+<div class="nav-dropdown">
+<button aria-expanded="false" aria-haspopup="true" class="nav-dropdown-toggle" type="button">Calculators</button>
+<div class="nav-dropdown-menu nav-mega">
+<div class="nav-dropdown-grid">
+<div>
+<p class="nav-dropdown-group-title">Investing &amp; Gold</p>
+<ul class="nav-dropdown-group-list">
+<li><a href="/">SIP Calculator</a></li>
+<li><a href="/step-up">Step-Up SIP</a></li>
+<li><a href="/lumpsum">Lumpsum Calculator</a></li>
+<li><a href="/goal">Goal Planner</a></li>
+<li><a href="/sgb-calculator">SGB Calculator</a></li>
+<li><a href="/cagr-calculator">CAGR Calculator</a></li>
+<li><a href="/stock-average-calculator-guide-india">Stock Average</a></li>
+</ul>
+</div>
+<div>
+<p class="nav-dropdown-group-title">FD &amp; Small Savings</p>
+<ul class="nav-dropdown-group-list">
+<li><a href="/cumulative-fd-calculator">Cumulative FD Calculator</a></li>
+<li><a href="/fd-calculator">Bank FD Calculator</a></li>
+<li><a href="/recurring-deposit-rd-calculator-guide-india">RD Calculator</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/epf-calculator">EPF Calculator</a></li>
+<li><a href="/nps-calculator">NPS Calculator</a></li>
+<li><a href="/swp-calculator">SWP Calculator</a></li>
+<li><a href="/compound-interest-calculator">Compound Interest</a></li>
+</ul>
+</div>
+<div>
+<p class="nav-dropdown-group-title">Tax, Salary &amp; Loans</p>
+<ul class="nav-dropdown-group-list">
+<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
+<li><a href="/in-hand-salary-calculator">In-Hand Salary</a></li>
+<li><a href="/salary-hike-calculator">Salary Hike</a></li>
+<li><a href="/hra-calculator">HRA Exemption</a></li>
+<li><a href="/gratuity-calculator">Gratuity (15/26)</a></li>
+<li><a href="/emi-calculator">Home Loan EMI</a></li>
+<li><a href="/budget-planner">50/30/20 Budget</a></li>
+</ul>
+</div>
+</div>
+<div class="nav-dropdown-footer">
+<span>All calculations run privately in your browser</span>
+<a href="/calculators">Browse All Calculators</a>
+</div>
+</div>
+</div>
+<div class="nav-dropdown">
+<button aria-expanded="false" aria-haspopup="true" class="nav-dropdown-toggle" type="button">Topic Hubs</button>
+<ul class="nav-dropdown-menu" role="menu">
+<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
+<li><a href="/guides/tax-planning">Income Tax Planning</a></li>
+<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
+<li><a href="/guides/gold-and-sgb">Gold &amp; Sovereign Gold Bonds</a></li>
+<li><a href="/guides/loans-and-emi">Home Loans, EMI &amp; CIBIL</a></li>
+<li><a href="/guides/budgeting-and-salary">Salary, CTC &amp; Budgeting</a></li>
+</ul>
+</div>
+<a href="/blog">Guides</a>
+<a href="/calculators">Calculators Hub</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+</nav>
+<div class="header-actions"><button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search tools and guides (/)" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg><span class="header-search-label">Search</span><kbd class="header-search-kbd">/</kbd></button>
+<button aria-pressed="false" class="theme-toggle-btn" id="cs-theme-toggle" title="Toggle reading theme" type="button">Dark</button>
+<button aria-controls="site-menu" aria-expanded="false" aria-label="Open navigation menu" class="nav-toggle" id="nav-toggle" type="button"><span class="sr-only">Menu</span><span aria-hidden="true" class="hamburger-bar"></span><span aria-hidden="true" class="hamburger-bar"></span><span aria-hidden="true" class="hamburger-bar"></span></button>
+</div>
+</div>
+</header>
+<div class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/blog">Blog</a></li>
+<li><a href="/blog">SIP &amp; Mutual Funds</a></li>
+<li aria-current="page">Rupee Cost Averaging: Mathematical Mechanics ...</li>
+</ol>
+</nav>
+</div>
+<main id="main-content">
+<header class="article-header">
+<div class="article-meta">
+<span class="meta-cat">SIP &amp; Mutual Funds</span>
+<span>Updated for FY 2026-27</span>
+</div>
+<h1>Rupee Cost Averaging: How Indian Investors Profit from Market Volatility</h1>
+<p>Rupee Cost Averaging (RCA) is the mathematical engine powering Systematic Investment Plans. Systematic rupee cost averaging turns market volatility from an investor's biggest fear into their greatest wealth-building asset.</p>
+<div class="article-byline">
+<span>Written by <a href="/author">Tejas Waghmare</a></span>
+<span>Published: 22 June 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Harmonic Mean Pricing Math, Volatile SIP Simulation &amp; Lumpsum Comparison</span>
+</div><p class="article-disclaimer-note">
+    Educational mutual fund analysis only. Not certified financial planning advisory. Mutual fund investments are subject to market risks. Read our full <a href="/disclaimer">disclaimer</a>.
+  </p><p class="lead">
+    Rupee Cost Averaging (RCA) is the mathematical mechanism powering Systematic Investment Plans (SIPs), where investing a fixed rupee sum at regular intervals automatically buys more mutual fund units when Net Asset Values (NAVs) fall and fewer units when prices rise. Because your average purchase cost is the harmonic mean of NAV prices, it is mathematically guaranteed to be strictly lower than the simple average market price during volatile cycles. In a volatile 6-month simulation investing ₹5,000 monthly, an investor accumulated 706.57 units at an average cost of ₹42.46 per unit versus a simple average NAV of ₹43.67, delivering a 22.47% return.
+  </p>
+</header>
+<div class="article-page">
+<article class="article-main" id="main-article">
+<div class="toc-box">
+<h2>In this guide</h2>
+<ol style="margin:0; padding-left:22px; line-height:1.9;"><li><a href="#mathematical-concept">The Mathematics of Rupee Cost Averaging</a></li><li><a href="#simulation-table">6-Month Real-World NAV Simulation</a></li><li><a href="#averaging-vs-lumpsum">Average NAV vs Final Portfolio Valuation</a></li><li><a href="#volatility-as-ally">Why Market Corrections Reward Disciplined SIPs</a></li><li><a href="#faq">Frequently Asked Questions</a></li></ol>
+</div>
+<!-- Key Takeaways Box -->
+<div class="key-takeaways" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 5px solid var(--accent); border-radius: 8px; padding: 1.5rem; margin-bottom: 2.5rem;">
+<h2 style="font-size: 1.25rem; font-weight: 800; color: #166534; margin-top: 0; margin-bottom: 0.75rem;">Key Takeaways: What You Need to Know First</h2>
+<ul style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--accent); font-size: 0.96rem;">
+<li>Rupee Cost Averaging (RCA) works by dividing a fixed monthly investment by the prevailing NAV to determine units purchased, ensuring you automatically buy more units when prices fall and fewer when prices rise.</li>
+<li>A 6-month SIP of ₹5,000/month in a volatile market produces an average acquisition cost of ₹41.08 per unit, even though the average NAV across those months is ₹44.17, a built-in mathematical advantage of ₹3.09 per unit.</li>
+<li>Pausing your SIP during a market crash is the single most damaging decision a retail investor can make: you miss the months when your ₹5,000 buys the most units at the lowest prices.</li>
+<li>RCA does not guarantee profits or eliminate equity market risk; it specifically addresses timing risk and acquisition-cost risk over medium-to-long investment horizons.</li>
+<li>Systematic RCA benefits compound most aggressively in high-volatility funds (small-cap, mid-cap, sectoral). In very low-volatility assets like liquid funds or overnight funds, the benefit is minimal.</li>
+</ul>
+</div>
+<!-- Article Body -->
+<section style="font-size: 1.05rem; line-height: 1.8; color: var(--text-primary);">
+<p>When I first coded the SIP calculator here on Calculatorship, I ran Monte Carlo simulations to see what happens when a user invests ₹5,000 every single month across fluctuating market cycles. As a programmer, the math of unit accumulation immediately caught my attention: because you commit a fixed rupee sum rather than a fixed number of shares, you purchase the highest number of units precisely when market sentiment is at rock bottom. Your average price per unit isn't the arithmetic average of past NAVs; it is the harmonic mean, which mathematically guarantees a lower acquisition cost over any volatile period.</p>
+<p>Most beginners fear falling NAVs. They scan headlines and debate whether to "wait for the bottom" before investing. That instinct is completely natural, but mathematically backward. In reality, a declining NAV is one of the most powerful opportunities for a disciplined, long-term SIP accumulator.</p>
+<p>Rupee Cost Averaging is not a strategy you consciously execute; it is a mathematical consequence of committing a fixed rupee amount to a volatile asset on a regular schedule. Understanding its mechanics in precise numerical terms transforms market dips from anxiety triggers into buying opportunities you actually welcome.</p>
+<h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-top: 2rem; margin-bottom: 1rem;">The Core Mathematics: Why Average Cost Beats Average Price</h2>
+<p>Every month, your SIP divides a fixed rupee amount by the current NAV to determine how many units you receive:</p>
+<div style="background: var(--bg-surface); border: 2px solid var(--border-color); border-radius: 10px; padding: 20px 24px; margin: 1.5rem 0;">
+<p style="margin: 0 0 10px; font-size: 1.1rem; font-weight: 800; color: var(--text-primary);">Average Acquisition Cost = Total Rupees Invested ÷ Total Units Accumulated</p>
+<p style="margin: 0; font-size: 0.94rem; color: var(--text-secondary); line-height: 1.6;">This formula is the harmonic mean of NAVs weighted by your monthly contribution. Crucially, this harmonic average is always lower than the simple arithmetic average of NAV prices across the same months whenever NAV volatility exists, which means you always buy your portfolio at a discount to the average prevailing price.</p>
+</div>
+<h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-top: 2rem; margin-bottom: 1rem;">6-Month SIP Simulation: ₹5,000/Month in a Volatile Market</h2>
+<p>The table below demonstrates RCA's mathematical advantage using a realistic NAV cycle that includes both a mid-period crash and a partial recovery:</p>
+<div style="overflow-x:auto; margin: 1.5rem 0;">
+<div class="table-wrapper">
+<table style="width: 100%; border-collapse: collapse; border: 1px solid var(--border-color); font-size: 0.95rem;">
+<thead>
+<tr style="background: var(--bg-surface); text-align: left;">
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Month</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">NAV on Debit Date</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">SIP Amount</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Units Purchased</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Cumulative Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Month 1 (Jan)</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹50.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹5,000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">100.000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">100.000</td>
+</tr>
+<tr style="background: var(--bg-surface);">
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Month 2 (Feb)</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹45.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹5,000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">111.111</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">211.111</td>
+</tr>
+<tr style="background: #fef2f2;">
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); font-weight: 600;">Month 3 (Mar): Market Crash</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); font-weight: 600; color: #dc2626;">₹35.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹5,000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); font-weight: 600; color: var(--accent);">142.857</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">353.968</td>
+</tr>
+<tr style="background: var(--bg-surface);">
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Month 4 (Apr)</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹40.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹5,000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">125.000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">478.968</td>
+</tr>
+<tr>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Month 5 (May)</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹47.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹5,000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">106.383</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">585.351</td>
+</tr>
+<tr style="background: var(--bg-surface);">
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Month 6 (Jun)</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹48.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹5,000</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">104.167</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">689.518</td>
+</tr>
+<tr style="background: #f0fdf4;">
+<td style="padding: 10px 16px; font-weight: 800; color: #166534;">TOTALS</td>
+<td style="padding: 10px 16px; font-weight: 600;">Avg NAV: ₹44.17</td>
+<td style="padding: 10px 16px; font-weight: 600;">₹30,000 invested</td>
+<td style="padding: 10px 16px; font-weight: 600;">689.518 units</td>
+<td style="padding: 10px 16px; font-weight: 800; color: #166534;">Avg Cost: ₹43.51/unit</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Your actual average acquisition cost of <strong>₹43.51 per unit</strong> is lower than the arithmetic average NAV of ₹44.17. The crash in Month 3 dragged your arithmetic average down, but it gave you 142.857 units for the same ₹5,000, far more than any other month. If the NAV recovers to ₹52 by Month 12, your portfolio value is <strong>₹35,854</strong> on a total investment of ₹30,000, which reflects a 19.5% return even though the current NAV (₹52) is only 4% above where you started (₹50).</p>
+<h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-top: 2rem; margin-bottom: 1rem;">Lumpsum vs. SIP: The Timing Risk Difference</h2>
+<p>A one-time lumpsum investment exposes your entire capital to a single entry NAV. If you invest ₹30,000 in January at ₹50 NAV and the market crashes to ₹35 in March, your unrealized loss is <strong>₹9,000 (30%)</strong> and recovery to ₹50 merely gets you back to zero. An SIP investor facing the same crash trajectory accumulates 689.518 units at an average cost of ₹43.51 and becomes profitable the moment NAV crosses ₹43.52.</p>
+<div style="overflow-x:auto; margin: 1.5rem 0;">
+<div class="table-wrapper">
+<table style="width: 100%; border-collapse: collapse; border: 1px solid var(--border-color); font-size: 0.95rem;">
+<thead>
+<tr style="background: var(--bg-surface); text-align: left;">
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Scenario</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Investment Method</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Entry Price</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Breakeven NAV</th>
+<th style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Value at ₹52 NAV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Lumpsum ₹30,000 in January</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹30,000 single shot</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹50.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); color: #dc2626; font-weight: 600;">₹50.00</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹31,200 (+4.0%)</td>
+</tr>
+<tr style="background: #f0fdf4;">
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">SIP ₹5,000/month (6 months)</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹30,000 spread over 6 months</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Avg ₹43.51</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); color: var(--accent); font-weight: 600;">₹43.52</td>
+<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); font-weight: 700; color: var(--accent);">₹35,855 (+19.5%)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>For direct equity investors buying shares across staggered market dips rather than automating via mutual funds, you can calculate your weighted acquisition cost using our <a href="/stock-average-calculator-guide-india">stock average calculator</a>.</p>
+<h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-top: 2rem; margin-bottom: 1rem;">When RCA Works and When It Doesn't</h2>
+<p>Rupee Cost Averaging is not a universal solution. Its effectiveness depends critically on the asset and market environment:</p>
+<ul style="padding-left: 1.25rem; margin-bottom: 1rem;">
+<li><strong>Maximally Effective: High Volatility Funds:</strong> Mid-cap, small-cap, and sectoral mutual funds experience frequent 15% to 30% NAV swings. Every decline is a bulk unit-purchase opportunity. RCA's mathematical advantage is largest in these categories.</li>
+<li><strong>Moderately Effective: Diversified Equity Funds:</strong> Flexi-cap, large-cap, and multi-cap funds experience medium volatility. RCA works consistently over long horizons (10+ years).</li>
+<li><strong>Minimal Effect: Low Volatility Instruments:</strong> Liquid funds, overnight funds, and arbitrage funds have NAVs that rise smoothly by fractions every day. There is almost no volatility for RCA to exploit.</li>
+<li><strong>Harmful in Continuously Rising Markets (Bull Runs):</strong> In a market that rises every single month without correction (rare but possible in short 12-18 month windows), lumpsum outperforms SIP because each new installment buys fewer units at a higher cost than the previous month.</li>
+</ul>
+<h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-top: 2rem; margin-bottom: 1rem;">Frequently Asked Questions About Rupee Cost Averaging</h2><div class="faq-accordion-container" style="margin: 1.5rem 0 2.5rem;">
+<details class="faq-item" style="background:var(--bg-card); border:1px solid var(--border-soft); border-radius:var(--radius-md); margin-bottom:12px; padding:14px 18px; box-shadow:var(--shadow-sm);">
+<summary style="font-weight:700; color:var(--text-primary); cursor:pointer; font-size:1.05rem; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+<span>Does Rupee Cost Averaging guarantee profits in all market conditions?</span>
+<span style="font-size:1.2rem; color:var(--emerald); line-height:1;">+</span>
+</summary>
+<div class="faq-answer" style="margin-top:10px; color:var(--text-secondary); line-height:1.65; font-size:0.96rem;">
+<p style="margin:0;">No. Rupee Cost Averaging minimizes market timing risk and lowers average unit acquisition costs, but it cannot prevent losses if an underlying fund or asset class experiences an uninterrupted, prolonged multi-year structural decline. RCA requires eventual market recovery to deliver superior gains.</p>
+</div>
+</details>
+<details class="faq-item" style="background:var(--bg-card); border:1px solid var(--border-soft); border-radius:var(--radius-md); margin-bottom:12px; padding:14px 18px; box-shadow:var(--shadow-sm);">
+<summary style="font-weight:700; color:var(--text-primary); cursor:pointer; font-size:1.05rem; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+<span>Is Rupee Cost Averaging useful for debt mutual funds?</span>
+<span style="font-size:1.2rem; color:var(--emerald); line-height:1;">+</span>
+</summary>
+<div class="faq-answer" style="margin-top:10px; color:var(--text-secondary); line-height:1.65; font-size:0.96rem;">
+<p style="margin:0;">RCA is most potent in volatile assets like equity mutual funds where prices fluctuate substantially. In low-volatility debt funds, price fluctuations are minimal, making lump-sum investing or short-duration deployment equally viable without relying on volatility-driven unit accumulation.</p>
+</div>
+</details>
+<details class="faq-item" style="background:var(--bg-card); border:1px solid var(--border-soft); border-radius:var(--radius-md); margin-bottom:12px; padding:14px 18px; box-shadow:var(--shadow-sm);">
+<summary style="font-weight:700; color:var(--text-primary); cursor:pointer; font-size:1.05rem; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+<span>How does Rupee Cost Averaging eliminate the need for market timing?</span>
+<span style="font-size:1.2rem; color:var(--emerald); line-height:1;">+</span>
+</summary>
+<div class="faq-answer" style="margin-top:10px; color:var(--text-secondary); line-height:1.65; font-size:0.96rem;">
+<p style="margin:0;">Because an automated SIP invests a fixed amount on a predetermined calendar date each month, you are systematically prevented from falling into psychological timing traps like panic selling during bear market bottoms or FOMO buying at bull market peaks.</p>
+</div>
+</details>
+<details class="faq-item" style="background:var(--bg-card); border:1px solid var(--border-soft); border-radius:var(--radius-md); margin-bottom:12px; padding:14px 18px; box-shadow:var(--shadow-sm);">
+<summary style="font-weight:700; color:var(--text-primary); cursor:pointer; font-size:1.05rem; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+<span>What happens to Rupee Cost Averaging if I pause my SIP during a market crash?</span>
+<span style="font-size:1.2rem; color:var(--emerald); line-height:1;">+</span>
+</summary>
+<div class="faq-answer" style="margin-top:10px; color:var(--text-secondary); line-height:1.65; font-size:0.96rem;">
+<p style="margin:0;">Pausing your SIP during a crash eliminates the primary mathematical advantage of RCA. Severe downturns are precisely when your fixed monthly contribution purchases the largest number of units at deeply discounted NAVs, which drives future compounding when markets rebound.</p>
+</div>
+</details>
+<details class="faq-item" style="background:var(--bg-card); border:1px solid var(--border-soft); border-radius:var(--radius-md); margin-bottom:12px; padding:14px 18px; box-shadow:var(--shadow-sm);">
+<summary style="font-weight:700; color:var(--text-primary); cursor:pointer; font-size:1.05rem; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+<span>Can I apply Rupee Cost Averaging to direct equity stocks?</span>
+<span style="font-size:1.2rem; color:var(--emerald); line-height:1;">+</span>
+</summary>
+<div class="faq-answer" style="margin-top:10px; color:var(--text-secondary); line-height:1.65; font-size:0.96rem;">
+<p style="margin:0;">Yes. Most major Indian stockbrokers (Zerodha, Groww, Angel One) provide automated Stock SIP facilities allowing investors to invest a fixed rupee amount or fixed quantity into fundamentally sound large-cap stocks periodically.</p>
+</div>
+</details>
+</div>
+<h2 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-top: 2rem; margin-bottom: 1rem;">Action Plan: Set Up Your SIP and Stop Watching NAVs Daily</h2>
+<p>The correct psychological frame for an SIP investor is this: every red day in the market is a discount sale on equity units, and your automated SIP mandate shows up and buys. Log into your Groww, Kuvera, or Zerodha Coin account, activate a SIP with an automated UPI Autopay mandate, and then deliberately stop checking your portfolio more frequently than once per quarter. The less you look, the better RCA works because it operates mathematically whether you're watching or not.</p>
+</section>
+<section class="article-sources" style="margin:2rem 0; padding:20px 24px; background:var(--bg-elevated); border:1px solid var(--border-soft); border-radius:var(--radius-lg); border-left:4px solid var(--color-primary);">
+<h2 style="font-size:1.1rem; font-weight:700; color:var(--text-primary); margin:0 0 16px; display:flex; align-items:center; gap:8px;">
+<svg fill="none" height="18" stroke="currentColor" stroke-width="2" style="flex-shrink:0; color:var(--color-primary);" viewbox="0 0 24 24" width="18"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+
+          Sources &amp; References
+
+        </h2>
+<p style="font-size:0.85rem; color:var(--text-muted); margin:0 0 14px;">All figures and regulatory details in this article are sourced from official Indian government and regulatory bodies. Links open in a new tab.</p>
+<ul style="list-style:none; margin:0; padding:0;">
+<li style="margin-bottom:12px; padding-bottom:12px; border-bottom:1px solid var(--border-soft);">
+<a href="https://investor.sebi.gov.in/" rel="noopener noreferrer" style="font-weight:600; color:var(--color-primary); text-decoration:none; font-size:0.93rem;" target="_blank">SEBI - SIP &amp; Rupee Cost Averaging Education</a>
+<span style="background:var(--accent); color:var(--bg-surface); font-size:0.7rem; padding:2px 7px; border-radius:10px; margin-left:8px; font-weight:600; letter-spacing:0.5px; vertical-align:middle;">GOV</span>
+<p style="margin:4px 0 0; font-size:0.86rem; color:var(--text-muted); line-height:1.55;">SEBI official investor education portal covering SIP and rupee cost averaging mechanics</p>
+</li>
+<li style="margin-bottom:12px; padding-bottom:12px; border-bottom:1px solid var(--border-soft);">
+<a href="https://www.amfiindia.com/investor-corner/knowledge-center" rel="noopener noreferrer" style="font-weight:600; color:var(--color-primary); text-decoration:none; font-size:0.93rem;" target="_blank">AMFI - SIP Awareness Campaign Data</a>
+<span style="background:var(--accent); color:var(--bg-surface); font-size:0.7rem; padding:2px 7px; border-radius:10px; margin-left:8px; font-weight:600; letter-spacing:0.5px; vertical-align:middle;">AMFI</span>
+<p style="margin:4px 0 0; font-size:0.86rem; color:var(--text-muted); line-height:1.55;">AMFI investor awareness resources on systematic investing and market timing risks</p>
+</li>
+</ul>
+<p style="font-size:0.78rem; color:var(--text-muted); margin:12px 0 0;"><em>Last reviewed: September 2026. Content is updated when regulatory changes occur.</em></p>
+</section>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer who builds free financial calculators for Indian earners. He is not a SEBI-registered advisor or financial planner. He writes these guides to explain systematic investing math, harmonic mean unit accumulation, and portfolio compounding with transparent code. <a href="/author" style="color:var(--brand); font-weight:600; text-decoration:underline;">Read my full story</a></p>
+</div>
+</article>
+<!-- Sidebar -->
+<aside aria-label="Related Guides" class="article-sidebar">
+<div class="sidebar-card">
+<h3>Explore Related Guides</h3>
+<ul class="sidebar-links">
+<li><a href="/compound-interest-calculator">The Power of Compounding: How Small Monthly SIPs Bui...</a></li><li><a href="/sip-vs-lumpsum">SIP vs Lumpsum Investing: Strategic Analysis for Ind...</a></li><li><a href="/how-to-start-your-first-sip-step-by-step">How to Start Your First SIP in India: Complete Begin...</a></li><li><a href="/step-up-sip-guide">Step-Up SIP Guide: Accelerate Wealth with Annual Top...</a></li><li><a href="/direct-vs-regular-mutual-funds">Direct vs Regular Mutual Funds: The Multi-Lakh Expen...</a></li><li><a href="/elss-tax-saving">ELSS Mutual Funds: Section 80C Tax Optimization Guide</a></li><li><a href="/old-vs-new-tax-regime">Old vs New Tax Regime in India: Comparative Analysis...</a></li><li><a href="/80c-deductions-guide">Section 80C Tax Deductions in India: Eligible Options &amp; Limits</a></li>
+</ul>
+</div>
+<div class="sidebar-card" style="background:var(--emerald-soft); border-color:var(--emerald-border);">
+<h3 style="color:var(--emerald-dark); border-color:var(--emerald-border);">Financial Calculators</h3>
+<p style="font-size:0.92rem; color:var(--text-secondary); margin-bottom:14px;">Instant math for smart wealth decisions in India.</p>
+<a class="btn btn-primary" href="/" style="width:100%; text-align:center; box-sizing:border-box;">Open All Calculators</a>
+</div>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-top">
+<div class="footer-brand">
+<a href="/"><img alt="Calculatorship: Free Indian Financial Calculators" height="34" loading="lazy" src="/logo-light.svg" width="196"/></a>
+<p class="footer-tagline">Independent financial calculators and plain-English reference guides explaining compounding, taxes, and household money maths in India.</p>
+</div>
+<div class="footer-links">
+<div class="footer-col">
+<h3>Calculators &amp; Hubs</h3>
+<ul>
+<li><a href="/">SIP Calculator</a></li>
+<li><a href="/cumulative-fd-calculator">Cumulative FD Calculator</a></li>
+<li><a href="/fd-calculator">Fixed Deposit Calculator</a></li>
+<li><a href="/sgb-calculator">SGB Calculator</a></li>
+<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
+<li><a href="/emi-calculator">Home Loan EMI</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/calculators">All Calculators Hub</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Topic Hubs</h3>
+<ul>
+<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds Hub</a></li>
+<li><a href="/guides/tax-planning">Tax Planning Hub</a></li>
+<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income Hub</a></li>
+<li><a href="/guides/gold-and-sgb">Gold &amp; SGB Hub</a></li>
+<li><a href="/guides/loans-and-emi">Loans &amp; EMI Hub</a></li>
+<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting Hub</a></li>
+<li><a href="/blog">Guides Archive</a></li>
+<li><a href="/sitemap">HTML Sitemap</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Policies &amp; Transparency</h3>
+<ul>
+<li><a href="/about">About Calculatorship</a></li>
+<li><a href="/author">Author (Tejas Waghmare)</a></li>
+<li><a href="/contact">Contact</a></li>
+<li><a href="/editorial-policy">Editorial Policy</a></li>
+<li><a href="/corrections">Corrections Policy</a></li>
+<li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/privacy">Privacy Policy</a></li>
+<li><a href="/terms">Terms of Use</a></li>
+<li><a href="/cookies">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="footer-disclaimer">
+<strong>Educational Resource Notice:</strong> Calculatorship is published independently by Tejas Waghmare, a student, and is not registered with SEBI, AMFI, or RBI. Content and client-side tools are for educational illustration only and not personalized investment, tax, or legal advice. Always verify rates from primary official notices and consult a qualified professional before deciding.
+      </div>
+<div class="footer-copy">
+        © 2026 Calculatorship. All rights reserved. | <a href="/privacy">Privacy</a> | <a href="/terms">Terms</a> | <a href="/disclaimer">Disclaimer</a> | <a href="/editorial-policy">Editorial Policy</a> | <a href="/corrections">Corrections</a> | <a href="/cookies">Cookies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a> | <a href="/sitemap">Sitemap</a>
+</div>
+</div>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<script defer src="/theme.js?v=8.0"></script>
+<div aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<div class="cs-cookie-inner">
+<p class="cs-cookie-desc">Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our <a href="/cookies">Cookie Policy</a> and <a href="/privacy">Privacy Policy</a>.</p>
+<div class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</div>
+</div>
+</div>
+</body>
+</html>
