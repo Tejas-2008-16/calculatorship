@@ -52,10 +52,7 @@
       font-size: clamp(5rem, 18vw, 9rem);
       font-weight: 800;
       line-height: 1;
-      background: linear-gradient(135deg, var(--accent);
-      
-      
-      
+      color: var(--brand-secondary);
       margin-bottom: 0.25rem;
     }
     .error-heading {
@@ -221,18 +218,62 @@
 </div>
 </header>
 <main id="main-content">
-<div class="info-section-card" style="max-width:720px; margin:32px auto; text-align:left;">
+<div class="info-section-card" style="max-width:760px; margin:32px auto; text-align:left;">
 <p class="meta-cat">Error 404</p>
 <h1>Page Not Found</h1>
 <p>The page or legacy link you requested could not be found. Many older articles have been consolidated into updated FY 2026-27 reference guides.</p>
-<h2>Where to Go Next</h2>
+<div style="margin:20px 0 24px;">
+<label for="err-search-input" style="display:block; font-weight:600; margin-bottom:8px;">Search Calculators &amp; Guides</label>
+<input id="err-search-input" type="search" placeholder="Type e.g. SIP, PPF, Income Tax, EMI, SGB..." autocomplete="off" style="width:100%; padding:10px 14px; border:1px solid var(--border-medium); border-radius:var(--radius-md); font-size:1rem; background:var(--bg-page); color:var(--text-primary);"/>
+<ul id="err-search-results" style="list-style:none; padding:0; margin:10px 0 0; line-height:1.8;"></ul>
+</div>
+<h2>Top Calculators</h2>
 <ul style="line-height:1.9;">
-<li><a href="/">SIP Calculator (Homepage)</a> — calculate monthly mutual fund growth and step-up projections</li>
+<li><a href="/">SIP Calculator (Homepage)</a> — monthly mutual fund growth and step-up projections</li>
+<li><a href="/income-tax-calculator">Income Tax Calculator (FY 2026-27)</a> — Old vs New Regime comparison</li>
+<li><a href="/emi-calculator">Home Loan EMI Calculator</a> — monthly EMI and prepayment savings</li>
+<li><a href="/ppf-calculator">PPF Calculator</a> — 15-year Public Provident Fund maturity</li>
+<li><a href="/fd-calculator">FD Calculator</a> — bank fixed deposit interest and TDS</li>
 <li><a href="/calculators">All Financial Calculators Hub</a> — 20+ browser-side Indian finance tools</li>
-<li><a href="/guides/sip-and-mutual-funds">Topic Hubs Directory</a> — browse guides by Mutual Funds, Tax, FD, Gold, Loans, or Salary</li>
+</ul>
+<h2>Popular Guides &amp; Hubs</h2>
+<ul style="line-height:1.9;">
+<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds Hub</a> — mutual fund selection, taxation, and step-up guides</li>
+<li><a href="/guides/tax-planning">Income Tax Planning Hub</a> — slabs, Section 80C/80D, and ITR filing</li>
+<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income Hub</a> — FDs, PPF, EPF, and small savings</li>
 <li><a href="/sitemap">Complete HTML Sitemap</a> — full alphabetical site index</li>
 </ul>
 </div>
+<script>
+(function () {
+  var inp = document.getElementById('err-search-input');
+  var out = document.getElementById('err-search-results');
+  if (!inp || !out) return;
+  var idx = null;
+  function render(q) {
+    var term = (q || '').trim().toLowerCase();
+    if (!term || !idx) { out.innerHTML = ''; return; }
+    var hits = idx.filter(function (item) {
+      var hay = ((item.title || '') + ' ' + (item.category || '') + ' ' + (item.description || '')).toLowerCase();
+      return hay.indexOf(term) !== -1;
+    }).slice(0, 8);
+    if (!hits.length) {
+      out.innerHTML = '<li style="color:var(--text-muted);">No matching pages found. Try <a href="/calculators">Calculators Hub</a> or <a href="/sitemap">HTML Sitemap</a>.</li>';
+      return;
+    }
+    out.innerHTML = hits.map(function (h) {
+      return '<li><a href="' + h.url + '">' + h.title + '</a></li>';
+    }).join('');
+  }
+  inp.addEventListener('input', function () {
+    if (idx) { render(inp.value); return; }
+    fetch('/search-index.json').then(function (r) { return r.json(); }).then(function (d) {
+      idx = Array.isArray(d) ? d : (d.items || []);
+      render(inp.value);
+    }).catch(function () {});
+  });
+})();
+</script>
 </main>
 <footer class="site-footer">
 <div class="footer-inner">

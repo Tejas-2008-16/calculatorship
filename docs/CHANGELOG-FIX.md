@@ -8,5 +8,11 @@
 - Phase 1B: Created `.vercelignore` excluding `_internal/`, `*.py`, `*.md`, `docs/`, `.git`, and non-production/backup/audit folders.
 - Phase 1C: Added legacy service worker unregistration snippet to `index.html`.
 - Phase 1E: Simplified `robots.txt` to allow `*` and `Mediapartners-Google`, removed `Disallow: /*.json$` (because `theme.js` fetches `/search-index.json`), and kept `Sitemap: https://www.calculatorship.in/sitemap.xml`.
+- Phase 2.4: Deleted `_redirects` (all 293 rules were already present in `vercel.json`); removed stale `/sw.js` and `/advertising` header blocks from `vercel.json`.
+- Phase 2.8: Added `calculatorship.in` -> `https://www.calculatorship.in/$1` 301 host redirect to `vercel.json`.
+- Phase 2.5: Removed `<changefreq>` and `<priority>` from all 154 URLs in `sitemap.xml`, keeping clean canonical URLs and real `lastmod` dates.
+- Phase 2.7: Fixed broken `.error-code` CSS in `404.html` and added an inline search box powered by `/search-index.json` plus top calculator and guide hub links.
+- Phase 2: Created `tools/check-links.py` (added `tools/` to `.vercelignore`) and verified 0 broken links, 0 redirected links, 0 missing sitemap pages, and 0 orphan sitemap URLs.
+
 
 

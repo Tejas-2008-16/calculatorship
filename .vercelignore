@@ -1,4 +1,5 @@
 _internal/
+tools/
 *.py
 *.md
 docs/
