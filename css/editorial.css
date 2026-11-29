@@ -89,7 +89,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   margin: 0 auto;
   padding: var(--space-6) var(--space-6) var(--space-16);
 }
-.grid-12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-6); }
+.grid-12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-6); }
+.grid-12 > * { min-width: 0; }
+@media (max-width: 480px) {
+  .page-wrap { padding: var(--space-4) var(--space-4) var(--space-10); }
+  .sheet, .calc-card { padding: var(--space-4); }
+  .header-inner { padding: 0 var(--space-4); }
+}
 .col-4 { grid-column: span 4; }
 .col-5 { grid-column: span 5; }
 .col-7 { grid-column: span 7; }

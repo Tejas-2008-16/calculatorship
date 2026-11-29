@@ -19,6 +19,8 @@
 - Phase 5: Standardized `<main id="main-article">` and `<article>` landmarks across all 92 pages, reduced `<div>` count by 33.2% (`5,408` -> `3,613`) using semantic `<section>`, `<aside>`, `<figure>`, `<nav>`, `<fieldset>`, and `<p>` elements, fixed 13 skipped heading levels, added `<noscript>` and `aria-live="polite"` to calculators, added `scope="col"` to `<th>` headers, standardized JSON-LD `author` to `Tejas Waghmare` + `/author` and added missing `BreadcrumbList` on `nps-vs-mutual-funds.html`, and built `tools/verify-crawl.py` (92/92 PASS).
 - Phase 6 Step 1: Proposed "Editorial Finance Notebook" design tokens in `css/tokens.css` and created internal preview `_internal/style-tile.html` (awaiting approval before applying to site pages).
 - Phase 6 Step 2: Created `css/editorial.css` and applied the Editorial Finance Notebook design to the 3 pilot pages (`index.html`, `ppf-calculator.html`, `how-to-start-your-first-sip-step-by-step.html`), added `[AUTHOR TO ADD: photo]` on homepage (logged in `docs/AUTHOR-TODO.md`), and captured 390px/768px/1280px screenshots for approval.
+- Phase 6 Step 3: Refined mobile grid/padding in `css/editorial.css` and rolled out the Editorial Finance Notebook design (`/css/tokens.css`, `/css/editorial.css`, 5-link header, clean footer, `page-wrap`, and invisible `.ad-slot-reserved`) across all 90 remaining HTML pages (including `404.html`).
+
 
 
 
