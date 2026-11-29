@@ -28,8 +28,7 @@
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
 <noscript></noscript>
-<link href="/css/tokens.css" rel="stylesheet"/>
-<link href="/css/editorial.css" media="print" onload="this.media='all'" rel="stylesheet"/><noscript><link href="/css/editorial.css" rel="stylesheet"/></noscript>
+<link href="/css/style.css" rel="stylesheet"/>
 <!-- Google Analytics 4 (GA4) -->
 <script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
 <script>
@@ -136,13 +135,7 @@
 <body>
 <header class="site-header">
 <div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/">
-<svg aria-hidden="true" fill="none" height="28" viewbox="0 0 28 28" width="28">
-<rect fill="var(--accent)" height="28" rx="6" width="28"></rect>
-<path d="M8 19V13M14 19V9M20 19V15" stroke="var(--accent-fg)" stroke-linecap="round" stroke-width="2.2"></path>
-</svg>
-<span class="brand-wordmark">Calculatorship</span>
-</a>
+<a aria-label="Calculatorship Homepage" class="brand" href="/"><img alt="Calculatorship" class="brand-logo" height="32" src="/logo.svg" width="187"/></a>
 <nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
 <a href="/calculators">Calculators</a>
 <a href="/guides/tax-planning">Tax</a>
@@ -155,7 +148,6 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
 <span>Search</span>
 </button>
-<button aria-pressed="false" class="theme-toggle-btn" id="cs-theme-toggle" title="Toggle dark mode" type="button">Dark</button>
 <button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
 </div>
 </div>
@@ -477,7 +469,12 @@
 </section>
 <footer class="site-footer">
 <div class="footer-inner">
-<div class="footer-links">
+<div class="footer-grid">
+<section class="footer-brand">
+<a aria-label="Calculatorship Homepage" class="footer-brand-link" href="/"><img alt="Calculatorship" class="footer-logo" height="30" src="/logo.svg" width="175"/></a>
+<p class="footer-tagline">Independent Indian personal-finance calculators and verified tax, SIP, and savings guides—computed privately in your browser.</p>
+<p class="footer-source-note">Rates &amp; rules verified against Income Tax Dept, RBI, SEBI, AMFI &amp; EPFO.</p>
+</section>
 <section class="footer-col">
 <h3>Calculators</h3>
 <ul>
@@ -508,14 +505,19 @@
 <li><a href="/editorial-policy">Editorial Policy</a></li>
 <li><a href="/corrections">Corrections</a></li>
 <li><a href="/contact">Contact</a></li>
-<li><a href="/privacy">Privacy</a></li>
-<li><a href="/terms">Terms</a></li>
-<li><a href="/disclaimer">Disclaimer</a></li>
 <li><a href="/sitemap">Sitemap</a></li>
 </ul>
 </section>
 </div>
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice · <a href="/disclaimer">Disclaimer</a></p>
+<div class="footer-bottom">
+<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice.</p>
+<nav aria-label="Legal Links" class="footer-legal-links">
+<a href="/privacy">Privacy Policy</a>
+<a href="/cookies">Cookie Policy</a>
+<a href="/terms">Terms</a>
+<a href="/disclaimer">Disclaimer</a>
+</nav>
+</div>
 </div>
 </footer>
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>

@@ -56,7 +56,7 @@ def main():
             failures.append(f"Placeholder '{m.group(0)}' found on {target}")
 
     # 2. Check critical CSS & font assets
-    for css_path in ("/css/tokens.css", "/css/editorial.css"):
+    for css_path in ("/css/style.css",):
         status, ctype, _ = fetch(base + css_path)
         if status != 200 or "text/css" not in ctype.lower():
             failures.append(f"CSS check failed for {base + css_path}: HTTP {status} ({ctype})")
@@ -66,7 +66,7 @@ def main():
         if status != 200 or len(body) < 1000:
             failures.append(f"Font check failed for {base + font_path}: HTTP {status} ({len(body)} bytes)")
 
-    print(f"Checked {len(urls)} sitemap URLs, 2 CSS files, 2 WOFF2 fonts against {base}")
+    print(f"Checked {len(urls)} sitemap URLs, 1 CSS file, 2 WOFF2 fonts against {base}")
     if failures:
         print(f"FAILURES ({len(failures)}):")
         for f in failures[:30]:

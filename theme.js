@@ -44,41 +44,11 @@ showBanner(false);
 });
 }
 }
-function syncBrandLogos(isDark) {
-var targetSrc = isDark ? "/logo-dark.svg" : "/logo-light.svg";
-document.querySelectorAll(".brand img, .site-footer .footer-brand img").forEach(function (img) {
-var cur = img.getAttribute("src") || "";
-if (cur.indexOf("logo") !== -1) {
-img.setAttribute("src", targetSrc);
-}
-});
-var themeMeta = document.querySelector('meta[name="theme-color"]');
-if (themeMeta) {
-themeMeta.setAttribute("content", isDark ? "#050C14" : "#0B2545");
-}
-}
 function initThemeToggle() {
-var saved = "light";
-try { saved = localStorage.getItem("csTheme") || "light"; } catch (e) {}
-var isDarkInit = saved === "dark";
-document.documentElement.setAttribute("data-theme", isDarkInit ? "dark" : "light");
-syncBrandLogos(isDarkInit);
-var btn = document.getElementById("cs-theme-toggle");
-if (!btn) return;
-function syncBtn() {
-var dark = document.documentElement.getAttribute("data-theme") === "dark";
-btn.setAttribute("aria-pressed", dark ? "true" : "false");
-btn.textContent = dark ? "Light" : "Dark";
-syncBrandLogos(dark);
-}
-syncBtn();
-btn.addEventListener("click", function () {
-var cur = document.documentElement.getAttribute("data-theme") === "dark";
-var next = cur ? "light" : "dark";
-document.documentElement.setAttribute("data-theme", next);
-try { localStorage.setItem("csTheme", next); } catch (e) {}
-syncBtn();
-});
+document.documentElement.removeAttribute("data-theme");
+try { localStorage.removeItem("csTheme"); } catch (e) {}
+var themeMeta = document.querySelector('meta[name="theme-color"]');
+if (themeMeta) themeMeta.setAttribute("content", "#FBF8F3");
 }
 function initNavigation() {
 var toggle = document.getElementById("nav-toggle");
