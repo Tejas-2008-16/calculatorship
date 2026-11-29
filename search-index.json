@@ -1148,5 +1148,47 @@
       "sip",
       "payment"
     ]
+  },
+  {
+    "title": "Sukanya Samriddhi Yojana (SSY) Calculator 8.2%",
+    "h1": "Sukanya Samriddhi Yojana (SSY) Calculator",
+    "url": "/ssy-calculator",
+    "category": "Fixed Income & Small Savings",
+    "description": "Calculate SSY 21-year tax-free maturity at 8.2% p.a. with the 5th-of-month balance rule.",
+    "tags": [
+      "ssy",
+      "sukanya",
+      "8.2",
+      "calculator"
+    ]
+  },
+  {
+    "title": "Advance Tax Calculator India (Tax Year 2026-27)",
+    "h1": "Advance Tax Calculator India (Tax Year 2026-27)",
+    "url": "/advance-tax-calculator",
+    "category": "Income Tax & Filing",
+    "description": "Calculate quarterly Advance Tax instalments (15%, 45%, 75%, 100%) and Section 424/425 (old 234B/234C) interest.",
+    "tags": [
+      "advance tax",
+      "424",
+      "425",
+      "234b",
+      "234c",
+      "calculator"
+    ]
+  },
+  {
+    "title": "Senior Citizen Savings Scheme (SCSS) Calculator 8.2%",
+    "h1": "Senior Citizen Savings Scheme (SCSS) Calculator",
+    "url": "/scss-calculator",
+    "category": "Fixed Income & Small Savings",
+    "description": "Calculate quarterly SCSS payouts at 8.2% p.a., 5+3 year extension interest, and ₹1L TDS check.",
+    "tags": [
+      "scss",
+      "senior citizen",
+      "8.2",
+      "tds",
+      "calculator"
+    ]
   }
 ]
