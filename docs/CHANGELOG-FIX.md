@@ -13,7 +13,7 @@
 - Phase 2.5: Removed `<changefreq>` and `<priority>` from all 154 URLs in `sitemap.xml`, keeping clean canonical URLs and real `lastmod` dates.
 - Phase 2.7: Fixed broken `.error-code` CSS in `404.html` and added an inline search box powered by `/search-index.json` plus top calculator and guide hub links.
 - Phase 2: Created `tools/check-links.py` (added `tools/` to `.vercelignore`) and verified 0 broken links, 0 redirected links, 0 missing sitemap pages, and 0 orphan sitemap URLs.
-- Phase 3: Created `docs/content-audit.csv` auditing all 154 live pages (82 KEEP, 5 IMPROVE, 65 MERGE INTO, 2 DELETE; 87 pages after consolidation, 67 redirects to add).
+- Phase 3: Created `docs/content-audit.csv` auditing all 154 live pages with real GSC Performance export data (84 KEEP, 8 IMPROVE, 60 MERGE INTO, 2 DELETE; 92 pages after consolidation [74 core calculators/guides + 12 utility/hubs + 6 legal], 62 redirects to add).
 
 
 
