@@ -1,42 +1,34 @@
-# Research Log: section-54f-capital-gains-tax-exemption-guide.html (Section 54F Exemption)
+# Primary Research: Section 54F Capital Gains Exemption Guide
 
-**Topic:** Section 54F Capital Gains Exemption: Net Consideration Formula, ₹10 Crore Ceiling & Reinvestment Rules  
-**Date Researched:** October 2026  
-**File:** `section-54f-capital-gains-tax-exemption-guide.html`  
-**Primary Keyword:** section 54f capital gains tax exemption guide  
-**Secondary Keywords:** section 54f formula net consideration, section 54f 10 crore cap finance act 2023, section 54f residential house purchase construction, cgas capital gains account scheme section 54f  
-**Search Intent:** Informational & High-Value Capital Gains Tax Planning  
+## 1. Statutory Framework & Scope
+- **Governing Provision:** Section 54F of the Income-tax Act, 1961 (and preserved in Income-tax Act 2025).
+- **Eligible Original Asset:** Any **long-term capital asset other than a residential house property** (e.g., listed equities, equity mutual funds, commercial office/shops, urban vacant land, or physical gold).
+- **Qualifying Reinvestment:** Purchase or construction of **one residential house property** in India.
+  - Purchase timeline: Within 1 year before or 2 years after the date of transfer.
+  - Construction timeline: Within 3 years after the date of transfer.
+  - Unutilized funds: Must be parked in a Capital Gains Account Scheme (CGAS) at a scheduled bank prior to the due date of filing ITR under Section 139(1).
 
----
+## 2. Eligibility Conditions & Disqualifications
+- On the date of transfer, the assessee must **NOT own more than one residential house** (apart from the new asset being acquired).
+- The assessee must NOT purchase another residential house within 1 year or construct another residential house within 3 years from the date of transfer.
+- **Statutory Monetary Ceiling:** Finance Act 2023 introduced a maximum statutory cap of **₹10,00,00,000 (₹10 Crore)** on the cost of the new residential property that can be considered for Section 54F exemption.
 
-## 1. Reader Questions
-1. When is Section 54F applicable?
-   - When an Individual or HUF realizes long-term capital gains from the sale of any capital asset OTHER than a residential house (e.g. mutual funds, listed stocks, gold, commercial land) and reinvests in a residential house in India.
-2. What is the statutory formula?
-   - $\text{Exempt Gain} = \text{LTCG} \times \frac{\text{Cost of New Residential House (capped at ₹10 Cr)}}{\text{Net Consideration}}$
-   - Full exemption requires reinvesting 100% of the *net sale consideration* (not just the capital gains).
-3. What is the ₹10 Crore statutory ceiling?
-   - Introduced by Finance Act 2023 (effective AY 2024-25 onwards), the maximum cost of new property recognized for Section 54 and Section 54F cannot exceed ₹10,00,00,000.
-4. What are the key eligibility conditions?
-   - The assessee must not own more than one residential house (other than the new one) on the date of transfer.
-   - Timelines: Purchase within 1 year before or 2 years after sale date, or construct within 3 years after sale date.
-   - Unutilized amounts must be parked in a Capital Gains Account Scheme (CGAS) before the Section 139(1) ITR filing due date.
+## 3. The Proportional Exemption Formula
+Unlike Section 54, Section 54F requires the reinvestment of the **Net Sale Consideration** (not just the capital gain amount):
+$$\text{Exempt LTCG} = \text{LTCG} \times \frac{\text{Cost of New Residential House}}{\text{Net Sale Consideration}}$$
+- If $\text{Cost of New House} \ge \text{Net Consideration}$, then 100% of the LTCG is exempt.
+- If $\text{Cost of New House} < \text{Net Consideration}$, exemption is strictly proportional.
 
----
+## 4. Code-Verified Numerical Scenario
+- Sale of non-residential asset: Net Sale Consideration = **₹1,00,00,000 (₹1.00 Crore)**; LTCG = **₹60,00,000**.
+  - **Full Reinvestment (₹1.00 Cr):**
+    $$\text{Exempt LTCG} = 6000000 \times \frac{10000000}{10000000} = \mathbf{₹60,00,000} \implies \text{Taxable} = \mathbf{₹0}$$
+  - **Partial Reinvestment (₹75 Lakh):**
+    $$\text{Exempt LTCG} = 6000000 \times \frac{7500000}{10000000} = \mathbf{₹45,00,000}$$
+    $$\text{Taxable LTCG} = 6000000 - 4500000 = \mathbf{₹15,00,000}$$
+    Tax payable @ 12.5% + 4% cess (13.0%) = ₹15,00,000 $\times$ 13% = **₹1,95,000**.
 
-## 2. Sources Checked & Verified (Status 200)
-
-1. **Income Tax Department of India**
-   - **URL:** https://incometaxindia.gov.in
-   - **Provisions:** Section 54F statutory text; Capital Gains Accounts Scheme, 1988 guidelines.
-
-2. **Legislative Department / Gazette of India**
-   - **URL:** https://egazette.gov.in
-   - **Provisions:** Finance Act, 2023 (Act No. 8 of 2023) inserting the ₹10 Crore proviso.
-
----
-
-## 3. Key Figures Verified
-- **Statutory Cap:** ₹10 Crore maximum recognized investment.
-- **Investment Requirement:** 100% of Net Consideration for full exemption.
-- **Timelines:** -1/+2 years purchase; +3 years construction.
+## 5. Primary Sources
+1. Section 54F of the Income-tax Act, 1961 / Income-tax Act 2025.
+2. Finance Act 2023 Amendment (₹10 Crore statutory cap).
+3. Capital Gains Account Scheme, 1988 Guidelines.

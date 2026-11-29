@@ -1,5 +1,6 @@
 import glob
 import os
+import json
 import subprocess
 from datetime import datetime
 
@@ -8,18 +9,21 @@ print(f"Total HTML files to process for sitemap: {len(html_files)}")
 
 # Exclude 404.html
 indexable_files = [f for f in html_files if f != '404.html']
-print(f"Total indexable pages: {len(indexable_files)}")
 
-def get_git_lastmod(fpath):
+# Load redirects from vercel.json so we never submit redirected URLs in sitemap
+with open('vercel.json', 'r', encoding='utf-8') as f:
+    v = json.load(f)
+redirect_sources = {r['source'].strip('/').replace('.html', '') for r in v.get('redirects', [])}
+
+indexable_files = [f for f in indexable_files if os.path.splitext(f)[0] not in redirect_sources]
+print(f"Total valid non-redirecting indexable pages: {len(indexable_files)}")
+
+def get_file_lastmod(fpath):
     try:
-        cmd = f'git log -1 --format="%ad" --date=short -- "{fpath}"'
-        res = subprocess.check_output(cmd, shell=True).decode().strip()
-        if res and len(res) == 10:
-            return res
+        mtime = os.path.getmtime(fpath)
+        return datetime.fromtimestamp(mtime).strftime('%Y-%m-%d')
     except Exception:
-        pass
-    # Fallback to filesystem mtime or 2026-10-22
-    return "2026-10-22"
+        return "2026-10-27"
 
 url_entries = []
 
@@ -45,7 +49,7 @@ for fpath in indexable_files:
         priority = "0.8"
         freq = "monthly"
 
-    lastmod = get_git_lastmod(fpath)
+    lastmod = get_file_lastmod(fpath)
     url_entries.append({
         'loc': loc,
         'lastmod': lastmod,
@@ -67,4 +71,4 @@ xml_content += '</urlset>\n'
 with open('sitemap.xml', 'w', encoding='utf-8') as f_out:
     f_out.write(xml_content)
 
-print(f"Generated clean sitemap.xml with {len(url_entries)} clean canonical URLs.")
+print(f"Generated clean sitemap.xml with {len(url_entries)} clean canonical URLs (0 redirected URLs).")

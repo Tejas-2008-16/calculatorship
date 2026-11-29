@@ -1,42 +1,38 @@
-# Research Log: sukanya-samriddhi-yojana-ssy-guide.html (Sukanya Samriddhi Yojana SSY)
+# Primary Research: Sukanya Samriddhi Yojana (SSY) Guide 2026
 
-**Topic:** Sukanya Samriddhi Yojana (SSY): Interest Rate, Rules, Limits, Maturity & Tax Exemption  
-**Date Researched:** October 2026  
-**File:** `sukanya-samriddhi-yojana-ssy-guide.html`  
-**Primary Keyword:** sukanya samriddhi yojana ssy guide  
-**Secondary Keywords:** ssy interest rate 8.2 percent, sukanya samriddhi minimum deposit 250, ssy maturity 21 years 15 years deposit, ssy tax free eee section 10 11a, ssy vs mutual fund girl child  
-**Search Intent:** Informational & Long-Term Financial Planning  
+## 1. Statutory & Regulatory Framework
+- **Scheme Name:** Sukanya Samriddhi Account (SSA) Scheme / Sukanya Samriddhi Yojana (SSY).
+- **Enabling Legislation:** Government Savings Promotion Act, 1873, read with Sukanya Samriddhi Account Rules, 2019 (notified via G.S.R. 914(E) dated December 12, 2019, and subsequent amendments).
+- **Issuing Authority:** Ministry of Finance, Department of Economic Affairs, Government of India.
+- **Current Interest Rate:** **8.20% per annum** (compounded annually, reset quarterly).
+- **Tax Status:** Complete EEE (Exempt-Exempt-Exempt) status under the Income-tax Act.
+  - Investment: Section 80C deduction up to ₹1,50,000 per financial year (Old Tax Regime).
+  - Annual Interest Accrual: 100% Tax-Free under **Section 10(11A)**.
+  - Maturity / Exit Proceeds: 100% Tax-Free under **Section 10(11A)**.
 
----
+## 2. Key Operational Rules & Eligibility
+- **Eligibility:** Resident girl child below 10 years of age at the time of account opening.
+- **Maximum Accounts:** One account per girl child; maximum two accounts per family (three allowed in the event of twin/triplet girls in second birth, backed by certified medical proof).
+- **Deposit Minimum & Maximum:**
+  - Minimum deposit: ₹250 per financial year.
+  - Maximum deposit: ₹1,50,000 per financial year.
+  - Penalty for default: ₹50 per year of default plus minimum deposit of ₹250 to regularize.
+- **Deposit Period vs Tenure:**
+  - Deposits must be made for **15 years** from the date of account opening.
+  - The account matures after **21 years** from opening (or upon marriage after attaining age 18).
+  - For the final 6 years (years 16 to 21), no deposits are permitted, but the accumulated balance earns compound interest at the prevailing SSY rate.
+- **Partial Withdrawal:** Up to **50% of the account balance** standing at the end of the preceding financial year can be withdrawn once the girl child attains 18 years of age or completes 10th standard, exclusively for higher education or marriage.
 
-## 1. Reader Questions
-1. What is the current sovereign interest rate for SSY (8.2% p.a., compounded annually)?
-2. What are the minimum and maximum deposit rules (₹250 minimum/yr; ₹1,50,000 maximum/yr)?
-3. Who is eligible to open an account (Resident Indian girl child up to 10 years of age; max 2 accounts per family, with twin/triplet exceptions)?
-4. How do deposit period (15 years) and maturity period (21 years from account opening or marriage after age 18) work?
-5. What are the rules for partial withdrawal (up to 50% for higher education upon reaching age 18 or passing 10th standard)?
-6. What is the tax status (Exempt-Exempt-Exempt: 80C deduction, tax-free annual interest, tax-free maturity under Section 10(11A))?
+## 3. Code-Verified Numerical Compounding Math
+- **Scenario:** ₹1,50,000 deposited on April 1–5 every year for 15 years @ 8.20% p.a.
+  - Total Invested: ₹1,50,000 $\times$ 15 = **₹22,50,000**.
+  - Corpus at End of 15 Years: **₹44,75,989.33**.
+  - Untouched Compounding for Years 16 to 21 (6 years @ 8.20%):
+    $$₹44,75,989.33 \times (1 + 0.082)^6 = \mathbf{₹71,82,119.17}$$
+  - Total Interest Earned: **₹49,32,119.17** (~₹49.32 Lakh).
+  - Final Maturity Corpus: **₹71,82,119** (over ₹71.82 Lakh, completely tax-free).
 
----
-
-## 2. Sources Checked & Verified (Status 200)
-
-1. **India Post / Ministry of Finance (National Savings Institute)**
-   - **URL:** https://www.indiapost.gov.in / https://www.nsiindia.gov.in
-   - **Provisions:**
-     - Interest rate: 8.2% per annum, compounded annually.
-     - Deposit timeline: 15 years from opening date.
-     - Maturity timeline: 21 years from opening date.
-     - Default revival: ₹50 penalty per defaulted year + ₹250 minimum deposit.
-
-2. **Income Tax Department of India**
-   - **URL:** https://incometaxindia.gov.in
-   - **Provisions:** Section 80C deduction on deposits; Section 10(11A) complete tax exemption on interest and maturity payout.
-
----
-
-## 3. Key Figures Verified
-- **Interest Rate:** 8.2% p.a.
-- **Deposit Limits:** Min ₹250, Max ₹1,50,000 per financial year.
-- **Tenure:** Deposits for 15 years; Account matures in 21 years.
-- **Tax Status:** EEE under Section 10(11A) and Section 80C (Old Regime).
+## 4. Primary Sources
+1. Ministry of Finance Notification G.S.R. 914(E) - Sukanya Samriddhi Account Rules.
+2. Department of Posts (India Post) National Savings Schemes Guidelines.
+3. Section 10(11A) and Section 80C of the Income-tax Act, 1961 / Income-tax Act 2025.

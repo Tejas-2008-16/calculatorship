@@ -1,42 +1,36 @@
-# Research Log: lumpsum.html (Lumpsum Calculator)
+# Research Log: lumpsum.html (Lumpsum Investment Calculator)
 
-**Topic:** Lumpsum Mutual Fund Investment Calculator & Compounding Analysis  
-**Date Researched:** October 2026  
+**Topic:** Lumpsum Mutual Fund Compounding, Rule of 72, STP Strategy & Section 112A Capital Gains  
+**Date Researched:** 23 November 2026 (System Clock)  
 **File:** `lumpsum.html`  
 **Primary Keyword:** lumpsum calculator  
-**Secondary Keywords:** mutual fund lumpsum returns, lumpsum vs sip compounding, lumpsum investment india, lumpsum future value formula  
-**Search Intent:** Calculator & Comparison  
+**Secondary Keywords:** lumpsum investment mutual fund, one time investment return calculator, lumpsum vs sip compounding, rule of 72 mutual fund, section 112a lumpsum ltcg tax  
+**Search Intent:** Tool / Transactional & Wealth Projection  
 
 ---
 
 ## 1. Reader Questions
-1. How does lumpsum mutual fund compounding work mathematically?
-2. What is the difference in returns and risk profile between lumpsum deployment and monthly SIP?
-3. How are lumpsum equity and debt investments taxed under Section 112A, 111A, and marginal slab rates?
-4. When should an investor choose a lumpsum investment versus a Systematic Transfer Plan (STP)?
-5. What are the key risks of deploying capital all at once during peak market valuations?
+1. What will a one-time lumpsum mutual fund investment grow to over 5, 10, 15, or 20 years at various return rates?
+2. How does the compound interest formula $A = P(1+r)^t$ operate on mutual fund NAVs?
+3. How does the Rule of 72 estimate the years required to double a lumpsum investment?
+4. How are lumpsum equity and debt investments taxed upon redemption under Finance Act (No. 2), 2024?
+5. How does a Systematic Transfer Plan (STP) mitigate the sequencing risk of deploying a large lumpsum at market peaks?
 
 ---
 
 ## 2. Sources Checked & Verified (Status 200)
 
-1. **AMFI India (Association of Mutual Funds in India)**
-   - **URL:** https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html
-   - **Claim:** Lumpsum investments deploy full capital from day 1, exposing the entire corpus to compounding growth but bearing market timing sensitivity. Compounding follows $A = P(1+r)^t$.
-
-2. **Income Tax Department of India**
-   - **URL:** https://incometaxindia.gov.in
-   - **Claim:** Equity lumpsum units held >12 months incur 12.5% LTCG on gains exceeding ₹1.25 Lakh/year. Units redeemed within 12 months incur 20% STCG.
-
-3. **SEBI (Securities and Exchange Board of India)**
+1. **Securities and Exchange Board of India (SEBI)**
    - **URL:** https://www.sebi.gov.in
-   - **Claim:** Categorisation of mutual fund schemes and disclosure of Total Expense Ratios (TER) for Direct vs Regular options.
+   - **Provisions:** SEBI categorization and rationalization of mutual fund schemes; NAV calculation standards.
 
----
+2. **Association of Mutual Funds in India (AMFI)**
+   - **URL:** https://www.amfiindia.com
+   - **Provisions:** Historical equity indices CAGR performance data; investor guidance on STP vs lumpsum.
 
-## 3. Figures Verified
-- **Formula:** $A = P \times (1 + r)^t$ (annual compound growth).
-- **Worked Example:** ₹1,00,000 invested at 12% CAGR for 10 years:
-  - Total Invested: ₹1,00,000
-  - Future Value: $1,00,000 \times (1.12)^{10} = ₹3,10,585$
-  - Estimated Gain: ₹2,10,585
+3. **Income Tax Department of India**
+   - **URL:** https://incometaxindia.gov.in
+   - **Provisions:**
+     - Section 112A: Long-term capital gains on equity mutual funds (holding period > 12 months) taxed at 12.5% on gains exceeding ₹1.25 Lakh per financial year.
+     - Section 111A: Short-term capital gains (holding period <= 12 months) taxed at 20%.
+     - Section 50AA: Debt mutual funds (<=35% equity) taxed at slab rate regardless of holding period.

@@ -1,0 +1,142 @@
+file,total_primary_links,specific_urls_count,generic_root_urls_count,classification,specific_urls,generic_root_urls
+50-30-20-rule-india.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.rbi.org.in
+50000-salary-how-much-save-invest-spend.html,3,0,3,GENERIC_ROOT_ONLY,,https://epfindia.gov.in; https://incometaxindia.gov.in; https://www.rbi.org.in
+80c-deductions-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://financialservices.gov.in; https://incometaxindia.gov.in
+80tta-vs-80ttb-interest-exemption-guide.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/tax-deduction-at-source.aspx; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx,
+8th-pay-commission-salary-calculator-fitment-factor.html,3,0,3,GENERIC_ROOT_ONLY,,https://doe.gov.in; https://dopt.gov.in; https://labour.gov.in
+advance-tax-india-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometax.gov.in; https://incometaxindia.gov.in
+arbitrage-funds-india-complete-guide.html,3,2,1,MIXED,https://www.amfiindia.com/research-information/other-data/scheme-details; https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html,https://incometaxindia.gov.in
+atal-pension-yojana-apy-guide.html,3,2,1,MIXED,https://www.jansuraksha.gov.in/APY.aspx; https://www.pfrda.org.in/index1.cshtml?lsgid=718,https://incometaxindia.gov.in
+best-date-for-sip-in-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+budget-planner.html,4,1,3,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html,https://epfindia.gov.in; https://incometaxindia.gov.in; https://www.rbi.org.in
+cagr-calculator.html,3,0,3,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.rbi.org.in; https://www.sebi.gov.in
+cagr-vs-xirr-vs-absolute-return-guide-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+capital-gains-tax-india.html,4,4,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/budget-2024.aspx; https://incometaxindia.gov.in/pages/tools/capital-gain-calculator.aspx; https://sebi.gov.in/sebi_data/attachdocs/1310036620073.pdf; https://www.amfiindia.com/investor-corner/knowledge-center/taxation,
+child-education-planning.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.rbi.org.in
+compound-interest-calculator.html,5,0,5,GENERIC_ROOT_ONLY,,https://financialservices.gov.in; https://incometaxindia.gov.in; https://www.incometax.gov.in; https://www.indiapost.gov.in; https://www.rbi.org.in
+credit-score-guide-india.html,3,3,0,SPECIFIC_URLS,https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=52171; https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566; https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752,
+crypto-vda-tax-india.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/communications/circular/circular-no-13-2022.pdf; https://incometaxindia.gov.in/pages/budget-2022.aspx; https://incometaxindia.gov.in/tutorials/50.section-194s.pdf,
+ctc-vs-in-hand-salary-explained.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/tools/tax-calculator.aspx; https://www.epfindia.gov.in/site_en/Contribution_rate.php,
+cumulative-fd-calculator.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometaxindia.gov.in/; https://www.rbi.org.in/
+debt-free-strategy-india.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.rbi.org.in
+direct-vs-regular-mutual-funds.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.sebi.gov.in
+dividend-income-tax-india-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometax.gov.in; https://www.incometaxindia.gov.in
+elss-tax-saving.html,3,0,3,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.incometax.gov.in; https://www.sebi.gov.in
+emergency-fund-guide-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in; https://www.sebi.gov.in
+emi-calculator.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in
+epf-calculator.html,4,0,4,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://labour.gov.in; https://www.epfindia.gov.in; https://www.incometax.gov.in
+epf-withdrawal-rules-25-percent-minimum-balance.html,3,0,3,GENERIC_ROOT_ONLY,,https://labour.gov.in; https://www.epfindia.gov.in; https://www.incometax.gov.in
+fd-calculator.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in
+fd-laddering-strategy.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/tutorials/45.tds-on-interest-income.pdf; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx,
+fd-vs-mutual-funds-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometaxindia.gov.in/; https://www.sebi.gov.in/
+fire-movement-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.rbi.org.in
+form-16-tds-on-salary-guide-india.html,1,1,0,SPECIFIC_URLS,https://www.incometax.gov.in/iec/foportal/,
+form-26as-vs-ais-vs-tis-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometax.gov.in; https://www.incometaxindia.gov.in
+freelancer-tax-guide-india.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/tools/advance-tax-calculator.aspx; https://incometaxindia.gov.in/pages/tools/tax-calculator.aspx; https://incometaxindia.gov.in/tutorials/44ada-presumptive-taxation.pdf,
+gift-tax-rules-india-section-56-guide.html,3,2,1,MIXED,https://incometaxindia.gov.in/pages/acts/income-tax-act.aspx; https://www.incometax.gov.in/iec/foportal/,https://www.rbi.org.in/
+goal.html,5,1,4,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.rbi.org.in; https://www.sebi.gov.in
+gold-vs-mutual-funds.html,4,4,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/budget-2024.aspx; https://sebi.gov.in/sebi_data/attachdocs/oct-2017/1508837454877.pdf; https://www.amfiindia.com/research-information/mf-data; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3154,
+got-first-salary-investing-guide-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://epfindia.gov.in; https://incometaxindia.gov.in; https://www.rbi.org.in
+gratuity-calculation-tax-exemption-india.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/tutorials/55.gratuity-taxability.pdf; https://labour.gov.in/sites/default/files/ThePaymentofGratuityAct1972_0.pdf,
+gratuity-calculator.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://labour.gov.in; https://www.incometax.gov.in
+gst-calculator.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.cbic.gov.in; https://www.gst.gov.in
+guides/budgeting-and-salary.html,0,0,0,NO_SOURCES,,
+guides/fd-and-fixed-income.html,0,0,0,NO_SOURCES,,
+guides/gold-and-sgb.html,3,0,3,GENERIC_ROOT_ONLY,,https://www.incometax.gov.in/; https://www.rbi.org.in/; https://www.sebi.gov.in/
+guides/loans-and-emi.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometax.gov.in/; https://www.rbi.org.in/
+guides/sip-and-mutual-funds.html,0,0,0,NO_SOURCES,,
+guides/tax-planning.html,0,0,0,NO_SOURCES,,
+health-insurance-80d-tax-deduction-guide.html,3,0,3,GENERIC_ROOT_ONLY,,https://irdai.gov.in; https://www.incometax.gov.in; https://www.incometaxindia.gov.in
+home-loan-balance-transfer-guide-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in
+home-loan-prepayment-vs-sip-strategy.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.rbi.org.in
+how-gold-price-is-decided-in-india-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.cbic.gov.in
+how-to-apply-ipo-india-upi-asba-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.sebi.gov.in
+how-to-file-itr-1-online-salaried-guide.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/forms/income-tax%20rules/2024/form-itr-1.pdf; https://incometaxindia.gov.in/pages/annual-information-statement.aspx; https://www.incometax.gov.in/iec/foportal/,
+how-to-read-mutual-fund-factsheet.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+how-to-read-mutual-fund-statement-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+how-to-redeem-mutual-funds-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.sebi.gov.in
+how-to-start-your-first-sip-step-by-step.html,4,1,3,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center/what-is-sip.html,https://www.incometax.gov.in/; https://www.incometaxindia.gov.in/; https://www.sebi.gov.in/
+how-to-use-sip-calculator-complete-guide.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.sebi.gov.in
+hra-calculator.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.incometax.gov.in
+hra-exemption-calculation-india.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/communications/circular/circular-no-8-2013.pdf; https://incometaxindia.gov.in/pages/tools/tax-calculator.aspx; https://incometaxindia.gov.in/tutorials/42.hra-exemption.pdf,
+hra-exemption-rent-paid-to-parents-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometax.gov.in; https://www.incometaxindia.gov.in
+in-hand-salary-calculator.html,4,0,4,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://labour.gov.in; https://www.epfindia.gov.in; https://www.incometax.gov.in
+income-tax-act-2025-old-vs-new-section-mapping-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.incometaxindia.gov.in
+income-tax-calculator.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+income-tax-slabs-india-2026.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/budget-2025.aspx; https://incometaxindia.gov.in/pages/tools/tax-calculator.aspx; https://incometaxindia.gov.in/tutorials/section-87a.pdf,
+index-funds-vs-active-funds.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+index-funds-vs-nifty50-etf-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+inflation-calculator.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in
+inflation-impact-on-savings-india.html,2,2,0,SPECIFIC_URLS,https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752; https://www.rbi.org.in/scripts/Statistics.aspx,
+itr-u-updated-return-section-139-8a-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometax.gov.in; https://incometaxindia.gov.in
+joint-home-loan-tax-benefits-india-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+kisan-vikas-patra-kvp-guide.html,2,1,1,MIXED,https://www.indiapost.gov.in/Financial/Pages/Content/Kisan-Vikas-Patra-2014.aspx,https://incometaxindia.gov.in
+leave-encashment-tax-exemption-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+life-insurance-tax-deduction-india-guide.html,4,0,4,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://irdai.gov.in; https://www.incometax.gov.in; https://www.incometaxindia.gov.in
+lumpsum.html,4,1,3,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.sebi.gov.in
+mahila-samman-savings-certificate-mssc-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.indiapost.gov.in
+muhurat-trading-2026-diwali-guide-india.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+mutual-fund-categories-guide.html,3,2,1,MIXED,https://sebi.gov.in/sebi_data/attachdocs/oct-2017/1508837454877.pdf; https://www.amfiindia.com/research-information/mf-data,https://www.sebi.gov.in/
+mutual-fund-nomination-guide-india.html,3,3,0,SPECIFIC_URLS,https://sebi.gov.in/sebi_data/attachdocs/jan-2012/1328607687217.pdf; https://sebi.gov.in/sebi_data/attachdocs/mar-2022/1648724478049.pdf; https://www.amfiindia.com/investor-corner/knowledge-center,
+mutual-fund-taxation-india-complete-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.incometax.gov.in
+national-savings-certificate-nsc-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.indiapost.gov.in
+nifty-50-index-fund-guide-india.html,2,1,1,MIXED,https://www.amfiindia.com/research-information/other-data/tracking-error-data,https://www.sebi.gov.in/
+nps-calculator.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.npstrust.org.in; https://www.pfrda.org.in
+nps-vatsalya-scheme-complete-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.pfrda.org.in
+nps-vs-mutual-funds.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.pfrda.org.in; https://www.sebi.gov.in
+nri-investment-rules-india.html,4,3,1,MIXED,https://incometaxindia.gov.in/pages/nri-corner.aspx; https://www.rbi.org.in/scripts/BS_FemaNotifications.aspx; https://www.rbi.org.in/scripts/FAQView.aspx?Id=14,https://sebi.gov.in/
+old-vs-new-tax-regime.html,4,4,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/budget-2023.aspx; https://incometaxindia.gov.in/pages/budget-2025.aspx; https://incometaxindia.gov.in/pages/tools/tax-calculator.aspx; https://incometaxindia.gov.in/tutorials/section-115bac.pdf,
+pmjjby-pmsby-jan-suraksha-scheme-guide.html,4,0,4,GENERIC_ROOT_ONLY,,https://financialservices.gov.in; https://igms.irda.gov.in; https://jansuraksha.gov.in; https://www.licindia.in
+portfolio-rebalancing-guide-india.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/budget-2024.aspx; https://sebi.gov.in/sebi_data/attachdocs/oct-2017/1508837454877.pdf; https://www.amfiindia.com/research-information/mf-data,
+post-office-monthly-income-scheme-pomis-guide.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/acts/income-tax-act.aspx; https://www.indiapost.gov.in/Financial/pages/content/post-office-saving-schemes.aspx,
+post-office-time-deposit-potd-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.indiapost.gov.in
+ppf-calculator.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.indiapost.gov.in; https://www.rbi.org.in
+ppf-rules-benefits-wealth-guide.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/tools/80c-deduction-calculator.aspx; https://www.epfindia.gov.in/site_en/index.php; https://www.nsiindia.gov.in/(S(2f0vy1554i5kk42cqzq1mnmn))/InternalPage.aspx?Id_Pk=89,
+ppf-vs-elss-vs-nps-india-2026.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.pfrda.org.in; https://www.sebi.gov.in
+rbi-floating-rate-savings-bonds-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in
+rbi-retail-direct-scheme-guide.html,1,1,0,SPECIFIC_URLS,https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx,
+recurring-deposit-rd-calculator-guide-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.indiapost.gov.in; https://www.rbi.org.in
+reits-and-invits-in-india-guide.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/budget-2023.aspx; https://sebi.gov.in/sebi_data/attachdocs/sep-2014/1412163537441.pdf,
+repo-rate-hike-home-loan-emi-impact-india.html,3,2,1,MIXED,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11685&amp; Mode=0,https://www.rbi.org.in
+retirement-planning-india.html,4,3,1,MIXED,https://incometaxindia.gov.in/tutorials/section-80ccd.pdf; https://www.epfindia.gov.in/site_en/EPF_Withdrawal.php; https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752,https://www.pfrda.org.in/
+rule-of-72-114-144.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.rbi.org.in
+rupee-cost-averaging.html,2,1,1,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center,https://investor.sebi.gov.in/
+salary-hike-calculator.html,4,0,4,GENERIC_ROOT_ONLY,,https://epfindia.gov.in; https://incometaxindia.gov.in; https://labour.gov.in; https://www.epfindia.gov.in
+scss-vs-fixed-deposit.html,3,3,0,SPECIFIC_URLS,https://incometaxindia.gov.in/tutorials/section-80ttb.pdf; https://www.nsiindia.gov.in/(S(2f0vy1554i5kk42cqzq1mnmn))/InternalPage.aspx?Id_Pk=90; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx,
+section-54ec-capital-gains-bonds-guide.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/acts/income-tax-act.aspx; https://www.incometax.gov.in/iec/foportal/,
+section-54f-capital-gains-tax-exemption-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+section-80ccd2-corporate-nps-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.pfrda.org.in
+section-80dd-disability-dependent-tax-deduction-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://eportal.incometax.gov.in; https://incometaxindia.gov.in
+section-80ddb-medical-treatment-tax-deduction-guide.html,2,1,1,MIXED,https://incometaxindia.gov.in/Rules/Income-Tax%20Rules%201962/103120000000007886.htm,https://incometaxindia.gov.in
+section-80e-education-loan-tax-deduction-guide.html,3,0,3,GENERIC_ROOT_ONLY,,https://eportal.incometax.gov.in; https://incometaxindia.gov.in; https://www.rbi.org.in
+section-80g-donations-tax-deduction-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+section-80gg-rent-deduction-without-hra-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+section-89-relief-form-10e-arrears-tax-guide.html,3,1,2,MIXED,https://incometaxindia.gov.in/Pages/communications/circulars.aspx,https://incometaxindia.gov.in/; https://www.incometax.gov.in/
+sgb-calculator.html,2,1,1,MIXED,https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=1658,https://www.incometaxindia.gov.in/
+silver-etf-vs-gold-etf-india-tax-guide.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in; https://www.sebi.gov.in
+simple-interest-calculator.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.rbi.org.in
+sip-mistakes-to-avoid.html,3,2,1,MIXED,https://sebi.gov.in/sebi_data/attachdocs/dec-2020/1608280660720.pdf; https://www.amfiindia.com/research-information/mf-data,https://investor.sebi.gov.in/
+sip-pause-vs-stop-mutual-fund.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+sip-vs-lumpsum.html,2,1,1,MIXED,https://www.amfiindia.com/research-information/mf-data,https://investor.sebi.gov.in/
+small-cap-mid-cap-large-cap-funds-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://www.amfiindia.com/; https://www.incometax.gov.in/; https://www.sebi.gov.in/
+sovereign-gold-bond-sgb-guide-india.html,2,1,1,MIXED,https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=1658,https://www.incometaxindia.gov.in/
+step-up-sip-guide.html,2,1,1,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center,https://sebi.gov.in/
+step-up.html,4,1,3,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html,https://incometaxindia.gov.in; https://www.amfiindia.com; https://www.sebi.gov.in
+stock-average-calculator-guide-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://investor.sebi.gov.in/; https://www.sebi.gov.in
+sukanya-samriddhi-yojana-ssy-guide.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/tools/80c-deduction-calculator.aspx; https://www.nsiindia.gov.in/(S(2f0vy1554i5kk42cqzq1mnmn))/InternalPage.aspx?Id_Pk=89,
+swp-calculator.html,3,1,2,MIXED,https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html,https://incometaxindia.gov.in; https://www.sebi.gov.in
+swp-systematic-withdrawal-plan-guide.html,3,0,3,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.incometax.gov.in; https://www.rbi.org.in
+systematic-transfer-plan-stp-guide.html,3,2,1,MIXED,https://incometaxindia.gov.in/pages/budget-2024.aspx; https://www.amfiindia.com/investor-corner/knowledge-center,https://sebi.gov.in/
+tax-loss-harvesting-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.incometax.gov.in; https://www.incometaxindia.gov.in
+tcs-on-lrs-overseas-remittance-guide.html,3,0,3,GENERIC_ROOT_ONLY,,https://cbic-gst.gov.in; https://incometaxindia.gov.in; https://rbi.org.in
+term-insurance-guide-india.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.irdai.gov.in
+term-insurance-vs-endowment-plans.html,2,2,0,SPECIFIC_URLS,https://incometaxindia.gov.in/pages/tools/80c-deduction-calculator.aspx; https://irdai.gov.in/web/guest/home,
+treasury-bills-india-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.rbi.org.in
+ulips-vs-mutual-funds-india.html,3,0,3,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://www.irdai.gov.in; https://www.sebi.gov.in
+unified-pension-scheme-ups-guide.html,2,0,2,GENERIC_ROOT_ONLY,,https://financialservices.gov.in; https://www.pfrda.org.in
+us-stocks-india-tax-schedule-fa-guide.html,1,0,1,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in
+wedding-budget-planning.html,2,1,1,MIXED,https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx,https://investor.sebi.gov.in/
+what-happens-if-you-miss-sip-payment.html,1,0,1,GENERIC_ROOT_ONLY,,https://www.amfiindia.com/
+what-is-nav-in-mutual-funds.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in
+what-is-nps-national-pension-system-guide.html,4,0,4,GENERIC_ROOT_ONLY,,https://incometaxindia.gov.in; https://npstrust.org.in; https://www.npstrust.org.in; https://www.pfrda.org.in
+why-your-brain-is-your-biggest-investment-enemy.html,2,0,2,GENERIC_ROOT_ONLY,,https://www.amfiindia.com; https://www.sebi.gov.in

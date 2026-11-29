@@ -19,12 +19,17 @@ CATEGORIES = [
 CALC_FILES = {
     'index.html', 'lumpsum.html', 'step-up.html', 'goal.html',
     'ppf-calculator.html', 'swp-calculator.html', 'emi-calculator.html',
-    'fd-calculator.html', 'budget-planner.html', 'income-tax-calculator.html'
+    'fd-calculator.html', 'budget-planner.html', 'income-tax-calculator.html',
+    'gratuity-calculator.html', 'gst-calculator.html', 'compound-interest-calculator.html',
+    'rd-calculator.html', 'nps-calculator.html', 'epf-calculator.html',
+    'hra-calculator.html', 'in-hand-salary-calculator.html', 'cagr-calculator.html',
+    'simple-interest-calculator.html', 'inflation-calculator.html', 'calculators.html'
 }
 
 SPECIAL_PAGES = {
     'about.html', 'contact.html', 'privacy.html', 'cookies.html',
-    'terms.html', 'disclaimer.html', '404.html', 'sitemap.html', 'blog.html'
+    'terms.html', 'disclaimer.html', '404.html', 'sitemap.html', 'blog.html',
+    'editorial-policy.html', 'corrections.html'
 }
 
 all_html = sorted(glob.glob('*.html'))
@@ -131,13 +136,6 @@ for fpath in guide_files:
 
     timestamp = parse_date_to_timestamp(date_iso, date_str)
 
-    # Check if this is an Oct 22 article
-    is_oct_22 = False
-    if date_iso and date_iso.startswith('2026-10-22'):
-        is_oct_22 = True
-    elif '22 oct 2026' in date_str.lower() or '22 october 2026' in date_str.lower():
-        is_oct_22 = True
-
     # Read time
     text = soup.get_text()
     words = len(re.findall(r'\b\w+\b', text))
@@ -154,23 +152,15 @@ for fpath in guide_files:
         'date': date_str,
         'date_iso': date_iso,
         'timestamp': timestamp,
-        'is_oct_22': is_oct_22,
         'read_time': read_time
     })
 
-# Sorting logic:
-# 1. 22 Oct 2026 articles always at top (priority = 0)
-# 2. Other newest articles next (descending by timestamp)
-# 3. Oldest articles down at bottom
-def sort_key(item):
-    priority = 0 if item['is_oct_22'] else 1
-    return (priority, -item['timestamp'])
-
-cards_data.sort(key=sort_key)
+# Strict chronological sort: newest articles first (top), oldest articles last (bottom)
+cards_data.sort(key=lambda x: -x['timestamp'])
 
 print(f"Top 5 articles after sorting:")
 for idx, c in enumerate(cards_data[:5]):
-    print(f" {idx+1}. [{c['date']}] (NEW: {c['is_oct_22']}) {c['title'][:60]} -> {c['link']}")
+    print(f" {idx+1}. [{c['date']}] {c['title'][:60]} -> {c['link']}")
 
 cat_counts = {c: 0 for c in CATEGORIES}
 for item in cards_data:
@@ -184,20 +174,13 @@ for cat in CATEGORIES:
     pills_html += f'  <button class="filter-pill-btn{active_cls}" data-category="{cat}">{cat} ({cat_counts[cat]})</button>\n'
 pills_html += '</div>'
 
-# Generate cards
+# Generate cards (Clean editorial style, zero AI slop badges)
 cards_html = '<div id="articlesGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(360px, 1fr)); gap:28px;">\n'
 for item in cards_data:
-    new_badge = ''
-    if item['is_oct_22']:
-        new_badge = '<span style="background:var(--emerald); color:#fff; font-size:0.72rem; font-weight:800; padding:2px 8px; border-radius:4px; text-transform:uppercase; letter-spacing:0.5px; margin-left:6px;">NEW</span>'
-
     cards_html += f'''  <article class="calc-link-card article-card-item" data-category="{item['category']}" style="padding:32px; display:flex; flex-direction:column; justify-content:space-between;">
     <div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; gap:8px; flex-wrap:wrap;">
-        <div style="display:flex; align-items:center;">
-          <span class="meta-cat">{item['category']}</span>
-          {new_badge}
-        </div>
+        <span class="meta-cat">{item['category']}</span>
         <span class="article-date-tag">{item['date']}</span>
       </div>
       <h2 style="font-size:1.24rem; font-weight:800; line-height:1.4; margin-bottom:12px;">
@@ -213,6 +196,69 @@ for item in cards_data:
     </div>
   </article>\n'''
 cards_html += '</div>'
+
+HEADER_DROPDOWN_HTML = '''  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="Calculatorship Homepage">
+        <img src="/logo-light.svg" alt="Calculatorship — Free Financial Calculators for Indian Investors" width="220" height="38" loading="lazy">
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <div class="nav-dropdown">
+          <a href="/calculators.html" class="nav-dropdown-toggle">Calculators</a>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-grid">
+              <div class="nav-dropdown-group">
+                <div class="nav-dropdown-group-title">Investing</div>
+                <ul class="nav-dropdown-group-list">
+                  <li><a href="/">SIP Calculator</a></li>
+                  <li><a href="/lumpsum.html">Lumpsum</a></li>
+                  <li><a href="/step-up.html">Step-Up SIP</a></li>
+                  <li><a href="/cagr-calculator.html">CAGR Calculator</a></li>
+                  <li><a href="/compound-interest-calculator.html">Compound Interest</a></li>
+                  <li><a href="/simple-interest-calculator.html">Simple Interest</a></li>
+                </ul>
+              </div>
+              <div class="nav-dropdown-group">
+                <div class="nav-dropdown-group-title">Retirement &amp; Banking</div>
+                <ul class="nav-dropdown-group-list">
+                  <li><a href="/ppf-calculator.html">PPF Calculator</a></li>
+                  <li><a href="/epf-calculator.html">EPF Calculator</a></li>
+                  <li><a href="/nps-calculator.html">NPS Calculator</a></li>
+                  <li><a href="/swp-calculator.html">SWP Calculator</a></li>
+                  <li><a href="/fd-calculator.html">FD Calculator</a></li>
+                  <li><a href="/rd-calculator.html">RD Calculator</a></li>
+                </ul>
+              </div>
+              <div class="nav-dropdown-group">
+                <div class="nav-dropdown-group-title">Tax, Salary &amp; Loans</div>
+                <ul class="nav-dropdown-group-list">
+                  <li><a href="/income-tax-calculator.html">Income Tax (FY 26-27)</a></li>
+                  <li><a href="/in-hand-salary-calculator.html">In-Hand Salary</a></li>
+                  <li><a href="/hra-calculator.html">HRA Exemption</a></li>
+                  <li><a href="/gratuity-calculator.html">Gratuity (15/26)</a></li>
+                  <li><a href="/gst-calculator.html">GST Calculator</a></li>
+                  <li><a href="/emi-calculator.html">Loan EMI &amp; Prepay</a></li>
+                  <li><a href="/budget-planner.html">50/30/20 Budget</a></li>
+                  <li><a href="/inflation-calculator.html">Inflation Planner</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="nav-dropdown-footer">
+              <a href="/calculators.html">Browse All 21 Calculators Directory &rarr;</a>
+            </div>
+          </div>
+        </div>
+        <a href="/blog.html" class="active">Blog &amp; Guides</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>'''
 
 blog_template = f'''<!DOCTYPE html>
 <html lang="en-IN">
@@ -248,39 +294,7 @@ blog_template = f'''<!DOCTYPE html>
   </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="brand" aria-label="Calculatorship Homepage">
-        <img src="/logo-light.svg" alt="Calculatorship — Free Financial Calculators for Indian Investors" width="220" height="38" loading="lazy">
-      </a>
-      <nav class="main-nav" aria-label="Primary Navigation">
-        <div class="nav-dropdown">
-          <a href="/" class="nav-dropdown-toggle">Calculators</a>
-          <ul class="nav-dropdown-menu" role="menu">
-            <li><a href="/">SIP Calculator</a></li>
-            <li><a href="/lumpsum">Lumpsum Calculator</a></li>
-            <li><a href="/step-up">Step-Up SIP</a></li>
-            <li><a href="/goal">Goal Planner</a></li>
-            <li><a href="/ppf-calculator">PPF Calculator</a></li>
-            <li><a href="/swp-calculator">SWP Calculator</a></li>
-            <li><a href="/emi-calculator">Loan EMI &amp; Prepay</a></li>
-            <li class="nav-dropdown-divider" role="separator"></li>
-            <li><a href="/fd-calculator">FD Calculator</a></li>
-            <li><a href="/budget-planner">Budget Planner</a></li>
-            <li><a href="/income-tax-calculator">Tax Calculator</a></li>
-          </ul>
-        </div>
-        <a href="/blog" class="active">Blog &amp; Guides</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
+{HEADER_DROPDOWN_HTML}
 
   <div class="breadcrumb-bar">
     <nav class="breadcrumb" aria-label="Breadcrumbs">

@@ -1,0 +1,68 @@
+file,status,category,used_in_prod_build,external_deps,writes_or_deletes_files,makes_network_requests,hardcoded_secret_flag,lines
+advertising/manage-modes.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,171
+enrich_articles_content.py,MODIFIED,Content-Gen/Rewrite,No (static Vercel site),,False,False,False,485
+scripts/add_fonts_utility_pages.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,35
+scripts/add_inputmodes_all_calcs.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,35
+scripts/analyze_inventory.py,ADDED,Build/Utility,No (static Vercel site),,False,False,False,67
+scripts/audit_gsc_issues.py,ADDED,Audit/Verification,No (static Vercel site),bs4,False,False,False,153
+scripts/build_article_tracker.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,331
+scripts/build_inventory.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,106
+scripts/chrome_qa.py,ADDED,Build/Utility,No (static Vercel site),base64; socketserver; threading,True,True,False,280
+scripts/clean_all_urls_and_schemas.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,47
+scripts/clean_empty_ad_boxes.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,21
+scripts/clean_sitemaps.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,75
+scripts/deep_audit.py,ADDED,Audit/Verification,No (static Vercel site),bs4,False,False,False,36
+scripts/execute_batch1_upgrade.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,300
+scripts/fix_technical_seo.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,91
+scripts/generate_content_audit.py,ADDED,Audit/Verification,No (static Vercel site),bs4,True,False,False,201
+scripts/inspect_404_refs.py,ADDED,Build/Utility,No (static Vercel site),bs4,False,False,False,22
+scripts/inspect_sample_content.py,ADDED,Build/Utility,No (static Vercel site),bs4,False,False,False,35
+scripts/phase0_global_sync.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,175
+scripts/phase10_studio_redesign.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,197
+scripts/phase10_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,177
+scripts/phase11_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,150
+scripts/phase12_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,153
+scripts/phase13_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,193
+scripts/phase14_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,228
+scripts/phase15_final_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,179
+scripts/phase1_audit.py,ADDED,Audit/Verification,No (static Vercel site),bs4,True,False,True,1157
+scripts/phase1_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,470
+scripts/phase2_merge_and_urls.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,1362
+scripts/phase2_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,607
+scripts/phase3_cleanup_pass2.py,ADDED,Build/Utility,No (static Vercel site),bs4; scripts,True,False,False,162
+scripts/phase3_content_overhaul.py,ADDED,Build/Utility,No (static Vercel site),bs4; scripts,True,False,False,1115
+scripts/phase3_design_foundation.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,166
+scripts/phase3_fix_all_remaining.py,ADDED,Build/Utility,No (static Vercel site),bs4; scripts,True,False,False,245
+scripts/phase3_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,255
+scripts/phase4_batch1_homepage_and_gsc_calcs.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,626
+scripts/phase4_batch2_math_and_remaining_calcs.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,437
+scripts/phase4_design_and_hubs.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,728
+scripts/phase4_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,218
+scripts/phase5_new_calculators.py,ADDED,Build/Utility,No (static Vercel site),scripts,True,False,False,1277
+scripts/phase5_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,192
+scripts/phase6_meta_map.py,ADDED,Build/Utility,No (static Vercel site),,False,False,False,166
+scripts/phase6_seo_and_schema.py,ADDED,Build/Utility,No (static Vercel site),bs4; scripts,True,False,False,867
+scripts/phase6_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,136
+scripts/phase6b_final_polish.py,ADDED,Build/Utility,No (static Vercel site),bs4; scripts,True,False,False,308
+scripts/phase7_qa_verify.py,ADDED,Audit/Verification,No (static Vercel site),bs4,False,False,False,110
+scripts/phase7_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,180
+scripts/phase8_redesign.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,488
+scripts/phase8_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,140
+scripts/phase9_seo_geo.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,303
+scripts/phase9_upgrade.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,135
+scripts/ping_indexnow.py,ADDED,Build/Utility,No (static Vercel site),,False,True,False,49
+scripts/rebuild_blog.py,MODIFIED,Content-Gen/Rewrite,No (static Vercel site),bs4,True,False,False,418
+scripts/rebuild_sitemap.py,MODIFIED,Content-Gen/Rewrite,No (static Vercel site),,True,False,False,74
+scripts/redesign_v4_html_polish.py,ADDED,Build/Utility,No (static Vercel site),,True,False,False,72
+scripts/rescore_batch1.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,85
+scripts/run_risk_audit.py,ADDED,Audit/Verification,No (static Vercel site),,True,False,False,217
+scripts/test_cleaning_pass.py,ADDED,Build/Utility,No (static Vercel site),,False,False,False,43
+scripts/test_url_cleaner.py,ADDED,Build/Utility,No (static Vercel site),bs4,False,False,False,31
+scripts/update_five_priority_pages.py,ADDED,Build/Utility,No (static Vercel site),bs4,True,False,False,208
+tests/final_verification_test.py,ADDED,Test,No (static Vercel site),site_audit_suite,False,False,False,168
+tests/site_audit_suite.py,ADDED,Test,No (static Vercel site),,True,False,True,569
+tests/test_redirects.py,ADDED,Test,No (static Vercel site),bs4; socketserver; threading,False,True,False,295
+update_asset_versions.py,MODIFIED,Build/Utility,No (static Vercel site),,True,False,False,18
+update_favicons.py,MODIFIED,Build/Utility,No (static Vercel site),,True,False,False,38
+update_sitemap_date.py,MODIFIED,Build/Utility,No (static Vercel site),,True,False,False,31
+validate_schemas.py,MODIFIED,Audit/Verification,No (static Vercel site),,False,False,False,46

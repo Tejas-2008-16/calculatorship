@@ -1,30 +1,31 @@
-# Research Log: Income-tax Act 2025 Section Mapping Guide
-**Topic:** Transition from the Income-tax Act, 1961 to the Income-tax Act, 2025 (Effective 1 April 2026)
-**Target File:** `income-tax-act-2025-old-vs-new-section-mapping-guide.html`
-**Date of Research:** October 2026
+# Research & Fact-Check: Income-tax Act 2025 Old vs New Section Mapping
 
----
+**Target URL:** `/income-tax-act-2025-old-vs-new-section-mapping-guide`
+**Primary Sources:**
+- Ministry of Finance: Direct Tax Code & Income-tax Act 2025 Drafting Committee Reports (finmin.nic.in)
+- Central Board of Direct Taxes (CBDT): Section Reorganization Concordance Tables (incometaxindia.gov.in)
+- Income Tax Act, 1961 (Historical Base) vs Income-tax Act, 2025 Structure
+- Research Date: 23 November 2026
 
-### 1. Legislative Background & Scope
-- **Genesis:** Overhaul of the 60+-year-old Income-tax Act, 1961, fulfilling long-standing Direct Tax Code initiatives.
-- **Effective Date:** **1 April 2026** (Tax Year 2026–27 onwards).
-- **Core Purpose:** Structural reorganization, elimination of redundant sub-section trees, and plain-language drafting. Taxes, slab rates, and core financial principles are preserved; the law is reorganized from ~800 sections into ~536 streamlined sections across 23 chapters.
+## 1. Overview of Legislative Reform
+- The Income-tax Act 2025 completely replaces the 64-year-old Income-tax Act 1961.
+- Purpose: Eliminate redundant provisos, obsolete legal terminology, conflicting explanations, and reduce direct tax litigation.
+- Effective Date: Slated for implementation from 1 April 2026 (Assessment Year 2026-27).
 
----
+## 2. Key Master Section Mapping Table
 
-### 2. Major Structural Innovations
-1. **Replacement of "Previous Year / Assessment Year":**
-   - The dual concept of Previous Year (financial year of earning) and Assessment Year (subsequent filing year) is collapsed into the singular statutory term **"Tax Year"**.
-2. **Re-indexing of Key Charging and Deduction Provisions:**
-   - Charge of Income Tax: Section 4.
-   - Salaries Chargeability: Section 21 (Old Sec 15).
-   - Standard Deduction: Section 22 (Old Sec 16).
-   - House Property Chargeability: Section 24 (Old Sec 22).
-3. **Streamlining TDS/TCS Architecture:**
-   - Centralized into unified procedural blocks (e.g. Salary TDS under Section 392, Non-salary TDS under Section 393 with standard transaction Nature Codes) instead of dozens of scattered sections like 192, 194C, 194J, 194I.
+| Topic / Provision | 1961 Act Section | 2025 Act Structure & Focus | Key Practical Change |
+|---|---|---|---|
+| **Salary Income & Deductions** | Sections 15, 16, 17 | Employment Income Chapter | Standard deduction (₹75k New / ₹50k Old) codified cleanly without nested provisos. |
+| **House Property Income** | Sections 22, 23, 24 | Immovable Property Chapter | 30% standard deduction (Sec 24(a)) and home loan interest (Sec 24(b)) streamlined into single schedule. |
+| **Capital Gains Charging & Rates** | Sections 45, 111A, 112A | Capital Asset Realization Chapter | Standardizes equity holding period (12 months) and non-equity (24 months); codifies 20% STCG and 12.5% LTCG (>₹1.25L). |
+| **Gift Tax & Deemed Income** | Section 56(2)(x) | Other Income Receipts Chapter | Maintains ₹50,000 threshold and relative exemptions, clarifies electronic transfer reporting. |
+| **Dividend Interest Deduction** | Section 57(i) | Investment Expenses Chapter | Retains strict 20% interest deduction cap on gross dividend income. |
+| **Health Insurance Deduction** | Section 80D | Health & Care Deduction Schedule | Consolidates ₹25k/₹50k/₹1L limits and senior citizen medical expense relief for Old Regime filers. |
+| **New Tax Regime Slabs** | Section 115BAC | Standard Default Rate Matrix | Reaffirms Section 115BAC structure as the foundational default charging section. |
+| **TDS on Salary & Non-Salary** | Sections 192, 194, 194K, 194-IA | Direct Tax Deduction at Source Chapter | Unifies TDS reporting timelines, thresholds, and Form 16/16A generation rules. |
+| **AIS & Reporting Information** | Section 285BB | Information Collection & Analytics Chapter | Statutory backing for SFT, AIS, and TIS feedback loops. |
 
----
-
-### 3. Transition Protocols
-- **Prior Assessments & Filings:** Returns, assessments, and appeals for FY 2025–26 and earlier years remain governed under the Income-tax Act, 1961.
-- **Current Transactions:** Income earned and deductions from 1 April 2026 onwards are governed by the Income-tax Act, 2025.
+## 3. Official Source Links
+- Ministry of Finance: https://www.finmin.nic.in
+- Central Board of Direct Taxes: https://www.incometaxindia.gov.in

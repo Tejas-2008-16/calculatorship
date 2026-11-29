@@ -1,28 +1,30 @@
-# Research Log: Form 26AS vs AIS vs TIS Reconciliation Guide
-**Topic:** Reconciling Form 26AS, Annual Information Statement (AIS), and Taxpayer Information Summary (TIS) for Income Tax Filing
-**Target File:** `form-26as-vs-ais-vs-tis-guide.html`
-**Date of Research:** October 2026
+# Research & Fact-Check: Form 26AS vs AIS vs TIS in India
 
----
+**Target URL:** `/form-26as-vs-ais-vs-tis-guide`
+**Primary Sources:**
+- Income Tax Department e-Filing Portal (incometax.gov.in)
+- Section 285BB of the Income Tax Act 1961 & Rule 114-I of Income-tax Rules 1962
+- Central Board of Direct Taxes (CBDT) AIS User Manuals & Press Releases
+- TRACES (TDS Reconciliation Analysis and Correction Enabling System)
+- Research Date: 23 November 2026
 
-### 1. Conceptual Framework & Core Differences
-1. **Form 26AS (Tax Credit Ledger):**
-   - Statutory backing under Section 203AA of the Income Tax Act, 1961.
-   - Hosted via the TRACES portal (TDS Reconciliation Analysis and Correction Enabling System).
-   - Serves as the authoritative legal statement for claiming tax credit: TDS, TCS, Advance Tax, Self-Assessment Tax, and income tax refunds.
-2. **AIS (Annual Information Statement):**
-   - Introduced under Section 285BB and Rule 114-I of the Income Tax Rules, 1962.
-   - 360-degree transaction log tracking all financial activities reported by banks, brokers, registrars, and asset managers under SFT (Specified Financial Transactions).
-   - Captures incomes even where no TDS was deducted (e.g. savings interest, stock/mutual fund sales, dividends, foreign remittances).
-   - Allows direct digital feedback submission for incorrect, duplicate, or misattributed transactions.
-3. **TIS (Taxpayer Information Summary):**
-   - Aggregated, category-wise executive summary derived directly from the AIS dataset.
-   - Displays both "Reported Value" and "Processed/Accepted Value" (adjusted for deduplication and taxpayer feedback).
-   - Directly feeds the pre-filled fields in ITR-1, ITR-2, and ITR-3.
+## 1. Distinct Roles & Architectural Comparison
 
----
+| Feature | Form 26AS (Tax Credit Statement) | Annual Information Statement (AIS) | Taxpayer Information Summary (TIS) |
+|---|---|---|---|
+| **Governing Section** | Section 203AA & Section 206CB | Section 285BB & Rule 114-I | Sub-component of AIS (Summary Layer) |
+| **Portal Host** | TRACES Portal (tdscpc.gov.in) | Income Tax e-Filing Portal (incometax.gov.in) | Income Tax e-Filing Portal |
+| **Scope of Data** | Strictly transactions where **TDS or TCS was actually deducted/deposited**, plus advance tax and self-assessment tax paid. | **All financial transactions** reported by reporting entities (SFT), regardless of whether TDS was deducted. | Aggregated category-wise summary of AIS data used for pre-filling ITR. |
+| **Coverage** | Salary TDS, Bank Interest TDS, Property sale TDS, TCS. | 50+ categories: Stock trades, mutual fund investments/redemptions, dividends, foreign remittances, credit card spends >₹10L, real estate. | Single processed value per income category (e.g. Total Dividend, Total Capital Gains). |
+| **Feedback Mechanism** | None. Must approach deductor to file TDS correction return. | **Active Online Feedback**: Accept, Deny, Duplicate, Transfer to Another PAN, or Modify Value. | Automatically updates Processed Value based on user feedback submitted in AIS. |
 
-### 2. Reconciliation Protocol Before Filing ITR
-- **TDS/TCS Matching:** Cross-verify Form 16 / Form 16A TDS figures against Form 26AS. If TDS does not reflect in 26AS, the Income Tax Department's CPC portal will deny tax credit.
-- **Untaxed Income Reporting:** Review AIS Part B for savings account interest (eligible for deduction under 80TTA/80TTB) and dividend income.
-- **Discrepancy Rectification:** If AIS displays transactions that belong to a joint holder, another PAN, or are duplicated, submit online feedback on the AIS portal (*Information is not fully correct / Information relates to other PAN*) prior to submitting the ITR.
+## 2. Pre-Filing Reconciliation Workflow
+1. Download Form 26AS to confirm that all tax deducted by your employer (Part A) and banks/AMCs (Part A1) has been deposited into the central government account.
+2. Download AIS to verify all financial activities (stock trades, dividends, bank savings interest).
+3. Identify duplicates (e.g. SFT reporting stock sale and broker reporting same sale). Submit "Duplicate" feedback.
+4. Verify that TIS processed values match your actual bank statements and broker capital gains statements before submitting ITR.
+
+## 3. Official Source Links
+- Income Tax Department Portal: https://www.incometax.gov.in
+- TRACES Portal: https://www.tdscpc.gov.in
+- CBDT AIS Guidance: https://www.incometaxindia.gov.in

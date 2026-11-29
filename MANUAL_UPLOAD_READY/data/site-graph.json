@@ -1,0 +1,182 @@
+{
+  "calculators": [
+    {
+      "slug": "index.html",
+      "url": "https://www.calculatorship.in/",
+      "title": "SIP Calculator",
+      "category": "Investing & Wealth",
+      "related_guides": [
+        "how-to-start-sip.html",
+        "step-up-sip-guide.html",
+        "rupee-cost-averaging.html",
+        "capital-gains-tax-india.html"
+      ]
+    },
+    {
+      "slug": "gratuity-calculator.html",
+      "url": "https://www.calculatorship.in/gratuity-calculator.html",
+      "title": "Gratuity Calculator",
+      "category": "Tax & Salary",
+      "related_guides": [
+        "gratuity-calculation-tax-exemption-india.html",
+        "ctc-vs-in-hand-salary-explained.html",
+        "leave-encashment-tax-exemption-guide.html"
+      ]
+    },
+    {
+      "slug": "gst-calculator.html",
+      "url": "https://www.calculatorship.in/gst-calculator.html",
+      "title": "GST Calculator",
+      "category": "Tax & Salary",
+      "related_guides": [
+        "freelancer-tax-guide-india.html",
+        "presumptive-taxation-44ada-india.html"
+      ]
+    },
+    {
+      "slug": "compound-interest-calculator.html",
+      "url": "https://www.calculatorship.in/compound-interest-calculator.html",
+      "title": "Compound Interest Calculator",
+      "category": "Investing & Wealth",
+      "related_guides": [
+        "the-power-of-compounding.html",
+        "rule-of-72-114-144.html",
+        "fd-laddering-strategy.html"
+      ]
+    },
+    {
+      "slug": "rd-calculator.html",
+      "url": "https://www.calculatorship.in/rd-calculator.html",
+      "title": "Recurring Deposit (RD) Calculator",
+      "category": "Retirement & Savings",
+      "related_guides": [
+        "recurring-deposit-rd-calculator-guide-india.html",
+        "senior-citizen-fd-rates.html",
+        "fd-vs-debt-mutual-funds.html"
+      ]
+    },
+    {
+      "slug": "nps-calculator.html",
+      "url": "https://www.calculatorship.in/nps-calculator.html",
+      "title": "NPS Calculator",
+      "category": "Retirement & Savings",
+      "related_guides": [
+        "nps-guide.html",
+        "section-80ccd2-corporate-nps-guide.html",
+        "nps-vatsalya-scheme-complete-guide.html",
+        "atal-pension-yojana-apy-guide.html"
+      ]
+    },
+    {
+      "slug": "epf-calculator.html",
+      "url": "https://www.calculatorship.in/epf-calculator.html",
+      "title": "EPF Calculator",
+      "category": "Retirement & Savings",
+      "related_guides": [
+        "epf-withdrawal-rules-25-percent-minimum-balance.html",
+        "epf-vs-ppf-vs-vpf.html",
+        "unified-pension-scheme-ups-guide.html"
+      ]
+    },
+    {
+      "slug": "hra-calculator.html",
+      "url": "https://www.calculatorship.in/hra-calculator.html",
+      "title": "HRA Calculator",
+      "category": "Tax & Salary",
+      "related_guides": [
+        "hra-exemption-calculation-india.html",
+        "hra-exemption-rent-paid-to-parents-india.html",
+        "section-80gg-rent-deduction-without-hra-guide.html"
+      ]
+    },
+    {
+      "slug": "in-hand-salary-calculator.html",
+      "url": "https://www.calculatorship.in/in-hand-salary-calculator.html",
+      "title": "In-Hand Salary Calculator",
+      "category": "Tax & Salary",
+      "related_guides": [
+        "ctc-vs-in-hand-salary-explained.html",
+        "old-vs-new-tax-regime.html",
+        "income-tax-slabs-india-2026.html",
+        "form-16-tds-on-salary-guide-india.html"
+      ]
+    },
+    {
+      "slug": "cagr-calculator.html",
+      "url": "https://www.calculatorship.in/cagr-calculator.html",
+      "title": "CAGR Calculator",
+      "category": "Investing & Wealth",
+      "related_guides": [
+        "cagr-vs-xirr-vs-absolute-return-guide-india.html",
+        "what-is-cagr-mutual-fund-returns.html"
+      ]
+    },
+    {
+      "slug": "simple-interest-calculator.html",
+      "url": "https://www.calculatorship.in/simple-interest-calculator.html",
+      "title": "Simple Interest Calculator",
+      "category": "Investing & Wealth",
+      "related_guides": [
+        "the-power-of-compounding.html",
+        "debt-free-strategy-india.html"
+      ]
+    },
+    {
+      "slug": "inflation-calculator.html",
+      "url": "https://www.calculatorship.in/inflation-calculator.html",
+      "title": "Inflation Calculator",
+      "category": "Loans & Planning",
+      "related_guides": [
+        "inflation-impact-on-savings-india.html",
+        "what-is-inflation-and-how-it-affects-you.html",
+        "fire-movement-india.html"
+      ]
+    },
+    {
+      "slug": "ppf-calculator.html",
+      "url": "https://www.calculatorship.in/ppf-calculator.html",
+      "title": "PPF Calculator",
+      "category": "Retirement & Savings",
+      "related_guides": [
+        "ppf-rules-benefits-wealth-guide.html",
+        "ppf-vs-elss-vs-nps-india-2026.html",
+        "epf-vs-ppf-vs-vpf.html"
+      ]
+    },
+    {
+      "slug": "swp-calculator.html",
+      "url": "https://www.calculatorship.in/swp-calculator.html",
+      "title": "SWP Calculator",
+      "category": "Retirement & Savings",
+      "related_guides": [
+        "swp-for-retirement-income-guide.html",
+        "swp-systematic-withdrawal-plan-guide.html",
+        "retirement-planning-india.html"
+      ]
+    },
+    {
+      "slug": "emi-calculator.html",
+      "url": "https://www.calculatorship.in/emi-calculator.html",
+      "title": "Loan EMI Calculator",
+      "category": "Loans & Planning",
+      "related_guides": [
+        "home-loan-prepayment-vs-sip-strategy.html",
+        "home-loan-balance-transfer-guide-india.html",
+        "car-loan-emi-calculator-guide-india.html",
+        "repo-rate-hike-home-loan-emi-impact-india.html"
+      ]
+    },
+    {
+      "slug": "income-tax-calculator.html",
+      "url": "https://www.calculatorship.in/income-tax-calculator.html",
+      "title": "Income Tax Calculator",
+      "category": "Tax & Salary",
+      "related_guides": [
+        "income-tax-slabs-india-2026.html",
+        "old-vs-new-tax-regime.html",
+        "income-tax-act-2025-old-vs-new-section-mapping-guide.html",
+        "advance-tax-india-guide.html"
+      ]
+    }
+  ]
+}

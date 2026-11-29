@@ -1,50 +1,38 @@
-# Research Log: post-office-monthly-income-scheme-pomis-guide.html (Post Office MIS POMIS)
+# Primary Research: Post Office Monthly Income Scheme (POMIS) 2026
 
-**Topic:** Post Office Monthly Income Scheme (POMIS): 7.4% Interest Rate, Limits (₹9L / ₹15L), Monthly Payout Math & Rules  
-**Date Researched:** October 2026  
-**File:** `post-office-monthly-income-scheme-pomis-guide.html`  
-**Primary Keyword:** post office monthly income scheme pomis guide  
-**Secondary Keywords:** pomis interest rate 7.4 percent, pomis deposit limit 9 lakh 15 lakh, pomis monthly income calculation, pomis premature closure rules, pomis taxability section 80ttb  
-**Search Intent:** Informational & Regular Cash Flow Planning  
+## 1. Statutory & Regulatory Framework
+- **Scheme Name:** National Savings (Monthly Income Account) Scheme, 2019 / Post Office Monthly Income Scheme (POMIS).
+- **Enabling Legislation:** Government Savings Promotion Act, 1873, read with Post Office Monthly Income Account (Amendment) Rules, 2023 (notified via G.S.R. 238(E) dated March 31, 2023, effective April 1, 2023).
+- **Issuing Authority:** Ministry of Finance, Department of Economic Affairs, Government of India.
+- **Current Interest Rate:** **7.40% per annum** payable monthly.
+- **Tenure:** Fixed lock-in of **5 years (60 months)** from the date of account opening.
 
----
+## 2. Deposit Limits & Account Operations
+- **Single Account:** Maximum **₹9,00,000 (₹9 Lakh)** (enhanced from ₹4.5 Lakh in Budget 2023).
+- **Joint Account:** Maximum **₹15,00,000 (₹15 Lakh)** for up to 3 joint adult holders (enhanced from ₹9 Lakh). Each joint holder has an equal share.
+- **Minimum Deposit:** ₹1,000 (and in multiples of ₹1,000 thereafter).
+- **Premature Closure Penalty Rules:**
+  - Before completion of 1 year: No withdrawal permitted.
+  - Between 1 year and 3 years: Allowed with a **penalty deduction of 2%** from the principal deposit.
+  - Between 3 years and 5 years: Allowed with a **penalty deduction of 1%** from the principal deposit.
 
-## 1. Reader Questions
-1. What is the current interest rate for POMIS (7.4% per annum, payable monthly)?
-2. What are the deposit limits?
-   - ₹9,00,000 for an individual single account.
-   - ₹15,00,000 for a joint account (up to 3 adults).
-3. How much monthly income is generated from the maximum deposits?
-   - Single account (₹9L @ 7.4%): ₹5,550 monthly credited cash flow.
-   - Joint account (₹15L @ 7.4%): ₹9,250 monthly credited cash flow.
-4. What is the tenure and premature withdrawal rule?
-   - Tenure: 5 years.
-   - No withdrawal in year 1.
-   - Between 1 and 3 years: 2% deduction from principal.
-   - Between 3 and 5 years: 1% deduction from principal.
-5. What is the tax treatment?
-   - Fully taxable under "Income from Other Sources" at slab rates. No Section 80C deduction. No TDS deducted by India Post. Senior citizens can deduct up to ₹50,000 post office interest under Section 80TTB (Old Regime).
+## 3. Payout & Code-Verified Mathematics
+- **Monthly Payout Formula:** $\text{Monthly Interest} = \frac{\text{Principal} \times \text{Rate}}{12}$
+- **Single Account Maximum (₹9 Lakh @ 7.40%):**
+  - Monthly Payout: **₹5,550 per month** (credited automatically to Post Office Savings Account / Bank via ECS).
+  - 5-Year Total Interest: ₹5,550 $\times$ 60 = **₹3,33,000**.
+  - Maturity Return: Principal ₹9,00,000 + ₹3,33,000 interest = **₹12,33,000**.
+- **Joint Account Maximum (₹15 Lakh @ 7.40%):**
+  - Monthly Payout: **₹9,250 per month**.
+  - 5-Year Total Interest: ₹9,250 $\times$ 60 = **₹5,55,000**.
+  - Maturity Return: Principal ₹15,00,000 + ₹5,55,000 interest = **₹20,55,000**.
 
----
+## 4. Taxation & Compliance
+- Monthly interest is fully taxable as "Income from Other Sources" at the investor's marginal slab rate (both Old and New Regimes).
+- **No TDS** is deducted by the Post Office under Section 194A (special Post Office exemption).
+- Principal deposits do **NOT** qualify for Section 80C deductions.
 
-## 2. Sources Checked & Verified (Status 200)
-
-1. **India Post (Department of Posts)**
-   - **URL:** https://www.indiapost.gov.in
-   - **Provisions:** Post Office Monthly Income Scheme Rules, 2019 (amended). ₹9L single / ₹15L joint limits.
-
-2. **Ministry of Finance (DEA)**
-   - **URL:** https://dea.gov.in
-   - **Provisions:** Quarterly interest circular: 7.4% p.a. monthly payout.
-
-3. **Income Tax Department of India**
-   - **URL:** https://incometaxindia.gov.in
-   - **Provisions:** Section 80TTB interest deduction for senior citizens; Schedule OS taxability.
-
----
-
-## 3. Key Figures Verified
-- **Interest Rate:** 7.4% p.a., monthly payout.
-- **Deposit Limits:** ₹9 Lakh (Single), ₹15 Lakh (Joint).
-- **Monthly Payout:** ₹5,550 (₹9L), ₹9,250 (₹15L).
-- **Tenure:** 5 years.
+## 5. Primary Sources
+1. Ministry of Finance Notification G.S.R. 238(E) dated March 31, 2023 (Enhancement of POMIS Deposit Limits).
+2. Department of Posts (India Post) National Savings Scheme Rules.
+3. Section 56(2) of the Income-tax Act, 1961 / Income-tax Act 2025.

@@ -1,40 +1,35 @@
-# Research Log: kisan-vikas-patra-kvp-guide.html (Kisan Vikas Patra KVP)
+# Research: Kisan Vikas Patra (KVP) Guide
 
-**Topic:** Kisan Vikas Patra (KVP): Interest Rate, Doubling Period, Lock-in & Tax Rules  
-**Date Researched:** October 2026  
-**File:** `kisan-vikas-patra-kvp-guide.html`  
-**Primary Keyword:** kisan vikas patra kvp guide  
-**Secondary Keywords:** kvp interest rate 7.5 percent, kvp doubling period 115 months, kvp 2.5 year lock in period, post office kvp tax rules, kvp premature encashment rules  
-**Search Intent:** Informational & Guaranteed Returns Planning  
+**Topic:** Kisan Vikas Patra (KVP) Scheme, 2019 under Government Savings Promotion Act, 1873  
+**Audience:** Conservative retail savers seeking a 100% sovereign-backed, guaranteed doubling small savings instrument.  
+**System Clock / Review Date:** 24 November 2026  
+**Author:** Tejas Waghmare, Founder & Creator of Calculatorship
 
 ---
 
-## 1. Reader Questions
-1. What is the current interest rate for KVP (7.5% p.a., compounded annually)?
-2. What is the official doubling period (115 months / 9 years and 7 months)?
-3. What is the statutory lock-in period (2 years and 6 months / 30 months)?
-4. What are the deposit limits (Minimum ₹1,000; no upper ceiling)?
-5. Does KVP qualify for Section 80C deductions?
-   - No. KVP investments do NOT qualify for Section 80C deductions.
-6. How is KVP interest taxed?
-   - Fully taxable under "Income from Other Sources" at applicable slab rates. No TDS is deducted by India Post. Senior citizens can claim up to ₹50,000 deduction on post office interest under Section 80TTB (Old Regime).
+## 1. Statutory Framework & Primary Sources
+- **Governing Scheme:** Kisan Vikas Patra Scheme, 2019 (notified by Ministry of Finance vide G.S.R. 920(E) dated 12 December 2019).
+- **Current Interest Rate:** **7.50% per annum**, compounded annually.
+- **Maturity / Doubling Period:** Strictly **115 months** (9 years and 7 months).
+- **Deposit Parameters:**
+  - Minimum deposit: ₹1,000 (and in multiples of ₹100).
+  - Maximum limit: **No Upper Ceiling!** (Unlike PPF's ₹1.5L or SCSS's ₹30L).
+- **Tax Status:**
+  - Contributions: **Zero tax deduction under Section 80C** (ineligible).
+  - Interest: Fully taxable annually at investor's income tax slab rates under "Income from Other Sources".
+  - TDS: **Zero TDS deducted** by the Post Office on interest or maturity payout (investor must self-declare in ITR).
+- **Premature Encashment Schedule:**
+  - Mandatory lock-in: **2 years and 6 months (30 months)** from the date of deposit.
+  - Permitted before 30 months only on death of holder or forfeiture by a court of law.
 
 ---
 
-## 2. Sources Checked & Verified (Status 200)
-
-1. **India Post / Ministry of Finance (DEA)**
-   - **URL:** https://www.indiapost.gov.in / https://dea.gov.in
-   - **Provisions:** Kisan Vikas Patra Scheme Rules, 2019. 7.5% p.a., 115 months maturity doubling.
-
-2. **Income Tax Department of India**
-   - **URL:** https://incometaxindia.gov.in
-   - **Provisions:** Section 80TTB interest deduction for senior citizens; KVP interest taxability under Schedule OS.
-
----
-
-## 3. Key Figures Verified
-- **Interest Rate:** 7.5% p.a., compounded annually.
-- **Doubling Period:** 115 months.
-- **Minimum Lock-In:** 30 months (2.5 years).
-- **Tax Status:** Fully taxable; 0% TDS; No Section 80C deduction.
+## 2. Mathematical Doubling Math (Verified with Python)
+- **Principal ($P$):** ₹1,00,000.
+- **Compounding Tenure:** 115 months = 9.5833 years @ 7.50% p.a.
+- **Statutory Maturity Value:** **₹2,00,000.00** (Strictly doubles).
+- **Post-Tax Real Return in 30% Slab (+4% cess = 31.2%):**
+  - Gross Gain: ₹1,00,000.00
+  - Tax Liability: $₹1,00,000 \times 31.2\% = \mathbf{₹31,200.00}$
+  - Net In-Hand Value: $\mathbf{₹1,68,800.00}$
+  - Post-Tax Effective CAGR: **5.62%**

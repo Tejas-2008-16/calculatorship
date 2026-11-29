@@ -1,0 +1,16 @@
+route,live_url,live_http_status,in_working_tree,notes
+/,https://www.calculatorship.in/,200,Yes (index.html),Live serves v=6.0 build; working tree has v=8.0
+/calculators,https://www.calculatorship.in/calculators,200,Yes (calculators.html),Accessible
+/blog,https://www.calculatorship.in/blog,200,Yes (blog.html),Accessible
+/income-tax-calculator,https://www.calculatorship.in/income-tax-calculator,200,Yes (income-tax-calculator.html),Accessible
+/80c-deductions-guide,https://www.calculatorship.in/80c-deductions-guide,200,Yes (80c-deductions-guide.html),Accessible
+/guides/tax-planning,https://www.calculatorship.in/guides/tax-planning,404,Yes (guides/tax-planning.html),Live 404 due to production branch lag
+/guides/sip-and-mutual-funds,https://www.calculatorship.in/guides/sip-and-mutual-funds,404,Yes (guides/sip-and-mutual-funds.html),Live 404 due to production branch lag
+/fonts/inter.woff2,https://www.calculatorship.in/fonts/inter.woff2,404,Yes (fonts/inter.woff2),Live 404 due to production branch lag
+/ads.txt,https://www.calculatorship.in/ads.txt,200,Yes (ads.txt),Exact 60-byte match
+/robots.txt,https://www.calculatorship.in/robots.txt,200,Yes (robots.txt),Live includes Cloudflare Managed AI-bot block
+/sitemap.xml,https://www.calculatorship.in/sitemap.xml,200,Yes (sitemap.xml),Accessible
+/about,https://www.calculatorship.in/about,200,Yes (about.html),Accessible
+/contact,https://www.calculatorship.in/contact,200,Yes (contact.html),Accessible
+/privacy,https://www.calculatorship.in/privacy,200,Yes (privacy.html),Accessible
+/disclaimer,https://www.calculatorship.in/disclaimer,200,Yes (disclaimer.html),Accessible

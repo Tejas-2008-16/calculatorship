@@ -1,31 +1,38 @@
-# Research Log: ITR-U Updated Return Guide (Section 139(8A) & Section 140B)
-**Topic:** Filing an Updated Income Tax Return (ITR-U) under Section 139(8A) and paying additional tax under Section 140B
-**Target File:** `itr-u-updated-return-section-139-8a-guide.html`
-**Date of Research:** October 2026
+# Research: ITR-U Updated Return Guide (Section 139(8A) & Section 140B)
+
+**Topic:** Updated Income Tax Return (ITR-U) under Section 139(8A) of the Income-tax Act, 1961  
+**Audience:** Indian taxpayers correcting omissions, undeclared income, or missed return filings.  
+**System Clock / Review Date:** 24 November 2026  
+**Author:** Tejas Waghmare, Founder & Creator of Calculatorship
 
 ---
 
-### 1. Statutory Mechanism & Purpose
-- **Provision:** Section 139(8A) read with Section 140B of the Income Tax Act, 1961.
-- **Objective:** Allows taxpayers who failed to file an original return, omitted taxable income, incorrectly reported heads of income, or need to reduce carried forward losses/unabsorbed depreciation, an opportunity to rectify their records voluntarily without facing search/prosecution.
-- **Limitation:** Available strictly to report **additional tax liability**. CANNOT be used to claim a tax refund, enhance an existing refund, declare a nil return, or convert a profit into a loss.
+## 1. Statutory Framework & Primary Sources
+- **Governing Legislation:** Section 139(8A) and Section 140B of the Income-tax Act, 1961 (introduced by Finance Act, 2022).
+- **Statutory Filing Window:**
+  - Can be filed within **24 months** from the end of the relevant Assessment Year (AY).
+  - Example: For FY 2023-24 (AY 2024-25), ITR-U can be filed up to **31 March 2027**.
+- **Additional Tax Slabs under Section 140B:**
+  - **Window 1 (Within 12 months from end of relevant AY):** **25% additional tax** computed on the aggregate of tax payable plus interest under Sections 234A, 234B, and 234C.
+  - **Window 2 (Between 12 and 24 months from end of relevant AY):** **50% additional tax** computed on the aggregate of tax payable plus interest.
+- **Strict Statutory Prohibitions (Para 139(8A) Provisos):**
+  - Cannot be filed to claim a **tax refund** or increase an existing refund.
+  - Cannot be filed to declare a **loss** or increase an existing loss.
+  - Cannot be filed to reduce total tax liability declared in an earlier return.
+  - Ineligible if search/seizure (Section 132), survey (Section 133A), or prosecution proceedings have been initiated for that assessment year.
 
 ---
 
-### 2. Statutory Timelines & Additional Tax Slabs (Section 140B)
-Taxpayer must pay regular tax + interest under Section 234A/B/C + late fees + **Additional Tax**:
-1. **Within 12 months** from the end of the relevant Assessment Year:
-   - **25% additional tax** on aggregate of tax + interest.
-2. **Between 12 and 24 months** from the end of the relevant Assessment Year:
-   - **50% additional tax** on aggregate of tax + interest.
-3. Extended window up to 48 months for specific permitted categories with higher graduated additional tax tiers.
-- Only **one** ITR-U is permitted per assessment year.
-
----
-
-### 3. Absolute Disqualifications (Who Cannot File)
-- If a search has been initiated under Section 132 or books/assets requisitioned under Section 132A.
-- If a survey has been conducted under Section 133A.
-- If assessment, reassessment, or revision proceedings under the Act are pending or completed for that assessment year.
-- If prosecution proceedings under Chapter XXII have been initiated prior to the date of filing.
-- If the return results in a refund or lower tax liability than previously computed.
+## 2. Mathematical Worked Scenario (Verified with Python)
+- **Profile:** Taxpayer omitted ₹4,00,000 of interest and short-term capital gains for AY 2024-25.
+- **Tax Liability Breakdown:**
+  - Base Tax in 30% slab (+4% cess = 31.2%): ₹1,24,800.00.
+  - Mandatory Interest (Sections 234A/B/C): ₹25,200.00.
+  - Aggregate Base Liability ($T + I$): **₹1,50,000.00**.
+- **Filing within Window 1 (<12 Months):**
+  $$\text{Additional Tax (25%)} = 25\% \times ₹1,50,000 = \mathbf{₹37,500.00}$$
+  $$\text{Total Payable} = ₹1,50,000 + ₹37,500 = \mathbf{₹1,87,500.00}$$
+- **Filing within Window 2 (12 to 24 Months):**
+  $$\text{Additional Tax (50%)} = 50\% \times ₹1,50,000 = \mathbf{₹75,000.00}$$
+  $$\text{Total Payable} = ₹1,50,000 + ₹75,000 = \mathbf{₹2,25,000.00}$$
+- **Penalty for Delay:** Delaying filing from Window 1 to Window 2 costs an extra **₹37,500.00**.

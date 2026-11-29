@@ -1,45 +1,37 @@
-# Research Log: atal-pension-yojana-apy-guide.html (Atal Pension Yojana APY)
+# Research: Atal Pension Yojana (APY) Complete Guide
 
-**Topic:** Atal Pension Yojana (APY): Guaranteed Pension Slabs (₹1,000–₹5,000), Eligibility, Age-Wise Contribution & Taxpayer Exclusion Rule  
-**Date Researched:** October 2026  
-**File:** `atal-pension-yojana-apy-guide.html`  
-**Primary Keyword:** atal pension yojana apy guide  
-**Secondary Keywords:** apy pension slabs 1000 to 5000, atal pension yojana eligibility age 18 to 40, apy income tax payer exclusion rule october 2022, apy contribution chart, pfrda apy scheme  
-**Search Intent:** Informational & Guaranteed Social Security Planning  
+**Topic:** Atal Pension Yojana (APY) Scheme, Rules & Contribution Charts  
+**Audience:** Unorganized sector workers, self-employed individuals, and young Indian savers planning guaranteed pension.  
+**System Clock / Review Date:** 24 November 2026  
+**Author:** Tejas Waghmare, Founder & Creator of Calculatorship
 
 ---
 
-## 1. Reader Questions
-1. What are the guaranteed pension slabs under APY?
-   - ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 per month starting at age 60 for life.
-2. What are the age eligibility criteria?
-   - Indian citizens aged 18 to 40 years with a bank/post office savings account.
-3. What is the critical income-tax payer exclusion rule?
-   - Effective October 1, 2022 (Gazette Notification GSR 623(E)), anyone who is or has been an income-tax payer is NOT eligible to join APY. If joined after that date in violation, account is closed and contributions refunded.
-4. What are sample monthly contributions?
-   - Joining at age 18: ₹42/mo for ₹1,000 pension; ₹210/mo for ₹5,000 pension.
-   - Joining at age 40: ₹291/mo for ₹1,000 pension; ₹1,454/mo for ₹5,000 pension.
-5. What happens on death of subscriber?
-   - Spouse receives the exact same pension for life. Upon death of spouse, the accumulated pension wealth is returned to the nominee.
-6. Can subscribers upgrade or downgrade pension slabs?
-   - Yes, once per year during the month of April.
+## 1. Statutory Framework & Primary Sources
+- **Governing Body:** Pension Fund Regulatory and Development Authority (PFRDA) under the Ministry of Finance.
+- **Eligibility:**
+  - Indian citizens aged between 18 and 40 years.
+  - Must have an active savings bank account or post office savings account.
+- **The Income-Tax Payer Disqualification (Gazette Notification 10 Aug 2022):**
+  - With effect from **1 October 2022**, any citizen who is or has been an **income tax payer** (as per Income-tax Act, 1961) is strictly **INELIGIBLE** to join APY.
+  - If a subscriber who joined after 1 Oct 2022 is subsequently found to be an income tax payer on or before the date of application, their account is closed and accumulated contributions are refunded without government co-contribution.
+- **Guaranteed Monthly Pension Slabs (from age 60):**
+  - Choice of 5 fixed monthly pension tiers: **₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000**.
+  - Sovereign Guarantee: The Government of India guarantees the pension amount. If actual returns fall short of the required corpus, the central government funds the deficit.
+- **Spouse & Nominee Rights:**
+  - After subscriber's demise: Surviving spouse receives the exact same monthly pension for life.
+  - After demise of both subscriber and spouse: The entire accumulated pension corpus (e.g. **₹8.50 Lakh** for the ₹5,000/mo slab) is returned to the designated nominee.
 
 ---
 
-## 2. Sources Checked & Verified (Status 200)
-
-1. **PFRDA (Pension Fund Regulatory and Development Authority)**
-   - **URL:** https://www.pfrda.org.in / https://www.npscra.nsdl.co.in
-   - **Regulations:** APY scheme master circular, contribution schedules, and subscriber rights.
-
-2. **Jan Suraksha / Ministry of Finance (DFS)**
-   - **URL:** https://jansuraksha.gov.in
-   - **Notifications:** Gazette Notification GSR 623(E) on income-tax payer exclusion effective Oct 1, 2022.
-
----
-
-## 3. Key Figures Verified
-- **Guaranteed Slabs:** ₹1k, ₹2k, ₹3k, ₹4k, ₹5k monthly.
-- **Entry Age:** 18 to 40 years.
-- **Minimum Period:** 20 years contribution till age 60.
-- **Taxpayer Status:** Excluded if income-tax payer as on or after Oct 1, 2022.
+## 2. Mathematical Worked Scenarios (Verified with Python)
+- **Case 1: Age 18 Subscriber choosing ₹5,000/month Pension**
+  - Contribution period: 42 years = 504 months.
+  - Monthly Contribution: **₹210/month**.
+  - Total Out-of-Pocket Investment: $504 \times ₹210 = \mathbf{₹1,05,840.00}$.
+  - Guaranteed Annual Pension from age 60: $12 \times ₹5,000 = \mathbf{₹60,000.00/\text{year}}$.
+  - Nominee Corpus Return: **₹8,50,000.00**.
+- **Case 2: Age 40 Subscriber choosing ₹5,000/month Pension**
+  - Contribution period: 20 years = 240 months.
+  - Monthly Contribution: **₹1,454/month**.
+  - Total Out-of-Pocket Investment: $240 \times ₹1,454 = \mathbf{₹3,48,960.00}$.

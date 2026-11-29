@@ -1,0 +1,92 @@
+# Calculatorship.in — Complete Statutory Formulas & Calculator Reference (`llms-full.txt`)
+
+**Last Verified:** 26 November 2026 (FY 2026-27 / AY 2027-28)
+**Publisher:** Calculatorship ([https://www.calculatorship.in/](https://www.calculatorship.in/))
+**Author:** Tejas Waghmare ([https://www.calculatorship.in/author](https://www.calculatorship.in/author), Email: `tejascopywrites@gmail.com`)
+**Cost & Privacy:** 100% free client-side tools; no phone OTP, no login wall, no financial advice or brokerage affiliation.
+
+---
+
+## 1. FY 2026-27 Key Indian Statutory Benchmarks Referenced Across Calculators
+
+- **New Tax Regime (`Section 115BAC`, FY 2026-27 / AY 2027-28):**
+  - Slabs: `₹0 – ₹4,00,000: 0%` | `₹4,00,001 – ₹8,00,000: 5%` | `₹8,00,001 – ₹12,00,000: 10%` | `₹12,00,001 – ₹16,00,000: 15%` | `₹16,00,001 – ₹20,00,000: 20%` | `₹20,00,001 – ₹24,00,000: 25%` | `Above ₹24,00,000: 30%`.
+  - **Standard Deduction (Salaried / Pensioners):** `₹75,000` under New Regime (`₹50,000` under Old Regime).
+  - **Section 87A Rebate (New Regime):** Taxable income up to `₹12,00,000` (`₹12,75,000` gross salary after `₹75,000` standard deduction) results in **`₹0` income tax**, with **marginal relief** immediately above `₹12,00,000` taxable (e.g., `₹12,80,000` gross / `₹12,05,000` taxable incurs `₹5,200` total tax including `4%` cess).
+  - **Cess:** `+4%` Health & Education Cess on tax after rebate.
+  - **Verified Calculator Checkpoints (`/income-tax-calculator`):** `₹15,00,000` gross salary New Regime tax = **`₹97,500`**; `₹25,00,000` gross salary New Regime tax = **`₹3,19,800`**.
+
+- **Bank Fixed Deposit (FD) & Recurring Deposit (RD) Rules (`/cumulative-fd-calculator`, `/fd-calculator`, `/recurring-deposit-rd-calculator-guide-india`):**
+  - **Compounding Formula:** Standard scheduled bank cumulative FDs compound quarterly (`k = 4`): `A = P * (1 + r / (100 * k))^(k * T)`. Example: `₹4,00,000` @ `7.0% p.a.` for `5 years` = **`₹5,65,911`**.
+  - **Non-Cumulative Discounted Monthly Payout:** `MonthlyPayout = P * ((1 + r/400)^(1/3) - 1)`. Example: `₹4,00,000` @ `7.0%` yields **`₹2,320/month`** (vs ₹2,333 nominal simple).
+  - **Bank Interest TDS (`Section 194A` / Income-tax Act, 2025 `Section 393`, effective 1 April 2025):** `10%` TDS applies if aggregate bank FD/RD interest exceeds **`₹50,000`** (general `<60 yrs`) or **`₹1,00,000`** (senior citizens `60+`).
+  - **DICGC Insurance:** `₹5,00,000` combined principal + accrued interest per depositor per scheduled bank.
+
+- **Sovereign Gold Bond (SGB) Rules (`/sgb-calculator`, `/sovereign-gold-bond-sgb-guide-india`):**
+  - **Coupon:** Fixed `2.50% p.a.` paid semi-annually on the **original RBI nominal issue price** (last primary tranche `2023-24 Series IV` Feb 2024: `₹6,263/g`, or `₹6,213/g` online); coupon is taxable at marginal slab without TDS.
+  - **Finance Act 2026 (`Section 70` of Income-tax Act, 2025, replacing `Section 47(viic)`):** Full 8-year maturity capital gains exemption applies strictly to original primary RBI subscribers holding continuously until 8-year maturity. Secondary NSE/BSE exchange buyers pay **`12.5%` LTCG** (`>12 months` listed) or slab rate STCG (`<=12 months`) plus applicable cess (`13.0%` effective LTCG rate).
+
+- **Mutual Funds & SIP Taxation / Math (`/` SIP, `/step-up`, `/lumpsum`, `/goal`, `/swp-calculator`, `/mutual-fund-taxation-india-complete-guide`):**
+  - **SIP Formula (Annuity Due):** `FV = P * [((1 + i)^n - 1) / i] * (1 + i)` where `i = r / 1200`, `n = years * 12`. Benchmark: `₹10,000/month` @ `12%` for `10 years` = **`₹23,23,391`** (`₹12,00,000` invested + `₹11,23,391` gain).
+  - **Equity Capital Gains:** Funds holding `>=65%` domestic equities: `12.5%` LTCG (`>12 months`, `Section 112A`) above `₹1,25,000` annual aggregate exemption; `20%` STCG (`<=12 months`, `Section 111A`).
+  - **Specified Debt Funds (`Section 50AA`):** Funds holding `<=35%` equity are taxed at marginal income slab rates on redemption regardless of holding period.
+  - **Direct vs Regular Plans (`/direct-vs-regular-mutual-funds`):** Direct plans exclude distributor trail commissions (`~0.5%–1.5%` annual TER difference). On a `₹10,000/mo` 20-year SIP (`12.0%` Direct vs `11.0%` Regular net return), Direct yields `₹99,91,479` vs `₹87,35,731` (`+₹12,55,748`, `+14.37%` higher corpus).
+
+- **Retirement & Small Savings Rates:**
+  - **EPF (`/epf-calculator`):** `8.25%` p.a. (`12%` employee + employer split with `₹1,250/mo` EPS cap on `₹15,000` ceiling); `₹2.50L/yr` employee tax-exempt contribution limit (`Section 10(12)` & Rule 9D).
+  - **PPF (`/ppf-calculator`):** `7.10%` p.a. EEE compounded annually (`15-yr` lock-in, `₹1,50,000/yr` max; reaches `₹40,68,209` deposited between April 1–5).
+  - **Gratuity (`/gratuity-calculator`):** `(Basic + DA) * 15 / 26 * Years` (rounded >= 6 months); `₹20,00,000` statutory exemption ceiling (`Section 10(10)`). Example: `₹40,000` * `15 / 26` * `8` = `₹1,84,615`.
+  - **Small Savings Schemes:** Sukanya Samriddhi Yojana (`8.2%`), Kisan Vikas Patra (`7.5%`, doubles in `115` months), Post Office 5-Yr RD (`6.70%`).
+
+---
+
+## 2. Primary Official Verification Portals Cited
+- Income Tax Department of India (`incometaxindia.gov.in`)
+- Reserve Bank of India (`rbi.org.in`) & DICGC (`dicgc.org.in`)
+- Securities and Exchange Board of India (`sebi.gov.in`) & AMFI (`amfiindia.com`)
+- Employees' Provident Fund Organisation (`epfindia.gov.in`) & PFRDA (`pfrda.org.in`)
+- Ministry of Finance (`dea.gov.in`), India Post (`indiapost.gov.in`), IRDAI (`irdai.gov.in`)
+
+---
+
+## 3. Canonical Tool & Hub Index (`https://www.calculatorship.in`)
+
+### Calculators
+- `/` — SIP Calculator (Systematic Investment Plan)
+- `/step-up` — Step-Up SIP Calculator
+- `/lumpsum` — Mutual Fund Lumpsum Calculator
+- `/goal` — Goal-Based Reverse SIP Planner
+- `/sgb-calculator` — Sovereign Gold Bond (SGB) Calculator (Budget 2026 Sec 70)
+- `/cumulative-fd-calculator` — Cumulative & Payout Fixed Deposit Calculator
+- `/fd-calculator` — Fixed Deposit (FD) Calculator
+- `/recurring-deposit-rd-calculator-guide-india` — Recurring Deposit (RD) Calculator
+- `/ppf-calculator` — Public Provident Fund (PPF) Calculator
+- `/epf-calculator` — Employees' Provident Fund (EPF) Calculator
+- `/nps-calculator` — National Pension System (NPS) Calculator
+- `/swp-calculator` — Systematic Withdrawal Plan (SWP) Calculator
+- `/income-tax-calculator` — Income Tax Calculator (FY 2026-27 Old vs New Regime)
+- `/in-hand-salary-calculator` — CTC to In-Hand Salary Calculator
+- `/salary-hike-calculator` — Salary Hike & Real Raise Calculator
+- `/hra-calculator` — HRA Exemption Calculator (Section 10(13A) / Rule 2A)
+- `/gratuity-calculator` — Gratuity Calculator (15/26 Act Formula)
+- `/gst-calculator` — GST Inclusive & Exclusive Calculator
+- `/emi-calculator` — Home/Car/Personal Loan EMI & Prepayment Calculator
+- `/budget-planner` — 50/30/20 Monthly Budget Planner
+- `/stock-average-calculator-guide-india` — Weighted Stock Average & Target Price Calculator
+- `/cagr-calculator` — CAGR & Reverse Future Value Calculator
+- `/compound-interest-calculator` — Compound Interest Multi-Frequency Calculator
+- `/simple-interest-calculator` — Simple Interest Calculator
+- `/inflation-calculator` — CPI Purchasing Power & Future Cost Calculator
+- `/8th-pay-commission-salary-calculator-fitment-factor` — 8th Pay Commission Fitment Estimator
+- `/cagr-vs-xirr-vs-absolute-return-guide-india` — CAGR vs XIRR Return Guide
+- `/how-to-use-sip-calculator-complete-guide` — How to Use a SIP Calculator
+
+### Topic Reference Hubs
+- `/guides/sip-and-mutual-funds` — SIP, Index Funds, Direct vs Regular & MF Tax
+- `/guides/tax-planning` — Income Tax Slabs, Sec 80C, Capital Gains, HRA, ITR & Sec 89
+- `/guides/fd-and-fixed-income` — Bank FDs, Sec 194A TDS, PPF, EPF, NPS, UPS, SSY & RBI Bonds
+- `/guides/gold-and-sgb` — SGB Sec 70 Rules, IBJA Pricing, Gold vs Silver ETFs
+- `/guides/loans-and-emi` — Home Loan Prepayment vs SIP, Repo Rate Resets, CIBIL Credit Score
+- `/guides/budgeting-and-salary` — CTC Breakdowns, 50/30/20 Rules, Emergency Reserves, Term Insurance
+
+Full sitemap: `https://www.calculatorship.in/sitemap.xml` | HTML Directory: `https://www.calculatorship.in/sitemap`

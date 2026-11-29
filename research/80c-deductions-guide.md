@@ -1,20 +1,20 @@
 # Research Log: 80c-deductions-guide.html (Section 80C Deductions Guide)
 
-**Topic:** Section 80C Tax Deductions Complete Guide & Eligible Instruments  
-**Date Researched:** October 2026  
+**Topic:** Complete Section 80C Tax Deduction Guide, Eligible Investments, Limits & Regime Rules  
+**Date Researched:** 23 November 2026 (System Clock)  
 **File:** `80c-deductions-guide.html`  
 **Primary Keyword:** 80c deductions guide  
-**Secondary Keywords:** section 80c limit 1.5 lakh, 80c eligible investments india, elss vs ppf vs epf 80c, section 80c in new tax regime, home loan principal 80c  
-**Search Intent:** Informational & Tax Planning  
+**Secondary Keywords:** section 80c limit 1.5 lakh, section 80cce aggregate cap, elss 3 year lock in, ppf vs elss 80c, 80c in new tax regime 115bac  
+**Search Intent:** Informational & Tax Optimization  
 
 ---
 
 ## 1. Reader Questions
-1. What is the overall deduction limit under Section 80C, 80CCC, and 80CCD(1) (₹1,50,000 aggregate cap)?
-2. Is Section 80C available in the default New Tax Regime (Section 115BAC)?
-3. What are all the qualifying investment and expenditure instruments under Section 80C?
-4. How do lock-in periods compare across ELSS (3 yrs), PPF (15 yrs), NSC (5 yrs), and Tax-Saving FD (5 yrs)?
-5. When is it worthwhile to choose the Old Tax Regime specifically for Section 80C deductions?
+1. What is the statutory limit under Section 80C, and how does Section 80CCE enforce the ₹1,50,000 aggregate cap?
+2. Is Section 80C available under the default New Tax Regime (Section 115BAC)?
+3. What are all eligible instruments under Section 80C and their respective lock-in periods?
+4. How do ELSS mutual funds compare to PPF, Bank FDs, and EPF in terms of lock-in, returns, and taxation on exit?
+5. What are the eligible expenses under Section 80C (Home loan principal repayment, children tuition fees, stamp duty)?
 
 ---
 
@@ -22,27 +22,23 @@
 
 1. **Income Tax Department of India**
    - **URL:** https://incometaxindia.gov.in
-   - **Sections:** Section 80C, Section 80CCE (aggregate ₹1.5L cap across 80C, 80CCC, and 80CCD(1)), Section 115BAC.
-   - **Claim:** Section 80C deductions are strictly restricted to the Old Tax Regime. The ₹1.5L ceiling includes employee EPF, PPF, ELSS, life insurance premiums, home loan principal repayment, children tuition fees, NSC, SSY, and SCSS.
+   - **Provisions:**
+     - Section 80C: Deductions in respect of life insurance premia, deferred annuity, contributions to provident fund, subscription to certain equity shares or debentures, etc.
+     - Section 80CCE: Aggregate deduction under sections 80C, 80CCC, and 80CCD(1) shall not exceed ₹1,50,000.
+     - Section 115BAC: Default New Tax Regime disallows Section 80C deductions completely.
+     - Income-tax Act, 2025 framework: Maintains parallel deduction schedule under the optional conventional tax structure.
 
-2. **India Code / Legislative Department**
-   - **URL:** https://indiacode.nic.in
-   - **Claim:** Statutory text of Section 80C of the Income-tax Act, 1961.
-
-3. **AMFI India (Association of Mutual Funds in India)**
-   - **URL:** https://www.amfiindia.com
-   - **Claim:** ELSS mutual funds offer the shortest statutory lock-in period (3 years) among all Section 80C instruments, with potential for equity-linked compounding.
+2. **Reserve Bank of India & Ministry of Finance**
+   - **URL:** https://www.rbi.org.in / https://financialservices.gov.in
+   - **Provisions:** Small savings schemes guidelines (PPF 7.1%, SSY 8.2%, SCSS 8.2%, NSC 7.7%, 5-year Post Office TD).
 
 ---
 
-## 3. Figures Verified
-- **Overall Cap:** ₹1,50,000 under Section 80CCE.
-- **Lock-in comparison:**
-  - ELSS: 3 years
-  - Tax-Saving FD: 5 years
-  - NSC: 5 years
-  - SCSS: 5 years
-  - PPF: 15 years
-  - SSY: 21 years / age 18 marriage/higher education
-- **Tuition Fee Rule:** Full-time education for up to 2 children within India.
-- **Home Loan Principal:** Allowed under Section 80C only after property completion and possession certificate issued.
+## 3. Statutory Lock-In Comparison
+- ELSS (Equity Linked Savings Scheme): 3 years (shortest among all 80C instruments).
+- 5-Year Tax Saver Bank FD: 5 years (premature withdrawal strictly prohibited).
+- National Savings Certificate (NSC): 5 years.
+- Senior Citizens Savings Scheme (SCSS): 5 years.
+- Public Provident Fund (PPF): 15 years (partial withdrawal from year 7).
+- Sukanya Samriddhi Yojana (SSY): 21 years from account opening (or marriage after age 18).
+- Employee Provident Fund (EPF): Continuous service until retirement (tax-free withdrawal after 5 years).

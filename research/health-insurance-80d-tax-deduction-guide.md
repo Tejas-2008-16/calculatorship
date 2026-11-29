@@ -1,41 +1,31 @@
-# Research Log: Section 80D Health Insurance Tax Deduction Guide
-**Topic:** Section 80D of the Income Tax Act, 1961 — Health Insurance Premium, Medical Expenditure, and Preventive Health Checkup Deductions
-**Target File:** `health-insurance-80d-tax-deduction-guide.html`
-**Date of Research:** October 2026
+# Research & Fact-Check: Health Insurance & Section 80D Tax Deduction
 
----
+**Target URL:** `/health-insurance-80d-tax-deduction-guide`
+**Primary Sources:**
+- Income Tax Department: Section 80D, Section 115BAC (incometax.gov.in)
+- Central Board of Direct Taxes (CBDT) Circulars on Medical Expenditure
+- Insurance Regulatory and Development Authority of India (IRDAI): Health Insurance Guidelines
+- Research Date: 23 November 2026
 
-### 1. Primary Statutory Authority & Purpose
-- **Statutory Authority:** Section 80D of the Income Tax Act, 1961.
-- **Coverage:** Allows deductions from gross total income for medical insurance premiums, Central Government Health Scheme (CGHS) contributions, preventive health check-up costs, and medical expenditures incurred on uninsured senior citizens.
-- **Regime Availability:** Available **strictly under the Old Tax Regime**. Under the default New Tax Regime (Section 115BAC), Section 80D deductions are entirely disallowed.
+## 1. Statutory Deduction Limits under Section 80D (Old Tax Regime)
 
----
+| Beneficiary Category | Basic Deduction Limit | Senior Citizen Limit (Age 60+) | Maximum Potential Deduction |
+|---|---|---|---|
+| **Self, Spouse & Dependent Children** | ₹25,000 | ₹50,000 (if self or spouse $\ge$ 60 yrs) | **₹25,000** (or ₹50,000) |
+| **Parents (Additional)** | ₹25,000 (if parents < 60 yrs) | ₹50,000 (if parents $\ge$ 60 yrs) | **₹50,000** |
+| **Overall Combined Family Maximum** | — | — | **₹75,000** (Self <60 + Parents 60+) or **₹1,00,000** (Self 60+ + Parents 60+) |
 
-### 2. Statutory Deduction Limits
-The permissible deduction is divided into two distinct blocks:
+## 2. Crucial Operational Provisions
+- **Preventive Health Check-Up (Section 80D(2)):**
+  - Up to **₹5,000** per financial year within the overall ₹25,000 / ₹50,000 ceiling.
+  - Can be paid in **CASH**! (All health insurance premiums must strictly be paid via electronic/banking channels; cash premium payments are disallowed under Section 80D(2B)).
+- **Senior Citizen Medical Expenditure (Section 80D(2)(c)):**
+  - If senior citizen parents (age 60+) are NOT covered under any health insurance policy, actual medical expenses (doctor consultations, diagnostic tests, hospital visits, pharmacy bills) up to **₹50,000** can be claimed as a deduction.
+- **Multi-Year Health Insurance Policies:**
+  - Premium paid for a multi-year policy (e.g. 2 or 3 years) is allowed as a deduction proportionately over the policy term under Section 80D(4B). (e.g. ₹60,000 paid for 3 years allows ₹20,000 deduction per year).
+- **New Tax Regime (Section 115BAC) Restriction:**
+  - Section 80D deductions are **NOT available** under the New Tax Regime.
 
-#### Block 1: Self, Spouse, and Dependent Children
-- **Individual below 60 years:** Up to **₹25,000** per financial year.
-- **Individual / Senior Citizen (60 years or above):** Up to **₹50,000** per financial year.
-
-#### Block 2: Parents (Father and/or Mother, whether dependent or not)
-- **Parents below 60 years:** Up to **₹25,000** per financial year.
-- **Senior Citizen Parents (60 years or above):** Up to **₹50,000** per financial year.
-
-#### Combined Maximum Deductions:
-- Non-senior individual (<60) + Senior parents (60+): ₹25,000 + ₹50,000 = **₹75,000**.
-- Senior individual (60+) + Senior parents (60+): ₹50,000 + ₹50,000 = **₹1,00,000**.
-
----
-
-### 3. Preventive Health Check-Up Sub-Limit
-- **Ceiling:** Up to **₹5,000** per financial year across self, spouse, dependent children, and parents.
-- **Embedded Sub-limit:** The ₹5,000 is **not over and above** the ₹25,000 / ₹50,000 limits; it is absorbed within the aggregate ceiling of the respective block.
-- **Payment Method Exception:** While insurance premiums MUST be paid via non-cash banking channels (cheque, net banking, UPI, debit/credit cards), expenses for preventive health check-ups **can be paid in cash**.
-
----
-
-### 4. Medical Expenditure for Uninsured Senior Citizens
-- If a senior citizen resident individual (self or parent aged 60+) is **not covered by any health insurance policy**, medical expenditures incurred on their health (consultations, prescription medicines, diagnostic tests, treatments) qualify for a deduction of up to **₹50,000** per financial year within their respective block.
-- Must be paid via non-cash banking channels.
+## 3. Official Source Links
+- Income Tax Department Portal: https://www.incometax.gov.in
+- IRDAI Consumer Education: https://irdai.gov.in

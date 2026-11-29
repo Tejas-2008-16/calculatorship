@@ -1,27 +1,32 @@
-# Research Log: HRA Exemption on Rent Paid to Parents (India)
-**Topic:** Claiming House Rent Allowance (HRA) under Section 10(13A) by paying rent to parents
-**Target File:** `hra-exemption-rent-paid-to-parents-india.html`
-**Date of Research:** October 2026
+# Research & Fact-Check: HRA on Rent Paid to Parents in India
 
----
+**Target URL:** `/hra-exemption-rent-paid-to-parents-india`
+**Primary Sources:**
+- Income Tax Department: Section 10(13A), Rule 2A of Income-tax Rules 1962 (incometax.gov.in)
+- Central Board of Direct Taxes (CBDT) Circular on Proof of Claims (Form 12BB)
+- Section 24(a) (Standard Deduction on House Property) & Section 194-IB (TDS on Rent)
+- ITAT Precedents on Rent Paid to Family Members (e.g., Bajrang Prasad Ramdharani v. ACIT)
+- Research Date: 23 November 2026
 
-### 1. Legal Basis & Core Principles
-- **Statutory Authority:** Section 10(13A) of the Income Tax Act, 1961 read with Rule 2A of the Income Tax Rules.
-- **Fundamental Rule:** The taxpayer cannot own (in full or co-ownership) the house they are paying rent for. The house must be legally owned by the parent(s).
-- **Regime Availability:** Available **strictly under the Old Tax Regime**.
+## 1. Statutory Exemption Formula (Section 10(13A) & Rule 2A)
+The exempt HRA amount is the **least of the following three**:
+1. Actual HRA received from employer.
+2. Rent paid in excess of 10% of Salary (Basic + DA).
+3. 50% of Salary for metro cities (Mumbai, Delhi, Kolkata, Chennai) OR 40% of Salary for non-metros.
 
----
+## 2. Legal Requirements to Withstand Scrutiny
+1. **Parent Must be Sole/Legal Owner:** The parent must own the residential property. The employee **cannot be a co-owner** of the house.
+2. **Formal Registered/Notarized Lease Agreement:** Must specify monthly rent, address, landlord-tenant obligations.
+3. **Electronic Banking Transfers:** Cash payments are heavily scrutinized. Rent MUST be transferred via NEFT, RTGS, IMPS, or UPI, and documented with bank account statements.
+4. **Parent's Tax Return Compliance:**
+   - The parent MUST declare the rental income under **"Income from House Property"** in their ITR.
+   - The parent receives a **30% statutory standard deduction** under Section 24(a) on net annual value!
+   - Example: On ₹3,00,000 annual rent received, taxable rental income after 30% deduction is only ₹2,10,000. If parent has no other income, tax liability is ₹0!
+5. **Landlord PAN Submission (Section 192):**
+   - Mandatory in Form 12BB if annual rent exceeds **₹1,00,000** (₹8,334/month).
+6. **Section 194-IB TDS Mandate:**
+   - If monthly rent exceeds **₹50,000**, the tenant must deduct TDS @ **2%** (reduced from 5% under Budget 2024) and file Challan-cum-Return Form 26QC.
 
-### 2. Mandatory Verification & Paper Trail
-1. **Legal Tenancy Agreement:** Formal 11-month rent agreement specifying tenancy terms, monthly rent, and property description.
-2. **Banking Channel Transfers:** Rent must be paid periodically via digital bank transfer, UPI, or cheque. Cash payments are prone to immediate disallowance during scrutiny.
-3. **Rent Receipts & Landlord PAN:** Rent receipts signed by the parent. Landlord's PAN is mandatory if annual rent exceeds **₹1,00,000**.
-4. **Parent's Tax Reporting:** The parent must report the rental income in their ITR under **Income from House Property** (Section 22/24).
-   - Parent gets standard 30% statutory deduction on net annual value under Section 24(a).
-   - Parent can deduct municipal taxes and home loan interest (Section 24(b)) if applicable.
-
----
-
-### 3. ITAT Judicial Precedents
-- *Bajrang Prasad Ramdharani v. ACIT* & *Abhay Kumar Agarwal v. DCIT*: ITAT has repeatedly held that there is no bar in Indian law on adult salaried employees paying genuine rent to parents for residential accommodation, provided a complete documentary audit trail (agreement, bank statements, receipts, and parent's ITR) exists.
-- Sham or paper transactions lacking bank proof or where parents failed to declare rent income in their ITR are routinely struck down.
+## 3. Official Source Links
+- Income Tax Department Portal: https://www.incometax.gov.in
+- Central Board of Direct Taxes: https://www.incometaxindia.gov.in

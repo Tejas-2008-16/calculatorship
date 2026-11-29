@@ -1,44 +1,46 @@
-# Research Log: budget-planner.html (50/30/20 Budget Planner)
+# Research Log: budget-planner.html (50-30-20 Budget Planner)
 
-**Topic:** 50/30/20 Budget Planner & Salaried Take-Home Allocation  
-**Date Researched:** October 2026  
+**Topic:** 50-30-20 Budgeting Rule, Indian Urban Cost Allocations, Needs vs. Wants vs. Savings & Emergency Buffer  
+**Date Researched:** 23 November 2026 (System Clock)  
 **File:** `budget-planner.html`  
-**Primary Keyword:** 50 30 20 budget planner  
-**Secondary Keywords:** 50 30 20 rule india, salary budgeting calculator, needs wants savings calculator india, in hand salary allocation, emergency fund planning  
-**Search Intent:** Calculator & Strategy  
+**Primary Keyword:** 50 30 20 budget calculator india  
+**Secondary Keywords:** budget planner india, 50 30 20 rule salary, take home salary budgeting, personal finance budget template india, savings allocation monthly salary  
+**Search Intent:** Tool / Financial Planning & Expense Management  
 
 ---
 
 ## 1. Reader Questions
-1. What is the 50/30/20 budgeting rule and how does it apply to Indian salaried income?
-2. What counts under "Needs" (50%), "Wants" (30%), and "Savings & Investments" (20%)?
-3. How should high-rent metro dwellers in Mumbai or Bengaluru adapt the 50/30/20 ratios?
-4. How should the 20% savings bucket be structured (emergency fund buffer first, then equity SIPs and debt reduction)?
-5. Why must budgeting be calculated on net in-hand take-home pay, rather than gross CTC?
+1. How does the 50-30-20 rule divide net in-hand monthly salary (50% Needs, 30% Wants, 20% Savings/Investments)?
+2. How should an Indian salaried professional define "Needs" (rent/EMI, groceries, utilities, school fees, term/health insurance) versus "Wants" (dining out, OTT, vacations, gadget upgrades)?
+3. Why must the 50-30-20 ratio be applied to **net in-hand pay** (after TDS, EPF, and professional tax) rather than gross CTC?
+4. How should the 50-30-20 rule be adjusted for tier-1 cities (e.g. Mumbai, Bengaluru) where rent often pushes Needs to 60%?
+5. How does the 20% savings bucket get prioritized (emergency fund first, high-interest debt clearance, then equity/debt mutual fund SIPs and PPF)?
 
 ---
 
 ## 2. Sources Checked & Verified (Status 200)
 
-1. **AMFI India (Association of Mutual Funds in India)**
-   - **URL:** https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds.html
-   - **Claim:** Disciplined automated savings (SIPs) deployed before discretionary lifestyle spending prevents lifestyle inflation.
-
-2. **Reserve Bank of India (RBI)**
+1. **Reserve Bank of India (RBI) – Financial Education Initiatives**
    - **URL:** https://www.rbi.org.in
-   - **Claim:** Consumer financial education on prudent debt-to-income limits (keeping aggregate EMIs strictly under 40% of net monthly take-home pay).
+   - **Provisions:** Basic Financial Planning guidelines; Recommends maintaining 3 to 6 months of mandatory living expenses in liquid deposits/savings accounts prior to long-term equity investing.
 
-3. **Income Tax Department of India**
+2. **Income Tax Department of India**
    - **URL:** https://incometaxindia.gov.in
-   - **Claim:** Definition of net post-tax disposable income after statutory TDS, EPF, and professional tax deductions.
+   - **Provisions:** Net take-home salary determination (Section 115BAC New Tax Regime vs Old Tax Regime, standard deduction of ₹75,000 for salaried employees).
+
+3. **Employees' Provident Fund Organisation (EPFO)**
+   - **URL:** https://epfindia.gov.in
+   - **Provisions:** Mandatory employee EPF deduction of 12% of basic wage, treated as automatic retirement savings.
 
 ---
 
-## 3. Figures Verified
-- **50% Needs:** Rent/Home EMI, groceries, utilities, transportation, health/term insurance, basic school tuition.
-- **30% Wants:** Dining out, vacations, OTT/entertainment, personal shopping, gadgets.
-- **20% Savings:** 6-month emergency buffer, mutual fund SIPs, PPF/NPS, debt prepayment.
-- **Worked Example:** On a net take-home salary of ₹75,000/month:
-  - Needs (50%): ₹37,500
-  - Wants (30%): ₹22,500
-  - Savings (20%): ₹15,000 (accumulates over ₹1.80 Lakh/year for wealth compounding).
+## 3. Verified Calculations & Worked Examples
+- **Example 1: Tier-1 Salaried Professional (₹75,000 Net In-Hand Salary)**
+  - Needs (50%): ₹37,500 (Rent: ₹22,000, Groceries/Utilities: ₹11,000, Transport & Insurance: ₹4,500)
+  - Wants (30%): ₹22,500 (Dining/Delivery: ₹9,000, Subscriptions & Entertainment: ₹4,500, Discretionary shopping/Travel: ₹9,000)
+  - Savings/Investments (20%): ₹15,000 (Emergency fund/Liquid fund: ₹5,000, Equity Index Fund SIP: ₹7,000, PPF/NPS: ₹3,000)
+- **Example 2: Metro Realignment (60-20-20 Adjusted Rule for High-Rent Metros)**
+  - Net In-Hand: ₹1,00,000/month
+  - Adjusted Needs (60%): ₹60,000 (Rent/EMI: ₹38,000, Household & Bills: ₹22,000)
+  - Reduced Wants (20%): ₹20,000 (Controlled lifestyle expenses)
+  - Protected Savings (20%): ₹20,000 (Equity SIPs & Debt buffers)
