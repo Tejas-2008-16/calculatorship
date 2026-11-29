@@ -49,7 +49,24 @@
     "logo": "https://www.calculatorship.in/logo-light.svg"
   }
 }</script>
-</head>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.calculatorship.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://www.calculatorship.in/contact"
+    }
+  ]
+}</script></head>
 <body>
 <header class="site-header">
 <div class="header-inner">
@@ -131,8 +148,7 @@
 </div>
 </div>
 </article>
-
-<aside class="ad-slot-reserved" aria-hidden="true"></aside>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
 </main>
 <footer class="site-footer">
 <div class="footer-inner">

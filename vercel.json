@@ -1850,6 +1850,36 @@
       "source": "/why-your-brain-is-your-biggest-investment-enemy",
       "destination": "/how-to-start-your-first-sip-step-by-step",
       "statusCode": 301
+    },
+    {
+      "source": "/sip-and-mutual-funds",
+      "destination": "/guides/sip-and-mutual-funds",
+      "statusCode": 301
+    },
+    {
+      "source": "/tax-saving",
+      "destination": "/guides/tax-planning",
+      "statusCode": 301
+    },
+    {
+      "source": "/loans-and-emi",
+      "destination": "/guides/loans-and-emi",
+      "statusCode": 301
+    },
+    {
+      "source": "/fixed-income-and-small-savings",
+      "destination": "/guides/fd-and-fixed-income",
+      "statusCode": 301
+    },
+    {
+      "source": "/salary-and-budgeting",
+      "destination": "/guides/budgeting-and-salary",
+      "statusCode": 301
+    },
+    {
+      "source": "/retirement-planning",
+      "destination": "/retirement-planning-india",
+      "statusCode": 301
     }
   ]
 }
