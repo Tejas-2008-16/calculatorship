@@ -18,6 +18,8 @@
 - Phase 4: Rewrote `/about`, `/author`, and `/contact` in plain honest tone with AI/verification disclosures and `[AUTHOR TO ADD: ...]` placeholders; created `docs/AUTHOR-TODO.md`; upgraded all remaining pages in 9 batches of 10 (shortened top/removed repeated footer disclaimers, removed all 24 pages' fictional character names and 27 "Illustrative example, not a real person" notes, added `Key numbers & verification` + `Last verified: 2026-11-30`, `How to Read Your Result` on calculators, and `Updates and corrections` on guides/calculators).
 - Phase 5: Standardized `<main id="main-article">` and `<article>` landmarks across all 92 pages, reduced `<div>` count by 33.2% (`5,408` -> `3,613`) using semantic `<section>`, `<aside>`, `<figure>`, `<nav>`, `<fieldset>`, and `<p>` elements, fixed 13 skipped heading levels, added `<noscript>` and `aria-live="polite"` to calculators, added `scope="col"` to `<th>` headers, standardized JSON-LD `author` to `Tejas Waghmare` + `/author` and added missing `BreadcrumbList` on `nps-vs-mutual-funds.html`, and built `tools/verify-crawl.py` (92/92 PASS).
 - Phase 6 Step 1: Proposed "Editorial Finance Notebook" design tokens in `css/tokens.css` and created internal preview `_internal/style-tile.html` (awaiting approval before applying to site pages).
+- Phase 6 Step 2: Created `css/editorial.css` and applied the Editorial Finance Notebook design to the 3 pilot pages (`index.html`, `ppf-calculator.html`, `how-to-start-your-first-sip-step-by-step.html`), added `[AUTHOR TO ADD: photo]` on homepage (logged in `docs/AUTHOR-TODO.md`), and captured 390px/768px/1280px screenshots for approval.
+
 
 
 
