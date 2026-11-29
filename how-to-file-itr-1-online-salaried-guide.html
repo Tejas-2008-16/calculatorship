@@ -427,14 +427,185 @@
 <p class="author-desc" style="margin:0; font-size:0.9rem; color:var(--text-secondary); line-height:1.6;">Tejas Waghmare is an independent student and web developer who builds free financial calculators for Indian salaried earners and freelancers. He writes these guides to explain statutory tax provisions, pension architectures, and financial filings with transparent, code-verified models.</p>
 </div>
 </div>
+
+<section class="merged-section" style="margin-top:1.75rem;">
+<h2>2. Deconstructing Part A vs Part B</h2>
+<p>Form 16 splits into two distinct parts that work together:</p>
+<div style="overflow-x:auto; margin:24px 0;">
+<div class="table-wrapper">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.95rem;">
+<thead>
+<tr style="background:var(--emerald-soft); border-bottom:2px solid var(--border-soft);">
+<th style="padding:12px 16px;">Component</th>
+<th style="padding:12px 16px;">Source &amp; Issuing Authority</th>
+<th style="padding:12px 16px;">Primary Information Contained</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--border-soft);">
+<td style="padding:12px 16px; font-weight:600;">Part A</td>
+<td style="padding:12px 16px;">TRACES Portal (Income Tax Dept)</td>
+<td style="padding:12px 16px;">Employer TAN &amp; PAN, Employee PAN, Challan identification numbers (CIN), Book Identification Numbers (BIN), and quarter-wise summary of tax deducted and remitted into government accounts.</td>
+</tr>
+<tr>
+<td style="padding:12px 16px; font-weight:600;">Part B</td>
+<td style="padding:12px 16px;">Employer's Payroll Department</td>
+<td style="padding:12px 16px;">Detailed salary breakup under Section 17(1), perquisites under 17(2), profits in lieu of salary under 17(3), Section 10 exemptions (HRA, LTA), Standard Deduction, Chapter VI-A deductions (80C, 80D, 80CCD), and net taxable salary.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Important Rule:</strong> Never accept a Part A generated from internal company spreadsheet macros. A legitimate Part A must be downloaded directly from TRACES and display the distinctive TRACES watermark in the background.</p>
+</section>
+
+<section class="merged-section" style="margin-top:1.75rem;">
+<h2>Side-by-Side Comparison</h2>
+<div class="table-wrapper" style="margin: 1.5rem 0;">
+<div class="table-wrapper">
+<table class="comparison-table" style="width: 100%; border-collapse: collapse; text-align: left;">
+<thead>
+<tr style="background: var(--bg-subtle);">
+<th style="padding: 12px; border: 1px solid var(--border-medium);">Feature</th>
+<th style="padding: 12px; border: 1px solid var(--border-medium);">Form 26AS</th>
+<th style="padding: 12px; border: 1px solid var(--border-medium);">AIS</th>
+<th style="padding: 12px; border: 1px solid var(--border-medium);">TIS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong>Legal basis</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Section 203AA, Rule 31AB</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Section 285BB</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Derived from AIS</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong>Primary data</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">TDS, TCS, Self-assessment tax, Refunds</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">TDS + SFT + dividends + MF + property + foreign remittances</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Aggregated &amp; de-duplicated AIS</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong>Useful for</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">TDS verification, bank/loan submission</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Checking what the IT Dept knows about you</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">ITR pre-fill reference</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong>Can you provide feedback?</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">No (deductor must correct)</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong style="color:var(--accent);">Yes  -  directly on portal</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Via AIS feedback</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong>Accepted by banks/lenders?</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);"><strong style="color:var(--accent);">Yes</strong></td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">Rarely</td>
+<td style="padding: 12px; border: 1px solid var(--border-medium);">No</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="merged-section" style="margin-top:1.75rem;">
+<h2>5. Statutory Timelines & Assessment Year Windows</h2>
+<p>The time limit for filing an updated return is benchmarked against the relevant Assessment Year (AY):</p>
+<p>Under Section 139(8A), Form ITR-U can be submitted at any time within <strong>24 months from the end of the relevant Assessment Year</strong>. Note carefully: the clock begins ticking from the <em>end of the Assessment Year</em>, not the financial year.</p>
+<div style="overflow-x:auto; margin:20px 0;">
+<div class="table-wrapper">
+<table style="width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--border-soft); font-size:0.95rem;">
+<thead>
+<tr style="background:var(--slate-soft); text-align:left;">
+<th style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">Financial Year (FY)</th>
+<th style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">Assessment Year (AY)</th>
+<th style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">End of AY</th>
+<th style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">25% Additional Tax Window</th>
+<th style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">50% Additional Tax Window (Final Deadline)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700;">FY 2024-25</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">AY 2025-26</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">31 March 2026</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">1 April 2026 - 31 March 2027</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700; color:#dc2626;">1 April 2027 - 31 March 2028</td>
+</tr>
+<tr>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700;">FY 2025-26</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">AY 2026-27</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">31 March 2027</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">1 April 2027 - 31 March 2028</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700; color:#dc2626;">1 April 2028 - 31 March 2029</td>
+</tr>
+<tr>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700;">FY 2026-27</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">AY 2027-28</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">31 March 2028</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">1 April 2028 - 31 March 2029</td>
+<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700; color:#dc2626;">1 April 2029 - 31 March 2030</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="merged-section" style="margin-top:1.75rem;">
+<h2>3. Types of Income Eligible for Section 89(1) Relief</h2>
+<p>Section 89 read with Rule 21A of the Income Tax Rules, 1962 specifies the following categories of income eligible for relief:</p>
+<div style="overflow-x:auto; margin:20px 0;">
+<div class="table-wrapper">
+<table class="calc-table" style="width:100%; border-collapse:collapse;">
+<thead>
+<tr style="background:var(--bg-subtle);">
+<th style="padding:12px; border:1px solid var(--border-soft); text-align:left;">Category of Income</th>
+<th style="padding:12px; border:1px solid var(--border-soft); text-align:left;">Rule Under Rule 21A</th>
+<th style="padding:12px; border:1px solid var(--border-soft); text-align:left;">Relevant Form 10E Table</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Salary / Wages received in arrears or in advance</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Rule 21A(2)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Table A</td>
+</tr>
+<tr>
+<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Gratuity (taxable portion above exemption)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Rule 21A(3)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Table B</td>
+</tr>
+<tr>
+<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Commuted value of pension</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Rule 21A(4)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Table C</td>
+</tr>
+<tr>
+<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Retrenchment compensation (taxable portion)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Rule 21A(5)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Table D</td>
+</tr>
+<tr>
+<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Voluntary Retirement Compensation / VRS (taxable portion above ₹5 Lakh exemption)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Rule 21A(5A)</td>
+<td style="padding:12px; border:1px solid var(--border-soft);">Table E</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>DA arrears specifically fall under Table A (salary received in arrears). When you receive DA arrears covering multiple years in one go, you fill out Table A in Form 10E (with the exact form filing process detailed in a later section).</p>
+</section>
 </article>
 <aside class="article-sidebar">
 <div class="sidebar-card">
 <h3>Related Articles</h3>
 <ul class="sidebar-links">
 <li><a href="/old-vs-new-tax-regime">Old vs New Tax Regime Comparison</a></li>
-<li><a href="/income-tax-slabs-india-2026">Income Tax Slabs FY 2026-27</a></li>
-<li><a href="/capital-gains-tax-india">Capital Gains Tax Rules in India</a></li>
+<li><a href="/old-vs-new-tax-regime">Income Tax Slabs FY 2026-27</a></li>
+<li><a href="/mutual-fund-taxation-india-complete-guide">Capital Gains Tax Rules in India</a></li>
 <li><a href="/80c-deductions-guide">Section 80C Deductions Guide</a></li>
 </ul>
 </div>
