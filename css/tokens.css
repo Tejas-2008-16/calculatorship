@@ -1,0 +1,131 @@
+/* Calculatorship — "Editorial Finance Notebook" Design Tokens (Phase 6) */
+
+:root {
+  /* Surfaces */
+  --bg-page: #FBF8F3;          /* Warm paper off-white */
+  --bg-surface: #FFFFFF;       /* Elevated crisp sheet */
+  --bg-band: #F4EFE6;          /* Warm subtle notebook band */
+  --bg-subtle: #EAE3D5;        /* Muted rule / hover tint */
+  --bg-header: rgba(251, 248, 243, 0.96);
+
+  /* Ink & Borders */
+  --text-primary: #1B1B1F;     /* Deep charcoal ink */
+  --text-secondary: #3E3E46;   /* Body copy ink */
+  --text-muted: #64646E;       /* Captions & metadata */
+  --border-soft: #E2DACB;      /* Warm hairline rule */
+  --border-medium: #C9BFA9;    /* Input & table borders */
+  --border-strong: #1B1B1F;    /* Active focus / emphasis */
+
+  /* Brand Accent (Single strong forest green + muted amber secondary) */
+  --accent: #0F6B4F;
+  --accent-hover: #0B533D;
+  --accent-soft: #E8F3EE;
+  --accent-border: #B7DEC9;
+  --accent-fg: #FFFFFF;
+
+  --secondary: #B4691E;        /* Muted saffron-amber for secondary chart/notes */
+  --secondary-soft: #FDF4E7;
+  --secondary-border: #EED0A7;
+
+  /* Status */
+  --status-success-fg: #0F6B4F;
+  --status-success-bg: #E8F3EE;
+  --status-warning-fg: #8C4E12;
+  --status-warning-bg: #FDF4E7;
+  --status-error-fg: #A32626;
+  --status-error-bg: #FCECEC;
+
+  /* Charts */
+  --chart-1: #0F6B4F;          /* Growth / Returns */
+  --chart-2: #B4691E;          /* Secondary / Interest */
+  --chart-track: #DDD4C3;      /* Principal / Base */
+
+  /* Typography */
+  --font-serif: 'Newsreader', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;          /* 12px */
+  --text-sm: 0.875rem;         /* 14px */
+  --text-base: 1.0625rem;      /* 17px comfortable reading */
+  --text-lg: 1.25rem;          /* 20px */
+  --text-xl: 1.5rem;           /* 24px */
+  --text-2xl: 2rem;            /* 32px */
+  --text-3xl: clamp(2rem, 1.5rem + 1.8vw, 2.75rem);
+
+  /* Spacing Scale (4 / 8 / 12 / 16 / 24 / 40 / 64) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-10: 40px;
+  --space-16: 64px;
+
+  /* Layout & Radii */
+  --container-max: 1200px;
+  --article-measure: 68ch;     /* 65-72 characters */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+
+  /* Reserved Ad Slots (empty & invisible until approved) */
+  --ad-slot-display: none;
+}
+
+[data-theme="dark"] {
+  --bg-page: #131416;
+  --bg-surface: #1B1D21;
+  --bg-band: #22252A;
+  --bg-subtle: #2B2F36;
+  --bg-header: rgba(19, 20, 22, 0.96);
+
+  --text-primary: #F3EFE6;
+  --text-secondary: #D4CFC4;
+  --text-muted: #9D988C;
+  --border-soft: #2E323A;
+  --border-medium: #434852;
+  --border-strong: #F3EFE6;
+
+  --accent: #34A87E;
+  --accent-hover: #4CC095;
+  --accent-soft: rgba(52, 168, 126, 0.14);
+  --accent-border: rgba(52, 168, 126, 0.35);
+  --accent-fg: #0B1410;
+
+  --secondary: #E0984B;
+  --secondary-soft: rgba(224, 152, 75, 0.14);
+  --secondary-border: rgba(224, 152, 75, 0.35);
+
+  --status-success-fg: #5CC99F;
+  --status-success-bg: rgba(52, 168, 126, 0.14);
+  --status-warning-fg: #E6AD6B;
+  --status-warning-bg: rgba(224, 152, 75, 0.14);
+  --status-error-fg: #F08A8A;
+  --status-error-bg: rgba(220, 68, 68, 0.15);
+
+  --chart-1: #34A87E;
+  --chart-2: #E0984B;
+  --chart-track: #353A44;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ad-slot-reserved {
+  display: var(--ad-slot-display);
+  min-height: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
