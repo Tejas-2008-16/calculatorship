@@ -182,3 +182,25 @@ Hero image: reused existing images/epf-withdrawal-rules-25-percent-minimum-balan
 
 ## post-office-time-deposit-potd-guide
 Hero image: reused existing images/post-office-time-deposit-potd-guide-hero-{480,768,1200}.webp (image quota exhausted)
+
+## unified-pension-scheme-ups-guide
+Hero image: reused existing images/unified-pension-scheme-ups-guide-hero-{480,768,1200}.webp (image quota exhausted)
+
+## nps-vs-mutual-funds
+Hero image: reused existing images/nps-vs-mutual-funds-hero-{480,768,1200}.webp (image quota exhausted)
+
+## how-to-apply-ipo-india-upi-asba-guide
+Hero image: reused existing images/how-to-apply-ipo-india-upi-asba-guide-hero-{480,768,1200}.webp (image quota exhausted)
+
+## mutual-fund-nomination-guide-india
+Hero image: reused existing images/mutual-fund-nomination-guide-india-hero-{480,768,1200}.webp (image quota exhausted)
+
+## hra-exemption-rent-paid-to-parents-india
+Hero image: reused existing images/hra-exemption-rent-paid-to-parents-india-hero-{480,768,1200}.webp (image quota exhausted)
+
+## sukanya-samriddhi-yojana-ssy-guide
+Hero image: reused existing images/sukanya-samriddhi-yojana-ssy-guide-hero-{480,768,1200}.webp (image quota exhausted)
+
+- direct-vs-regular-mutual-funds: reused existing images/direct-vs-regular-mutual-funds-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+
+- gift-tax-rules-india-section-56-guide: reused existing images/gift-tax-rules-india-section-56-guide-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)

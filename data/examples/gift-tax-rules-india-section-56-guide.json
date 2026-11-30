@@ -1,0 +1,13 @@
+{
+  "generated": "2026-11-30",
+  "gift_threshold": 50000,
+  "example_1_gift_from_friend": 80000,
+  "example_1_taxable_amount": 80000,
+  "example_1_tax_at_30pct_slab": 24000,
+  "example_2_gift_from_spouse": 500000,
+  "example_2_taxable_amount": 0,
+  "example_3_gift_on_marriage": 200000,
+  "example_3_taxable_amount": 0,
+  "stamp_duty_rule": "Immovable property: taxable if stamp duty value > Rs 50,000 and > 10% above consideration paid",
+  "fmv_rule": "Movable property (jewellery, shares, art): taxable if FMV > Rs 50,000"
+}

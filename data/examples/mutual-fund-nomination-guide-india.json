@@ -1,0 +1,10 @@
+{
+  "generated": "2026-11-30",
+  "max_nominees_per_folio": 3,
+  "sample_corpus_inr": 2000000,
+  "nominee_split_example": {
+    "Spouse (50%)": 1000000,
+    "Child 1 (25%)": 500000,
+    "Child 2 (25%)": 500000
+  }
+}

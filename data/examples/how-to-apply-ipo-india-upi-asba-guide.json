@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-30",
+  "ipo_lot_example": {
+    "lot_size_shares": 30,
+    "upper_band_price_inr": 480,
+    "one_lot_cost_inr": 14400,
+    "max_retail_lots": 13,
+    "max_retail_cost_inr": 187200,
+    "min_snii_lots": 14,
+    "min_snii_cost_inr": 201600
+  },
+  "limits": {
+    "retail_max": 200000,
+    "upi_ipo_mandate_max": 500000,
+    "listing_timeline": "T+3 working days after issue close"
+  }
+}

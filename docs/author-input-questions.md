@@ -201,3 +201,43 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. Have you opened a Post Office Time Deposit online via India Post Internet Banking or at a physical branch?
 2. Did you compare POTD rates against a 5-year tax-saver bank FD before locking in?
 3. Was the zero-TDS rule on POTD interest helpful or did it surprise you at ITR filing time?
+
+## unified-pension-scheme-ups-guide
+1. Do you know any central government employees who are weighing UPS vs NPS — what is their main deciding factor?
+2. Would you personally prefer a guaranteed 50% basic-pay pension or market-linked NPS compounding?
+3. How important is the 60% family pension feature in your view?
+
+## nps-vs-mutual-funds
+1. Do you personally contribute to NPS (Tier-I or Corporate 80CCD(2)) alongside mutual fund SIPs?
+2. How do you view the mandatory 40% annuity rule at age 60?
+3. Which asset allocation (Active vs Auto) do you prefer in NPS?
+
+## how-to-apply-ipo-india-upi-asba-guide
+1. Do you prefer applying for IPOs via UPI on a broker app or via bank net banking ASBA?
+2. Have you ever missed an IPO allotment because a UPI mandate timed out?
+3. What is your personal rule for deciding whether to hold or sell on listing day?
+
+## mutual-fund-nomination-guide-india
+1. Did you use MFCentral or your broker's app to update your mutual fund nominees?
+2. How long did it take for your Aadhaar e-Sign nomination update to reflect across all AMCs?
+3. Have you added multiple nominees with percentage splits or a single nominee?
+
+## hra-exemption-rent-paid-to-parents-india
+1. Have you or someone you know claimed HRA by paying rent to parents under the Old Tax Regime?
+2. Did your employer ask for a registered rent agreement or was an 11-month notarised agreement sufficient?
+3. How did you handle filing your parent's ITR with the 30% standard deduction?
+
+## sukanya-samriddhi-yojana-ssy-guide
+1. Do you know families who opened SSY accounts at India Post vs a private bank — which was smoother?
+2. How would you split a daughter's education goal between SSY (8.2% debt) and equity mutual funds?
+3. Did you know about the April 1-5 lump-sum deposit timing trick to maximise SSY interest?
+
+### direct-vs-regular-mutual-funds (added 2026-11-30)
+1. When did you first switch from Regular to Direct mutual funds â€” what triggered that decision?
+2. How do you decide whether to switch existing Regular units or just start new SIPs in Direct?
+3. Have you used a flat-fee SEBI Registered Investment Adviser (RIA) for financial advice instead of a distributor?
+
+### gift-tax-rules-india-section-56-guide (added 2026-11-30)
+1. Have you ever received a gift that you were unsure whether to report in your ITR? What happened?
+2. Do you track gifts from non-relatives separately in your financial records to stay within the Rs 50,000 limit?
+3. Have you ever gifted money or property to a family member specifically to utilise the relative exemption under Section 56(2)(x)?

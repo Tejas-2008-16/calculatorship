@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-30",
+  "hra_calculation": {
+    "basic_salary_annual": 800000,
+    "hra_received_annual": 320000,
+    "rent_paid_annual": 240000,
+    "metro_50pct_basic": 400000,
+    "rent_minus_10pct_basic": 160000,
+    "exempt_hra": 160000
+  },
+  "family_tax_impact": {
+    "child_tax_saved_30pct_slab": 49920,
+    "parent_taxable_rent_after_30pct_std_ded": 168000,
+    "parent_tax_if_below_exemption": 0,
+    "net_family_tax_saving": 49920
+  }
+}

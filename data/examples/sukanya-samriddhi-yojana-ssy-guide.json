@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-30",
+  "interest_rate_pct": 8.2,
+  "deposit_years": 15,
+  "maturity_years": 21,
+  "max_annual_150k_example": {
+    "annual_deposit": 150000,
+    "total_invested": 2250000,
+    "maturity_corpus": 7182119,
+    "tax_free_interest": 4932119
+  },
+  "moderate_50k_example": {
+    "annual_deposit": 50000,
+    "total_invested": 750000,
+    "maturity_corpus": 2394040
+  }
+}
