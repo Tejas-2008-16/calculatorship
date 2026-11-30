@@ -228,3 +228,8 @@ All hero images for G08 reused from existing images/ directory (image quota exha
 | portfolio-rebalancing-guide-india | images/portfolio-rebalancing-guide-india-hero-480.webp, -768.webp, -1200.webp |
 | how-to-file-itr-1-online-salaried-guide | images/how-to-file-itr-1-online-salaried-guide-hero-480.webp, -768.webp, -1200.webp |
 | elss-tax-saving | images/elss-tax-saving-hero-480.webp, -768.webp, -1200.webp |
+## Batch G09 -- Image Credits (2026-11-30)
+
+| Slug | Hero Images Reused |
+|------|--------------------|
+| advance-tax-india-guide | images/advance-tax-india-guide-hero-480.webp, -768.webp, -1200.webp (reused existing, quota exhausted as of 2026-11-30) |

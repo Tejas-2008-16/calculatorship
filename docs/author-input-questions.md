@@ -323,3 +323,9 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. Do you currently hold ELSS in your portfolio -- if so, which fund and for how long?
 2. Have you ever redeemed ELSS units as soon as the 3-year lock-in ended, or do you let them run?
 3. With the new tax regime removing most deductions, do you think ELSS still makes sense for someone earning Rs 12-18 lakh?
+## Batch G09 -- Author Input Questions
+
+### advance-tax-india-guide
+1. Have you ever missed an advance tax instalment -- and what was the interest you ended up paying?
+2. When did you first realise you had to pay advance tax as a salaried employee with freelance income?
+3. Do you calculate your advance tax estimate yourself or use a CA -- and has your approach changed over the years?

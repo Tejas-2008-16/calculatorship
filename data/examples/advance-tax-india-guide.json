@@ -1,0 +1,24 @@
+{
+  "slug": "advance-tax-india-guide",
+  "title": "Advance Tax India FY 2026-27: Dates & Section 234B/C",
+  "meta_description": "Advance tax guide for India FY 2026-27: Rs 10,000 threshold, quarterly due dates, senior citizen exemption, and Section 234B/234C interest explained.",
+  "intro": "If your total tax liability for the year exceeds Rs\u202f10,000 after deducting TDS, you must pay advance tax in quarterly instalments. Miss a deadline and you pay 1% simple interest per month under Section 234B or 234C of the Income-tax Act until you file your ITR.",
+  "due_dates": [
+    {"date": "15 June 2026",  "pct": 15, "cumulative": 15},
+    {"date": "15 September 2026", "pct": 30, "cumulative": 45},
+    {"date": "15 December 2026",  "pct": 30, "cumulative": 75},
+    {"date": "15 March 2027",    "pct": 25, "cumulative": 100}
+  ],
+  "example": {
+    "gross_income": 1800000,
+    "tds_deducted": 95000,
+    "total_tax": 290000,
+    "advance_tax_liability": 195000,
+    "note": "Advance tax = Total tax - TDS = 2,90,000 - 95,000 = 1,95,000 (exceeds Rs 10,000 threshold)"
+  },
+  "sources": [
+    {"label": "Income Tax Department — Advance Tax", "url": "https://incometax.gov.in/iec/foportal/help/advance-tax"},
+    {"label": "Income Tax Act 2025 — Ss 208–215 (Advance Tax)", "url": "https://incometax.gov.in"},
+    {"label": "RBI — Financial Literacy: Tax Payments", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=20925"}
+  ]
+}
