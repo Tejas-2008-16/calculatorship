@@ -88,9 +88,9 @@
   if (declineBtn) declineBtn.addEventListener('click', function () { setConsent(false); });
 
   // 4. Blog category filter chips
-  var filterBar = document.getElementById('blog-filter-bar');
+  var filterBar = document.getElementById('blog-filter-bar') || document.querySelector('.filter-bar');
   if (filterBar) {
-    var chips = filterBar.querySelectorAll('.filter-chip');
+    var chips = filterBar.querySelectorAll('.filter-chip, .filter-btn');
     var cards = document.querySelectorAll('[data-blog-cat]');
     chips.forEach(function (chip) {
       chip.addEventListener('click', function () {
