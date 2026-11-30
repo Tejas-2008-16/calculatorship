@@ -1,0 +1,16 @@
+{
+  "sip_10k_10yr_12pct": {
+    "monthly": 10000,
+    "years": 10,
+    "xirr_pct": 12.0,
+    "corpus": 2323391
+  },
+  "sip_10k_10yr_12_1pct": {
+    "monthly": 10000,
+    "years": 10,
+    "xirr_pct": 12.1,
+    "corpus": 2337274
+  },
+  "corpus_diff_rupees": 13883,
+  "corpus_diff_pct": 0.6
+}

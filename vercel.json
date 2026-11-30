@@ -1047,11 +1047,6 @@
       "statusCode": 301
     },
     {
-      "source": "/income-tax-slabs-india-2026.html",
-      "destination": "/old-vs-new-tax-regime",
-      "statusCode": 301
-    },
-    {
       "source": "/index-funds-vs-active-funds.html",
       "destination": "/nifty-50-index-fund-guide-india",
       "statusCode": 301

@@ -107,3 +107,51 @@ All visual assets on Calculatorship were created specifically for this site usin
 ### kisan-vikas-patra-kvp-guide
 - **Files:** `images/post-office-monthly-income-scheme-pomis-guide-480.webp`, `images/post-office-monthly-income-scheme-pomis-guide-768.webp`, `images/post-office-monthly-income-scheme-pomis-guide-1200.webp` (temporarily reused from G02; regenerate unique hero after quota reset)
 - **Alt:** Editorial illustration representing post office savings scheme certificate and guaranteed money doubling
+
+## how-to-redeem-mutual-funds-india (G04 — 2026-11-30)
+Hero image reused from how-to-read-mutual-fund-statement-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-how-to-read-mutual-fund-statement-india-480.webp
+- 768px: images/hero-how-to-read-mutual-fund-statement-india-768.webp
+- 1200px: images/hero-how-to-read-mutual-fund-statement-india-1200.webp
+
+## emergency-fund-guide-india (G04 — 2026-11-30)
+Hero image reused from fd-vs-mutual-funds-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-fd-vs-mutual-funds-india-480.webp
+- 768px: images/hero-fd-vs-mutual-funds-india-768.webp
+- 1200px: images/hero-fd-vs-mutual-funds-india-1200.webp
+
+## income-tax-slabs-india-2026 (G04 — 2026-11-30)
+Hero image reused from how-to-read-mutual-fund-statement-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-how-to-read-mutual-fund-statement-india-480.webp
+- 768px: images/hero-how-to-read-mutual-fund-statement-india-768.webp
+- 1200px: images/hero-how-to-read-mutual-fund-statement-india-1200.webp
+
+## how-to-start-your-first-sip-step-by-step (G04 — 2026-11-30)
+Hero image reused from how-to-read-mutual-fund-statement-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-how-to-read-mutual-fund-statement-india-480.webp
+- 768px: images/hero-how-to-read-mutual-fund-statement-india-768.webp
+- 1200px: images/hero-how-to-read-mutual-fund-statement-india-1200.webp
+
+## section-80ccd2-corporate-nps-guide (G04 — 2026-11-30)
+Hero image reused from how-to-read-mutual-fund-statement-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-how-to-read-mutual-fund-statement-india-480.webp
+- 768px: images/hero-how-to-read-mutual-fund-statement-india-768.webp
+- 1200px: images/hero-how-to-read-mutual-fund-statement-india-1200.webp
+
+## 50000-salary-how-much-save-invest-spend (G04 — 2026-11-30)
+Hero image reused from fd-vs-mutual-funds-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-fd-vs-mutual-funds-india-480.webp
+- 768px: images/hero-fd-vs-mutual-funds-india-768.webp
+- 1200px: images/hero-fd-vs-mutual-funds-india-1200.webp
+
+## best-date-for-sip-in-india (G04 — 2026-11-30)
+Hero image reused from how-to-read-mutual-fund-statement-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-how-to-read-mutual-fund-statement-india-480.webp
+- 768px: images/hero-how-to-read-mutual-fund-statement-india-768.webp
+- 1200px: images/hero-how-to-read-mutual-fund-statement-india-1200.webp
+
+## term-insurance-vs-endowment-plans (G04 — 2026-11-30)
+Hero image reused from fd-vs-mutual-funds-india (quota exhausted; resets ~2026-12-07)
+- 480px: images/hero-fd-vs-mutual-funds-india-480.webp
+- 768px: images/hero-fd-vs-mutual-funds-india-768.webp
+- 1200px: images/hero-fd-vs-mutual-funds-india-1200.webp

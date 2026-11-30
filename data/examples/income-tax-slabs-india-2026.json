@@ -1,0 +1,50 @@
+{
+  "salary_12_75_lakh": {
+    "new": {
+      "gross": 1275000,
+      "taxable": 1200000,
+      "tax_before_cess": 0,
+      "cess": 0,
+      "total_tax": 0
+    },
+    "old_2l_ded": {
+      "gross": 1275000,
+      "taxable": 1025000,
+      "tax_before_cess": 120000,
+      "cess": 4800,
+      "total_tax": 124800
+    }
+  },
+  "salary_15_lakh": {
+    "new": {
+      "gross": 1500000,
+      "taxable": 1425000,
+      "tax_before_cess": 93750,
+      "cess": 3750,
+      "total_tax": 97500
+    },
+    "old_2l_ded": {
+      "gross": 1500000,
+      "taxable": 1250000,
+      "tax_before_cess": 187500,
+      "cess": 7500,
+      "total_tax": 195000
+    }
+  },
+  "salary_24_lakh": {
+    "new": {
+      "gross": 2400000,
+      "taxable": 2325000,
+      "tax_before_cess": 281250,
+      "cess": 11250,
+      "total_tax": 292500
+    },
+    "old_2l_ded": {
+      "gross": 2400000,
+      "taxable": 2150000,
+      "tax_before_cess": 457500,
+      "cess": 18300,
+      "total_tax": 475800
+    }
+  }
+}

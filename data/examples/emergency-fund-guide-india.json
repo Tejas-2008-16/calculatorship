@@ -1,0 +1,81 @@
+{
+  "scenarios": {
+    "salaried_employee_stable": {
+      "label": "Salaried, stable job",
+      "monthly_expenses": 50000,
+      "recommended_months": 6,
+      "corpus": 300000
+    },
+    "salaried_employee_volatile": {
+      "label": "Salaried, volatile sector / single income",
+      "monthly_expenses": 50000,
+      "recommended_months": 9,
+      "corpus": 450000
+    },
+    "freelancer_self_employed": {
+      "label": "Freelancer / self-employed",
+      "monthly_expenses": 50000,
+      "recommended_months": 12,
+      "corpus": 600000
+    }
+  },
+  "instruments": [
+    {
+      "name": "Savings Account",
+      "typical_rate_pct": 3.5,
+      "liquidity": "Instant (ATM/UPI)",
+      "taxation": "Interest taxed at slab rate; ₹10,000 exempt u/s 80TTA",
+      "risk": "Nil (DICGC insured up to ₹5 lakh)",
+      "recommended_share_pct": 30,
+      "notes": "Keep 1-2 months here for instant access"
+    },
+    {
+      "name": "Sweep-in FD (bank)",
+      "typical_rate_pct": 7.0,
+      "liquidity": "1 day (auto-break on debit)",
+      "taxation": "Interest taxed at slab; TDS if >₹40,000/year",
+      "risk": "Nil (DICGC insured up to ₹5 lakh)",
+      "recommended_share_pct": 40,
+      "notes": "Most banks offer auto-sweep above threshold balance"
+    },
+    {
+      "name": "Liquid Mutual Fund",
+      "typical_rate_pct": 7.2,
+      "liquidity": "T+1 (overnight/liquid funds); instant up to ₹50,000 via AMFI gateway",
+      "taxation": "STCG taxed at slab; LTCG (3+ years) at 20% with indexation removed post-2023",
+      "risk": "Very low (NAV can dip marginally; not guaranteed)",
+      "recommended_share_pct": 30,
+      "notes": "Slightly better post-tax return than savings account for 6+ month horizon"
+    }
+  ],
+  "tier_split_example": {
+    "corpus": 300000,
+    "monthly_expenses": 50000,
+    "months": 6,
+    "tiers": {
+      "savings_account": {
+        "share_pct": 30,
+        "amount": 90000,
+        "purpose": "1–2 months immediate float (rent, groceries, bills)"
+      },
+      "sweep_in_fd": {
+        "share_pct": 40,
+        "amount": 120000,
+        "purpose": "Next 2–3 months — auto-breaks on debit"
+      },
+      "liquid_fund": {
+        "share_pct": 30,
+        "amount": 90000,
+        "purpose": "Last 1–2 months — slightly better returns"
+      }
+    }
+  },
+  "fd_vs_lf_1lakh_1yr": {
+    "principal": 100000,
+    "fd_rate_pct": 7.0,
+    "fd_interest": 7000.0,
+    "lf_rate_pct": 7.2,
+    "lf_return": 7200.0,
+    "difference": 200.0
+  }
+}

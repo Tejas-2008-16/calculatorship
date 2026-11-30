@@ -1,0 +1,23 @@
+{
+  "salary": 50000,
+  "rule_50_30_20": {
+    "needs": 25000,
+    "wants": 15000,
+    "savings": 10000
+  },
+  "metro_60_20_20": {
+    "needs": 30000,
+    "wants": 10000,
+    "savings": 10000
+  },
+  "sip_8500_12pct_15yr": {
+    "monthly": 8500,
+    "invested": 1530000,
+    "corpus": 4288896
+  },
+  "sip_10000_12pct_15yr": {
+    "monthly": 10000,
+    "invested": 1800000,
+    "corpus": 5045760
+  }
+}

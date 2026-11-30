@@ -121,3 +121,43 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. Have you or family members ever used KVP as collateral for a bank loan or government scheme?
 2. Would you choose KVP over NSC even though KVP gives no Section 80C benefit?
 3. How do you track accrued KVP interest annually for ITR — do you use India Post tables or estimate it?
+
+## how-to-redeem-mutual-funds-india (G04 — 2026-11-30)
+1. Have you ever had trouble withdrawing money from a mutual fund — slow credit, locked-in amount, or unexpected tax deduction? What happened?
+2. Did you use a broker app, the AMC portal, or MF Central for your redemption? What was your experience with the process?
+3. For a reader who is nervous about their first redemption, what one thing do you wish someone had told you before you clicked confirm?
+
+## emergency-fund-guide-india (G04 — 2026-11-30)
+1. How many months of expenses do you personally keep in your emergency fund as a student/young earner, and where do you park it?
+2. Have you ever had to break an FD or redeem a liquid fund for an unexpected expense? How fast did the money reach your bank account?
+3. What is the biggest mistake you see friends or family make when they first try to build an emergency buffer?
+
+## income-tax-slabs-india-2026 (G04 — 2026-11-30)
+1. Which tax regime (New or Old) do you personally use or plan to use when filing your ITR, and why?
+2. Did the ₹12.75 lakh tax-free salary threshold under the New Regime change how you think about tax-saving investments like ELSS or PPF?
+3. What is the single most confusing part of Indian tax slabs for first-time salaried earners?
+
+## how-to-start-your-first-sip-step-by-step (G04 — 2026-11-30)
+1. How much was your very first monthly SIP, and which platform (AMC portal, MF Central, or broker app) did you use to start it?
+2. Did you face any friction during e-KYC or bank e-mandate setup?
+3. What advice would you give a student or first-time earner who is waiting for a higher salary before starting an SIP?
+
+## section-80ccd2-corporate-nps-guide (G04 — 2026-11-30)
+1. Have you or anyone you know used Corporate NPS (Section 80CCD(2)) to lower tax under the New Tax Regime?
+2. What is your view on the age-60 lock-in and 40% annuity rule for NPS compared to flexible equity mutual funds?
+3. Would you like to add a note on how HR payroll teams typically ask for Corporate NPS declarations?
+
+## 50000-salary-how-much-save-invest-spend (G04 — 2026-11-30)
+1. When you first started managing a monthly budget, which expense category surprised you the most?
+2. Do you use a separate bank account for savings/SIPs or keep everything in one salary account?
+3. What is one practical tip you would share with a fresher earning ₹50,000/month in a metro city?
+
+## best-date-for-sip-in-india (G04 — 2026-11-30)
+1. Which date of the month are your own SIPs scheduled on, and did you ever have to change it?
+2. Have you ever had an SIP bounce because of a delayed credit or low balance?
+3. Do you prefer one consolidated SIP date or multiple dates across the month?
+
+## term-insurance-vs-endowment-plans (G04 — 2026-11-30)
+1. Have you or someone in your family ever been pitched an endowment or money-back plan by a bank RM or agent?
+2. What made you decide between pure term insurance and traditional savings policies?
+3. What is the one question you recommend asking an insurance agent before signing any policy?
