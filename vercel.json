@@ -152,11 +152,6 @@
       "statusCode": 301
     },
     {
-      "source": "/car-loan-emi-calculator-guide-india.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/cibil-credit-score-improvement-guide.html",
       "destination": "/credit-score-guide-india",
       "statusCode": 301
@@ -617,16 +612,6 @@
       "statusCode": 301
     },
     {
-      "source": "/swp-for-retirement-income-guide.html",
-      "destination": "/swp-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/swp-for-retirement-income-guide",
-      "destination": "/swp-systematic-withdrawal-plan-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/taxation-on-mutual-funds.html",
       "destination": "/mutual-fund-taxation-india-complete-guide",
       "statusCode": 301
@@ -719,16 +704,6 @@
     {
       "source": "/what-is-nsc-guide",
       "destination": "/national-savings-certificate-nsc-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-is-swp-systematic-withdrawal-plan.html",
-      "destination": "/swp-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-is-swp-systematic-withdrawal-plan",
-      "destination": "/swp-systematic-withdrawal-plan-guide",
       "statusCode": 301
     },
     {
@@ -1107,11 +1082,6 @@
       "statusCode": 301
     },
     {
-      "source": "/kisan-vikas-patra-kvp-guide.html",
-      "destination": "/national-savings-certificate-nsc-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/leave-encashment-tax-exemption-guide.html",
       "destination": "/gratuity-calculator",
       "statusCode": 301
@@ -1222,11 +1192,6 @@
       "statusCode": 301
     },
     {
-      "source": "/rbi-floating-rate-savings-bonds-guide.html",
-      "destination": "/rbi-retail-direct-scheme-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/rbi-retail-direct-scheme-guide.html",
       "destination": "/rbi-retail-direct-scheme-guide",
       "statusCode": 301
@@ -1252,11 +1217,6 @@
       "statusCode": 301
     },
     {
-      "source": "/rule-of-72-114-144.html",
-      "destination": "/compound-interest-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/rupee-cost-averaging.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
       "statusCode": 301
@@ -1269,11 +1229,6 @@
     {
       "source": "/scss-vs-fixed-deposit.html",
       "destination": "/scss-vs-fixed-deposit",
-      "statusCode": 301
-    },
-    {
-      "source": "/section-54ec-capital-gains-bonds-guide.html",
-      "destination": "/section-54f-capital-gains-tax-exemption-guide",
       "statusCode": 301
     },
     {
@@ -1299,16 +1254,6 @@
     {
       "source": "/section-80e-education-loan-tax-deduction-guide.html",
       "destination": "/80c-deductions-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/section-80g-donations-tax-deduction-guide.html",
-      "destination": "/80c-deductions-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/section-80gg-rent-deduction-without-hra-guide.html",
-      "destination": "/hra-calculator",
       "statusCode": 301
     },
     {
@@ -1369,16 +1314,6 @@
     {
       "source": "/sukanya-samriddhi-yojana-ssy-guide.html",
       "destination": "/sukanya-samriddhi-yojana-ssy-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/swp-calculator.html",
-      "destination": "/swp-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/swp-systematic-withdrawal-plan-guide.html",
-      "destination": "/swp-calculator",
       "statusCode": 301
     },
     {

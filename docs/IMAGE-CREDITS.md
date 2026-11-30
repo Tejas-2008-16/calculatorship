@@ -75,3 +75,35 @@ All visual assets on Calculatorship were created specifically for this site usin
 
 - `images/how-to-build-1-crore-corpus-30000-salary-india-{480,768,1200}.webp` — Reused Nifty 50 editorial illustration (geometric staircase), 2026-11-30. *Image quota exhausted; unique illustration to be regenerated next session.*
 - `images/sip-pause-vs-stop-mutual-fund-{480,768,1200}.webp` — Reused SIP pause/resume editorial illustration from G01 batch, 2026-11-30. *Image quota exhausted; unique illustration to be regenerated next session.*
+
+### section-54ec-capital-gains-bonds-guide
+- **Files:** `images/80c-deductions-guide-480.webp`, `images/80c-deductions-guide-768.webp`, `images/80c-deductions-guide-1200.webp` (temporarily reused from G01 due to image generation quota exhaustion; regenerate unique hero illustration after quota reset)
+- **Alt:** Editorial illustration representing long-term capital gains tax-saving bonds and fixed-income planning
+
+### car-loan-emi-calculator-guide-india
+- **Files:** `images/recurring-deposit-rd-calculator-guide-india-480.webp`, `images/recurring-deposit-rd-calculator-guide-india-768.webp`, `images/recurring-deposit-rd-calculator-guide-india-1200.webp` (temporarily reused from G02 due to image generation quota exhaustion; regenerate unique hero illustration after quota reset)
+- **Alt:** Editorial illustration representing monthly car loan EMI planning and tenure comparison
+
+### rule-of-72-114-144
+- **Files:** `images/nifty-50-index-fund-guide-india-480.webp`, `images/nifty-50-index-fund-guide-india-768.webp`, `images/nifty-50-index-fund-guide-india-1200.webp` (temporarily reused from G01 due to image generation quota exhaustion; regenerate unique hero illustration after quota reset)
+- **Alt:** Editorial illustration representing compounding milestones and doubling timelines
+
+### swp-systematic-withdrawal-plan-guide
+- **Files:** `images/post-office-monthly-income-scheme-pomis-guide-480.webp`, `images/post-office-monthly-income-scheme-pomis-guide-768.webp`, `images/post-office-monthly-income-scheme-pomis-guide-1200.webp` (temporarily reused from G02 due to image generation quota exhaustion; regenerate unique hero illustration after quota reset)
+- **Alt:** Editorial illustration representing steady monthly retirement cashflows through mutual fund SWP
+
+### section-80g-donations-tax-deduction-guide
+- **Files:** `images/80c-deductions-guide-480.webp`, `images/80c-deductions-guide-768.webp`, `images/80c-deductions-guide-1200.webp` (temporarily reused from G01; regenerate unique hero after quota reset)
+- **Alt:** Editorial illustration representing charitable donations and income tax deduction planning in India
+
+### treasury-bills-india-guide
+- **Files:** `images/sovereign-gold-bond-sgb-guide-india-480.webp`, `images/sovereign-gold-bond-sgb-guide-india-768.webp`, `images/sovereign-gold-bond-sgb-guide-india-1200.webp` (temporarily reused from G01; regenerate unique hero after quota reset)
+- **Alt:** Editorial illustration representing government-backed short-term treasury instruments and fixed-income planning
+
+### rbi-floating-rate-savings-bonds-guide
+- **Files:** `images/post-office-monthly-income-scheme-pomis-guide-480.webp`, `images/post-office-monthly-income-scheme-pomis-guide-768.webp`, `images/post-office-monthly-income-scheme-pomis-guide-1200.webp` (temporarily reused from G02; regenerate unique hero after quota reset)
+- **Alt:** Editorial illustration representing RBI government savings bonds and steady semi-annual interest income
+
+### kisan-vikas-patra-kvp-guide
+- **Files:** `images/post-office-monthly-income-scheme-pomis-guide-480.webp`, `images/post-office-monthly-income-scheme-pomis-guide-768.webp`, `images/post-office-monthly-income-scheme-pomis-guide-1200.webp` (temporarily reused from G02; regenerate unique hero after quota reset)
+- **Alt:** Editorial illustration representing post office savings scheme certificate and guaranteed money doubling

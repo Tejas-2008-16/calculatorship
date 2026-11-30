@@ -1,0 +1,13 @@
+{
+  "kvp_months": 115,
+  "kvp_annual_rate": 7.5,
+  "investment": 500000,
+  "maturity": 1000000,
+  "gain": 500000,
+  "tax_30slab": 156000,
+  "post_tax_net": 844000,
+  "fd_75_maturity": 1019128,
+  "fd_tax": 161968,
+  "fd_post_tax": 857160,
+  "kvp_vs_fd_post_tax": -13160
+}

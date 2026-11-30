@@ -81,3 +81,43 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. Have you ever paused a SIP instead of stopping it — what was the reason, and did you regret it or not?
 2. When did you discover the MFCentral portal, and was the pause/cancel interface clear enough to use without calling the AMC?
 3. During a market crash, did you ever stop a SIP and wish you had just paused it, or did stopping turn out to be the right call?
+
+## section-54ec-capital-gains-bonds-guide
+1. Have you or anyone in your family ever sold a property and evaluated 54EC bonds vs paying the 12.5% LTCG tax and investing in equity?
+2. Which issuer (REC, PFC, IRFC, or HUDCO) did you find easiest to apply through (demat vs physical)?
+3. Did you face any practical delays getting the sale deed copy or KYC processed within the 6-month window?
+
+## car-loan-emi-calculator-guide-india
+1. Have you or your family ever compared a dealership car loan quote against a PSU bank pre-approved offer?
+2. What was the biggest hidden charge (processing fee, hypothecation fee, or forced insurance) you encountered?
+3. Would you personally choose a 3-year or 5-year car loan tenure if buying today?
+
+## rule-of-72-114-144
+1. Do you personally use the Rule of 72 when evaluating a new investment or FD rate?
+2. Which asset in your own portfolio or family's portfolio actually doubled the fastest, and how close was it to 72/r?
+3. Do you find the Rule of 114 or 144 useful in practice, or do you stick to the Rule of 72?
+
+## swp-systematic-withdrawal-plan-guide
+1. Have you or your parents ever set up an SWP instead of a bank FD or POMIS for monthly cashflow?
+2. Which mutual fund category (Equity Savings, Balanced Advantage, or Liquid) would you personally trust most for a 15-year SWP?
+3. What monthly withdrawal percentage (e.g., 6% vs 8%) feels safest to you during a market correction?
+
+## section-80g-donations-tax-deduction-guide
+1. Have you donated to any charity or relief fund and claimed an 80G deduction? Which category fund did you choose?
+2. Did you encounter any issues with Form 10BE not matching your AIS?
+3. What made you choose 80G over simply increasing your 80C/80D investments?
+
+## treasury-bills-india-guide
+1. Have you ever bought a T-bill via RBI Retail Direct, or considered it as an alternative to a liquid mutual fund?
+2. How did you find the registration and KYC process on RBI Retail Direct?
+3. Would you prefer T-bills or a Liquid Mutual Fund for parking a ₹5–10 lakh lumpsum for 90 days?
+
+## rbi-floating-rate-savings-bonds-guide
+1. Would you personally prefer the RBI FRSB with floating rates or a 7-year fixed FD for your retirement corpus?
+2. Have you invested in any government savings bonds (older 7.75% GOI bonds, or current FRSB)?
+3. How important is the semi-annual payout frequency (vs quarterly like SCSS) for managing monthly expenses?
+
+## kisan-vikas-patra-kvp-guide
+1. Have you or family members ever used KVP as collateral for a bank loan or government scheme?
+2. Would you choose KVP over NSC even though KVP gives no Section 80C benefit?
+3. How do you track accrued KVP interest annually for ITR — do you use India Post tables or estimate it?
