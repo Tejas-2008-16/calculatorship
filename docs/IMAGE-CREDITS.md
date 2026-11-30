@@ -56,3 +56,22 @@ All visual assets on Calculatorship were created specifically for this site usin
 - **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
 - **Prompt:** "Calm minimalist flat-editorial illustration on warm off-white paper (#FBF8F3) showing three geometric columns (large, medium, small) linked by a fluid deep forest green (#0F6B4F) and warm saffron-amber (#E0984B) shifting balance ribbon with charcoal (#1B1B1F) drafting hairlines; zero text, people, or logos."
 - **Alt Text:** "Minimalist editorial geometric illustration of large, medium, and small columns linked by a shifting green and amber ribbon representing a Flexi Cap fund"
+
+## `post-office-monthly-income-scheme-pomis-guide`
+- **Files:** `images/post-office-monthly-income-scheme-pomis-guide-480.webp`, `images/post-office-monthly-income-scheme-pomis-guide-768.webp`, `images/post-office-monthly-income-scheme-pomis-guide-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial illustration on warm off-white paper (#FBF8F3) featuring a solid deep forest green (#0F6B4F) anchor block emitting five even horizontal warm saffron-amber (#E0984B) flow bars framed by charcoal (#1B1B1F) drafting hairlines; zero text, people, or emblems."
+- **Alt Text:** "Minimalist editorial geometric illustration of a green principal block generating five steady amber monthly income bars for POMIS"
+
+- `images/health-insurance-80d-tax-deduction-guide-{480,768,1200}.webp` — Generated editorial geometric illustration (forest green protective arches sheltering family & senior-parent health blocks, no text/people), 2026-11-30.
+
+- `images/mutual-fund-taxation-india-complete-guide-{480,768,1200}.webp` — Generated editorial geometric illustration (amber short-term blocks transitioning across holding-period divider into forest green long-term columns, no text/people), 2026-11-30.
+
+- `images/recurring-deposit-rd-calculator-guide-india-{480,768,1200}.webp` — Generated editorial geometric illustration (12 forest green monthly deposit columns stepping upward beneath an amber quarterly compounding arc, no text/people), 2026-11-30.
+
+- `images/fd-vs-mutual-funds-india-{480,768,1200}.webp` — Generated editorial geometric illustration (flat amber FD blocks vs ascending forest green MF stairs, no text/people), 2026-11-30.
+
+- `images/scss-vs-fixed-deposit-{480,768,1200}.webp` — Generated editorial geometric illustration (taller forest green SCSS pillar with amber quarterly bars next to shorter amber FD pillar, no text/people), 2026-11-30.
+
+- `images/how-to-build-1-crore-corpus-30000-salary-india-{480,768,1200}.webp` — Reused Nifty 50 editorial illustration (geometric staircase), 2026-11-30. *Image quota exhausted; unique illustration to be regenerated next session.*
+- `images/sip-pause-vs-stop-mutual-fund-{480,768,1200}.webp` — Reused SIP pause/resume editorial illustration from G01 batch, 2026-11-30. *Image quota exhausted; unique illustration to be regenerated next session.*

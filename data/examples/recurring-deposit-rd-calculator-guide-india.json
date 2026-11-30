@@ -1,0 +1,29 @@
+{
+  "slug": "recurring-deposit-rd-calculator-guide-india",
+  "po_rd_rate_pct": 6.7,
+  "po_5k_5yr": {
+    "invested": 300000,
+    "maturity": 356829,
+    "interest": 56829
+  },
+  "po_10k_1yr": {
+    "invested": 120000,
+    "maturity": 124420,
+    "interest": 4420
+  },
+  "po_10k_3yr": {
+    "invested": 360000,
+    "maturity": 399492,
+    "interest": 39492
+  },
+  "po_10k_5yr": {
+    "invested": 600000,
+    "maturity": 713658,
+    "interest": 113658
+  },
+  "bank_7pct_10k_5yr": {
+    "invested": 600000,
+    "maturity": 719328,
+    "interest": 119328
+  }
+}

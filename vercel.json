@@ -287,11 +287,6 @@
       "statusCode": 301
     },
     {
-      "source": "/how-to-build-1-crore-corpus-30000-salary-india.html",
-      "destination": "/50000-salary-how-much-save-invest-spend",
-      "statusCode": 301
-    },
-    {
       "source": "/how-to-file-itr-1-sahaj-online.html",
       "destination": "/how-to-file-itr-1-online-salaried-guide",
       "statusCode": 301
@@ -589,16 +584,6 @@
     {
       "source": "/sip-goal-planning-guide",
       "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/sip-pause-vs-stop-vs-continue.html",
-      "destination": "/what-happens-if-you-miss-sip-payment",
-      "statusCode": 301
-    },
-    {
-      "source": "/sip-pause-vs-stop-vs-continue",
-      "destination": "/what-happens-if-you-miss-sip-payment",
       "statusCode": 301
     },
     {
@@ -1212,11 +1197,6 @@
       "statusCode": 301
     },
     {
-      "source": "/post-office-monthly-income-scheme-pomis-guide.html",
-      "destination": "/post-office-time-deposit-potd-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/post-office-time-deposit-potd-guide.html",
       "destination": "/post-office-time-deposit-potd-guide",
       "statusCode": 301
@@ -1349,11 +1329,6 @@
     {
       "source": "/sip-mistakes-to-avoid.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/sip-pause-vs-stop-mutual-fund.html",
-      "destination": "/what-happens-if-you-miss-sip-payment",
       "statusCode": 301
     },
     {
