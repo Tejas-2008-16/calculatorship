@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIP Calculator India — Mutual Fund Return Estimator</title>
+<meta name="description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
+<link rel="canonical" href="https://www.calculatorship.in/sip">
+<meta name="google-site-verification" content="wI-yq01MPBD-S1JZtupXa2CAdSvWceD5Kv0FvPJFDM8">
+<meta name="google-adsense-account" content="ca-pub-7598871729388798">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SIP Calculator India — Mutual Fund Return Estimator">
+<meta property="og:description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
+<meta property="og:url" content="https://www.calculatorship.in/sip">
+<meta property="og:image" content="https://www.calculatorship.in/images/og-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SIP Calculator India — Mutual Fund Return Estimator">
+<meta name="twitter:description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
+<meta name="twitter:image" content="https://www.calculatorship.in/images/og-home.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB']
+});
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP"></script>
+<script>gtag('js', new Date()); gtag('config', 'G-0C93Q0VBQP');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+
+
+</head>
+<body>
+<!--HEADER-->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-logo" href="/" aria-label="Calculatorship Home">
+      <img src="/logo.svg" alt="Calculatorship" width="175" height="30">
+    </a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="true">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="/calculators">Calculators</a>
+      <a href="/blog">Blog</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<!--/HEADER-->
+<main id="main-article">
+
+<div class="container section">
+  <h1>SIP Calculator</h1>
+  <p>Estimate the future value of your monthly Systematic Investment Plan (SIP) in mutual funds.</p>
+  <div class="calc-panel">
+    <div class="calc-inputs">
+      <div class="field"><label for="sip-monthly">Monthly Investment (₹)</label><input type="number" id="sip-monthly" value="10000" min="100" step="500"></div>
+      <div class="field"><label for="sip-rate">Expected Annual Return (%)</label><input type="number" id="sip-rate" value="12" min="1" max="30" step="0.5"></div>
+      <div class="field"><label for="sip-years">Time Period (Years)</label><input type="number" id="sip-years" value="10" min="1" max="40" step="1"></div>
+    </div>
+    <div class="calc-results">
+      <div><div class="result-primary-label">Estimated Total Value</div><div class="result-primary-value" id="sip-total">₹23,23,391</div></div>
+      <div class="result-row"><span>Total Invested</span><strong id="sip-invested">₹12,00,000</strong></div>
+      <div class="result-row"><span>Estimated Returns</span><strong id="sip-gains">₹11,23,391</strong></div>
+      <svg id="sip-chart" viewBox="0 0 400 70" width="400" height="70" aria-label="Invested vs Returns chart"></svg>
+    </div>
+  </div>
+  <h2>Year-by-Year Breakdown</h2>
+  <div class="table-wrap">
+    <table><thead><tr><th>Year</th><th>Invested</th><th>Est. Returns</th><th>Total Value</th></tr></thead><tbody id="sip-table-body"></tbody></table>
+  </div>
+  <h2>How it works</h2>
+  <p>SIP returns are calculated using the standard future value of an annuity-due formula: <code>FV = P &times; [((1 + r)^n - 1) / r] &times; (1 + r)</code>, where <code>P</code> is the monthly instalment, <code>r</code> is the monthly rate of return (annual rate / 12 / 100), and <code>n</code> is the total number of months.</p>
+</div>
+</main>
+<!--FOOTER-->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="site-logo" href="/"><img src="/logo.svg" alt="Calculatorship" width="160" height="28"></a>
+        <p>Free, accurate Indian personal-finance calculators and plain-English guides.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/sip">SIP Calculator</a></li>
+          <li><a href="/emi-calculator">EMI Calculator</a></li>
+          <li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+          <li><a href="/ppf-calculator">PPF Calculator</a></li>
+          <li><a href="/fd-calculator">FD Calculator</a></li>
+          <li><a href="/lumpsum">Lumpsum Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Blog</h3>
+        <ul>
+          <li><a href="/blog#mutual-funds">Mutual Funds &amp; SIP</a></li>
+          <li><a href="/blog#tax-saving">Tax Saving</a></li>
+          <li><a href="/blog#loans-emi">Loans &amp; EMI</a></li>
+          <li><a href="/blog#fixed-income">Fixed Income &amp; Small Savings</a></li>
+          <li><a href="/blog#gold">Gold</a></li>
+          <li><a href="/blog#retirement">Retirement &amp; Planning</a></li>
+          <li><a href="/blog#budgeting">Budgeting &amp; Salary</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/editorial-policy">Editorial Policy</a></li>
+          <li><a href="/corrections">Corrections</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms</a></li>
+          <li><a href="/cookies">Cookie Policy</a></li>
+          <li><a href="/sitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Calculatorship. All rights reserved.</span>
+      <span>Educational information, not personalised advice.</span>
+    </div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+<!--/FOOTER-->
+<script src="/calculators.js" defer></script>
+</body>
+</html>

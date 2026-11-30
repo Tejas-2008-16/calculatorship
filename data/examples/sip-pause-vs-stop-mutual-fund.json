@@ -1,9 +1,0 @@
-{
-  "slug": "sip-pause-vs-stop-mutual-fund",
-  "monthly_sip": 10000,
-  "full_10yr_corpus": 2323391,
-  "paused_3mo_at_yr5_corpus": 2269428,
-  "stopped_at_yr5_grew_60mo": 1498528,
-  "loss_from_pause_vs_full": 53963,
-  "loss_from_stop_vs_full": 824863
-}

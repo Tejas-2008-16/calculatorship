@@ -61,15 +61,55 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "calculatorship.in"
         }
       ],
-      "destination": "https://www.calculatorship.in/:path*",
-      "statusCode": 301
+      "destination": "https://www.calculatorship.in/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/(.*)",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/sip-and-mutual-funds",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/tax-saving",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/loans-and-emi",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/fixed-income-and-small-savings",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/salary-and-budgeting",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/retirement-planning",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/author",
+      "destination": "/about",
+      "permanent": true
     },
     {
       "source": "/index.html",
@@ -749,11 +789,6 @@
     {
       "source": "/atal-pension-yojana-apy-guide.html",
       "destination": "/nps-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/author.html",
-      "destination": "/author",
       "statusCode": 301
     },
     {
@@ -1584,36 +1619,6 @@
     {
       "source": "/why-your-brain-is-your-biggest-investment-enemy",
       "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/sip-and-mutual-funds",
-      "destination": "/guides/sip-and-mutual-funds",
-      "statusCode": 301
-    },
-    {
-      "source": "/tax-saving",
-      "destination": "/guides/tax-planning",
-      "statusCode": 301
-    },
-    {
-      "source": "/loans-and-emi",
-      "destination": "/guides/loans-and-emi",
-      "statusCode": 301
-    },
-    {
-      "source": "/fixed-income-and-small-savings",
-      "destination": "/guides/fd-and-fixed-income",
-      "statusCode": 301
-    },
-    {
-      "source": "/salary-and-budgeting",
-      "destination": "/guides/budgeting-and-salary",
-      "statusCode": 301
-    },
-    {
-      "source": "/retirement-planning",
-      "destination": "/retirement-planning-india",
       "statusCode": 301
     }
   ]
