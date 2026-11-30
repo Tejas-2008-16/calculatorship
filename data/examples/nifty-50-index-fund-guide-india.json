@@ -1,0 +1,67 @@
+{
+  "slug": "nifty-50-index-fund-guide-india",
+  "assumptions": {
+    "gross_equity_cagr_pct": 12.0,
+    "monthly_sip_inr": 10000,
+    "direct_index_ter_pct": 0.2,
+    "regular_index_ter_pct": 0.65,
+    "active_regular_ter_pct": 1.85,
+    "ltcg_rate_pct": 12.5,
+    "ltcg_annual_exemption_inr": 125000,
+    "health_education_cess_pct": 4
+  },
+  "sip_milestones": {
+    "5": {
+      "years": 5,
+      "invested": 600000,
+      "direct_index_0_20_ter": 820324,
+      "regular_index_0_65_ter": 810221,
+      "active_regular_1_85_ter": 784024,
+      "gap_direct_vs_active_regular": 36300,
+      "gap_direct_vs_regular_index": 10103
+    },
+    "10": {
+      "years": 10,
+      "invested": 1200000,
+      "direct_index_0_20_ter": 2295920,
+      "regular_index_0_65_ter": 2235525,
+      "active_regular_1_85_ter": 2083616,
+      "gap_direct_vs_active_regular": 212304,
+      "gap_direct_vs_regular_index": 60395
+    },
+    "15": {
+      "years": 15,
+      "invested": 1800000,
+      "direct_index_0_20_ter": 4950217,
+      "regular_index_0_65_ter": 4742855,
+      "active_regular_1_85_ter": 4237809,
+      "gap_direct_vs_active_regular": 712408,
+      "gap_direct_vs_regular_index": 207362
+    },
+    "20": {
+      "years": 20,
+      "invested": 2400000,
+      "direct_index_0_20_ter": 9724759,
+      "regular_index_0_65_ter": 9153633,
+      "active_regular_1_85_ter": 7808580,
+      "gap_direct_vs_active_regular": 1916179,
+      "gap_direct_vs_regular_index": 571126
+    }
+  },
+  "ltcg_20yr_redemption": {
+    "corpus": 9724759,
+    "invested": 2400000,
+    "capital_gain": 7324759,
+    "exemption": 125000,
+    "taxable_gain": 7199759,
+    "tax_12_5_pct": 899970,
+    "tax_with_4_pct_cess": 935969,
+    "post_tax_corpus": 8788790
+  },
+  "tracking_difference_10yr_5L": {
+    "principal": 500000,
+    "net_11_75_pct": 1518607,
+    "net_11_20_pct": 1445499,
+    "drag_inr": 73108
+  }
+}

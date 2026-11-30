@@ -1,0 +1,33 @@
+{
+  "slug": "how-gold-price-is-decided-in-india-guide",
+  "illustrative_inputs": {
+    "international_spot_usd_per_troy_oz": 2650.0,
+    "usd_inr_exchange_rate": 84.5,
+    "troy_ounce_grams": 31.1035,
+    "customs_bcd_pct": 5.0,
+    "aidc_pct": 1.0,
+    "gst_pct": 3.0
+  },
+  "per_10g_24k_buildup": {
+    "import_parity_base_inr": 71994,
+    "import_duty_6pct_inr": 4320,
+    "landed_pre_gst_inr": 76314,
+    "gst_3pct_inr": 2289,
+    "retail_24k_with_gst_inr": 78603
+  },
+  "jewellery_20g_22k_comparison": {
+    "rate_22k_per_10g_pre_gst": 69904,
+    "gold_value_20g": 139808,
+    "at_10pct_making": {
+      "making_inr": 13981,
+      "gst_3pct_inr": 4614,
+      "total_bill_inr": 158403
+    },
+    "at_20pct_making": {
+      "making_inr": 27962,
+      "gst_3pct_inr": 5033,
+      "total_bill_inr": 172803
+    },
+    "extra_cost_for_20pct_making_inr": 14400
+  }
+}

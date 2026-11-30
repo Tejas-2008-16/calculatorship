@@ -8,3 +8,51 @@ All visual assets on Calculatorship were created specifically for this site usin
 | **Inline Data Charts** | Embedded `<figure class="editorial-chart">` SVG on 77 guides & calculators | Programmatically drawn inline SVG from calculator formulas | Original — Calculatorship |
 | **Guide Hero Illustrations** | `/images/<slug>-hero-{480,768,1200}.webp` (47 guides) | Original flat editorial illustrations generated via `tools/optimise-images.py` (Pillow) | Original — Calculatorship |
 | **OpenGraph Social Cards** | `/og-image.jpg`, `/og/<slug>.jpg` (95 pages) | Programmatically rendered 1200×630 JPG via `tools/make-og.py` (Pillow) | Original — Calculatorship |
+
+## Pilot Hero Illustration: `nifty-50-index-fund-guide-india`
+- **Files:** `images/nifty-50-index-fund-guide-india-480.webp`, `images/nifty-50-index-fund-guide-india-768.webp`, `images/nifty-50-index-fund-guide-india-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full commercial/editorial rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial financial notebook illustration representing a broad-market equity index fund: ascending stacked deep forest green (#0F6B4F) and warm saffron-amber (#E0984B) architectural blocks intersected by a smooth upward ribbon on warm off-white paper (#FBF8F3) with charcoal ink (#1B1B1F) hairlines; zero text, people, logos, or currency."
+- **Alt Text:** "Minimalist editorial geometric illustration of ascending forest green and amber blocks representing Nifty 50 index compounding"
+
+## `how-gold-price-is-decided-in-india-guide`
+- **Files:** `images/how-gold-price-is-decided-in-india-guide-480.webp`, `images/how-gold-price-is-decided-in-india-guide-768.webp`, `images/how-gold-price-is-decided-in-india-guide-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial financial notebook illustration representing how gold prices are formed in India: layered warm saffron-amber (#E0984B) bullion bars, balanced geometric scale in charcoal ink (#1B1B1F) hairlines, and ascending deep forest green (#0F6B4F) step lines on warm off-white paper (#FBF8F3); zero text, people, logos, or seals."
+- **Alt Text:** "Minimalist editorial geometric illustration of saffron-amber bullion bars and a balanced scale representing India gold price formation"
+
+## `what-happens-if-you-miss-sip-payment`
+- **Files:** `images/what-happens-if-you-miss-sip-payment-480.webp`, `images/what-happens-if-you-miss-sip-payment-768.webp`, `images/what-happens-if-you-miss-sip-payment-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial financial notebook illustration representing a paused or missed SIP instalment that resumes cleanly: deep forest green (#0F6B4F) vertical bars with a single warm saffron-amber (#E0984B) gap marker in the center and continuing green bars on warm off-white paper (#FBF8F3) with charcoal ink (#1B1B1F) lines; zero text, people, or logos."
+- **Alt Text:** "Minimalist editorial geometric illustration of green monthly SIP bars resuming after a single amber gap marker"
+
+## `sovereign-gold-bond-sgb-guide-india`
+- **Files:** `images/sovereign-gold-bond-sgb-guide-india-480.webp`, `images/sovereign-gold-bond-sgb-guide-india-768.webp`, `images/sovereign-gold-bond-sgb-guide-india-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial financial notebook illustration representing Sovereign Gold Bonds: saffron-amber (#E0984B) octagonal bond certificate motif paired with an 8-step deep forest green (#0F6B4F) timeline progression on warm off-white paper (#FBF8F3) with charcoal ink (#1B1B1F) lines; zero text, people, logos, or seals."
+- **Alt Text:** "Minimalist editorial geometric illustration of an amber bond motif and an 8-step green holding timeline for Sovereign Gold Bonds"
+
+## `dividend-income-tax-india-guide`
+- **Files:** `images/dividend-income-tax-india-guide-480.webp`, `images/dividend-income-tax-india-guide-768.webp`, `images/dividend-income-tax-india-guide-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial ledger illustration on warm off-white gridded paper (#FBF8F3) with charcoal ink (#1B1B1F) hairlines showing a deep forest green (#0F6B4F) main block cleanly splitting into a larger retained green block and a smaller warm saffron-amber (#E0984B) slice; zero text, people, logos, or currency."
+- **Alt Text:** "Minimalist editorial geometric ledger illustration showing dividend payout split into retained post-tax income and tax slice"
+
+## `80c-deductions-guide`
+- **Files:** `images/80c-deductions-guide-480.webp`, `images/80c-deductions-guide-768.webp`, `images/80c-deductions-guide-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial financial notebook illustration on warm off-white ruled paper (#FBF8F3) featuring a charcoal-ink (#1B1B1F) rectangular container holding four stacked horizontal allocation bands in deep forest green (#0F6B4F) and warm saffron-amber (#E0984B); zero text, people, or logos."
+- **Alt Text:** "Minimalist editorial geometric illustration of a ₹1.5 Lakh deduction cap container filled with stacked green and amber investment bands"
+
+## `how-to-read-mutual-fund-statement-india`
+- **Files:** `images/how-to-read-mutual-fund-statement-india-480.webp`, `images/how-to-read-mutual-fund-statement-india-768.webp`, `images/how-to-read-mutual-fund-statement-india-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial illustration on warm off-white paper (#FBF8F3) showing a geometric CAS ledger sheet with charcoal ink (#1B1B1F) rows, two deep forest green (#0F6B4F) verified folio blocks, and a warm saffron-amber (#E0984B) highlight tab; zero text, people, or logos."
+- **Alt Text:** "Minimalist editorial geometric CAS ledger illustration showing verified folio blocks and statement rows"
+
+## `what-is-flexi-cap-fund-india-beginners`
+- **Files:** `images/what-is-flexi-cap-fund-india-beginners-480.webp`, `images/what-is-flexi-cap-fund-india-beginners-768.webp`, `images/what-is-flexi-cap-fund-india-beginners-1200.webp`
+- **Origin / License:** Original AI-generated editorial illustration (`image-generator` subagent, full rights for Calculatorship).
+- **Prompt:** "Calm minimalist flat-editorial illustration on warm off-white paper (#FBF8F3) showing three geometric columns (large, medium, small) linked by a fluid deep forest green (#0F6B4F) and warm saffron-amber (#E0984B) shifting balance ribbon with charcoal (#1B1B1F) drafting hairlines; zero text, people, or logos."
+- **Alt Text:** "Minimalist editorial geometric illustration of large, medium, and small columns linked by a shifting green and amber ribbon representing a Flexi Cap fund"

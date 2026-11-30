@@ -1,0 +1,39 @@
+{
+  "slug": "what-is-flexi-cap-fund-india-beginners",
+  "assumptions": {
+    "monthly_sip_inr": 10000,
+    "gross_cagr_pct": 12.0,
+    "direct_ter_pct": 0.65,
+    "regular_ter_pct": 1.75
+  },
+  "sip_milestones": {
+    "10": {
+      "years": 10,
+      "invested_inr": 1200000,
+      "direct_0_65_ter_inr": 2235525,
+      "regular_1_75_ter_inr": 2095787,
+      "ter_drag_inr": 139738
+    },
+    "15": {
+      "years": 15,
+      "invested_inr": 1800000,
+      "direct_0_65_ter_inr": 4742855,
+      "regular_1_75_ter_inr": 4277392,
+      "ter_drag_inr": 465463
+    },
+    "20": {
+      "years": 20,
+      "invested_inr": 2400000,
+      "direct_0_65_ter_inr": 9153633,
+      "regular_1_75_ter_inr": 7911575,
+      "ter_drag_inr": 1242058
+    }
+  },
+  "ltcg_15yr_redemption": {
+    "corpus_inr": 4742855,
+    "invested_inr": 1800000,
+    "capital_gain_inr": 2942855,
+    "ltcg_tax_incl_cess_inr": 366321,
+    "post_tax_corpus_inr": 4376534
+  }
+}
