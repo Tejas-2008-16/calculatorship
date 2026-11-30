@@ -23,12 +23,11 @@
 <meta content="GST Calculator India: Inclusive &amp; Exclusive Tax Slabs Tool" name="twitter:title"/>
 <meta content="Free GST calculator India for 0%, 5%, 12%, 18%, and 28% tax slabs. Compute GST-inclusive and GST-exclusive invoice totals with CGST, SGST, and IGST splits." name="twitter:description"/>
 <meta content="#FBF8F3" name="theme-color"/>
-<link as="font" crossorigin="" href="/fonts/inter.woff2" rel="preload" type="font/woff2"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
 <noscript></noscript>
-<link href="/css/style.css" rel="stylesheet"/>
+<link href="/style.css" rel="stylesheet"/>
 <!-- Google Analytics 4 (GA4) -->
 <script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
 <script>
@@ -132,26 +131,23 @@
   ]
 }</script>
 <meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="GST Calculator India: Inclusive &amp; Exclusive Tax Slabs Tool" property="og:image:alt"/><link href="/site.webmanifest" rel="manifest"/></head>
-<body>
+<body><!--HEADER-->
 <header class="site-header">
-<div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/"><img alt="Calculatorship" class="brand-logo" height="32" src="/logo.svg" width="187"/></a>
-<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
+<div class="container header-inner">
+<a aria-label="Calculatorship Home" class="site-logo" href="/">
+<img alt="Calculatorship" height="30" src="/logo.svg" width="175"/>
+</a>
+<button aria-controls="site-nav" aria-expanded="true" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
+<nav aria-label="Main navigation" class="site-nav" id="site-nav">
 <a href="/calculators">Calculators</a>
-<a href="/guides/tax-planning">Tax</a>
-<a href="/guides/sip-and-mutual-funds">SIP &amp; MF</a>
-<a href="/blog">Guides</a>
+<a href="/blog">Blog</a>
 <a href="/about">About</a>
+<a href="/contact">Contact</a>
 </nav>
-<div class="header-actions">
-<button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search (/)" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-<span>Search</span>
-</button>
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
-</div>
 </div>
 </header>
+<!--/HEADER-->
+
 <section class="breadcrumb-bar">
 <nav aria-label="Breadcrumbs" class="breadcrumb">
 <ol>
@@ -161,13 +157,13 @@
 </ol>
 </nav>
 </section>
-<main class="page-wrap" id="main-article" style="max-width:1100px; margin:0 auto; padding:32px 24px 60px;">
-<noscript><p class="noscript-note" style="padding:0.75rem 1rem; background:var(--bg-band); border-left:3px solid var(--brand-secondary); margin:1rem 0;">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
-<section class="calc-hero calc-hero--compact" style="margin-bottom:2rem;">
-<h1 style="font-size:2.2rem; font-weight:800; color:var(--text-primary); margin-bottom:0.5rem;">GST Calculator India (Inclusive &amp; Exclusive)</h1>
-<div class="key-numbers-box" style="background:var(--bg-band); border:1px solid var(--border-soft); border-radius:8px; padding:1rem 1.25rem; margin:1rem 0 1.5rem;"><p style="margin:0; font-size:0.92rem;"><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.gst.gov.in" rel="noopener noreferrer" target="_blank">Official GSTN Portal &amp; Return Filing</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>GST Calculator India (Inclusive &amp; Exclusive)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.gst.gov.in" rel="noopener noreferrer" target="_blank">Official GSTN Portal &amp; Return Filing</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
 <p class="article-byline">
-<span>Written by <a href="/author">Tejas Waghmare</a></span>
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
 <span>Published: February 2026</span>
 <span>Last reviewed: 23 November 2026</span>
 <span>Tax Code: Central Goods and Services Tax (CGST) Act, 2017</span>
@@ -180,82 +176,82 @@
   </p>
 </section>
 <!-- Interactive Calculator Widget -->
-<div class="calc-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:2rem; background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:12px; padding:2rem; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05); margin-bottom:3rem;">
+<div class="calc-grid">
 <div class="calc-inputs">
-<h2 style="font-size:1.3rem; font-weight:700; color:var(--text-primary); margin-bottom:1.5rem;">Transaction &amp; Tax Parameters</h2>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="gst-amount" style="font-weight:600; font-size:0.95rem;">Transaction Amount (₹)</label>
-<input id="gst-amount" inputmode="numeric" max="10000000" min="100" step="500" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="10000"/>
+<h2>Transaction &amp; Tax Parameters</h2>
+<div>
+<div>
+<label for="gst-amount">Transaction Amount (₹)</label>
+<input id="gst-amount" inputmode="numeric" max="10000000" min="100" step="500" type="number" value="10000"/>
 </div>
-<input id="gst-amount-slider" max="10000000" min="100" step="500" style="width:100%; accent-color:var(--accent);" type="range" value="10000"/>
+<input id="gst-amount-slider" max="10000000" min="100" step="500" type="range" value="10000"/>
 </div>
-<div style="margin-bottom:1.5rem;">
-<label style="font-weight:600; font-size:0.95rem; display:block; margin-bottom:0.5rem;">GST Rate Slab</label>
-<div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-<button class="gst-rate-btn" data-rate="5" style="padding:0.5rem 1rem; border:1px solid var(--border-medium); border-radius:6px; background:var(--bg-surface); font-weight:700; cursor:pointer;" type="button">5%</button>
-<button class="gst-rate-btn" data-rate="12" style="padding:0.5rem 1rem; border:1px solid var(--border-medium); border-radius:6px; background:var(--bg-surface); font-weight:700; cursor:pointer;" type="button">12%</button>
-<button class="gst-rate-btn active" data-rate="18" style="padding:0.5rem 1rem; border:1px solid var(--accent); border-radius:6px; background:var(--accent); color:var(--bg-surface); font-weight:700; cursor:pointer;" type="button">18%</button>
-<button class="gst-rate-btn" data-rate="28" style="padding:0.5rem 1rem; border:1px solid var(--border-medium); border-radius:6px; background:var(--bg-surface); font-weight:700; cursor:pointer;" type="button">28%</button>
+<div>
+<label>GST Rate Slab</label>
+<div>
+<button class="gst-rate-btn" data-rate="5" type="button">5%</button>
+<button class="gst-rate-btn" data-rate="12" type="button">12%</button>
+<button class="gst-rate-btn active" data-rate="18" type="button">18%</button>
+<button class="gst-rate-btn" data-rate="28" type="button">28%</button>
 </div>
 </div>
-<div style="margin-bottom:1.5rem;">
-<label style="font-weight:600; font-size:0.95rem; display:block; margin-bottom:0.5rem;">Calculation Type</label>
-<div style="display:flex; gap:1rem;">
-<label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+<div>
+<label>Calculation Type</label>
+<div>
+<label>
 <input checked="" name="gst-type" type="radio" value="exclusive"/> <strong>Exclusive (Add GST)</strong>
 </label>
-<label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+<label>
 <input name="gst-type" type="radio" value="inclusive"/> <strong>Inclusive (Extract GST)</strong>
 </label>
 </div>
 </div>
 </div>
-<section aria-live="polite" class="calc-results" style="background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:10px; padding:1.75rem; display:flex; flex-direction:column; justify-content:space-between;">
+<section aria-live="polite" class="calc-results">
 <div>
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-bottom:1.25rem;">Invoice Breakdown</h3>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Net Pre-Tax Value</span>
-<span id="res-gst-net" style="font-weight:700; color:var(--text-primary);">₹10,000</span>
+<h3>Invoice Breakdown</h3>
+<div>
+<span>Net Pre-Tax Value</span>
+<span id="res-gst-net">₹10,000</span>
 </div>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">CGST Portion</span>
-<span id="res-gst-cgst" style="font-weight:700; color:var(--accent);">₹900</span>
+<div>
+<span>CGST Portion</span>
+<span id="res-gst-cgst">₹900</span>
 </div>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">SGST Portion</span>
-<span id="res-gst-sgst" style="font-weight:700; color:var(--accent);">₹900</span>
+<div>
+<span>SGST Portion</span>
+<span id="res-gst-sgst">₹900</span>
 </div>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Total GST Tax Amount</span>
-<span id="res-gst-tax" style="font-weight:700; color:var(--accent);">₹1,800</span>
+<div>
+<span>Total GST Tax Amount</span>
+<span id="res-gst-tax">₹1,800</span>
 </div>
-<div style="margin-bottom:1.25rem; display:flex; justify-content:space-between; align-items:baseline;">
-<span style="color:var(--text-primary); font-weight:700; font-size:1.1rem;">Total Invoice Amount</span>
-<span id="res-gst-total" style="font-size:1.8rem; font-weight:800; color:var(--accent);">₹11,800</span>
+<div>
+<span>Total Invoice Amount</span>
+<span id="res-gst-total">₹11,800</span>
 </div>
 </div>
-<div class="callout-box callout-box--success" style="margin:12px 0 0; padding:0.75rem; font-size:0.85rem; text-align:center;">
+<div class="callout-box callout-box--success">
       Intra-state split: 50% CGST + 50% SGST. Inter-state: 100% IGST.
     </div>
 </section>
 </div>
 <!-- Deep Dive Guide -->
-<article class="calc-guide-content" style="line-height:1.75; font-size:1.02rem; color:var(--text-secondary);">
-<h2 style="font-size:1.5rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">The Core GST Mathematical Formulas</h2>
+<article class="calc-guide-content">
+<h2>The Core GST Mathematical Formulas</h2>
 <p><strong>1. GST Exclusive (Adding GST to Base Cost):</strong></p>
-<div style="background:var(--bg-subtle); border:1px solid var(--border-medium); border-radius:8px; padding:1.25rem; font-family:monospace; font-size:1.05rem; color:var(--text-primary); margin:1rem 0;">
+<div>
     GST Amount = Base Value * (GST Rate / 100)<br/>
     Total Invoice Value = Base Value + GST Amount
   </div>
 <p><strong>2. GST Inclusive (Extracting GST from Gross Price):</strong></p>
-<div style="background:var(--bg-subtle); border:1px solid var(--border-medium); border-radius:8px; padding:1.25rem; font-family:monospace; font-size:1.05rem; color:var(--text-primary); margin:1rem 0;">
+<div>
     GST Amount = Total Value - [Total Value / (1 + GST Rate / 100)]<br/>
     Net Base Value = Total Value - GST Amount
   </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">2 Worked Mathematical Examples in Rupees</h2>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 1: Software Consultancy Billing (Exclusive 18%)</h3>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Software Consultancy Billing (Exclusive 18%)</h3>
 <p>A web developer in Maharashtra invoices a Mumbai client for <strong>₹1,00,000</strong> plus 18% GST (Intra-state transaction).</p>
 <ul>
 <li>Net Base Value = ₹1,00,000</li>
@@ -265,8 +261,8 @@
 <li>Gross Invoice Amount = <strong>₹1,18,000</strong></li>
 </ul>
 </div>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 2: Consumer Electronics Purchase (Inclusive 18%)</h3>
+<div>
+<h3>Example 2: Consumer Electronics Purchase (Inclusive 18%)</h3>
 <p>A consumer purchases a smartphone at an MRP of <strong>₹23,600</strong> including 18% GST.</p>
 <ul>
 <li>Net Base Value = ₹23,600 / 1.18 = <strong>₹20,000</strong></li>
@@ -274,50 +270,50 @@
 <li>CGST Component = ₹1,800; SGST Component = ₹1,800.</li>
 </ul>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">GST Rate Slabs in India</h2>
-<div style="overflow-x:auto; margin:1rem 0;">
+<h2>GST Rate Slabs in India</h2>
+<div>
 <figure class="table-wrapper">
-<table style="width:100%; border-collapse:collapse; background:var(--bg-surface); border:1px solid var(--border-soft); font-size:0.95rem;">
+<table>
 <th ead="" scope="col">
-<tr style="background:var(--bg-subtle); border-bottom:2px solid var(--border-medium); text-align:left;">
-<th scope="col" style="padding:0.75rem 1rem;">Rate Slab</th>
-<th scope="col" style="padding:0.75rem 1rem;">Key Product Categories Covered</th>
-<th scope="col" style="padding:0.75rem 1rem;">Intra-State Split</th>
+<tr>
+<th scope="col">Rate Slab</th>
+<th scope="col">Key Product Categories Covered</th>
+<th scope="col">Intra-State Split</th>
 </tr>
 <tbody>
-<tr style="border-bottom:1px solid var(--border-soft);">
-<td style="padding:0.75rem 1rem; font-weight:700;">0% (Nil)</td>
-<td style="padding:0.75rem 1rem;">Unbranded food grains, fresh vegetables, milk, salt, healthcare</td>
-<td style="padding:0.75rem 1rem;">0% CGST + 0% SGST</td>
-</tr>
-<tr style="border-bottom:1px solid var(--border-soft);">
-<td style="padding:0.75rem 1rem; font-weight:700;">5%</td>
-<td style="padding:0.75rem 1rem;">Packaged staples, medicines, transport services, economy air travel</td>
-<td style="padding:0.75rem 1rem;">2.5% CGST + 2.5% SGST</td>
-</tr>
-<tr style="border-bottom:1px solid var(--border-soft);">
-<td style="padding:0.75rem 1rem; font-weight:700;">12%</td>
-<td style="padding:0.75rem 1rem;">Processed food items, computers, diagnostic kits, business hotels</td>
-<td style="padding:0.75rem 1rem;">6.0% CGST + 6.0% SGST</td>
-</tr>
-<tr style="border-bottom:1px solid var(--border-soft); background:#f0fdf4;">
-<td style="padding:0.75rem 1rem; font-weight:700; color:#166534;">18% (Standard)</td>
-<td style="padding:0.75rem 1rem; color:#166534;">Software services, IT consulting, telecom, banking, consumer goods</td>
-<td style="padding:0.75rem 1rem; color:#166534; font-weight:700;">9.0% CGST + 9.0% SGST</td>
+<tr>
+<td>0% (Nil)</td>
+<td>Unbranded food grains, fresh vegetables, milk, salt, healthcare</td>
+<td>0% CGST + 0% SGST</td>
 </tr>
 <tr>
-<td style="padding:0.75rem 1rem; font-weight:700;">28%</td>
-<td style="padding:0.75rem 1rem;">Automobiles, luxury items, tobacco, cement, aerated drinks (+ cess)</td>
-<td style="padding:0.75rem 1rem;">14.0% CGST + 14.0% SGST</td>
+<td>5%</td>
+<td>Packaged staples, medicines, transport services, economy air travel</td>
+<td>2.5% CGST + 2.5% SGST</td>
+</tr>
+<tr>
+<td>12%</td>
+<td>Processed food items, computers, diagnostic kits, business hotels</td>
+<td>6.0% CGST + 6.0% SGST</td>
+</tr>
+<tr>
+<td>18% (Standard)</td>
+<td>Software services, IT consulting, telecom, banking, consumer goods</td>
+<td>9.0% CGST + 9.0% SGST</td>
+</tr>
+<tr>
+<td>28%</td>
+<td>Automobiles, luxury items, tobacco, cement, aerated drinks (+ cess)</td>
+<td>14.0% CGST + 14.0% SGST</td>
 </tr>
 </tbody>
 </th></table>
 </figure>
-<p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.5rem;">Source: Goods and Services Tax Council (GST Council) Rate Schedules.  (Rates verified November 2026.)</p>
+<p>Source: Goods and Services Tax Council (GST Council) Rate Schedules.  (Rates verified November 2026.)</p>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">CGST + SGST vs. IGST: How Indian GST Invoices Split Tax</h2>
+<h2>CGST + SGST vs. IGST: How Indian GST Invoices Split Tax</h2>
 <p>When using a <strong>GST calculator India</strong> for billing or accounting, the total tax rate stays identical, but the invoice line items depend on whether the buyer and seller are in the same state or different states:</p>
-<div style="overflow-x:auto; margin:1.25rem 0 2rem;">
+<div>
 <figure class="table-wrapper">
 <table>
 <th ead="" scope="col">
@@ -351,50 +347,50 @@
 </figure>
 </div>
 <p>Registered businesses claiming <strong>Input Tax Credit (ITC)</strong> always record the pre-tax base value separately from GST so they can offset GST paid on purchases against GST collected on sales when filing GSTR-3B.</p>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">3 Common Mistakes When Calculating GST</h2>
-<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem; margin-bottom:2rem;">
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">1. Applying Exclusive Rates to MRP</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">In India, Maximum Retail Price (MRP) is statutorily inclusive of all taxes. Adding 18% on top of an MRP invoice is illegal under the Legal Metrology Act.</p>
+<h2>3 Common Mistakes When Calculating GST</h2>
+<div>
+<div>
+<h3>1. Applying Exclusive Rates to MRP</h3>
+<p>In India, Maximum Retail Price (MRP) is statutorily inclusive of all taxes. Adding 18% on top of an MRP invoice is illegal under the Legal Metrology Act.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">2. Confusing CGST/SGST with IGST</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">If the supplier and place of supply are in different states, charging CGST and SGST is incorrect. You must charge IGST; otherwise, your client cannot claim Input Tax Credit.</p>
+<div>
+<h3>2. Confusing CGST/SGST with IGST</h3>
+<p>If the supplier and place of supply are in different states, charging CGST and SGST is incorrect. You must charge IGST; otherwise, your client cannot claim Input Tax Credit.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">3. Overlooking Composition Scheme Limits</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">Small businesses enrolled in the Composition Scheme pay a flat 1% to 6% tax on turnover and are legally prohibited from collecting GST from customers or issuing tax invoices.</p>
-</div>
-</div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Frequently Asked Questions (FAQs)</h2>
-<div style="margin-bottom:2rem;">
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">What is the threshold for mandatory GST registration?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">The threshold turnover is ₹40 Lakh for businesses dealing strictly in goods (₹20 Lakh in special category states) and ₹20 Lakh for service providers (₹10 Lakh in special category states).</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">How does Input Tax Credit (ITC) work?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">When you sell goods or services, you can offset the GST you paid on business purchases (input tax) against the GST you collect from customers (output tax), remitting only the net difference to the government.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">What is the difference between GST exemption and Zero-rated supplies?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Exempt supplies (like fresh milk) carry 0% GST and businesses cannot claim ITC on inputs. Zero-rated supplies (exports and SEZ deliveries) carry 0% GST but allow full refund of input taxes.</p>
+<div>
+<h3>3. Overlooking Composition Scheme Limits</h3>
+<p>Small businesses enrolled in the Composition Scheme pay a flat 1% to 6% tax on turnover and are legally prohibited from collecting GST from customers or issuing tax invoices.</p>
 </div>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Authoritative Sources &amp; References</h2>
-<ul style="font-size:0.95rem; line-height:1.7;">
-<li>Goods and Services Tax Portal: <a href="https://www.gst.gov.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Official GSTN Portal &amp; Return Filing</a></li>
-<li>Central Board of Indirect Taxes and Customs (CBIC): <a href="https://www.cbic.gov.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Statutory GST Tariff &amp; Notifications</a></li>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>What is the threshold for mandatory GST registration?</h3>
+<p>The threshold turnover is ₹40 Lakh for businesses dealing strictly in goods (₹20 Lakh in special category states) and ₹20 Lakh for service providers (₹10 Lakh in special category states).</p>
+</div>
+<div>
+<h3>How does Input Tax Credit (ITC) work?</h3>
+<p>When you sell goods or services, you can offset the GST you paid on business purchases (input tax) against the GST you collect from customers (output tax), remitting only the net difference to the government.</p>
+</div>
+<div>
+<h3>What is the difference between GST exemption and Zero-rated supplies?</h3>
+<p>Exempt supplies (like fresh milk) carry 0% GST and businesses cannot claim ITC on inputs. Zero-rated supplies (exports and SEZ deliveries) carry 0% GST but allow full refund of input taxes.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Goods and Services Tax Portal: <a href="https://www.gst.gov.in" rel="noopener noreferrer" target="_blank">Official GSTN Portal &amp; Return Filing</a></li>
+<li>Central Board of Indirect Taxes and Customs (CBIC): <a href="https://www.cbic.gov.in" rel="noopener noreferrer" target="_blank">Statutory GST Tariff &amp; Notifications</a></li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Related Financial Calculators &amp; Guides</h2>
-<div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1rem;">
-<a href="/advance-tax-india-guide" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Advance Tax Guide</a>
-<a href="/in-hand-salary-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">In-Hand Salary Calculator</a>
-<a href="/income-tax-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Income Tax Calculator</a>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/advance-tax-india-guide">Advance Tax Guide</a>
+<a href="/in-hand-salary-calculator">In-Hand Salary Calculator</a>
+<a href="/income-tax-calculator">Income Tax Calculator</a>
 </div>
 <div class="author-bio-card">
 <div class="author-bio-header">
-<div class="author-avatar" style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg, var(--accent), #009B72); color:var(--bg-surface); font-size:1.35rem; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0;">T</div>
+<div class="author-avatar">T</div>
 <div>
 <h3 class="author-name">Tejas Waghmare</h3>
 <p class="author-title">Founder &amp; Creator, Calculatorship</p>
@@ -404,8 +400,8 @@
 <p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
 </div>
 </article>
-<section class="info-section-card" style="margin-top:1.5rem;"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
-<figure class="editorial-chart" style="margin:1.75rem 0; padding:1rem; background:var(--bg-band); border:1px solid var(--border-soft); border-radius:var(--radius-lg);">
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
 <svg aria-label="SIP Compounding Growth at ₹10,000/month (12% p.a.)" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 600 208">
 <title>SIP Compounding Growth at ₹10,000/month (12% p.a.)</title><desc>Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20.</desc>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Year 5</text>
@@ -424,73 +420,20 @@
 <rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
 <rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="146"></rect>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹99.91L</text>
-</svg><figcaption style="margin-top:8px; font-size:0.875rem; color:var(--text-secondary);">Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
-<section class="updates-corrections" style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-soft); font-size:0.9rem; color:var(--text-muted);"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+</svg><figcaption>Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
 </main>
-<section class="official-sources" style="margin:2.5rem 0; padding:1.5rem; background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:8px;">
-<h2 style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-top:0;">Official Sources &amp; Regulatory References</h2>
-<ul style="margin:0; padding-left:1.25rem; color:var(--text-secondary); line-height:1.8;">
-<li><strong>Central Goods and Services Tax Act, 2017 &amp; Rate Schedules:</strong> Central Board of Indirect Taxes and Customs (CBIC) (<a href="https://www.cbic.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">cbic.gov.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>GST Council Decisions &amp; Rate Classifications:</strong> GST Council of India (<a href="https://gstcouncil.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">gstcouncil.gov.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>GST Portal &amp; Invoicing Guidelines:</strong> Goods and Services Tax Network (<a href="https://www.gst.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">gst.gov.in</a>). Accessed: 23 November 2026.</li>
-</ul>
-</section>
-<footer class="site-footer">
-<div class="footer-inner">
-<div class="footer-grid">
-<section class="footer-brand">
-<a aria-label="Calculatorship Homepage" class="footer-brand-link" href="/"><img alt="Calculatorship" class="footer-logo" height="30" src="/logo.svg" width="175"/></a>
-<p class="footer-tagline">Independent Indian personal-finance calculators and verified tax, SIP, and savings guides—computed privately in your browser.</p>
-<p class="footer-source-note">Rates &amp; rules verified against Income Tax Dept, RBI, SEBI, AMFI &amp; EPFO.</p>
-</section>
-<section class="footer-col">
-<h3>Calculators</h3>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
 <ul>
-<li><a href="/">SIP Calculator</a></li>
-<li><a href="/step-up">Step-Up SIP</a></li>
-<li><a href="/ppf-calculator">PPF Calculator</a></li>
-<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
-<li><a href="/emi-calculator">Home Loan EMI</a></li>
-<li><a href="/calculators">All Calculators</a></li>
+<li><strong>Central Goods and Services Tax Act, 2017 &amp; Rate Schedules:</strong> Central Board of Indirect Taxes and Customs (CBIC) (<a href="https://www.cbic.gov.in" rel="noopener noreferrer" target="_blank">cbic.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>GST Council Decisions &amp; Rate Classifications:</strong> GST Council of India (<a href="https://gstcouncil.gov.in" rel="noopener noreferrer" target="_blank">gstcouncil.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>GST Portal &amp; Invoicing Guidelines:</strong> Goods and Services Tax Network (<a href="https://www.gst.gov.in" rel="noopener noreferrer" target="_blank">gst.gov.in</a>). Accessed: 23 November 2026.</li>
 </ul>
 </section>
-<section class="footer-col">
-<h3>Topic Hubs</h3>
-<ul>
-<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
-<li><a href="/guides/tax-planning">Tax Planning</a></li>
-<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
-<li><a href="/guides/gold-and-sgb">Gold &amp; SGB</a></li>
-<li><a href="/guides/loans-and-emi">Loans &amp; EMI</a></li>
-<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Transparency</h3>
-<ul>
-<li><a href="/about">About</a></li>
-<li><a href="/author">Author</a></li>
-<li><a href="/editorial-policy">Editorial Policy</a></li>
-<li><a href="/corrections">Corrections</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/sitemap">Sitemap</a></li>
-</ul>
-</section>
-</div>
-<div class="footer-bottom">
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice.</p>
-<nav aria-label="Legal Links" class="footer-legal-links">
-<a href="/privacy">Privacy Policy</a>
-<a href="/cookies">Cookie Policy</a>
-<a href="/terms">Terms</a>
-<a href="/disclaimer">Disclaimer</a>
-</nav>
-</div>
-</div>
-</footer>
+
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
-<script defer="" src="/theme.js?v=8.0"></script>
 <aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
 <section class="cs-cookie-inner">
 <p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
@@ -574,5 +517,56 @@
     calculate();
   })();
 </script>
-</body>
+<!--FOOTER-->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<a class="site-logo" href="/"><img alt="Calculatorship" height="28" src="/logo.svg" width="160"/></a>
+<p>Free, accurate Indian personal-finance calculators and plain-English guides.</p>
+</div>
+<div class="footer-col">
+<h3>Calculators</h3>
+<ul>
+<li><a href="/sip">SIP Calculator</a></li>
+<li><a href="/emi-calculator">EMI Calculator</a></li>
+<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/fd-calculator">FD Calculator</a></li>
+<li><a href="/lumpsum">Lumpsum Calculator</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Blog</h3>
+<ul>
+<li><a href="/blog#mutual-funds">Mutual Funds &amp; SIP</a></li>
+<li><a href="/blog#tax-saving">Tax Saving</a></li>
+<li><a href="/blog#loans-emi">Loans &amp; EMI</a></li>
+<li><a href="/blog#fixed-income">Fixed Income &amp; Small Savings</a></li>
+<li><a href="/blog#gold">Gold</a></li>
+<li><a href="/blog#retirement">Retirement &amp; Planning</a></li>
+<li><a href="/blog#budgeting">Budgeting &amp; Salary</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Company</h3>
+<ul>
+<li><a href="/editorial-policy">Editorial Policy</a></li>
+<li><a href="/corrections">Corrections</a></li>
+<li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/privacy">Privacy Policy</a></li>
+<li><a href="/terms">Terms</a></li>
+<li><a href="/cookies">Cookie Policy</a></li>
+<li><a href="/sitemap">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Calculatorship. All rights reserved.</span>
+<span>Educational information, not personalised advice.</span>
+</div>
+</div>
+</footer>
+<script defer="" src="/site.js"></script>
+<!--/FOOTER--></body>
 </html>

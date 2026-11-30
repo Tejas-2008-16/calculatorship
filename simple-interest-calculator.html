@@ -23,12 +23,11 @@
 <meta content="Simple Interest Calculator India: SI Formula &amp; Loan Math" name="twitter:title"/>
 <meta content="Free simple interest calculator India using the P x R x T / 100 formula to compute flat interest and maturity totals for loans, bills, and short notes." name="twitter:description"/>
 <meta content="#FBF8F3" name="theme-color"/>
-<link as="font" crossorigin="" href="/fonts/inter.woff2" rel="preload" type="font/woff2"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
 <noscript></noscript>
-<link href="/css/style.css" rel="stylesheet"/>
+<link href="/style.css" rel="stylesheet"/>
 <!-- Google Analytics 4 (GA4) -->
 <script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
 <script>
@@ -132,26 +131,23 @@
   ]
 }</script>
 <meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Simple Interest Calculator India: SI Formula &amp; Loan Math" property="og:image:alt"/><link href="/site.webmanifest" rel="manifest"/></head>
-<body>
+<body><!--HEADER-->
 <header class="site-header">
-<div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/"><img alt="Calculatorship" class="brand-logo" height="32" src="/logo.svg" width="187"/></a>
-<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
+<div class="container header-inner">
+<a aria-label="Calculatorship Home" class="site-logo" href="/">
+<img alt="Calculatorship" height="30" src="/logo.svg" width="175"/>
+</a>
+<button aria-controls="site-nav" aria-expanded="true" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
+<nav aria-label="Main navigation" class="site-nav" id="site-nav">
 <a href="/calculators">Calculators</a>
-<a href="/guides/tax-planning">Tax</a>
-<a href="/guides/sip-and-mutual-funds">SIP &amp; MF</a>
-<a href="/blog">Guides</a>
+<a href="/blog">Blog</a>
 <a href="/about">About</a>
+<a href="/contact">Contact</a>
 </nav>
-<div class="header-actions">
-<button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search (/)" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-<span>Search</span>
-</button>
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
-</div>
 </div>
 </header>
+<!--/HEADER-->
+
 <section class="breadcrumb-bar">
 <nav aria-label="Breadcrumbs" class="breadcrumb">
 <ol>
@@ -161,13 +157,13 @@
 </ol>
 </nav>
 </section>
-<main class="page-wrap" id="main-article" style="max-width:1100px; margin:0 auto; padding:32px 24px 60px;">
-<noscript><p class="noscript-note" style="padding:0.75rem 1rem; background:var(--bg-band); border-left:3px solid var(--brand-secondary); margin:1rem 0;">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
-<section class="calc-hero calc-hero--compact" style="margin-bottom:2rem;">
-<h1 style="font-size:2.2rem; font-weight:800; color:var(--text-primary); margin-bottom:0.5rem;">Simple Interest Calculator India</h1>
-<div class="key-numbers-box" style="background:var(--bg-band); border:1px solid var(--border-soft); border-radius:8px; padding:1rem 1.25rem; margin:1rem 0 1.5rem;"><p style="margin:0; font-size:0.92rem;"><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Treasury Bill Yield Guidelines &amp; Money Market Operations</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>Simple Interest Calculator India</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Treasury Bill Yield Guidelines &amp; Money Market Operations</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
 <p class="article-byline">
-<span>Written by <a href="/author">Tejas Waghmare</a></span>
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
 <span>Published: February 2026</span>
 <span>Last reviewed: 23 November 2026</span>
 <span>Loan Mathematics: Formula SI = (P×R×T)/100 &amp; Flat vs Reducing APR</span>
@@ -180,65 +176,65 @@
   </p>
 </section>
 <!-- Interactive Calculator Widget -->
-<div class="calc-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:2rem; background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:12px; padding:2rem; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05); margin-bottom:3rem;">
+<div class="calc-grid">
 <div class="calc-inputs">
-<h2 style="font-size:1.3rem; font-weight:700; color:var(--text-primary); margin-bottom:1.5rem;">Configure Loan &amp; Principal Parameters</h2>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="si-principal" style="font-weight:600; font-size:0.95rem;">Principal Amount (₹)</label>
-<input id="si-principal" inputmode="numeric" max="10000000" min="1000" step="5000" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="100000"/>
-</div>
-<input id="si-principal-slider" max="10000000" min="1000" step="5000" style="width:100%; accent-color:var(--accent);" type="range" value="100000"/>
-</div>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="si-rate" style="font-weight:600; font-size:0.95rem;">Annual Interest Rate (% per annum)</label>
-<input id="si-rate" inputmode="decimal" max="36" min="1" step="0.25" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="8.0"/>
-</div>
-<input id="si-rate-slider" max="36" min="1" step="0.25" style="width:100%; accent-color:var(--accent);" type="range" value="8.0"/>
-</div>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="si-tenure" style="font-weight:600; font-size:0.95rem;">Tenure (Years)</label>
-<input id="si-tenure" inputmode="numeric" max="30" min="0.25" step="0.25" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="3"/>
-</div>
-<input id="si-tenure-slider" max="30" min="0.25" step="0.25" style="width:100%; accent-color:var(--accent);" type="range" value="3"/>
-</div>
-</div>
-<section aria-live="polite" class="calc-results" style="background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:10px; padding:1.75rem; display:flex; flex-direction:column; justify-content:space-between;">
+<h2>Configure Loan &amp; Principal Parameters</h2>
 <div>
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-bottom:1.25rem;">Simulation Results</h3>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Principal Amount</span>
-<span id="res-si-principal" style="font-weight:700; color:var(--text-primary);">₹1,00,000</span>
+<div>
+<label for="si-principal">Principal Amount (₹)</label>
+<input id="si-principal" inputmode="numeric" max="10000000" min="1000" step="5000" type="number" value="100000"/>
 </div>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Total Simple Interest</span>
-<span id="res-si-interest" style="font-weight:700; color:var(--accent);">₹24,000</span>
+<input id="si-principal-slider" max="10000000" min="1000" step="5000" type="range" value="100000"/>
 </div>
-<div style="margin-bottom:1.25rem; display:flex; justify-content:space-between; align-items:baseline;">
-<span style="color:var(--text-primary); font-weight:700; font-size:1.1rem;">Total Repayment / Maturity</span>
-<span id="res-si-total" style="font-size:1.8rem; font-weight:800; color:var(--accent);">₹1,24,000</span>
+<div>
+<div>
+<label for="si-rate">Annual Interest Rate (% per annum)</label>
+<input id="si-rate" inputmode="decimal" max="36" min="1" step="0.25" type="number" value="8.0"/>
+</div>
+<input id="si-rate-slider" max="36" min="1" step="0.25" type="range" value="8.0"/>
+</div>
+<div>
+<div>
+<label for="si-tenure">Tenure (Years)</label>
+<input id="si-tenure" inputmode="numeric" max="30" min="0.25" step="0.25" type="number" value="3"/>
+</div>
+<input id="si-tenure-slider" max="30" min="0.25" step="0.25" type="range" value="3"/>
 </div>
 </div>
-<div class="callout-box callout-box--success" style="margin:12px 0 0; padding:0.75rem; font-size:0.85rem; text-align:center;">
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Simulation Results</h3>
+<div>
+<span>Principal Amount</span>
+<span id="res-si-principal">₹1,00,000</span>
+</div>
+<div>
+<span>Total Simple Interest</span>
+<span id="res-si-interest">₹24,000</span>
+</div>
+<div>
+<span>Total Repayment / Maturity</span>
+<span id="res-si-total">₹1,24,000</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
       Linear interest progression with uniform annual interest accrual.
     </div>
 </section>
 </div>
 <!-- Breakdown Table -->
-<section style="margin-bottom:3rem;">
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-bottom:1rem;">Year-by-Year Simple Interest Accumulation Schedule</h2>
-<div style="overflow-x:auto;">
+<section>
+<h2>Year-by-Year Simple Interest Accumulation Schedule</h2>
+<div>
 <figure class="table-wrapper">
-<table style="width:100%; border-collapse:collapse; background:var(--bg-surface); border:1px solid var(--border-soft); text-align:left; font-size:0.95rem;">
+<table>
 <th ead="" scope="col">
-<tr style="background:var(--bg-subtle); color:var(--text-secondary); border-bottom:2px solid var(--border-medium);">
-<th scope="col" style="padding:0.75rem 1rem;">Year</th>
-<th scope="col" style="padding:0.75rem 1rem;">Base Principal</th>
-<th scope="col" style="padding:0.75rem 1rem;">Interest Added This Year</th>
-<th scope="col" style="padding:0.75rem 1rem;">Total Accrued Interest</th>
-<th scope="col" style="padding:0.75rem 1rem;">Total Amount Outstanding</th>
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Base Principal</th>
+<th scope="col">Interest Added This Year</th>
+<th scope="col">Total Accrued Interest</th>
+<th scope="col">Total Amount Outstanding</th>
 </tr>
 <tbody id="si-schedule-body">
 <!-- populated by JS -->
@@ -248,10 +244,10 @@
 </div>
 </section>
 <!-- Guide Content -->
-<article class="calc-guide-content" style="line-height:1.75; font-size:1.02rem; color:var(--text-secondary);">
-<h2 style="font-size:1.5rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">The Exact Simple Interest Mathematical Formula</h2>
+<article class="calc-guide-content">
+<h2>The Exact Simple Interest Mathematical Formula</h2>
 <p>Simple interest is calculated using the classical arithmetic formulation:</p>
-<div style="background:var(--bg-subtle); border:1px solid var(--border-medium); border-radius:8px; padding:1.25rem; font-family:monospace; font-size:1.1rem; color:var(--text-primary); margin:1rem 0; text-align:center;">
+<div>
     SI = (P * R * T) / 100
   </div>
 <p>Where:</p>
@@ -262,9 +258,9 @@
 <li><strong>T:</strong> Time duration in years (for example, 6 months = 0.5 years; 73 days = 73/365 = 0.2 years).</li>
 <li><strong>Total Maturity / Repayment (A):</strong> P + SI.</li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">2 Worked Mathematical Examples in Rupees</h2>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 1: Short-Term Bridge Loan (2 Years)</h3>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Short-Term Bridge Loan (2 Years)</h3>
 <p>A business borrower takes a short-term promissory note loan of <strong>₹2,00,000</strong> at <strong>10.5% per annum</strong> simple interest for 2 years.</p>
 <ul>
 <li>P = ₹2,00,000, R = 10.5, T = 2</li>
@@ -273,8 +269,8 @@
 <li>Total repayment upon maturity = ₹2,00,000 + ₹42,000 = <strong>₹2,42,000</strong></li>
 </ul>
 </div>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 2: 182-Day Government Treasury Bill (RBI T-Bill)</h3>
+<div>
+<h3>Example 2: 182-Day Government Treasury Bill (RBI T-Bill)</h3>
 <p>An institutional investor purchases 182-day T-Bills for a face value of <strong>₹10,00,000</strong> issued at a discount equivalent to an annual simple yield of <strong>6.80%</strong>.</p>
 <ul>
 <li>P = ₹10,00,000, R = 6.80, T = 182 / 365 = 0.4986 years</li>
@@ -283,96 +279,96 @@
 <li>On redemption day, the government credits the full ₹10,00,000 face value.</li>
 </ul>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Flat Interest vs Reducing Balance Rate Comparison</h2>
-<div style="overflow-x:auto; margin:1rem 0;">
+<h2>Flat Interest vs Reducing Balance Rate Comparison</h2>
+<div>
 <figure class="table-wrapper">
-<table style="width:100%; border-collapse:collapse; background:var(--bg-surface); border:1px solid var(--border-soft); font-size:0.95rem;">
+<table>
 <th ead="" scope="col">
-<tr style="background:var(--bg-subtle); border-bottom:2px solid var(--border-medium); text-align:left;">
-<th scope="col" style="padding:0.75rem 1rem;">Quoted Flat Simple Rate</th>
-<th scope="col" style="padding:0.75rem 1rem;">Equivalent Reducing Balance EMI Rate (3 Yrs)</th>
-<th scope="col" style="padding:0.75rem 1rem;">Equivalent Reducing Balance EMI Rate (5 Yrs)</th>
-<th scope="col" style="padding:0.75rem 1rem;">True Cost Difference</th>
+<tr>
+<th scope="col">Quoted Flat Simple Rate</th>
+<th scope="col">Equivalent Reducing Balance EMI Rate (3 Yrs)</th>
+<th scope="col">Equivalent Reducing Balance EMI Rate (5 Yrs)</th>
+<th scope="col">True Cost Difference</th>
 </tr>
 <tbody>
-<tr style="border-bottom:1px solid var(--border-soft);">
-<td style="padding:0.75rem 1rem; font-weight:600;">6.0% Flat</td>
-<td style="padding:0.75rem 1rem; color:#dc2626; font-weight:700;">~11.1% Reducing</td>
-<td style="padding:0.75rem 1rem; color:#dc2626; font-weight:700;">~11.0% Reducing</td>
-<td style="padding:0.75rem 1rem;">Almost double the apparent interest burden</td>
-</tr>
-<tr style="border-bottom:1px solid var(--border-soft);">
-<td style="padding:0.75rem 1rem; font-weight:600;">8.0% Flat</td>
-<td style="padding:0.75rem 1rem; color:#dc2626; font-weight:700;">~14.6% Reducing</td>
-<td style="padding:0.75rem 1rem; color:#dc2626; font-weight:700;">~14.3% Reducing</td>
-<td style="padding:0.75rem 1rem;">Principal stays unreduced in the flat math</td>
+<tr>
+<td>6.0% Flat</td>
+<td>~11.1% Reducing</td>
+<td>~11.0% Reducing</td>
+<td>Almost double the apparent interest burden</td>
 </tr>
 <tr>
-<td style="padding:0.75rem 1rem; font-weight:600;">10.0% Flat</td>
-<td style="padding:0.75rem 1rem; color:#dc2626; font-weight:700;">~18.0% Reducing</td>
-<td style="padding:0.75rem 1rem; color:#dc2626; font-weight:700;">~17.5% Reducing</td>
-<td style="padding:0.75rem 1rem;">Typical of high-cost consumer durable loans</td>
+<td>8.0% Flat</td>
+<td>~14.6% Reducing</td>
+<td>~14.3% Reducing</td>
+<td>Principal stays unreduced in the flat math</td>
+</tr>
+<tr>
+<td>10.0% Flat</td>
+<td>~18.0% Reducing</td>
+<td>~17.5% Reducing</td>
+<td>Typical of high-cost consumer durable loans</td>
 </tr>
 </tbody>
 </th></table>
 </figure>
-<p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.5rem;">Source: Reserve Bank of India Fair Practices Code for NBFCs and Banks.  (Rates verified November 2026.)</p>
+<p>Source: Reserve Bank of India Fair Practices Code for NBFCs and Banks.  (Rates verified November 2026.)</p>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">3 Common Mistakes in Simple Interest Calculations</h2>
-<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem; margin-bottom:2rem;">
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">1. Assuming Bank FDs Use Simple Interest</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">In India, commercial banks compound Fixed Deposit interest on a quarterly basis. Even regular savings accounts calculate interest on daily closing balances and credit it quarterly. Banks almost never apply simple interest for bank term deposits longer than 90 days.</p>
+<h2>3 Common Mistakes in Simple Interest Calculations</h2>
+<div>
+<div>
+<h3>1. Assuming Bank FDs Use Simple Interest</h3>
+<p>In India, commercial banks compound Fixed Deposit interest on a quarterly basis. Even regular savings accounts calculate interest on daily closing balances and credit it quarterly. Banks almost never apply simple interest for bank term deposits longer than 90 days.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">2. Confusing Monthly Flat Rates with Reducing Balance Rates</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">Vehicle dealerships often quote 'flat interest rates' (for example, 7% flat per annum). Because flat rates calculate interest on the full original principal for the entire loan life without crediting monthly repayments, the true interest rate is nearly 13% reducing balance.</p>
+<div>
+<h3>2. Confusing Monthly Flat Rates with Reducing Balance Rates</h3>
+<p>Vehicle dealerships often quote 'flat interest rates' (for example, 7% flat per annum). Because flat rates calculate interest on the full original principal for the entire loan life without crediting monthly repayments, the true interest rate is nearly 13% reducing balance.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">3. Miscalculating Days for T-Bills or Commercial Paper</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">For 91-day, 182-day, or 364-day Treasury Bills, simple interest requires an exact day-count convention (Actual/365). Rounding to flat 30 days per month creates noticeable pricing discrepancies on institutional sums.</p>
-</div>
-</div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Frequently Asked Questions (FAQs)</h2>
-<div style="margin-bottom:2rem;">
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">When is simple interest used instead of compound interest?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Lenders typically apply simple interest to short-duration instruments (under one year) such as Treasury Bills, short-term promissory notes between private parties, and penal interest on delayed statutory payments.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">Why is compound interest better than simple interest for investors?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Compound interest produces accelerating wealth growth because your interest begins earning its own interest. Over 10 years at 8%, ₹1 Lakh grows to ₹1.8 Lakh under simple interest, but reaches ~₹2.16 Lakh under compound interest.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">How is simple interest taxed in India?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Simple interest received from loans or notes is classified under 'Income from Other Sources' and taxed at your marginal income tax slab rate for the financial year in which it is received or accrued.</p>
+<div>
+<h3>3. Miscalculating Days for T-Bills or Commercial Paper</h3>
+<p>For 91-day, 182-day, or 364-day Treasury Bills, simple interest requires an exact day-count convention (Actual/365). Rounding to flat 30 days per month creates noticeable pricing discrepancies on institutional sums.</p>
 </div>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Authoritative Sources &amp; References</h2>
-<ul style="font-size:0.95rem; line-height:1.7;">
-<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Treasury Bill Yield Guidelines &amp; Money Market Operations</a></li>
-<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Fair Practices Code on Loan Interest Computation</a></li>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>When is simple interest used instead of compound interest?</h3>
+<p>Lenders typically apply simple interest to short-duration instruments (under one year) such as Treasury Bills, short-term promissory notes between private parties, and penal interest on delayed statutory payments.</p>
+</div>
+<div>
+<h3>Why is compound interest better than simple interest for investors?</h3>
+<p>Compound interest produces accelerating wealth growth because your interest begins earning its own interest. Over 10 years at 8%, ₹1 Lakh grows to ₹1.8 Lakh under simple interest, but reaches ~₹2.16 Lakh under compound interest.</p>
+</div>
+<div>
+<h3>How is simple interest taxed in India?</h3>
+<p>Simple interest received from loans or notes is classified under 'Income from Other Sources' and taxed at your marginal income tax slab rate for the financial year in which it is received or accrued.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Treasury Bill Yield Guidelines &amp; Money Market Operations</a></li>
+<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Fair Practices Code on Loan Interest Computation</a></li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Related Financial Calculators &amp; Guides</h2>
-<div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1rem;">
-<a href="/compound-interest-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Compound Interest Calculator</a>
-<a href="/emi-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Loan EMI Calculator</a>
-<a href="/fd-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Fixed Deposit (FD) Calculator</a>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/compound-interest-calculator">Compound Interest Calculator</a>
+<a href="/emi-calculator">Loan EMI Calculator</a>
+<a href="/fd-calculator">Fixed Deposit (FD) Calculator</a>
 </div>
 </article>
 <div class="author-bio-card">
 <div class="author-bio-header">
-<div class="author-avatar" style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg, var(--accent), #009B72); color:var(--bg-surface); font-size:1.35rem; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0;">T</div>
+<div class="author-avatar">T</div>
 <div>
 <h3 class="author-name">Tejas Waghmare</h3>
 <p class="author-title">Founder &amp; Creator, Calculatorship</p>
 </div>
 </div>
-<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who built this Simple Interest calculator so savers and borrowers can quickly check non-compounding interest on short-term loans, promissory notes, and payout deposits directly in the browser. He is not a SEBI-registered investment adviser or Chartered Accountant. <a href="/author" style="color:var(--emerald-dark); font-weight:600; text-decoration:underline;">Read author bio</a></p>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who built this Simple Interest calculator so savers and borrowers can quickly check non-compounding interest on short-term loans, promissory notes, and payout deposits directly in the browser. He is not a SEBI-registered investment adviser or Chartered Accountant. <a href="/about">Read author bio</a></p>
 <p class="author-disclaimer"><em>General educational information only. Verify lender terms and consult a qualified professional before acting.</em></p>
 </div>
-<section class="info-section-card" style="margin-top:1.5rem;"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
-<figure class="editorial-chart" style="margin:1.75rem 0; padding:1rem; background:var(--bg-band); border:1px solid var(--border-soft); border-radius:var(--radius-lg);">
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
 <svg aria-label="SIP Compounding Growth at ₹10,000/month (12% p.a.)" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 600 208">
 <title>SIP Compounding Growth at ₹10,000/month (12% p.a.)</title><desc>Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20.</desc>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Year 5</text>
@@ -391,72 +387,19 @@
 <rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
 <rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="146"></rect>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹99.91L</text>
-</svg><figcaption style="margin-top:8px; font-size:0.875rem; color:var(--text-secondary);">Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
-<section class="updates-corrections" style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-soft); font-size:0.9rem; color:var(--text-muted);"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+</svg><figcaption>Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
 </main>
-<section class="official-sources" style="margin:2.5rem 0; padding:1.5rem; background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:8px;">
-<h2 style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-top:0;">Official Sources &amp; Regulatory References</h2>
-<ul style="margin:0; padding-left:1.25rem; color:var(--text-secondary); line-height:1.8;">
-<li><strong>RBI Master Directions on Fair Practices Code for Lenders (APR Disclosures):</strong> Reserve Bank of India (<a href="https://www.rbi.org.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">rbi.org.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>Short-Term Agricultural Credit &amp; Kisan Credit Card Guidelines:</strong> National Bank for Agriculture and Rural Development (NABARD) (<a href="https://www.nabard.org" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">nabard.org</a>). Accessed: 23 November 2026.</li>
-</ul>
-</section>
-<footer class="site-footer">
-<div class="footer-inner">
-<div class="footer-grid">
-<section class="footer-brand">
-<a aria-label="Calculatorship Homepage" class="footer-brand-link" href="/"><img alt="Calculatorship" class="footer-logo" height="30" src="/logo.svg" width="175"/></a>
-<p class="footer-tagline">Independent Indian personal-finance calculators and verified tax, SIP, and savings guides—computed privately in your browser.</p>
-<p class="footer-source-note">Rates &amp; rules verified against Income Tax Dept, RBI, SEBI, AMFI &amp; EPFO.</p>
-</section>
-<section class="footer-col">
-<h3>Calculators</h3>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
 <ul>
-<li><a href="/">SIP Calculator</a></li>
-<li><a href="/step-up">Step-Up SIP</a></li>
-<li><a href="/ppf-calculator">PPF Calculator</a></li>
-<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
-<li><a href="/emi-calculator">Home Loan EMI</a></li>
-<li><a href="/calculators">All Calculators</a></li>
+<li><strong>RBI Master Directions on Fair Practices Code for Lenders (APR Disclosures):</strong> Reserve Bank of India (<a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">rbi.org.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Short-Term Agricultural Credit &amp; Kisan Credit Card Guidelines:</strong> National Bank for Agriculture and Rural Development (NABARD) (<a href="https://www.nabard.org" rel="noopener noreferrer" target="_blank">nabard.org</a>). Accessed: 23 November 2026.</li>
 </ul>
 </section>
-<section class="footer-col">
-<h3>Topic Hubs</h3>
-<ul>
-<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
-<li><a href="/guides/tax-planning">Tax Planning</a></li>
-<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
-<li><a href="/guides/gold-and-sgb">Gold &amp; SGB</a></li>
-<li><a href="/guides/loans-and-emi">Loans &amp; EMI</a></li>
-<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Transparency</h3>
-<ul>
-<li><a href="/about">About</a></li>
-<li><a href="/author">Author</a></li>
-<li><a href="/editorial-policy">Editorial Policy</a></li>
-<li><a href="/corrections">Corrections</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/sitemap">Sitemap</a></li>
-</ul>
-</section>
-</div>
-<div class="footer-bottom">
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice.</p>
-<nav aria-label="Legal Links" class="footer-legal-links">
-<a href="/privacy">Privacy Policy</a>
-<a href="/cookies">Cookie Policy</a>
-<a href="/terms">Terms</a>
-<a href="/disclaimer">Disclaimer</a>
-</nav>
-</div>
-</div>
-</footer>
+
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
-<script defer="" src="/theme.js?v=8.0"></script>
 <aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
 <section class="cs-cookie-inner">
 <p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
@@ -528,5 +471,56 @@
     calculate();
   })();
 </script>
-</body>
+<!--FOOTER-->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<a class="site-logo" href="/"><img alt="Calculatorship" height="28" src="/logo.svg" width="160"/></a>
+<p>Free, accurate Indian personal-finance calculators and plain-English guides.</p>
+</div>
+<div class="footer-col">
+<h3>Calculators</h3>
+<ul>
+<li><a href="/sip">SIP Calculator</a></li>
+<li><a href="/emi-calculator">EMI Calculator</a></li>
+<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/fd-calculator">FD Calculator</a></li>
+<li><a href="/lumpsum">Lumpsum Calculator</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Blog</h3>
+<ul>
+<li><a href="/blog#mutual-funds">Mutual Funds &amp; SIP</a></li>
+<li><a href="/blog#tax-saving">Tax Saving</a></li>
+<li><a href="/blog#loans-emi">Loans &amp; EMI</a></li>
+<li><a href="/blog#fixed-income">Fixed Income &amp; Small Savings</a></li>
+<li><a href="/blog#gold">Gold</a></li>
+<li><a href="/blog#retirement">Retirement &amp; Planning</a></li>
+<li><a href="/blog#budgeting">Budgeting &amp; Salary</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Company</h3>
+<ul>
+<li><a href="/editorial-policy">Editorial Policy</a></li>
+<li><a href="/corrections">Corrections</a></li>
+<li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/privacy">Privacy Policy</a></li>
+<li><a href="/terms">Terms</a></li>
+<li><a href="/cookies">Cookie Policy</a></li>
+<li><a href="/sitemap">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Calculatorship. All rights reserved.</span>
+<span>Educational information, not personalised advice.</span>
+</div>
+</div>
+</footer>
+<script defer="" src="/site.js"></script>
+<!--/FOOTER--></body>
 </html>

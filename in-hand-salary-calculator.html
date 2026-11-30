@@ -23,12 +23,11 @@
 <meta content="In-Hand Salary Calculator India: CTC to Monthly Take-Home" name="twitter:title"/>
 <meta content="Free in-hand salary calculator India to convert annual CTC to monthly take-home pay. Compare EPF, Professional Tax, and TDS under FY 2026-27 tax regimes." name="twitter:description"/>
 <meta content="#FBF8F3" name="theme-color"/>
-<link as="font" crossorigin="" href="/fonts/inter.woff2" rel="preload" type="font/woff2"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
 <noscript></noscript>
-<link href="/css/style.css" rel="stylesheet"/>
+<link href="/style.css" rel="stylesheet"/>
 <!-- Google Analytics 4 (GA4) -->
 <script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
 <script>
@@ -134,26 +133,23 @@
   ]
 }</script>
 <meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="In-Hand Salary Calculator India: CTC to Monthly Take-Home" property="og:image:alt"/><link href="/site.webmanifest" rel="manifest"/></head>
-<body>
+<body><!--HEADER-->
 <header class="site-header">
-<div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/"><img alt="Calculatorship" class="brand-logo" height="32" src="/logo.svg" width="187"/></a>
-<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
+<div class="container header-inner">
+<a aria-label="Calculatorship Home" class="site-logo" href="/">
+<img alt="Calculatorship" height="30" src="/logo.svg" width="175"/>
+</a>
+<button aria-controls="site-nav" aria-expanded="true" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
+<nav aria-label="Main navigation" class="site-nav" id="site-nav">
 <a href="/calculators">Calculators</a>
-<a href="/guides/tax-planning">Tax</a>
-<a href="/guides/sip-and-mutual-funds">SIP &amp; MF</a>
-<a href="/blog">Guides</a>
+<a href="/blog">Blog</a>
 <a href="/about">About</a>
+<a href="/contact">Contact</a>
 </nav>
-<div class="header-actions">
-<button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search (/)" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-<span>Search</span>
-</button>
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
-</div>
 </div>
 </header>
+<!--/HEADER-->
+
 <section class="breadcrumb-bar">
 <nav aria-label="Breadcrumbs" class="breadcrumb">
 <ol>
@@ -163,13 +159,13 @@
 </ol>
 </nav>
 </section>
-<main class="page-wrap" id="main-article" style="max-width:1100px; margin:0 auto; padding:32px 24px 60px;">
-<noscript><p class="noscript-note" style="padding:0.75rem 1rem; background:var(--bg-band); border-left:3px solid var(--brand-secondary); margin:1rem 0;">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
-<section class="calc-hero calc-hero--compact" style="margin-bottom:2rem;">
-<h1 style="font-size:2.2rem; font-weight:800; color:var(--text-primary); margin-bottom:0.5rem;">In-Hand Salary Calculator (CTC to Take-Home Pay)</h1>
-<div class="key-numbers-box" style="background:var(--bg-band); border:1px solid var(--border-soft); border-radius:8px; padding:1rem 1.25rem; margin:1rem 0 1.5rem;"><p style="margin:0; font-size:0.92rem;"><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 115BAC New Tax Regime Rates &amp; Standard Deduction</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>In-Hand Salary Calculator (CTC to Take-Home Pay)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 115BAC New Tax Regime Rates &amp; Standard Deduction</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
 <p class="article-byline">
-<span>Written by <a href="/author">Tejas Waghmare</a></span>
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
 <span>Published: February 2026</span>
 <span>Last reviewed: 23 November 2026</span>
 <span>Payroll Rules: Section 192 TDS, EPFO 12%, Gratuity Act 1972</span>
@@ -182,67 +178,67 @@
   </p>
 </section>
 <!-- Interactive Calculator Widget -->
-<div class="calc-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:2rem; background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:12px; padding:2rem; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05); margin-bottom:3rem;">
+<div class="calc-grid">
 <div class="calc-inputs">
-<h2 style="font-size:1.3rem; font-weight:700; color:var(--text-primary); margin-bottom:1.5rem;">Salary &amp; Tax Inputs</h2>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="sal-ctc" style="font-weight:600; font-size:0.95rem;">Annual CTC (₹)</label>
-<input id="sal-ctc" inputmode="numeric" max="10000000" min="200000" step="50000" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="1200000"/>
+<h2>Salary &amp; Tax Inputs</h2>
+<div>
+<div>
+<label for="sal-ctc">Annual CTC (₹)</label>
+<input id="sal-ctc" inputmode="numeric" max="10000000" min="200000" step="50000" type="number" value="1200000"/>
 </div>
-<input id="sal-ctc-slider" max="10000000" min="200000" step="50000" style="width:100%; accent-color:var(--accent);" type="range" value="1200000"/>
+<input id="sal-ctc-slider" max="10000000" min="200000" step="50000" type="range" value="1200000"/>
 </div>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="sal-bonus" style="font-weight:600; font-size:0.95rem;">Annual Variable / Bonus (₹)</label>
-<input id="sal-bonus" inputmode="numeric" max="3000000" min="0" step="10000" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="100000"/>
+<div>
+<div>
+<label for="sal-bonus">Annual Variable / Bonus (₹)</label>
+<input id="sal-bonus" inputmode="numeric" max="3000000" min="0" step="10000" type="number" value="100000"/>
 </div>
-<input id="sal-bonus-slider" max="3000000" min="0" step="10000" style="width:100%; accent-color:var(--accent);" type="range" value="100000"/>
+<input id="sal-bonus-slider" max="3000000" min="0" step="10000" type="range" value="100000"/>
 </div>
-<div style="margin-bottom:1rem;">
-<label style="font-weight:600; font-size:0.95rem; display:block; margin-bottom:0.5rem;">Tax Regime</label>
-<div style="display:flex; gap:1.5rem;">
-<label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+<div>
+<label>Tax Regime</label>
+<div>
+<label>
 <input checked="" name="sal-regime" type="radio" value="new"/> <strong>New Regime (₹75k Std Ded)</strong>
 </label>
-<label style="display:flex; align-items:center; gap:0.4rem; cursor:pointer;">
+<label>
 <input name="sal-regime" type="radio" value="old"/> <strong>Old Regime</strong>
 </label>
 </div>
 </div>
 </div>
-<section aria-live="polite" class="calc-results" style="background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:10px; padding:1.75rem; display:flex; flex-direction:column; justify-content:space-between;">
+<section aria-live="polite" class="calc-results">
 <div>
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-bottom:1.25rem;">Monthly Take-Home</h3>
-<div style="margin-bottom:1.25rem; display:flex; justify-content:space-between; align-items:baseline;">
-<span style="color:var(--text-primary); font-weight:700; font-size:1.1rem;">Net Monthly In-Hand</span>
-<span class="result-val highlight" id="res-sal-monthly" style="font-weight:700;">₹80,904</span>
+<h3>Monthly Take-Home</h3>
+<div>
+<span>Net Monthly In-Hand</span>
+<span class="result-val highlight" id="res-sal-monthly">₹80,904</span>
 </div>
-<div style="margin-bottom:0.75rem; padding-bottom:0.5rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between; font-size:0.9rem;">
-<span style="color:var(--text-muted);">Annual Gross Salary</span>
-<span id="res-sal-gross" style="font-weight:700; color:var(--text-primary);">₹10,26,046</span>
+<div>
+<span>Annual Gross Salary</span>
+<span id="res-sal-gross">₹10,26,046</span>
 </div>
-<div style="margin-bottom:0.75rem; padding-bottom:0.5rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between; font-size:0.9rem;">
-<span style="color:var(--text-muted);">Total EPF (Employee + Employer)</span>
-<span id="res-sal-epf" style="font-weight:700; color:var(--text-primary);">₹1,05,600</span>
+<div>
+<span>Total EPF (Employee + Employer)</span>
+<span id="res-sal-epf">₹1,05,600</span>
 </div>
-<div style="margin-bottom:0.75rem; padding-bottom:0.5rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between; font-size:0.9rem;">
-<span style="color:var(--text-muted);">Professional Tax (Annual)</span>
-<span id="res-sal-pt" style="font-weight:700; color:var(--text-primary);">₹2,400</span>
+<div>
+<span>Professional Tax (Annual)</span>
+<span id="res-sal-pt">₹2,400</span>
 </div>
-<div style="margin-bottom:0.75rem; display:flex; justify-content:space-between; font-size:0.9rem;">
-<span style="color:var(--text-muted);">Estimated Income Tax TDS (Annual)</span>
-<span id="res-sal-tax" style="font-weight:700; color:var(--status-error-fg);">₹0</span>
+<div>
+<span>Estimated Income Tax TDS (Annual)</span>
+<span id="res-sal-tax">₹0</span>
 </div>
 </div>
-<div class="callout-box callout-box--success" style="margin:12px 0 0; padding:0.75rem; font-size:0.85rem; text-align:center;">
+<div class="callout-box callout-box--success">
       Assumes basic salary is 40% of CTC. Annual bonus excluded from regular monthly pay.
     </div>
 </section>
 </div>
 <!-- Deep Dive Guide -->
-<article class="calc-guide-content" style="line-height:1.75; font-size:1.02rem; color:var(--text-secondary);">
-<h2 style="font-size:1.5rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Why ₹12 LPA CTC Never Equals ₹1,00,000 In-Hand Every Month</h2>
+<article class="calc-guide-content">
+<h2>Why ₹12 LPA CTC Never Equals ₹1,00,000 In-Hand Every Month</h2>
 <p>Cash in hand matters most. Never assume gross equals take-home. Read offer letters carefully. While negotiating annual performance increments with human resources personnel, focusing exclusively on gross headline additions without modeling the resultant marginal tax bracket impact frequently leads employees to overestimate their upcoming monthly bank credit. When evaluating competing employment offers across Indian tech and corporate sectors, translating annual headline compensation packages into realistic net monthly bank transfers prevents uncomfortable budgeting surprises once statutory provident fund deductions and income tax withholdings take effect. Most job offers in corporate India quote an attractive Cost to Company (CTC) figure. However, what arrives in your bank account at the end of each month is substantially lower because CTC includes several mandatory institutional costs:</p>
 <ul>
 <li><strong>Employer Provident Fund Contribution (12% of Basic):</strong> Included in your annual CTC package, but diverted straight into your EPFO passbook.</li>
@@ -250,9 +246,9 @@
 <li><strong>Annual Variable Bonus / Performance Pay:</strong> Stated as part of your CTC but paid only once a year, conditional on company and personal KPIs.</li>
 <li><strong>Statutory Employee Deductions:</strong> Your own 12% employee PF contribution, Professional Tax (~₹200/month), and monthly TDS based on your chosen income tax regime.</li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">2 Worked Mathematical Examples in Rupees</h2>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 1: Entry Level Engineer (₹6,00,000 CTC)</h3>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Entry Level Engineer (₹6,00,000 CTC)</h3>
 <ul>
 <li>Basic Salary (40% of CTC) = ₹2,40,000/year (₹20,000/month).</li>
 <li>Employer PF (12%) = ₹28,800; Gratuity accrual = ₹11,540.</li>
@@ -262,8 +258,8 @@
 <li><strong>Net Monthly In-Hand:</strong> ~₹44,000/month.</li>
 </ul>
 </div>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 2: Mid-Level Analyst (₹15,00,000 CTC with ₹1 Lakh Bonus)</h3>
+<div>
+<h3>Example 2: Mid-Level Analyst (₹15,00,000 CTC with ₹1 Lakh Bonus)</h3>
 <ul>
 <li>Fixed CTC = ₹14,00,000. Basic Salary (40%) = ₹5,60,000/year (₹46,667/month).</li>
 <li>Employer PF = ₹67,200; Gratuity = ₹26,936.</li>
@@ -273,9 +269,9 @@
 <li><strong>Net Monthly In-Hand:</strong> ~₹94,900/month (plus the ₹1 Lakh annual bonus post-tax).</li>
 </ul>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Illustrative CTC to Monthly In-Hand Salary Comparison (FY 2026-27 New Regime)</h2>
+<h2>Illustrative CTC to Monthly In-Hand Salary Comparison (FY 2026-27 New Regime)</h2>
 <p>Assuming Basic Salary at 40% of CTC, the illustrative comparison table below shows statutory-cap EPF (₹1,800/month each side), whereas the interactive calculator above models full 12% of Basic EPF contributions, ₹200/month Professional Tax, and the ₹75,000 Standard Deduction under the <strong>New Tax Regime</strong>, here is how typical Indian salary packages translate into monthly bank credit:</p>
-<div style="overflow-x:auto; margin:1.25rem 0 2rem;">
+<div>
 <figure class="table-wrapper">
 <table>
 <th ead="" scope="col">
@@ -309,52 +305,52 @@
 </figure>
 </div>
 <p><em>Illustrative figures only.</em> Actual take-home pay shifts if your employer deducts 12% of full Basic toward EPF, includes a performance variable bonus, or offers Corporate NPS under Section 80CCD(2).</p>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">3 Common Mistakes When Evaluating Salary Offers</h2>
-<p style="margin-bottom:1rem; line-height:1.7; color:var(--text-secondary);">Variable pay is never guaranteed. Because state-level professional tax levies and municipal rules vary significantly between employment hubs like Maharashtra, Karnataka, and Telangana, your final monthly take-home pay can fluctuate even on identical basic compensation agreements.</p>
-<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem; margin-bottom:2rem;">
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">1. Confusing CTC with Gross Monthly Pay</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">Dividing annual CTC by 12 gives an inflated figure because employer contributions and non-cash group health insurance premiums are subtracted before payroll generation.</p>
+<h2>3 Common Mistakes When Evaluating Salary Offers</h2>
+<p>Variable pay is never guaranteed. Because state-level professional tax levies and municipal rules vary significantly between employment hubs like Maharashtra, Karnataka, and Telangana, your final monthly take-home pay can fluctuate even on identical basic compensation agreements.</p>
+<div>
+<div>
+<h3>1. Confusing CTC with Gross Monthly Pay</h3>
+<p>Dividing annual CTC by 12 gives an inflated figure because employer contributions and non-cash group health insurance premiums are subtracted before payroll generation.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">2. Overlooking New vs Old Regime Standard Deduction</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">Under recent Finance Acts, salaried earners in the New Tax Regime enjoy a ₹75,000 Standard Deduction, compared to ₹50,000 in the Old Regime.</p>
+<div>
+<h3>2. Overlooking New vs Old Regime Standard Deduction</h3>
+<p>Under recent Finance Acts, salaried earners in the New Tax Regime enjoy a ₹75,000 Standard Deduction, compared to ₹50,000 in the Old Regime.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">3. Forgetting Professional Tax (PT)</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">Most states (Maharashtra, Karnataka, West Bengal, Tamil Nadu) deduct up to ₹2,400 to ₹2,500 annually as Professional Tax, reducing monthly cash credit by ₹200 to ₹300.</p>
-</div>
-</div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Frequently Asked Questions (FAQs)</h2>
-<div style="margin-bottom:2rem;">
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">What is the difference between CTC, Gross Salary, and Net Salary?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">CTC is total employer cost (including employer PF and gratuity). Gross Salary is total earnings before personal deductions. Net Salary (in-hand) is the final cash credited to your bank account after employee PF, tax TDS, and professional tax.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">Why is Basic Salary kept at 40% to 50% of CTC?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Employers keep Basic salary at 40% to 50% to optimize statutory liabilities (EPF and Gratuity) while providing flexibility for allowances like HRA, LTA, and Special Allowance.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">Is Professional Tax deductible from income tax?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Under Section 16(iii) of the Old Tax Regime, Professional Tax paid is deductible from your gross salary. In the New Tax Regime, no separate deduction is available for PT beyond the standard deduction.</p>
+<div>
+<h3>3. Forgetting Professional Tax (PT)</h3>
+<p>Most states (Maharashtra, Karnataka, West Bengal, Tamil Nadu) deduct up to ₹2,400 to ₹2,500 annually as Professional Tax, reducing monthly cash credit by ₹200 to ₹300.</p>
 </div>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Authoritative Sources &amp; References</h2>
-<ul style="font-size:0.95rem; line-height:1.7;">
-<li>Income Tax Department of India: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Section 115BAC New Tax Regime Rates &amp; Standard Deduction</a></li>
-<li>Employees' Provident Fund Organisation (EPFO): <a href="https://www.epfindia.gov.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Statutory Wage Deductions</a></li>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>What is the difference between CTC, Gross Salary, and Net Salary?</h3>
+<p>CTC is total employer cost (including employer PF and gratuity). Gross Salary is total earnings before personal deductions. Net Salary (in-hand) is the final cash credited to your bank account after employee PF, tax TDS, and professional tax.</p>
+</div>
+<div>
+<h3>Why is Basic Salary kept at 40% to 50% of CTC?</h3>
+<p>Employers keep Basic salary at 40% to 50% to optimize statutory liabilities (EPF and Gratuity) while providing flexibility for allowances like HRA, LTA, and Special Allowance.</p>
+</div>
+<div>
+<h3>Is Professional Tax deductible from income tax?</h3>
+<p>Under Section 16(iii) of the Old Tax Regime, Professional Tax paid is deductible from your gross salary. In the New Tax Regime, no separate deduction is available for PT beyond the standard deduction.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Income Tax Department of India: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 115BAC New Tax Regime Rates &amp; Standard Deduction</a></li>
+<li>Employees' Provident Fund Organisation (EPFO): <a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">Statutory Wage Deductions</a></li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Related Financial Calculators &amp; Guides</h2>
-<div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1rem;">
-<a href="/salary-hike-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Salary Hike Calculator</a>
-<a href="/ctc-vs-in-hand-salary-explained" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">CTC vs In-Hand Salary Detailed Guide</a>
-<a href="/income-tax-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Income Tax Calculator FY 26-27</a>
-<a href="/old-vs-new-tax-regime" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Old vs New Tax Regime Comparison</a>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/salary-hike-calculator">Salary Hike Calculator</a>
+<a href="/ctc-vs-in-hand-salary-explained">CTC vs In-Hand Salary Detailed Guide</a>
+<a href="/income-tax-calculator">Income Tax Calculator FY 26-27</a>
+<a href="/old-vs-new-tax-regime">Old vs New Tax Regime Comparison</a>
 </div>
 <div class="author-bio-card">
 <div class="author-bio-header">
-<div class="author-avatar" style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg, var(--accent), #009B72); color:var(--bg-surface); font-size:1.35rem; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0;">T</div>
+<div class="author-avatar">T</div>
 <div>
 <h3 class="author-name">Tejas Waghmare</h3>
 <p class="author-title">Founder &amp; Creator, Calculatorship</p>
@@ -364,8 +360,8 @@
 <p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
 </div>
 </article>
-<section class="info-section-card" style="margin-top:1.5rem;"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
-<figure class="editorial-chart" style="margin:1.75rem 0; padding:1rem; background:var(--bg-band); border:1px solid var(--border-soft); border-radius:var(--radius-lg);">
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
 <svg aria-label="50/30/20 Monthly Split on ₹75,000 In-Hand Salary" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 600 166">
 <title>50/30/20 Monthly Split on ₹75,000 In-Hand Salary</title><desc>Allocation of ₹75,000 monthly take-home pay into Needs (₹37,500), Wants (₹22,500), and Savings (₹15,000).</desc>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Needs (50%)</text>
@@ -380,73 +376,20 @@
 <rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
 <rect fill="var(--chart-1)" height="20" rx="4" width="136" x="170" y="104"></rect>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹15,000</text>
-</svg><figcaption style="margin-top:8px; font-size:0.875rem; color:var(--text-secondary);">Takeaway: On ₹75,000/month take-home pay, 50/30/20 allocates ₹37,500 to essentials, ₹22,500 to lifestyle, and ₹15,000 to SIPs/savings.</figcaption></figure>
-<section class="updates-corrections" style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-soft); font-size:0.9rem; color:var(--text-muted);"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+</svg><figcaption>Takeaway: On ₹75,000/month take-home pay, 50/30/20 allocates ₹37,500 to essentials, ₹22,500 to lifestyle, and ₹15,000 to SIPs/savings.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
 </main>
-<section class="official-sources" style="margin:2.5rem 0; padding:1.5rem; background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:8px;">
-<h2 style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-top:0;">Official Sources &amp; Regulatory References</h2>
-<ul style="margin:0; padding-left:1.25rem; color:var(--text-secondary); line-height:1.8;">
-<li><strong>Income Tax TDS on Salary (Section 192 &amp; Section 115BAC):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>EPF Statutory Contribution Rules:</strong> Employees' Provident Fund Organisation (<a href="https://www.epfindia.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">epfindia.gov.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>Payment of Gratuity Act, 1972:</strong> Ministry of Labour and Employment, Govt of India (<a href="https://labour.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">labour.gov.in</a>). Accessed: 23 November 2026.</li>
-</ul>
-</section>
-<footer class="site-footer">
-<div class="footer-inner">
-<div class="footer-grid">
-<section class="footer-brand">
-<a aria-label="Calculatorship Homepage" class="footer-brand-link" href="/"><img alt="Calculatorship" class="footer-logo" height="30" src="/logo.svg" width="175"/></a>
-<p class="footer-tagline">Independent Indian personal-finance calculators and verified tax, SIP, and savings guides—computed privately in your browser.</p>
-<p class="footer-source-note">Rates &amp; rules verified against Income Tax Dept, RBI, SEBI, AMFI &amp; EPFO.</p>
-</section>
-<section class="footer-col">
-<h3>Calculators</h3>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
 <ul>
-<li><a href="/">SIP Calculator</a></li>
-<li><a href="/step-up">Step-Up SIP</a></li>
-<li><a href="/ppf-calculator">PPF Calculator</a></li>
-<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
-<li><a href="/emi-calculator">Home Loan EMI</a></li>
-<li><a href="/calculators">All Calculators</a></li>
+<li><strong>Income Tax TDS on Salary (Section 192 &amp; Section 115BAC):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>EPF Statutory Contribution Rules:</strong> Employees' Provident Fund Organisation (<a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">epfindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Payment of Gratuity Act, 1972:</strong> Ministry of Labour and Employment, Govt of India (<a href="https://labour.gov.in" rel="noopener noreferrer" target="_blank">labour.gov.in</a>). Accessed: 23 November 2026.</li>
 </ul>
 </section>
-<section class="footer-col">
-<h3>Topic Hubs</h3>
-<ul>
-<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
-<li><a href="/guides/tax-planning">Tax Planning</a></li>
-<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
-<li><a href="/guides/gold-and-sgb">Gold &amp; SGB</a></li>
-<li><a href="/guides/loans-and-emi">Loans &amp; EMI</a></li>
-<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Transparency</h3>
-<ul>
-<li><a href="/about">About</a></li>
-<li><a href="/author">Author</a></li>
-<li><a href="/editorial-policy">Editorial Policy</a></li>
-<li><a href="/corrections">Corrections</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/sitemap">Sitemap</a></li>
-</ul>
-</section>
-</div>
-<div class="footer-bottom">
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice.</p>
-<nav aria-label="Legal Links" class="footer-legal-links">
-<a href="/privacy">Privacy Policy</a>
-<a href="/cookies">Cookie Policy</a>
-<a href="/terms">Terms</a>
-<a href="/disclaimer">Disclaimer</a>
-</nav>
-</div>
-</div>
-</footer>
+
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
-<script defer="" src="/theme.js?v=8.0"></script>
 <aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
 <section class="cs-cookie-inner">
 <p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
@@ -548,5 +491,56 @@
     calculate();
   })();
 </script>
-</body>
+<!--FOOTER-->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<a class="site-logo" href="/"><img alt="Calculatorship" height="28" src="/logo.svg" width="160"/></a>
+<p>Free, accurate Indian personal-finance calculators and plain-English guides.</p>
+</div>
+<div class="footer-col">
+<h3>Calculators</h3>
+<ul>
+<li><a href="/sip">SIP Calculator</a></li>
+<li><a href="/emi-calculator">EMI Calculator</a></li>
+<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/fd-calculator">FD Calculator</a></li>
+<li><a href="/lumpsum">Lumpsum Calculator</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Blog</h3>
+<ul>
+<li><a href="/blog#mutual-funds">Mutual Funds &amp; SIP</a></li>
+<li><a href="/blog#tax-saving">Tax Saving</a></li>
+<li><a href="/blog#loans-emi">Loans &amp; EMI</a></li>
+<li><a href="/blog#fixed-income">Fixed Income &amp; Small Savings</a></li>
+<li><a href="/blog#gold">Gold</a></li>
+<li><a href="/blog#retirement">Retirement &amp; Planning</a></li>
+<li><a href="/blog#budgeting">Budgeting &amp; Salary</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Company</h3>
+<ul>
+<li><a href="/editorial-policy">Editorial Policy</a></li>
+<li><a href="/corrections">Corrections</a></li>
+<li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/privacy">Privacy Policy</a></li>
+<li><a href="/terms">Terms</a></li>
+<li><a href="/cookies">Cookie Policy</a></li>
+<li><a href="/sitemap">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Calculatorship. All rights reserved.</span>
+<span>Educational information, not personalised advice.</span>
+</div>
+</div>
+</footer>
+<script defer="" src="/site.js"></script>
+<!--/FOOTER--></body>
 </html>

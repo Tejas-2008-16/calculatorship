@@ -23,12 +23,11 @@
 <meta content="NPS Calculator India: Tier-1 Corpus, Pension &amp; Tax Benefits" name="twitter:title"/>
 <meta content="Free NPS calculator India to project National Pension System Tier-1 corpus, 60% tax-free lump sum, 40% annuity pension, and Sec 80CCD(1B)/(2) limits." name="twitter:description"/>
 <meta content="#FBF8F3" name="theme-color"/>
-<link as="font" crossorigin="" href="/fonts/inter.woff2" rel="preload" type="font/woff2"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
 <noscript></noscript>
-<link href="/css/style.css" rel="stylesheet"/>
+<link href="/style.css" rel="stylesheet"/>
 <!-- Google Analytics 4 (GA4) -->
 <script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
 <script>
@@ -134,26 +133,23 @@
   ]
 }</script>
 <meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="NPS Calculator India: Tier-1 Corpus, Pension &amp; Tax Benefits" property="og:image:alt"/><link href="/site.webmanifest" rel="manifest"/></head>
-<body>
+<body><!--HEADER-->
 <header class="site-header">
-<div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/"><img alt="Calculatorship" class="brand-logo" height="32" src="/logo.svg" width="187"/></a>
-<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
+<div class="container header-inner">
+<a aria-label="Calculatorship Home" class="site-logo" href="/">
+<img alt="Calculatorship" height="30" src="/logo.svg" width="175"/>
+</a>
+<button aria-controls="site-nav" aria-expanded="true" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
+<nav aria-label="Main navigation" class="site-nav" id="site-nav">
 <a href="/calculators">Calculators</a>
-<a href="/guides/tax-planning">Tax</a>
-<a href="/guides/sip-and-mutual-funds">SIP &amp; MF</a>
-<a href="/blog">Guides</a>
+<a href="/blog">Blog</a>
 <a href="/about">About</a>
+<a href="/contact">Contact</a>
 </nav>
-<div class="header-actions">
-<button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search (/)" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-<span>Search</span>
-</button>
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
-</div>
 </div>
 </header>
+<!--/HEADER-->
+
 <section class="breadcrumb-bar">
 <nav aria-label="Breadcrumbs" class="breadcrumb">
 <ol>
@@ -163,13 +159,13 @@
 </ol>
 </nav>
 </section>
-<main class="page-wrap" id="main-article" style="max-width:1100px; margin:0 auto; padding:32px 24px 60px;">
-<noscript><p class="noscript-note" style="padding:0.75rem 1rem; background:var(--bg-band); border-left:3px solid var(--brand-secondary); margin:1rem 0;">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
-<section class="calc-hero calc-hero--compact" style="margin-bottom:2rem;">
-<h1 style="font-size:2.2rem; font-weight:800; color:var(--text-primary); margin-bottom:0.5rem;">NPS Calculator (National Pension System)</h1>
-<div class="key-numbers-box" style="background:var(--bg-band); border:1px solid var(--border-soft); border-radius:8px; padding:1rem 1.25rem; margin:1rem 0 1.5rem;"><p style="margin:0; font-size:0.92rem;"><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.pfrda.org.in" rel="noopener noreferrer" target="_blank">NPS Master Circulars &amp; Exit Regulations</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>NPS Calculator (National Pension System)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.pfrda.org.in" rel="noopener noreferrer" target="_blank">NPS Master Circulars &amp; Exit Regulations</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
 <p class="article-byline">
-<span>Written by <a href="/author">Tejas Waghmare</a></span>
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
 <span>Published: February 2026</span>
 <span>Last reviewed: 23 November 2026</span>
 <span>Retirement Math: PFRDA Exit Regulations &amp; Section 10(12A)</span>
@@ -182,82 +178,82 @@
   </p>
 </section>
 <!-- Interactive Calculator Widget -->
-<div class="calc-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:2rem; background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:12px; padding:2rem; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05); margin-bottom:3rem;">
+<div class="calc-grid">
 <div class="calc-inputs">
-<h2 style="font-size:1.3rem; font-weight:700; color:var(--text-primary); margin-bottom:1.5rem;">NPS Contribution Parameters</h2>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="nps-monthly" style="font-weight:600; font-size:0.95rem;">Monthly Contribution (₹)</label>
-<input id="nps-monthly" inputmode="numeric" max="200000" min="500" step="500" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="5000"/>
-</div>
-<input id="nps-monthly-slider" max="200000" min="500" step="500" style="width:100%; accent-color:var(--accent);" type="range" value="5000"/>
-</div>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="nps-age" style="font-weight:600; font-size:0.95rem;">Current Age (Years)</label>
-<input id="nps-age" inputmode="numeric" max="59" min="18" step="1" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="30"/>
-</div>
-<input id="nps-age-slider" max="59" min="18" step="1" style="width:100%; accent-color:var(--accent);" type="range" value="30"/>
-</div>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="nps-return" style="font-weight:600; font-size:0.95rem;">Expected Annual Return (% p.a.)</label>
-<input id="nps-return" inputmode="decimal" max="16" min="6" step="0.25" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="10.0"/>
-</div>
-<input id="nps-return-slider" max="16" min="6" step="0.25" style="width:100%; accent-color:var(--accent);" type="range" value="10.0"/>
-</div>
-<div style="margin-bottom:1.5rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="nps-annuity-share" style="font-weight:600; font-size:0.95rem;">Annuity Allocation (%)</label>
-<input id="nps-annuity-share" inputmode="numeric" max="100" min="40" step="5" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="40"/>
-</div>
-<input id="nps-annuity-share-slider" max="100" min="40" step="5" style="width:100%; accent-color:var(--accent);" type="range" value="40"/>
-</div>
-<div style="margin-bottom:1rem;">
-<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;">
-<label for="nps-annuity-rate" style="font-weight:600; font-size:0.95rem;">Expected Annuity Rate (% p.a.)</label>
-<input id="nps-annuity-rate" inputmode="decimal" max="9" min="4" step="0.25" style="width:130px; padding:0.4rem; border:1px solid var(--border-medium); border-radius:6px; font-weight:600; text-align:right;" type="number" value="6.0"/>
-</div>
-<input id="nps-annuity-rate-slider" max="9" min="4" step="0.25" style="width:100%; accent-color:var(--accent);" type="range" value="6.0"/>
-</div>
-</div>
-<section aria-live="polite" class="calc-results" style="background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:10px; padding:1.75rem; display:flex; flex-direction:column; justify-content:space-between;">
+<h2>NPS Contribution Parameters</h2>
 <div>
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-bottom:1.25rem;">Retirement Corpus at Age 60</h3>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Total Amount Invested</span>
-<span id="res-nps-invested" style="font-weight:700; color:var(--text-primary);">₹18,00,000</span>
+<div>
+<label for="nps-monthly">Monthly Contribution (₹)</label>
+<input id="nps-monthly" inputmode="numeric" max="200000" min="500" step="500" type="number" value="5000"/>
 </div>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Projected Total Corpus</span>
-<span id="res-nps-corpus" style="font-weight:700; color:var(--text-primary);">₹1,13,96,627</span>
+<input id="nps-monthly-slider" max="200000" min="500" step="500" type="range" value="5000"/>
 </div>
-<div style="margin-bottom:1rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border-soft); display:flex; justify-content:space-between;">
-<span style="color:var(--text-muted);">Tax-Free Lump Sum (60%)</span>
-<span id="res-nps-lumpsum" style="font-weight:700; color:var(--accent);">₹68,37,976</span>
+<div>
+<div>
+<label for="nps-age">Current Age (Years)</label>
+<input id="nps-age" inputmode="numeric" max="59" min="18" step="1" type="number" value="30"/>
 </div>
-<div style="margin-bottom:1.25rem; display:flex; justify-content:space-between; align-items:baseline;">
-<span style="color:var(--text-primary); font-weight:700; font-size:1.1rem;">Monthly Pension (Annuity)</span>
-<span id="res-nps-pension" style="font-size:1.8rem; font-weight:800; color:var(--accent);">₹22,793</span>
+<input id="nps-age-slider" max="59" min="18" step="1" type="range" value="30"/>
+</div>
+<div>
+<div>
+<label for="nps-return">Expected Annual Return (% p.a.)</label>
+<input id="nps-return" inputmode="decimal" max="16" min="6" step="0.25" type="number" value="10.0"/>
+</div>
+<input id="nps-return-slider" max="16" min="6" step="0.25" type="range" value="10.0"/>
+</div>
+<div>
+<div>
+<label for="nps-annuity-share">Annuity Allocation (%)</label>
+<input id="nps-annuity-share" inputmode="numeric" max="100" min="40" step="5" type="number" value="40"/>
+</div>
+<input id="nps-annuity-share-slider" max="100" min="40" step="5" type="range" value="40"/>
+</div>
+<div>
+<div>
+<label for="nps-annuity-rate">Expected Annuity Rate (% p.a.)</label>
+<input id="nps-annuity-rate" inputmode="decimal" max="9" min="4" step="0.25" type="number" value="6.0"/>
+</div>
+<input id="nps-annuity-rate-slider" max="9" min="4" step="0.25" type="range" value="6.0"/>
 </div>
 </div>
-<div class="callout-box callout-box--success" style="margin:12px 0 0; padding:0.75rem; font-size:0.85rem; text-align:center;">
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Retirement Corpus at Age 60</h3>
+<div>
+<span>Total Amount Invested</span>
+<span id="res-nps-invested">₹18,00,000</span>
+</div>
+<div>
+<span>Projected Total Corpus</span>
+<span id="res-nps-corpus">₹1,13,96,627</span>
+</div>
+<div>
+<span>Tax-Free Lump Sum (60%)</span>
+<span id="res-nps-lumpsum">₹68,37,976</span>
+</div>
+<div>
+<span>Monthly Pension (Annuity)</span>
+<span id="res-nps-pension">₹22,793</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
       Lump sum is 100% tax-free under Section 10(12A); monthly annuity is taxable.
     </div>
 </section>
 </div>
 <!-- Deep Dive Guide -->
-<article class="calc-guide-content" style="line-height:1.75; font-size:1.02rem; color:var(--text-secondary);">
-<h2 style="font-size:1.5rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">How the NPS Corpus &amp; Annuity Formula Works</h2>
+<article class="calc-guide-content">
+<h2>How the NPS Corpus &amp; Annuity Formula Works</h2>
 <p>When structuring your long-term retirement planning through the National Pension System, beginning regular monthly contributions in your twenties rather than your late thirties creates an enormous compounding advantage due to decades of uninterrupted market returns. The National Pension System (NPS) Tier 1 is an investment vehicle regulated by PFRDA. The maturity corpus calculation follows compound monthly accumulation:</p>
 <ul>
 <li><strong>Monthly Accumulation:</strong> Monthly contributions compound at your asset allocation weighted return across Equity (E), Corporate Debt (C), and Government Bonds (G).</li>
 <li><strong>Mandatory 40% Annuity at Age 60:</strong> Under PFRDA exit regulations, at least 40% of the accumulated corpus must be utilized to purchase an immediate annuity from an IRDAI-registered life insurance company.</li>
 <li><strong>60% Lump Sum Withdrawal:</strong> Up to 60% of the accumulated corpus can be withdrawn as a tax-free lump sum under Section 10(12A).</li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">2 Worked Mathematical Examples in Rupees</h2>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 1: Starting at Age 30 (₹5,000/Month)</h3>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Starting at Age 30 (₹5,000/Month)</h3>
 <ul>
 <li><strong>Total Invested (30 Years):</strong> ₹5,000 * 360 months = ₹18,00,000.</li>
 <li><strong>Assumed Return:</strong> 10.0% p.a. (moderate equity &amp; debt mix).</li>
@@ -266,8 +262,8 @@
 <li><strong>Annuity (40% at 6% yield):</strong> ~₹45.6 Lakh corpus yielding ~₹22,800 monthly pension.</li>
 </ul>
 </div>
-<div style="background:var(--bg-surface); border:1px solid var(--border-soft); border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;">
-<h3 style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-top:0;">Example 2: Starting at Age 40 (₹15,000/Month)</h3>
+<div>
+<h3>Example 2: Starting at Age 40 (₹15,000/Month)</h3>
 <ul>
 <li><strong>Total Invested (20 Years):</strong> ₹15,000 * 240 months = ₹36,00,000.</li>
 <li><strong>Assumed Return:</strong> 9.5% p.a.</li>
@@ -276,9 +272,9 @@
 <li><strong>Annuity (40% at 6% yield):</strong> ~₹43.2 Lakh corpus yielding ~₹21,600 monthly pension.</li>
 </ul>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">NPS Tax Deduction Rules: Old Regime vs. New Regime</h2>
+<h2>NPS Tax Deduction Rules: Old Regime vs. New Regime</h2>
 <p>Understanding which <strong>NPS tax deductions</strong> survive under the New Tax Regime helps salaried investors avoid claiming an ineligible rebate when filing ITR:</p>
-<div style="overflow-x:auto; margin:1.25rem 0 2rem;">
+<div>
 <figure class="table-wrapper">
 <table>
 <th ead="" scope="col">
@@ -312,52 +308,52 @@
 </figure>
 </div>
 <p>At maturity (age 60), <strong>60% of the Tier-1 corpus is completely tax-free</strong> under Section 10(12A). The remaining 40% buys a life annuity whose monthly pension payouts are taxed at your slab rate in retirement.</p>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">3 Common Mistakes When Planning NPS Returns</h2>
-<p style="margin-bottom:1rem; line-height:1.7; color:var(--text-secondary);">Because annuity income received from life insurance service providers after retirement age sixty remains fully taxable under your applicable income tax slab rates, calculating your net post-tax monthly pension helps you build adequate supplementary retirement savings.</p>
-<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem; margin-bottom:2rem;">
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">1. Monthly Annuity Is Fully Taxable</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">While the 60% lump sum exit is 100% tax-free under Section 10(12A), monthly annuity pension payments are added to your taxable income in retirement and taxed at your applicable slab rates.</p>
+<h2>3 Common Mistakes When Planning NPS Returns</h2>
+<p>Because annuity income received from life insurance service providers after retirement age sixty remains fully taxable under your applicable income tax slab rates, calculating your net post-tax monthly pension helps you build adequate supplementary retirement savings.</p>
+<div>
+<div>
+<h3>1. Monthly Annuity Is Fully Taxable</h3>
+<p>While the 60% lump sum exit is 100% tax-free under Section 10(12A), monthly annuity pension payments are added to your taxable income in retirement and taxed at your applicable slab rates.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">2. Over-Allocating to Government Bonds in Your 20s</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">NPS allows up to 75% equity exposure (Scheme E) under Active Choice up to age 50. Sticking to an ultra-conservative 100% debt portfolio early in your career limits long-term compounding against inflation.</p>
+<div>
+<h3>2. Over-Allocating to Government Bonds in Your 20s</h3>
+<p>NPS allows up to 75% equity exposure (Scheme E) under Active Choice up to age 50. Sticking to an ultra-conservative 100% debt portfolio early in your career limits long-term compounding against inflation.</p>
 </div>
-<div style="border:1px solid var(--border-soft); border-radius:8px; padding:1.25rem; background:var(--bg-surface);">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-top:0;">3. Ignoring Corporate NPS under Section 80CCD(2)</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin:0;">Employer contributions up to 14% of (Basic + DA) for government and 10% for private sector employees are tax-deductible under both the Old and New Tax Regimes, above and beyond standard limits.</p>
-</div>
-</div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Frequently Asked Questions (FAQs)</h2>
-<div style="margin-bottom:2rem;">
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">Can I withdraw 100% of my NPS corpus without annuity?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">Under PFRDA exit regulations, if your total accumulated corpus at retirement age 60 is ₹5 Lakh or less, you can withdraw the entire 100% as a lump sum without purchasing an annuity.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">What happens if I exit NPS before age 60?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">If you exit NPS prematurely before age 60, at least 80% of your accumulated corpus must be deployed into an annuity, leaving only 20% available as a lump sum.</p>
-</div>
-<div style="margin-bottom:1.25rem;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">Is NPS Tier 2 also eligible for tax deduction?</h3>
-<p style="font-size:0.95rem; color:var(--text-secondary); margin:0;">No. NPS Tier 2 is an open-ended voluntary investment account with zero withdrawal restrictions, but contributions do not qualify for tax deductions (except for central government employees under specific 3-year lock-in rules).</p>
+<div>
+<h3>3. Ignoring Corporate NPS under Section 80CCD(2)</h3>
+<p>Employer contributions up to 14% of (Basic + DA) for government and 10% for private sector employees are tax-deductible under both the Old and New Tax Regimes, above and beyond standard limits.</p>
 </div>
 </div>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Authoritative Sources &amp; References</h2>
-<ul style="font-size:0.95rem; line-height:1.7;">
-<li>Pension Fund Regulatory and Development Authority (PFRDA): <a href="https://www.pfrda.org.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">NPS Master Circulars &amp; Exit Regulations</a></li>
-<li>National Pension System Trust (NPS Trust): <a href="https://www.npstrust.org.in" rel="noopener noreferrer" style="color:var(--accent); text-decoration:underline;" target="_blank">Historical Scheme Performance Returns</a></li>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>Can I withdraw 100% of my NPS corpus without annuity?</h3>
+<p>Under PFRDA exit regulations, if your total accumulated corpus at retirement age 60 is ₹5 Lakh or less, you can withdraw the entire 100% as a lump sum without purchasing an annuity.</p>
+</div>
+<div>
+<h3>What happens if I exit NPS before age 60?</h3>
+<p>If you exit NPS prematurely before age 60, at least 80% of your accumulated corpus must be deployed into an annuity, leaving only 20% available as a lump sum.</p>
+</div>
+<div>
+<h3>Is NPS Tier 2 also eligible for tax deduction?</h3>
+<p>No. NPS Tier 2 is an open-ended voluntary investment account with zero withdrawal restrictions, but contributions do not qualify for tax deductions (except for central government employees under specific 3-year lock-in rules).</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Pension Fund Regulatory and Development Authority (PFRDA): <a href="https://www.pfrda.org.in" rel="noopener noreferrer" target="_blank">NPS Master Circulars &amp; Exit Regulations</a></li>
+<li>National Pension System Trust (NPS Trust): <a href="https://www.npstrust.org.in" rel="noopener noreferrer" target="_blank">Historical Scheme Performance Returns</a></li>
 </ul>
-<h2 style="font-size:1.4rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:1rem;">Related Financial Calculators &amp; Guides</h2>
-<div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1rem;">
-<a href="/nps-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Complete NPS Guide</a>
-<a href="/nps-vs-mutual-funds" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">NPS vs Mutual Funds</a>
-<a href="/epf-calculator" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">EPF Calculator</a>
-<a href="/retirement-planning-india" style="background:var(--bg-subtle); padding:0.5rem 1rem; border-radius:6px; color:var(--text-primary); text-decoration:none; font-weight:600; font-size:0.9rem;">Retirement Planning Guide</a>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/nps-calculator">Complete NPS Guide</a>
+<a href="/nps-vs-mutual-funds">NPS vs Mutual Funds</a>
+<a href="/epf-calculator">EPF Calculator</a>
+<a href="/retirement-planning-india">Retirement Planning Guide</a>
 </div>
 <div class="author-bio-card">
 <div class="author-bio-header">
-<div class="author-avatar" style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg, var(--accent), #009B72); color:var(--bg-surface); font-size:1.35rem; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0;">T</div>
+<div class="author-avatar">T</div>
 <div>
 <h3 class="author-name">Tejas Waghmare</h3>
 <p class="author-title">Founder &amp; Creator, Calculatorship</p>
@@ -367,8 +363,8 @@
 <p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
 </div>
 </article>
-<section class="info-section-card" style="margin-top:1.5rem;"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
-<figure class="editorial-chart" style="margin:1.75rem 0; padding:1rem; background:var(--bg-band); border:1px solid var(--border-soft); border-radius:var(--radius-lg);">
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
 <svg aria-label="Q3 Tax Year 2026-27 Government Small Savings Rates" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 600 250">
 <title>Q3 Tax Year 2026-27 Government Small Savings Rates</title><desc>Official interest rates valid until 31 Dec 2026 across SSY, SCSS, NSC, POMIS, and PPF.</desc>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">SSY / SCSS</text>
@@ -391,103 +387,103 @@
 <rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="188"></rect>
 <rect fill="var(--chart-1)" height="20" rx="4" width="294" x="170" y="188"></rect>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="202">7.10%</text>
-</svg><figcaption style="margin-top:8px; font-size:0.875rem; color:var(--text-secondary);">Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%).</figcaption></figure>
-<section class="updates-corrections" style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-soft); font-size:0.9rem; color:var(--text-muted);"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+</svg><figcaption>Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%).</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
 </main>
-<section class="merged-section" style="margin-top:1.75rem;">
+<section class="merged-section">
 <h2>2. Eligibility Rules &amp; the Income-Tax Payer Exclusion</h2>
 <p>The eligibility criteria for APY are straightforward, but there is one significant rule change from October 2022 that many people are unaware of:</p>
-<div style="overflow-x:auto; margin:20px 0;">
+<div>
 <figure class="table-wrapper">
-<table class="calc-table" style="width:100%; border-collapse:collapse;">
+<table class="calc-table">
 <th ead="" scope="col">
-<tr style="background:var(--bg-subtle);">
-<th scope="col" style="padding:12px; border:1px solid var(--border-soft); text-align:left;">Criterion</th>
-<th scope="col" style="padding:12px; border:1px solid var(--border-soft); text-align:left;">Requirement</th>
+<tr>
+<th scope="col">Criterion</th>
+<th scope="col">Requirement</th>
 </tr>
 <tbody>
 <tr>
-<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Nationality</td>
-<td style="padding:12px; border:1px solid var(--border-soft);">Indian citizen (resident)</td>
+<td>Nationality</td>
+<td>Indian citizen (resident)</td>
 </tr>
 <tr>
-<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Age at Entry</td>
-<td style="padding:12px; border:1px solid var(--border-soft);">18 to 40 years (minimum contribution period: 20 years)</td>
+<td>Age at Entry</td>
+<td>18 to 40 years (minimum contribution period: 20 years)</td>
 </tr>
 <tr>
-<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Bank Account</td>
-<td style="padding:12px; border:1px solid var(--border-soft);">Active savings bank or post office savings account</td>
+<td>Bank Account</td>
+<td>Active savings bank or post office savings account</td>
 </tr>
 <tr>
-<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700;">Mobile Number</td>
-<td style="padding:12px; border:1px solid var(--border-soft);">Mobile number linked to savings account for OTP and communications</td>
+<td>Mobile Number</td>
+<td>Mobile number linked to savings account for OTP and communications</td>
 </tr>
-<tr style="background:#fff3cd;">
-<td style="padding:12px; border:1px solid var(--border-soft); font-weight:700; color:#92400e;">Income-Tax Payer Status</td>
-<td style="padding:12px; border:1px solid var(--border-soft); color:#78350f;"><strong>Must NOT be an income-tax payer.</strong> Effective 1 October 2022, income-tax payers who apply will have their accounts closed and corpus refunded without government co-contribution or penalty fee waiver.</td>
+<tr>
+<td>Income-Tax Payer Status</td>
+<td><strong>Must NOT be an income-tax payer.</strong> Effective 1 October 2022, income-tax payers who apply will have their accounts closed and corpus refunded without government co-contribution or penalty fee waiver.</td>
 </tr>
 </tbody>
 </th></table>
 </figure>
 </div>
-<div style="background:var(--bg-card); border-left:4px solid #f59e0b; padding:18px 22px; margin:20px 0; border-radius:0 8px 8px 0;">
-<h3 style="font-size:1.05rem; font-weight:700; color:var(--text-primary); margin:0 0 8px;">What Does "Income-Tax Payer" Mean Here?</h3>
-<p style="margin:0; color:var(--text-secondary); line-height:1.65;">An "income-tax payer" for APY exclusion purposes is someone who is or was liable to pay income tax under the Income Tax Act, 1961. If you filed an ITR (even with zero tax payable), or if your income exceeds the basic exemption limit, you would be considered an income-tax payer. Gazette notifications issued by the Ministry of Finance formalized this restriction on 10 August 2022, effective from 1 October 2022. Existing APY subscribers who later become income-tax payers can <em>continue</em> their existing accounts  -  the restriction applies to new enrolments only.</p>
+<div>
+<h3>What Does "Income-Tax Payer" Mean Here?</h3>
+<p>An "income-tax payer" for APY exclusion purposes is someone who is or was liable to pay income tax under the Income Tax Act, 1961. If you filed an ITR (even with zero tax payable), or if your income exceeds the basic exemption limit, you would be considered an income-tax payer. Gazette notifications issued by the Ministry of Finance formalized this restriction on 10 August 2022, effective from 1 October 2022. Existing APY subscribers who later become income-tax payers can <em>continue</em> their existing accounts  -  the restriction applies to new enrolments only.</p>
 </div>
 </section>
-<section class="merged-section" style="margin-top:1.75rem;">
+<section class="merged-section">
 <h2>4. Investment Choices: Equity, Corporate Debt &amp; G-Sec Allocation</h2>
 <p>One of the single greatest advantages of NPS Vatsalya over traditional child savings instruments is the ability to choose how the funds are invested across market-linked asset classes through professional PFRDA-registered Pension Fund Managers (such as SBI Pension Funds, HDFC Pension, ICICI Prudential Pension, and UTI Retirement Solutions):</p>
-<div style="overflow-x:auto; margin:20px 0;">
+<div>
 <figure class="table-wrapper">
-<table style="width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--border-soft); font-size:0.95rem;">
+<table>
 <th ead="" scope="col">
-<tr style="background:var(--slate-soft); text-align:left;">
-<th scope="col" style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">Choice Architecture</th>
-<th scope="col" style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">Asset Allocation Breakdown</th>
-<th scope="col" style="padding:12px 16px; border-bottom:2px solid var(--border-soft);">Who It Is Suited For</th>
+<tr>
+<th scope="col">Choice Architecture</th>
+<th scope="col">Asset Allocation Breakdown</th>
+<th scope="col">Who It Is Suited For</th>
 </tr>
 <tbody>
 <tr>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700;">Active Choice (Custom Allocation)</td>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">Parents can allocate up to <strong>75% in Equity (Scheme E)</strong>, with the balance divided between Corporate Debt (Scheme C) and Government Securities (Scheme G).</td>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">Parents with a 10 to 18-year investment horizon looking to maximize long-term equity compounding.</td>
+<td>Active Choice (Custom Allocation)</td>
+<td>Parents can allocate up to <strong>75% in Equity (Scheme E)</strong>, with the balance divided between Corporate Debt (Scheme C) and Government Securities (Scheme G).</td>
+<td>Parents with a 10 to 18-year investment horizon looking to maximize long-term equity compounding.</td>
 </tr>
 <tr>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700;">Auto Choice: Aggressive Life Cycle (LC-75)</td>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">Starts with 75% equity exposure during childhood, automatically and gradually tapering down equity exposure toward debt as the child matures.</td>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">Parents who prefer an automated, hands-off de-risking glidepath managed by algorithmic asset allocation.</td>
+<td>Auto Choice: Aggressive Life Cycle (LC-75)</td>
+<td>Starts with 75% equity exposure during childhood, automatically and gradually tapering down equity exposure toward debt as the child matures.</td>
+<td>Parents who prefer an automated, hands-off de-risking glidepath managed by algorithmic asset allocation.</td>
 </tr>
 <tr>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft); font-weight:700;">Auto Choice: Moderate Life Cycle (LC-50)</td>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">Caps initial equity allocation at 50%, with the remaining 50% split across sovereign and corporate bonds.</td>
-<td style="padding:12px 16px; border-bottom:1px solid var(--border-soft);">Conservative parents seeking a balanced mix of growth and capital stability.</td>
+<td>Auto Choice: Moderate Life Cycle (LC-50)</td>
+<td>Caps initial equity allocation at 50%, with the remaining 50% split across sovereign and corporate bonds.</td>
+<td>Conservative parents seeking a balanced mix of growth and capital stability.</td>
 </tr>
 </tbody>
 </th></table>
 </figure>
 </div>
 </section>
-<section class="merged-section" style="margin-top:1.75rem;">
+<section class="merged-section">
 <h2>NPS vs PPF vs EPF: A Straight Comparison</h2>
-<div style="overflow-x:auto;">
+<div>
 <figure class="table-wrapper">
-<table style="width:100%;border-collapse:collapse;font-size:0.9rem;margin:1.5rem 0;">
+<table>
 <th ead="" scope="col">
-<tr style="background:var(--emerald-soft);">
-<th scope="col" style="padding:12px 16px;text-align:left;border:1px solid var(--border);">Feature</th>
-<th scope="col" style="padding:12px 16px;text-align:left;border:1px solid var(--border);">NPS Tier 1</th>
-<th scope="col" style="padding:12px 16px;text-align:left;border:1px solid var(--border);">PPF</th>
-<th scope="col" style="padding:12px 16px;text-align:left;border:1px solid var(--border);">EPF</th>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">NPS Tier 1</th>
+<th scope="col">PPF</th>
+<th scope="col">EPF</th>
 </tr>
 <tbody>
-<tr><td style="padding:12px 16px;border:1px solid var(--border);">Returns</td><td style="padding:12px 16px;border:1px solid var(--border);">Market-linked (~10-14% CAGR for equity, historically)</td><td style="padding:12px 16px;border:1px solid var(--border);">Govt-set (~7.1% p.a.)</td><td style="padding:12px 16px;border:1px solid var(--border);">Govt-set (~8.25% p.a.)</td></tr>
-<tr style="background:var(--bg-elevated);"><td style="padding:12px 16px;border:1px solid var(--border);">Lock-in</td><td style="padding:12px 16px;border:1px solid var(--border);">Until age 60 (partial allowed after 3 years)</td><td style="padding:12px 16px;border:1px solid var(--border);">15 years (partial from year 7)</td><td style="padding:12px 16px;border:1px solid var(--border);">Until retirement (partial allowed)</td></tr>
-<tr><td style="padding:12px 16px;border:1px solid var(--border);">Tax on maturity</td><td style="padding:12px 16px;border:1px solid var(--border);">60% lump sum tax-free; annuity income taxable</td><td style="padding:12px 16px;border:1px solid var(--border);">Fully tax-free (EEE)</td><td style="padding:12px 16px;border:1px solid var(--border);">Tax-free after 5 years of service</td></tr>
-<tr style="background:var(--bg-elevated);"><td style="padding:12px 16px;border:1px solid var(--border);">Exclusive 80CCD(1B)</td><td style="padding:12px 16px;border:1px solid var(--border);">Yes  -  ₹50,000</td><td style="padding:12px 16px;border:1px solid var(--border);">No</td><td style="padding:12px 16px;border:1px solid var(--border);">No</td></tr>
-<tr><td style="padding:12px 16px;border:1px solid var(--border);">Liquidity</td><td style="padding:12px 16px;border:1px solid var(--border);">Very low (illiquid until 60)</td><td style="padding:12px 16px;border:1px solid var(--border);">Low (15-year lock-in)</td><td style="padding:12px 16px;border:1px solid var(--border);">Moderate</td></tr>
-<tr style="background:var(--bg-elevated);"><td style="padding:12px 16px;border:1px solid var(--border);">Risk</td><td style="padding:12px 16px;border:1px solid var(--border);">Market risk on equity portion</td><td style="padding:12px 16px;border:1px solid var(--border);">No market risk</td><td style="padding:12px 16px;border:1px solid var(--border);">No market risk</td></tr>
+<tr><td>Returns</td><td>Market-linked (~10-14% CAGR for equity, historically)</td><td>Govt-set (~7.1% p.a.)</td><td>Govt-set (~8.25% p.a.)</td></tr>
+<tr><td>Lock-in</td><td>Until age 60 (partial allowed after 3 years)</td><td>15 years (partial from year 7)</td><td>Until retirement (partial allowed)</td></tr>
+<tr><td>Tax on maturity</td><td>60% lump sum tax-free; annuity income taxable</td><td>Fully tax-free (EEE)</td><td>Tax-free after 5 years of service</td></tr>
+<tr><td>Exclusive 80CCD(1B)</td><td>Yes  -  ₹50,000</td><td>No</td><td>No</td></tr>
+<tr><td>Liquidity</td><td>Very low (illiquid until 60)</td><td>Low (15-year lock-in)</td><td>Moderate</td></tr>
+<tr><td>Risk</td><td>Market risk on equity portion</td><td>No market risk</td><td>No market risk</td></tr>
 </tbody>
 </th></table>
 </figure>
@@ -496,69 +492,16 @@
 <strong>Evaluating your 80C and retirement options?</strong> <a href="/elss-tax-saving">See our full PPF vs ELSS vs NPS comparison</a> to discover which tax-saver creates the highest post-tax wealth for your age and tax bracket.
     </div>
 </section>
-<section class="official-sources" style="margin:2.5rem 0; padding:1.5rem; background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:8px;">
-<h2 style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-top:0;">Official Sources &amp; Regulatory References</h2>
-<ul style="margin:0; padding-left:1.25rem; color:var(--text-secondary); line-height:1.8;">
-<li><strong>PFRDA (Exit and Withdrawals under NPS) Regulations:</strong> Pension Fund Regulatory and Development Authority (<a href="https://www.pfrda.org.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">pfrda.org.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>NPS Trust Fund Performance &amp; Returns:</strong> National Pension System Trust (<a href="https://www.npstrust.org.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">npstrust.org.in</a>). Accessed: 23 November 2026.</li>
-<li><strong>Tax Provisions on Lumpsum &amp; Annuity (Section 10(12A)):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
-</ul>
-</section>
-<footer class="site-footer">
-<div class="footer-inner">
-<div class="footer-grid">
-<section class="footer-brand">
-<a aria-label="Calculatorship Homepage" class="footer-brand-link" href="/"><img alt="Calculatorship" class="footer-logo" height="30" src="/logo.svg" width="175"/></a>
-<p class="footer-tagline">Independent Indian personal-finance calculators and verified tax, SIP, and savings guides—computed privately in your browser.</p>
-<p class="footer-source-note">Rates &amp; rules verified against Income Tax Dept, RBI, SEBI, AMFI &amp; EPFO.</p>
-</section>
-<section class="footer-col">
-<h3>Calculators</h3>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
 <ul>
-<li><a href="/">SIP Calculator</a></li>
-<li><a href="/step-up">Step-Up SIP</a></li>
-<li><a href="/ppf-calculator">PPF Calculator</a></li>
-<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
-<li><a href="/emi-calculator">Home Loan EMI</a></li>
-<li><a href="/calculators">All Calculators</a></li>
+<li><strong>PFRDA (Exit and Withdrawals under NPS) Regulations:</strong> Pension Fund Regulatory and Development Authority (<a href="https://www.pfrda.org.in" rel="noopener noreferrer" target="_blank">pfrda.org.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>NPS Trust Fund Performance &amp; Returns:</strong> National Pension System Trust (<a href="https://www.npstrust.org.in" rel="noopener noreferrer" target="_blank">npstrust.org.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Tax Provisions on Lumpsum &amp; Annuity (Section 10(12A)):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
 </ul>
 </section>
-<section class="footer-col">
-<h3>Topic Hubs</h3>
-<ul>
-<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
-<li><a href="/guides/tax-planning">Tax Planning</a></li>
-<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
-<li><a href="/guides/gold-and-sgb">Gold &amp; SGB</a></li>
-<li><a href="/guides/loans-and-emi">Loans &amp; EMI</a></li>
-<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Transparency</h3>
-<ul>
-<li><a href="/about">About</a></li>
-<li><a href="/author">Author</a></li>
-<li><a href="/editorial-policy">Editorial Policy</a></li>
-<li><a href="/corrections">Corrections</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/sitemap">Sitemap</a></li>
-</ul>
-</section>
-</div>
-<div class="footer-bottom">
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice.</p>
-<nav aria-label="Legal Links" class="footer-legal-links">
-<a href="/privacy">Privacy Policy</a>
-<a href="/cookies">Cookie Policy</a>
-<a href="/terms">Terms</a>
-<a href="/disclaimer">Disclaimer</a>
-</nav>
-</div>
-</div>
-</footer>
+
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
-<script defer="" src="/theme.js?v=8.0"></script>
 <aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
 <section class="cs-cookie-inner">
 <p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
@@ -629,5 +572,56 @@
     calculate();
   })();
 </script>
-</body>
+<!--FOOTER-->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<a class="site-logo" href="/"><img alt="Calculatorship" height="28" src="/logo.svg" width="160"/></a>
+<p>Free, accurate Indian personal-finance calculators and plain-English guides.</p>
+</div>
+<div class="footer-col">
+<h3>Calculators</h3>
+<ul>
+<li><a href="/sip">SIP Calculator</a></li>
+<li><a href="/emi-calculator">EMI Calculator</a></li>
+<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/fd-calculator">FD Calculator</a></li>
+<li><a href="/lumpsum">Lumpsum Calculator</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Blog</h3>
+<ul>
+<li><a href="/blog#mutual-funds">Mutual Funds &amp; SIP</a></li>
+<li><a href="/blog#tax-saving">Tax Saving</a></li>
+<li><a href="/blog#loans-emi">Loans &amp; EMI</a></li>
+<li><a href="/blog#fixed-income">Fixed Income &amp; Small Savings</a></li>
+<li><a href="/blog#gold">Gold</a></li>
+<li><a href="/blog#retirement">Retirement &amp; Planning</a></li>
+<li><a href="/blog#budgeting">Budgeting &amp; Salary</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Company</h3>
+<ul>
+<li><a href="/editorial-policy">Editorial Policy</a></li>
+<li><a href="/corrections">Corrections</a></li>
+<li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/privacy">Privacy Policy</a></li>
+<li><a href="/terms">Terms</a></li>
+<li><a href="/cookies">Cookie Policy</a></li>
+<li><a href="/sitemap">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Calculatorship. All rights reserved.</span>
+<span>Educational information, not personalised advice.</span>
+</div>
+</div>
+</footer>
+<script defer="" src="/site.js"></script>
+<!--/FOOTER--></body>
 </html>

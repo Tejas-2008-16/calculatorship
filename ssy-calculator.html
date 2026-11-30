@@ -25,7 +25,7 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="https://www.calculatorship.in/og/ssy-calculator.jpg" name="twitter:image"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="/css/style.css" rel="stylesheet"/>
+<link href="/style.css" rel="stylesheet"/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -73,27 +73,24 @@
   ]
 }</script>
 <meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Sukanya Samriddhi Yojana (SSY) Calculator 8.2%: 21-Yr Maturity" property="og:image:alt"/><link href="/site.webmanifest" rel="manifest"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="/favicon.ico" rel="icon" sizes="any"/></head>
-<body>
-<a class="skip-link" href="#main-article">Skip to calculator</a>
+<body><!--HEADER-->
 <header class="site-header">
-<div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/"><img alt="Calculatorship" class="brand-logo" height="32" src="/logo.svg" width="187"/></a>
-<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
+<div class="container header-inner">
+<a aria-label="Calculatorship Home" class="site-logo" href="/">
+<img alt="Calculatorship" height="30" src="/logo.svg" width="175"/>
+</a>
+<button aria-controls="site-nav" aria-expanded="true" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
+<nav aria-label="Main navigation" class="site-nav" id="site-nav">
 <a href="/calculators">Calculators</a>
-<a href="/guides/tax-planning">Tax</a>
-<a href="/guides/sip-and-mutual-funds">SIP &amp; MF</a>
-<a href="/blog">Guides</a>
+<a href="/blog">Blog</a>
 <a href="/about">About</a>
+<a href="/contact">Contact</a>
 </nav>
-<div class="header-actions">
-<button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search (/)" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-<span>Search</span>
-</button>
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
-</div>
 </div>
 </header>
+<!--/HEADER-->
+<a class="skip-link" href="#main-article">Skip to calculator</a>
+
 <section class="breadcrumb-bar">
 <nav aria-label="Breadcrumbs" class="breadcrumb">
 <ol>
@@ -108,13 +105,13 @@
 <section class="calc-hero">
 <h1>Sukanya Samriddhi Yojana (SSY) Calculator</h1>
 <p>At the current <strong>8.20% p.a.</strong> rate, depositing ₹1,50,000 every April (on or before the 5th) for 15 years builds <strong>₹71,82,119</strong> tax-free at the 21-year maturity mark. SSY interest is computed monthly on the lowest balance between the 5th and month-end, then credited annually.</p>
-<p class="article-byline">By <a href="/author">Tejas Waghmare</a> · Last verified: 2026-11-30</p>
-<p class="educational-disclaimer" role="note" style="font-size:0.88rem; color:var(--text-muted); margin:0;">Educational information, not personalised advice. Verify with the official source linked below.</p>
+<p class="article-byline">By <a href="/about">Tejas Waghmare</a> · Last verified: 2026-11-30</p>
+<p class="educational-disclaimer" role="note">Educational information, not personalised advice. Verify with the official source linked below.</p>
 </section>
 <section class="key-numbers-box">
-<p style="margin:0; font-size:0.92rem;"><strong>Key numbers (Last verified: 2026-11-30):</strong> Interest rate: <strong id="ssy-rate-badge">8.20% p.a.</strong> (annual compounding) · Deposit limit: <strong>₹250 to ₹1,50,000/yr</strong> · Deposit tenure: <strong>15 years</strong> · Maturity: <strong>21 years</strong> · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener noreferrer" target="_blank">National Savings Institute (nsiindia.gov.in)</a>. <em>Rates valid until 31 Dec 2026; check the official source for updates.</em></p>
+<p><strong>Key numbers (Last verified: 2026-11-30):</strong> Interest rate: <strong id="ssy-rate-badge">8.20% p.a.</strong> (annual compounding) · Deposit limit: <strong>₹250 to ₹1,50,000/yr</strong> · Deposit tenure: <strong>15 years</strong> · Maturity: <strong>21 years</strong> · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener noreferrer" target="_blank">National Savings Institute (nsiindia.gov.in)</a>. <em>Rates valid until 31 Dec 2026; check the official source for updates.</em></p>
 </section>
-<noscript><p class="noscript-note" style="padding:0.75rem 1rem; background:var(--bg-band); border-left:3px solid var(--accent); margin:1rem 0;">This interactive calculator requires JavaScript to recompute custom inputs. Default 21-year results (₹1,50,000/yr @ 8.20%) are shown below.</p></noscript>
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default 21-year results (₹1,50,000/yr @ 8.20%) are shown below.</p></noscript>
 <section aria-label="SSY Calculator" class="sheet grid-12">
 <div class="col-5">
 <fieldset class="calc-field-group">
@@ -132,7 +129,7 @@
 <div class="field-head">
 <label for="ssy-mode">Deposit Timing (5th-of-Month Rule)</label>
 </div>
-<select id="ssy-mode" style="width:100%; padding:8px 10px; border:1px solid var(--border-medium); border-radius:var(--radius-md); background:var(--bg-page); color:var(--text-primary); font-family:var(--font-sans); font-size:0.95rem;">
+<select id="ssy-mode">
 <option selected="" value="apr_before5">Annual lump-sum in April (on/before 5th)</option>
 <option value="apr_after5">Annual lump-sum in April (after 5th — loses 1 mo interest)</option>
 <option value="monthly_before5">Equal monthly deposits (on/before 5th of each month)</option>
@@ -141,35 +138,35 @@
 <fieldset class="calc-field-group">
 <div class="field-head">
 <label for="ssy-rate">Interest Rate (% p.a., Q3 Tax Year 2026-27)</label>
-<input id="ssy-rate" max="12" min="5" step="0.1" style="width:82px; padding:6px 8px; border:1px solid var(--border-medium); border-radius:var(--radius-md); background:var(--bg-page); color:var(--text-primary); text-align:right; font-variant-numeric:tabular-nums;" type="number" value="8.2"/>
+<input id="ssy-rate" max="12" min="5" step="0.1" type="number" value="8.2"/>
 </div>
 </fieldset>
 </div>
 <div aria-live="polite" class="col-7 calc-results">
-<div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
 <div>
-<div style="font-size:0.875rem; color:var(--text-muted);">21-Year Maturity Value (Tax-Free)</div>
+<div>
+<div>21-Year Maturity Value (Tax-Free)</div>
 <div class="big-result" id="ssy-maturity">₹71,82,119</div>
 </div>
-<div style="display:flex; gap:8px; flex-wrap:wrap;">
+<div>
 <button class="btn" id="ssy-toggle" type="button">Show Table</button>
 <button class="btn" onclick="window.print()" type="button">Print / PDF</button>
 </div>
 </div>
 <div class="result-row"><span>Total Deposited (Years 1–15)</span><strong id="ssy-invested">₹22,50,000</strong></div>
-<div class="result-row"><span>Total Interest Earned (Years 1–21)</span><strong id="ssy-interest" style="color:var(--accent);">₹49,32,119</strong></div>
+<div class="result-row"><span>Total Interest Earned (Years 1–21)</span><strong id="ssy-interest">₹49,32,119</strong></div>
 <div class="result-row"><span>Balance at Year 15 (End of Deposits)</span><strong id="ssy-y15">₹44,75,989</strong></div>
-<div id="ssy-chart-view" style="display:flex; align-items:center; gap:24px; margin-top:20px;">
+<div id="ssy-chart-view">
 <svg aria-label="Deposited principal versus SSY interest" height="136" viewbox="0 0 36 36" width="136">
 <circle cx="18" cy="18" fill="none" r="15.915" stroke="var(--chart-track)" stroke-width="3.6"></circle>
 <circle cx="18" cy="18" fill="none" id="ssy-arc" r="15.915" stroke="var(--chart-1)" stroke-dasharray="69 31" stroke-dashoffset="25" stroke-width="3.6"></circle>
 </svg>
-<div style="font-size:0.875rem;">
+<div>
 <div id="ssy-leg-dep">Deposited: 31%</div>
-<div id="ssy-leg-int" style="margin-top:6px; color:var(--accent); font-weight:600;">Interest: 69%</div>
+<div id="ssy-leg-int">Interest: 69%</div>
 </div>
 </div>
-<figure class="table-wrapper" id="ssy-table-view" style="display:none; margin-top:16px; max-height:260px; overflow:auto;">
+<figure class="table-wrapper" id="ssy-table-view">
 <table>
 <caption>Year-by-Year SSY Balance (21-Year Schedule)</caption>
 <thead><tr><th scope="col">Year</th><th scope="col">Deposit</th><th scope="col">Annual Interest</th><th scope="col">Closing Balance</th></tr></thead>
@@ -201,8 +198,8 @@
 <li><a href="https://www.indiapost.gov.in/" rel="noopener noreferrer" target="_blank">India Post — Sukanya Samriddhi Account Scheme</a></li>
 </ul>
 </section>
-<p class="rate-validity-note" style="font-size:0.88rem; color:var(--text-muted); margin-top:8px;">Rates valid until 31 Dec 2026; check the official source for updates.</p>
-<figure class="editorial-chart" style="margin:1.75rem 0; padding:1rem; background:var(--bg-band); border:1px solid var(--border-soft); border-radius:var(--radius-lg);">
+<p class="rate-validity-note">Rates valid until 31 Dec 2026; check the official source for updates.</p>
+<figure class="editorial-chart">
 <svg aria-label="Q3 Tax Year 2026-27 Government Small Savings Rates" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 600 250">
 <title>Q3 Tax Year 2026-27 Government Small Savings Rates</title><desc>Official interest rates valid until 31 Dec 2026 across SSY, SCSS, NSC, POMIS, and PPF.</desc>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">SSY / SCSS</text>
@@ -225,68 +222,14 @@
 <rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="188"></rect>
 <rect fill="var(--chart-1)" height="20" rx="4" width="294" x="170" y="188"></rect>
 <text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="202">7.10%</text>
-</svg><figcaption style="margin-top:8px; font-size:0.875rem; color:var(--text-secondary);">Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%).</figcaption></figure>
-<section class="updates-corrections" style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-soft); font-size:0.9rem; color:var(--text-muted);">
+</svg><figcaption>Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%).</figcaption></figure>
+<section class="updates-corrections">
 <p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Spot an error? <a href="/contact">Report it on our Contact page</a>.</p>
 </section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
 </article>
 </main>
-<footer class="site-footer">
-<div class="footer-inner">
-<div class="footer-grid">
-<section class="footer-brand">
-<a aria-label="Calculatorship Homepage" class="footer-brand-link" href="/"><img alt="Calculatorship" class="footer-logo" height="30" src="/logo.svg" width="175"/></a>
-<p class="footer-tagline">Independent Indian personal-finance calculators and verified tax, SIP, and savings guides—computed privately in your browser.</p>
-<p class="footer-source-note">Rates &amp; rules verified against Income Tax Dept, RBI, SEBI, AMFI &amp; EPFO.</p>
-</section>
-<section class="footer-col">
-<h3>Calculators</h3>
-<ul>
-<li><a href="/">SIP Calculator</a></li>
-<li><a href="/step-up">Step-Up SIP</a></li>
-<li><a href="/ppf-calculator">PPF Calculator</a></li>
-<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
-<li><a href="/emi-calculator">Home Loan EMI</a></li>
-<li><a href="/calculators">All Calculators</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Topic Hubs</h3>
-<ul>
-<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
-<li><a href="/guides/tax-planning">Tax Planning</a></li>
-<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
-<li><a href="/guides/gold-and-sgb">Gold &amp; SGB</a></li>
-<li><a href="/guides/loans-and-emi">Loans &amp; EMI</a></li>
-<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Transparency</h3>
-<ul>
-<li><a href="/about">About</a></li>
-<li><a href="/author">Author</a></li>
-<li><a href="/editorial-policy">Editorial Policy</a></li>
-<li><a href="/corrections">Corrections</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/sitemap">Sitemap</a></li>
-</ul>
-</section>
-</div>
-<div class="footer-bottom">
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice.</p>
-<nav aria-label="Legal Links" class="footer-legal-links">
-<a href="/privacy">Privacy Policy</a>
-<a href="/cookies">Cookie Policy</a>
-<a href="/terms">Terms</a>
-<a href="/disclaimer">Disclaimer</a>
-</nav>
-</div>
-</div>
-</footer>
-<script defer="" src="/data/rates.js"></script>
-<script defer="" src="/theme.js?v=8.0"></script>
+
 <script>
   function ssyFmt(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
   function ssyStep(d) {
@@ -371,5 +314,56 @@
 </p>
 </section>
 </aside>
-</body>
+<!--FOOTER-->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<a class="site-logo" href="/"><img alt="Calculatorship" height="28" src="/logo.svg" width="160"/></a>
+<p>Free, accurate Indian personal-finance calculators and plain-English guides.</p>
+</div>
+<div class="footer-col">
+<h3>Calculators</h3>
+<ul>
+<li><a href="/sip">SIP Calculator</a></li>
+<li><a href="/emi-calculator">EMI Calculator</a></li>
+<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+<li><a href="/ppf-calculator">PPF Calculator</a></li>
+<li><a href="/fd-calculator">FD Calculator</a></li>
+<li><a href="/lumpsum">Lumpsum Calculator</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Blog</h3>
+<ul>
+<li><a href="/blog#mutual-funds">Mutual Funds &amp; SIP</a></li>
+<li><a href="/blog#tax-saving">Tax Saving</a></li>
+<li><a href="/blog#loans-emi">Loans &amp; EMI</a></li>
+<li><a href="/blog#fixed-income">Fixed Income &amp; Small Savings</a></li>
+<li><a href="/blog#gold">Gold</a></li>
+<li><a href="/blog#retirement">Retirement &amp; Planning</a></li>
+<li><a href="/blog#budgeting">Budgeting &amp; Salary</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Company</h3>
+<ul>
+<li><a href="/editorial-policy">Editorial Policy</a></li>
+<li><a href="/corrections">Corrections</a></li>
+<li><a href="/disclaimer">Disclaimer</a></li>
+<li><a href="/privacy">Privacy Policy</a></li>
+<li><a href="/terms">Terms</a></li>
+<li><a href="/cookies">Cookie Policy</a></li>
+<li><a href="/sitemap">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Calculatorship. All rights reserved.</span>
+<span>Educational information, not personalised advice.</span>
+</div>
+</div>
+</footer>
+<script defer="" src="/site.js"></script>
+<!--/FOOTER--></body>
 </html>
