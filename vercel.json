@@ -152,16 +152,6 @@
       "statusCode": 301
     },
     {
-      "source": "/cibil-credit-score-improvement-guide.html",
-      "destination": "/credit-score-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/cibil-credit-score-improvement-guide",
-      "destination": "/credit-score-guide-india",
-      "statusCode": 301
-    },
-    {
       "source": "/elss-funds-tax-saving-guide.html",
       "destination": "/elss-tax-saving",
       "statusCode": 301
@@ -842,11 +832,6 @@
       "statusCode": 301
     },
     {
-      "source": "/debt-free-strategy-india.html",
-      "destination": "/credit-score-guide-india",
-      "statusCode": 301
-    },
-    {
       "source": "/direct-vs-regular-mutual-funds.html",
       "destination": "/direct-vs-regular-mutual-funds",
       "statusCode": 301
@@ -1142,11 +1127,6 @@
       "statusCode": 301
     },
     {
-      "source": "/nri-investment-rules-india.html",
-      "destination": "/us-stocks-india-tax-schedule-fa-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/old-vs-new-tax-regime.html",
       "destination": "/old-vs-new-tax-regime",
       "statusCode": 301
@@ -1322,11 +1302,6 @@
       "statusCode": 301
     },
     {
-      "source": "/tcs-on-lrs-overseas-remittance-guide.html",
-      "destination": "/us-stocks-india-tax-schedule-fa-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/term-insurance-guide-india.html",
       "destination": "/term-insurance-vs-endowment-plans",
       "statusCode": 301
@@ -1462,11 +1437,6 @@
       "statusCode": 301
     },
     {
-      "source": "/debt-free-strategy-india",
-      "destination": "/credit-score-guide-india",
-      "statusCode": 301
-    },
-    {
       "source": "/fd-laddering-strategy",
       "destination": "/fd-calculator",
       "statusCode": 301
@@ -1539,11 +1509,6 @@
     {
       "source": "/nps-vatsalya-scheme-complete-guide",
       "destination": "/nps-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/nri-investment-rules-india",
-      "destination": "/us-stocks-india-tax-schedule-fa-guide",
       "statusCode": 301
     },
     {

@@ -161,3 +161,43 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. Have you or someone in your family ever been pitched an endowment or money-back plan by a bank RM or agent?
 2. What made you decide between pure term insurance and traditional savings policies?
 3. What is the one question you recommend asking an insurance agent before signing any policy?
+
+## rbi-retail-direct-scheme-guide (G05 â€” 2026-11-30)
+1. Have you used RBI Retail Direct or bought G-Secs / T-Bills through any other platform?
+2. How does holding a 10-year G-Sec feel compared to a bank FD â€” same comfort level, or different?
+3. What one thing would you tell a first-time buyer to watch out for before placing a bid?
+
+## stock-average-calculator-guide-india
+1. Have you ever averaged down on a stock that later went to zero — what did you learn from it?
+2. Do you use a spreadsheet or broker app to track your average cost across lots?
+3. Would you share the maximum percentage of your portfolio you allow in one stock before you stop averaging?
+
+## credit-score-guide-india
+1. Have you ever been rejected for a loan because of a low credit score — what did you do next?
+2. Which free credit score app or bureau do you personally use to track your CIBIL score?
+3. Did raising your credit limit (without increasing spending) actually help your score in your experience?
+
+## us-stocks-india-tax-schedule-fa-guide
+1. Which US brokerage platform did you personally use, and how easy was it to download Form 1042-S?
+2. Did you file Schedule FA and Form 67 yourself or use a CA?
+3. What was the biggest surprise when converting US stock dividends or gains into INR using RBI reference rates?
+
+## mutual-fund-categories-guide
+1. Which mutual fund categories do you personally hold right now?
+2. Have you ever bought overlapping funds in the same category and later consolidated them?
+3. What made you choose an index fund vs an actively managed flexi cap fund for your core portfolio?
+
+## crypto-vda-tax-india
+1. Have you traded crypto on an Indian exchange since 1% TDS was introduced, and did the TDS show up cleanly in your AIS?
+2. Did the 30% flat tax and no-loss-set-off rule change how you allocate to crypto?
+3. Which crypto tax tracking tool or spreadsheet method did you find easiest for Schedule VDA?
+
+## epf-withdrawal-rules-25-percent-minimum-balance
+1. Have you ever submitted a Form 31 or Form 19 claim on the UAN portal, and how many days did settlement take?
+2. Did you ever face a KYC or date-of-exit rejection on EPFO, and how did you resolve it?
+3. When switching jobs, did you transfer your EPF via Form 13 or withdraw?
+
+## post-office-time-deposit-potd-guide
+1. Have you opened a Post Office Time Deposit online via India Post Internet Banking or at a physical branch?
+2. Did you compare POTD rates against a 5-year tax-saver bank FD before locking in?
+3. Was the zero-TDS rule on POTD interest helpful or did it surprise you at ITR filing time?

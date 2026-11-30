@@ -1,0 +1,14 @@
+{
+  "gsec_1lakh_7pct": {
+    "principal": 100000,
+    "coupon_pct": 7.0,
+    "semi_annual_payout": 3500,
+    "annual_interest": 7000
+  },
+  "tbill_91d_1lakh": {
+    "face_value": 100000,
+    "issue_price": 98350,
+    "discount_gain": 1650,
+    "annualised_yield_pct": 6.73
+  }
+}

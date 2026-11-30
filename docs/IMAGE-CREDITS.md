@@ -155,3 +155,30 @@ Hero image reused from fd-vs-mutual-funds-india (quota exhausted; resets ~2026-1
 - 480px: images/hero-fd-vs-mutual-funds-india-480.webp
 - 768px: images/hero-fd-vs-mutual-funds-india-768.webp
 - 1200px: images/hero-fd-vs-mutual-funds-india-1200.webp
+
+## rbi-retail-direct-scheme-guide (G05 — 2026-11-30)
+Hero image reused from 80c-deductions-guide (quota exhausted; resets ~2026-12-07)
+- 480px: images/80c-deductions-guide-hero-480.webp
+- 768px: images/80c-deductions-guide-hero-768.webp
+- 1200px: images/80c-deductions-guide-hero-1200.webp
+
+## stock-average-calculator-guide-india
+Hero image: reused existing images/stock-average-calculator-guide-india-hero-{480,768,1200}.webp (image quota exhausted; resets ~2026-12-07)
+
+## credit-score-guide-india
+Hero image: reused existing images/credit-score-guide-india-hero-{480,768,1200}.webp (image quota exhausted)
+
+## us-stocks-india-tax-schedule-fa-guide
+Hero image: reused existing images/us-stocks-india-tax-schedule-fa-guide-hero-{480,768,1200}.webp (image quota exhausted)
+
+## mutual-fund-categories-guide
+Hero image: reused existing images/mutual-fund-categories-guide-hero-{480,768,1200}.webp (image quota exhausted)
+
+## crypto-vda-tax-india
+Hero image: reused existing images/crypto-vda-tax-india-hero-{480,768,1200}.webp (image quota exhausted)
+
+## epf-withdrawal-rules-25-percent-minimum-balance
+Hero image: reused existing images/epf-withdrawal-rules-25-percent-minimum-balance-hero-{480,768,1200}.webp (image quota exhausted)
+
+## post-office-time-deposit-potd-guide
+Hero image: reused existing images/post-office-time-deposit-potd-guide-hero-{480,768,1200}.webp (image quota exhausted)

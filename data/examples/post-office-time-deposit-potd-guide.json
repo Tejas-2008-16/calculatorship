@@ -1,0 +1,30 @@
+{
+  "generated": "2026-11-30",
+  "principal_inr": 500000,
+  "tenures": {
+    "1-Year TD": {
+      "nominal_rate_pct": 6.9,
+      "effective_annual_yield_pct": 7.08,
+      "annual_payout_on_5L": 35403,
+      "total_interest_over_tenure": 35403
+    },
+    "2-Year TD": {
+      "nominal_rate_pct": 7.0,
+      "effective_annual_yield_pct": 7.19,
+      "annual_payout_on_5L": 35930,
+      "total_interest_over_tenure": 71860
+    },
+    "3-Year TD": {
+      "nominal_rate_pct": 7.1,
+      "effective_annual_yield_pct": 7.29,
+      "annual_payout_on_5L": 36456,
+      "total_interest_over_tenure": 109368
+    },
+    "5-Year TD": {
+      "nominal_rate_pct": 7.5,
+      "effective_annual_yield_pct": 7.71,
+      "annual_payout_on_5L": 38568,
+      "total_interest_over_tenure": 192840
+    }
+  }
+}

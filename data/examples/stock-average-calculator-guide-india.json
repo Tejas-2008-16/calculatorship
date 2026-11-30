@@ -1,0 +1,40 @@
+{
+  "scenario_buy_dip": {
+    "buys": [
+      {
+        "price": 500,
+        "qty": 10
+      },
+      {
+        "price": 380,
+        "qty": 15
+      },
+      {
+        "price": 320,
+        "qty": 20
+      }
+    ],
+    "total_qty": 45,
+    "total_cost": 17100,
+    "avg_price": 380.0
+  },
+  "scenario_buy_rise_caution": {
+    "buys": [
+      {
+        "price": 500,
+        "qty": 10
+      },
+      {
+        "price": 550,
+        "qty": 10
+      }
+    ],
+    "total_qty": 20,
+    "total_cost": 10500,
+    "avg_price": 525.0
+  },
+  "break_even_check": {
+    "avg_price_after_averaging": 380.0,
+    "note": "Stock must rise above avg_price for profit"
+  }
+}
