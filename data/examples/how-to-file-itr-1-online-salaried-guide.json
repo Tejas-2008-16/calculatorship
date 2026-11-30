@@ -1,0 +1,13 @@
+{
+  "generated": "2026-11-30",
+  "gross_salary": 1150000,
+  "interest_income": 25000,
+  "total_gross_income": 1175000,
+  "standard_deduction_new_regime": 75000,
+  "net_taxable_income": 1100000,
+  "tax_payable_new_regime": 0,
+  "tds_deducted": 15000,
+  "refund_due": 15000,
+  "itr1_income_cap": 5000000,
+  "itr1_ltcg_cap_112a": 125000
+}

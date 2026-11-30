@@ -213,3 +213,18 @@ Hero image: reused existing images/sukanya-samriddhi-yojana-ssy-guide-hero-{480,
 - section-54f-capital-gains-tax-exemption-guide: reused existing images/section-54f-capital-gains-tax-exemption-guide-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
 - 8th-pay-commission-salary-calculator-fitment-factor: reused images/ctc-vs-in-hand-salary-explained-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
 - gold-vs-mutual-funds: reused existing images/gold-vs-mutual-funds-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+
+## Batch G08 -- Image Credits (2026-11-30)
+
+All hero images for G08 reused from existing images/ directory (image quota exhausted as of 2026-11-30).
+
+| Slug | Hero Images Reused |
+|------|--------------------|
+| ctc-vs-in-hand-salary-explained | images/ctc-vs-in-hand-salary-explained-hero-480.webp, -768.webp, -1200.webp |
+| old-vs-new-tax-regime | images/old-vs-new-tax-regime-hero-480.webp, -768.webp, -1200.webp |
+| freelancer-tax-guide-india | images/freelancer-tax-guide-india-hero-480.webp, -768.webp, -1200.webp |
+| ulips-vs-mutual-funds-india | images/ulips-vs-mutual-funds-india-hero-480.webp, -768.webp, -1200.webp |
+| cagr-vs-xirr-vs-absolute-return-guide-india | images/cagr-vs-xirr-vs-absolute-return-guide-india-hero-480.webp, -768.webp, -1200.webp |
+| portfolio-rebalancing-guide-india | images/portfolio-rebalancing-guide-india-hero-480.webp, -768.webp, -1200.webp |
+| how-to-file-itr-1-online-salaried-guide | images/how-to-file-itr-1-online-salaried-guide-hero-480.webp, -768.webp, -1200.webp |
+| elss-tax-saving | images/elss-tax-saving-hero-480.webp, -768.webp, -1200.webp |

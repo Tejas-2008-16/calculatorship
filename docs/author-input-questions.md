@@ -281,3 +281,45 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. What percentage of your own portfolio do you keep in gold, if any?
 2. Do you prefer Gold ETFs, Gold Mutual Funds, or physical gold, and why?
 3. Have you ever rebalanced out of gold into equities during a market dip?
+
+## Batch G08 -- Author Input Questions
+
+### ctc-vs-in-hand-salary-explained
+1. What was the most surprising deduction you noticed on your first payslip, and how did you figure out what it was?
+2. Have you ever had an employer miscalculate PF or professional tax? How did you get it corrected?
+3. Do you prefer a higher HRA component or a higher basic -- and what drove that preference for you?
+
+### old-vs-new-tax-regime
+1. Which tax regime did you personally choose for FY 2026-27, and what was the deciding factor?
+2. Have you ever done the regime switch mid-year -- if so, how did you handle the employer declaration change?
+3. Is there a deduction under the old regime you feel is underused by most salaried employees?
+
+### freelancer-tax-guide-india
+1. What was the first year you declared freelance income -- and what mistake did you make with advance tax?
+2. Do you maintain a separate bank account for freelance earnings, or does it mix with your personal account?
+3. Which expense head do you find most freelancers forget to claim -- internet, equipment, or home-office proportion?
+
+### ulips-vs-mutual-funds-india
+1. Have you or someone you know ever bought a ULIP thinking it was purely an investment -- what was the realisation moment?
+2. Would you ever recommend ULIP to a young investor today, or only in specific scenarios?
+3. What is the longest lock-in you personally are comfortable accepting for an investment product?
+
+### cagr-vs-xirr-vs-absolute-return-guide-india
+1. When you first started investing, which return metric did you use -- and when did you realise it was not the full picture?
+2. Have you ever used XIRR in a spreadsheet? What was the trickiest part of setting it up?
+3. Do you think Indian mutual fund apps display returns in a misleading way? What would you change?
+
+### portfolio-rebalancing-guide-india
+1. How often do you personally review your portfolio allocation -- and has that frequency changed over the years?
+2. Have you ever delayed rebalancing and regretted it in hindsight? What was the market event?
+3. Do you use any tool or app to track allocation drift, or do you do it manually in a spreadsheet?
+
+### how-to-file-itr-1-online-salaried-guide
+1. What was the most confusing section of ITR-1 when you first filed it yourself?
+2. Have you ever received a defective notice or mismatch after filing -- what was the resolution?
+3. Do you file by yourself, use a CA, or use a tax-filing platform -- and why?
+
+### elss-tax-saving
+1. Do you currently hold ELSS in your portfolio -- if so, which fund and for how long?
+2. Have you ever redeemed ELSS units as soon as the 3-year lock-in ended, or do you let them run?
+3. With the new tax regime removing most deductions, do you think ELSS still makes sense for someone earning Rs 12-18 lakh?
