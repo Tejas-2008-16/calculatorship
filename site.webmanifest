@@ -1,11 +1,11 @@
 {
   "name": "Calculatorship",
   "short_name": "Calculatorship",
-  "description": "Free, private Indian personal finance calculators and reference guides.",
+  "description": "Free Indian personal finance calculators and educational guides.",
   "start_url": "/",
-  "display": "browser",
-  "background_color": "#FBF8F3",
-  "theme_color": "#FBF8F3",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F2F57",
   "icons": [
     {
       "src": "/icon-192.png",
