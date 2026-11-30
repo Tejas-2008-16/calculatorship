@@ -1,0 +1,13 @@
+{
+  "generated": "2026-11-30",
+  "note": "8th CPC fitment factor is illustrative; official factor awaits 8th CPC report & Cabinet approval",
+  "7th_cpc_fitment_factor": 2.57,
+  "level_1_current_basic": 18000,
+  "level_1_at_1_92x": 34560,
+  "level_1_at_2_28x": 41040,
+  "level_1_at_2_57x": 46260,
+  "level_7_current_basic": 44900,
+  "level_7_at_1_92x": 86208,
+  "level_7_at_2_28x": 102372,
+  "level_7_at_2_57x": 115393
+}

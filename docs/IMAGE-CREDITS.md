@@ -204,3 +204,12 @@ Hero image: reused existing images/sukanya-samriddhi-yojana-ssy-guide-hero-{480,
 - direct-vs-regular-mutual-funds: reused existing images/direct-vs-regular-mutual-funds-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
 
 - gift-tax-rules-india-section-56-guide: reused existing images/gift-tax-rules-india-section-56-guide-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+
+- repo-rate-hike-home-loan-emi-impact-india: reused existing images/repo-rate-hike-home-loan-emi-impact-india-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- national-savings-certificate-nsc-guide: reused existing images/national-savings-certificate-nsc-guide-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- how-to-use-sip-calculator-complete-guide: reused images/how-to-start-your-first-sip-step-by-step-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- life-insurance-tax-deduction-india-guide: reused existing images/life-insurance-tax-deduction-india-guide-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- retirement-planning-india: reused existing images/retirement-planning-india-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- section-54f-capital-gains-tax-exemption-guide: reused existing images/section-54f-capital-gains-tax-exemption-guide-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- 8th-pay-commission-salary-calculator-fitment-factor: reused images/ctc-vs-in-hand-salary-explained-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)
+- gold-vs-mutual-funds: reused existing images/gold-vs-mutual-funds-hero-{480,768,1200}.webp (image quota exhausted as of 2026-11-30)

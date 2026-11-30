@@ -1,0 +1,12 @@
+{
+  "generated": "2026-11-30",
+  "loan_amount": 5000000,
+  "tenure_months": 240,
+  "emi_at_8_5pct": 43391,
+  "emi_at_9_0pct": 44986,
+  "emi_at_9_5pct": 46607,
+  "emi_at_10_0pct": 48251,
+  "total_interest_8_5pct": 5413840,
+  "total_interest_9_0pct": 5796640,
+  "extra_interest_per_0_5pct_hike": 382800
+}

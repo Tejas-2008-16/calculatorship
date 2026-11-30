@@ -241,3 +241,43 @@ When answered in `docs/author-input-answers.md`, each answer will be woven verba
 1. Have you ever received a gift that you were unsure whether to report in your ITR? What happened?
 2. Do you track gifts from non-relatives separately in your financial records to stay within the Rs 50,000 limit?
 3. Have you ever gifted money or property to a family member specifically to utilise the relative exemption under Section 56(2)(x)?
+
+### repo-rate-hike-home-loan-emi-impact-india (added 2026-11-30)
+1. Have you ever experienced a home loan rate hike — did your bank raise the EMI or extend your tenure automatically?
+2. Did you ever make a lump-sum part-prepayment on a loan, and how much did it reduce your tenure?
+3. What do you look for when comparing RLLR vs MCLR loans?
+
+### national-savings-certificate-nsc-guide (added 2026-11-30)
+1. Have you ever bought an NSC at a post office or via India Post online? How was the process?
+2. Do you prefer NSC over a 5-year tax-saver bank FD for Section 80C, and why?
+3. How do you track accrued NSC interest each year for ITR Schedule OS?
+
+### how-to-use-sip-calculator-complete-guide (added 2026-11-30)
+1. What expected return rate do you personally use when modelling your own equity SIPs?
+2. Have you ever used a Step-Up SIP to align your investments with annual income growth?
+3. What is the most common mistake you see friends make when using online SIP calculators?
+
+### life-insurance-tax-deduction-india-guide (added 2026-11-30)
+1. Do you claim life insurance premiums under Section 80C in the Old Regime, or have you switched to the New Regime?
+2. Have you ever reviewed an older endowment policy to check if it passes the 10% sum assured rule?
+3. Why do you recommend pure term insurance over investment-linked policies?
+
+### retirement-planning-india (added 2026-11-30)
+1. What multiple of annual expenses (25x, 30x, or higher) are you targeting for your own retirement?
+2. How do you balance EPF, NPS, and equity mutual funds in your long-term retirement plan?
+3. What inflation rate do you assume for post-retirement living and medical costs?
+
+### section-54f-capital-gains-tax-exemption-guide (added 2026-11-30)
+1. Have you or someone in your family ever used Section 54F to save LTCG tax on shares or mutual funds?
+2. What was the trickiest part of the Capital Gains Account Scheme (CGAS) or the 2-year/3-year timeline?
+3. How do you decide between paying 12.5% LTCG tax vs locking sale proceeds into real estate?
+
+### 8th-pay-commission-salary-calculator-fitment-factor (added 2026-11-30)
+1. Do you know any central government employees planning around the 8th Pay Commission? What is their biggest question?
+2. Why do you think the DA reset to 0% confuses so many people when estimating new basic pay?
+3. How should employees plan their tax-saving investments if arrears are paid in a lump sum?
+
+### gold-vs-mutual-funds (added 2026-11-30)
+1. What percentage of your own portfolio do you keep in gold, if any?
+2. Do you prefer Gold ETFs, Gold Mutual Funds, or physical gold, and why?
+3. Have you ever rebalanced out of gold into equities during a market dip?

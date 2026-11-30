@@ -1,0 +1,12 @@
+{
+  "generated": "2026-11-30",
+  "monthly_sip": 10000,
+  "fv_10yr_10pct": 2065520,
+  "fv_10yr_12pct": 2323391,
+  "fv_10yr_14pct": 2620914,
+  "fv_20yr_12pct": 9991479,
+  "fv_30yr_12pct": 35299138,
+  "invested_10yr": 1200000,
+  "invested_20yr": 2400000,
+  "invested_30yr": 3600000
+}
