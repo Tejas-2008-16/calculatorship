@@ -1,0 +1,336 @@
+{
+  "canonical": [
+    "https://www.calculatorship.in/step-up"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Step-Up SIP Calculator (Top-Up SIP)"
+    },
+    {
+      "tag": "h2",
+      "text": "Enter Your Figures"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculated Breakdown"
+    },
+    {
+      "tag": "h3",
+      "text": "Year-by-Year Step-Up Financial Schedule"
+    },
+    {
+      "tag": "h2",
+      "text": "What is a Step-Up (Top-Up) SIP? Complete Guide for Indian Investors"
+    },
+    {
+      "tag": "h2",
+      "text": "Guide: Using This Step-Up SIP Calculator Step by Step"
+    },
+    {
+      "tag": "h2",
+      "text": "Mathematical Framework: How the Step-Up Formula Operates"
+    },
+    {
+      "tag": "h3",
+      "text": "Step-by-Step Worked Mathematical Example in Indian Rupees"
+    },
+    {
+      "tag": "h2",
+      "text": "Adjusting Step-Up SIP Returns for Inflation"
+    },
+    {
+      "tag": "h2",
+      "text": "Real-World Indian Scenarios & Case Studies"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 1: an investor: Junior Techie Scaling with Appraisals (Age 24)"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 2: a salaried employee: Healthcare Professional Fast-Tracking Independence (Age 30)"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 3: an earner: Senior Executive Aiming for ₹5 Crore Corpus (Age 38)"
+    },
+    {
+      "tag": "h2",
+      "text": "Key Things to Know: Regulations, Taxes & Rules for Indian Investors"
+    },
+    {
+      "tag": "h2",
+      "text": "Common Mistakes Indian Investors Make with Step-Up SIPs"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Sources and Regulatory References"
+    },
+    {
+      "tag": "h2",
+      "text": "Related Calculators & Educational Guides"
+    },
+    {
+      "tag": "h3",
+      "text": "Regular SIP Calculator"
+    },
+    {
+      "tag": "h3",
+      "text": "Salary Hike Investment Strategy Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Goal Planner Calculator"
+    },
+    {
+      "tag": "h3",
+      "text": "The Power of Compounding Guide"
+    },
+    {
+      "tag": "h4",
+      "text": "Tejas Waghmare"
+    },
+    {
+      "tag": "h2",
+      "text": "How to Read Your Result"
+    },
+    {
+      "tag": "h2",
+      "text": "The Step-Up SIP Corpus Multiplier: ₹10,000 Starter at 12% CAGR"
+    },
+    {
+      "tag": "h2",
+      "text": "Official Sources & Regulatory References"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Blog Categories"
+    },
+    {
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "https://www.calculatorship.in/step-up",
+    "/favicon.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/site.webmanifest",
+    "/style.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/contact",
+    "/sip",
+    "#calculator-card",
+    "/",
+    "/",
+    "https://www.amfiindia.com/mutual-fund",
+    "/about",
+    "/disclaimer",
+    "/",
+    "/step-up",
+    "/lumpsum",
+    "/goal",
+    "/sgb-calculator",
+    "/cumulative-fd-calculator",
+    "/fd-calculator",
+    "/ppf-calculator",
+    "/epf-calculator",
+    "/income-tax-calculator",
+    "/emi-calculator",
+    "/budget-planner",
+    "/calculators",
+    "https://www.amfiindia.com/mutual-fund",
+    "https://incometaxindia.gov.in",
+    "https://www.npci.org.in",
+    "/",
+    "/50000-salary-how-much-save-invest-spend",
+    "/goal",
+    "/compound-interest-calculator",
+    "/contact",
+    "/corrections",
+    "https://www.amfiindia.com",
+    "https://www.sebi.gov.in",
+    "https://incometaxindia.gov.in",
+    "/cookies",
+    "/privacy",
+    "mailto:tejascopywrites@gmail.com",
+    "/sip",
+    "/lumpsum",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/income-tax-calculator",
+    "/ppf-calculator",
+    "/nps-calculator",
+    "/in-hand-salary-calculator",
+    "/blog#mutual-funds",
+    "/blog#tax-saving",
+    "/blog#loans-emi",
+    "/blog#fixed-income",
+    "/blog#retirement",
+    "/blog#budgeting",
+    "/about",
+    "/contact",
+    "/editorial-policy",
+    "/corrections",
+    "/disclaimer",
+    "/privacy",
+    "/terms",
+    "/cookies",
+    "/sitemap"
+  ],
+  "ids": [
+    "nav-toggle",
+    "nav-wrap",
+    "search-toggle",
+    "search-panel",
+    "site-search-input",
+    "site-search-results",
+    "reading-progress",
+    "main-article",
+    "calculator-card",
+    "monthly-investment-num",
+    "monthly-investment",
+    "step-up-pct-num",
+    "step-up-pct",
+    "expected-return-num",
+    "expected-return",
+    "time-period-num",
+    "time-period",
+    "stepup-inf-toggle",
+    "stepup-inf-group",
+    "stepup-inf-num",
+    "stepup-inf",
+    "res-invested",
+    "res-returns",
+    "row-real-total",
+    "res-real-total",
+    "res-total",
+    "donut-segment",
+    "donut-leg-gain",
+    "donut-leg-inv",
+    "schedule-tbody",
+    "back-to-top",
+    "cs-cookie-banner",
+    "cs-decline-cookies",
+    "cs-accept-cookies",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept"
+  ],
+  "img_alts": [
+    {
+      "alt": "Calculatorship",
+      "src": "/logo.svg"
+    },
+    {
+      "alt": "Calculatorship",
+      "src": "/logo-white.svg"
+    }
+  ],
+  "json_ld": [],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "Calculate Step-Up SIP mutual fund returns in India with annual top-ups, inflation-adjusted purchasing power, and year-by-year rupee schedules.",
+      "name": "description"
+    },
+    {
+      "content": "index, follow",
+      "name": "robots"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "Step-Up SIP Calculator India: Annual Top-Up & Inflation",
+      "property": "og:title"
+    },
+    {
+      "content": "Calculate Step-Up SIP mutual fund returns in India with annual top-ups, inflation-adjusted purchasing power, and year-by-year rupee schedules.",
+      "property": "og:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/step-up",
+      "property": "og:url"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "property": "og:image"
+    },
+    {
+      "content": "1200",
+      "property": "og:image:width"
+    },
+    {
+      "content": "630",
+      "property": "og:image:height"
+    },
+    {
+      "content": "Step-Up SIP Calculator India: Annual Top-Up & Inflation",
+      "property": "og:image:alt"
+    },
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "content": "Step-Up SIP Calculator India: Annual Top-Up & Inflation",
+      "name": "twitter:title"
+    },
+    {
+      "content": "Calculate Step-Up SIP mutual fund returns in India with annual top-ups, inflation-adjusted purchasing power, and year-by-year rupee schedules.",
+      "name": "twitter:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "name": "twitter:image"
+    },
+    {
+      "content": "calculatorship-gsc",
+      "name": "google-site-verification"
+    },
+    {
+      "content": "ca-pub-7598871729388798",
+      "name": "google-adsense-account"
+    }
+  ],
+  "robots": [
+    "index, follow"
+  ],
+  "srcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798",
+    "/logo.svg",
+    "/logo-white.svg"
+  ],
+  "title": "Step-Up SIP Calculator India: Annual Top-Up & InflationSIP Compounding Growth at ₹10,000/month (12% p.a.)",
+  "visible_text": "Step-Up SIP Calculator India: Annual Top-Up & Inflation Menu Calculators Blog About Contact Search Try SIP calculator Search calculators and guides Skip to calculator Home Calculators Step-Up SIP Calculator (Top-Up SIP) This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below. Step-Up SIP Calculator (Top-Up SIP) Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: AMFI Mutual Fund & SIP Overview ). Last verified: 2026-11-30. Written by Tejas Waghmare Published: February 2026 Last reviewed: 23 November 2026 Compounding Model: Annual Step-Up Percentage & Section 112A LTCG Educational mutual fund calculation tool only. Mutual fund investments are subject to market risks. Read all scheme related documents carefully. Not personal financial or investment advice. Read our full disclaimer . A Step-Up (Top-Up) SIP automatically increases your monthly mutual fund investment by a fixed percentage (such as 10%) each year to mirror annual salary increments. Over 20 years at a 12% expected CAGR, a ₹10,000 monthly SIP with a 10% annual step-up accumulates ₹1.99 Crore compared to just ₹99.91 Lakhs from a flat SIP — creating nearly double the final wealth by keeping your savings pace aligned with income growth. SIP Calculator Step-Up SIP Lumpsum Goal Planner SGB Calculator Cumulative FD FD Calculator PPF EPF Tax FY 26-27 Loan EMI 50/30/20 Budget All 31 Tools Enter Your Figures Initial Monthly SIP Amount ₹ ₹5,000 ₹10,000 ₹25,000 ₹50,000 Annual Step-Up (Top-Up %) % Expected Annual Return (CAGR) % Investment Duration Yrs Adjust final corpus for expected inflation Assumed Annual Inflation (% p.a.) % Calculated Breakdown Total Capital Invested ₹19,12,491 Estimated Growth ₹14,61,835 Inflation-Adjusted Value (Real) ₹18,84,206 Total Projected Value ₹33,74,326 Growth: 43% Capital: 57% Copy result summary Print / Save PDF Mathematical simulation for financial planning purposes. Tax rules and interest yields subject to government and market regulatory amendments. Year-by-Year Step-Up Financial Schedule Detailed annual accumulation breakdown illustrating stepped-up monthly contributions, yearly deposits, and interest progression. Year Monthly SIP Annual Deposit Interest / Growth Closing Balance What is a Step-Up (Top-Up) SIP? Complete Guide for Indian Investors A Step-Up SIP (frequently referred to as a Top-Up SIP in Indian mutual fund documentation) is an automated investing feature that progressively raises your monthly SIP contribution at predetermined annual intervals. Instead of keeping your monthly mutual fund debit fixed at the same static rupee amount year after year, a Step-Up SIP automatically scales your investments, typically by 5%, 10%, 15%, or a fixed rupee increment like ₹1,000 every 12 months. In the real world, a salaried Indian professional's income does not remain static. As you gain career experience, receive annual performance appraisals, and earn promotions, your monthly cash flow expands. However, if your investment contributions remain fixed at ₹5,000 or ₹10,000 for a decade, the purchasing power of your investment steadily declines due to consumer price inflation (historically 5% to 7% in India). also, uncommitted salary surpluses often get absorbed by subtle lifestyle inflation (frequent dining out, luxury upgrades, higher discretionary subscriptions). By configuring a Step-Up SIP, you align your investment growth directly with your career earnings trajectory. As your salary increases, a portion of the increment is automatically routed into your mutual fund portfolio before you have the chance to spend it. Over long horizons of 15 to 25 years, this produces a dramatic wealth acceleration effect, creating a portfolio that is often 60% to 100% larger than a standard flat SIP. Our calculator allows you to model exactly how different annual percentage increases (e.g. 5%, 10%, or 20%) impact your total wealth accumulation, helping you design an automated, inflation-beating financial plan. Guide: Using This Step-Up SIP Calculator Step by Step Our Step-Up SIP calculator is designed to provide real-time simulations of escalating annual contributions and multi-year compounding. Follow these simple steps to customize your scenario: Set Your Starting Monthly SIP (₹): Enter the initial monthly amount you want to invest in Year 1 (for example, ₹5,000, ₹10,000, or ₹25,000). Choose Your Annual Step-Up Percentage (%): Input the percentage rate by which you want your monthly installment to increase every 12 months. Most Indian salaried earners choose 10% to match typical corporate salary appraisal cycles. Define Your Expected Annual Return (CAGR %): Select the anticipated annualized growth rate of your portfolio. For diversified Indian equity funds (Nifty 50, Flexi-cap, Mid-cap funds) held over 10+ years, historical benchmarks range between 11% and 13% CAGR. Select Your Investment Duration (Years): Specify the total timeline of your compounding investing horizon (e.g. 5, 10, 15, 20, or 30 years). Review Results and Annual Accumulation: The calculator outputs your Total Capital Invested , Estimated Compounding Gain , and Total Projected Maturity Value . In the annual table below, observe how your monthly installment increases in Year 2, Year 3, etc., and how your interest gains accelerate each year. Mathematical Framework: How the Step-Up Formula Operates A Step-Up SIP cannot be calculated with a single static annuity formula because the monthly payment variable P increases each year. Instead, the calculation is executed using an iterative compounding algorithm across each year y from 1 to N : For Year y: Monthly Deposit P y = P 1 × (1 + s) (y - 1) Monthly Compounding Rate: i = r / (12 × 100) Future Value at Month m: FV m = (FV m-1 + P y ) × (1 + i) Where the variables represent: P 1 : Initial monthly installment in Year 1 in Indian Rupees (₹). s: Annual Step-Up rate expressed as a decimal (e.g. 10% is 10 / 100 = 0.10 ). P y : Stepped-up monthly installment in year y . r: Expected annual return (CAGR) in percent. i: Monthly effective compounding rate. Step-by-Step Worked Mathematical Example in Indian Rupees Let us compare a flat SIP vs a Step-Up SIP starting with ₹10,000/month for 10 years at 12% CAGR with a 10% annual step-up : Year 1: Monthly SIP = ₹10,000 | Annual Deposit = ₹1,20,000 | Year-End Balance ≈ ₹1,28,093 Year 2: Monthly SIP = ₹11,000 (+10%) | Annual Deposit = ₹1,32,000 | Year-End Balance ≈ ₹2,86,851 Year 3: Monthly SIP = ₹12,100 (+10%) | Annual Deposit = ₹1,45,200 | Year-End Balance ≈ ₹4,83,721 Year 5: Monthly SIP = ₹14,641 | Annual Deposit = ₹1,75,692 | Year-End Balance ≈ ₹10,41,630 Year 10: Monthly SIP = ₹23,579 | Annual Deposit = ₹2,82,953 | Final Maturity Corpus ≈ ₹33,74,326 The Power of the Step-Up Difference: In a standard flat SIP of ₹10,000/month, your 10-year maturity corpus would be ₹23,23,391 (with ₹12,00,000 invested). With a 10% Step-Up SIP, you invest ₹19,12,491 total, and your maturity corpus explodes to ₹33,74,326 , delivering an extra ₹10.61 Lakh in wealth! Adjusting Step-Up SIP Returns for Inflation Nominal rupee totals ignore rising living costs. Dividing your final corpus by (1 + inflation)ⁿ converts projected future rupees into today's purchasing power. On a 10-year ₹10,000 monthly SIP with a 10% annual step-up at 12% nominal CAGR, the projected value is ₹33,74,326 , which equals ₹18,84,206 in today's money assuming 6% annual inflation. Real-World Indian Scenarios & Case Studies See how stepping up annual contributions transforms financial outcomes for individuals across different career trajectories in India: Case Study 1: an investor: Junior Techie Scaling with Appraisals (Age 24) Profile: an investor joins an IT firm in Noida with a starting salary of ₹35,000/month. He starts a SIP of ₹5,000/month and pledges to step it up by 10% every year as his salary grows. Inputs: Starting Monthly: ₹5,000 | Step-Up: 10% | Expected Return: 12% CAGR | Horizon: 20 Years. Calculated Outcome: Over 20 years, an investor's total invested capital reaches ₹34.37 Lakh. His final maturity portfolio grows to an incredible ₹1.01 Crore (compared to just ₹49.95 Lakh without step-up!). Strategic Takeaway: Stepping up a modest ₹5,000 SIP made an investor a crorepati by age 44 without ever pinching his evolving lifestyle. Case Study 2: a salaried employee: Healthcare Professional Fast-Tracking Independence (Age 30) Profile: a salaried employee is a dental surgeon whose clinic revenues increase steadily. She begins with a ₹20,000/month SIP and institutes a 15% annual step-up . Inputs: Starting Monthly: ₹20,000 | Step-Up: 15% | Expected Return: 13% CAGR | Horizon: 15 Years. Calculated Outcome: Her total contributions equal ₹1.14 Crore. Her portfolio compounds to a staggering ₹2.52 Crore (delivering ₹1.38 Crore in compounding gains alone). Strategic Takeaway: Higher step-up percentages (15%) compress retirement timelines by 5 to 7 years. Case Study 3: an earner: Senior Executive Aiming for ₹5 Crore Corpus (Age 38) Profile: an earner is a general manager in Gurugram earning ₹2.5 Lakh/month. He wants to accumulate a ₹5 Crore early retirement fund in 12 years. He starts with ₹60,000/month and an 8% annual step-up . Inputs: Starting Monthly: ₹60,000 | Step-Up: 8% | Expected Return: 12% CAGR | Horizon: 12 Years. Calculated Outcome: Total capital invested = ₹1.37 Crore. His final accumulated corpus reaches approximately ₹3.14 Crore , putting him well on track to exceed ₹5 Crore with ongoing salary bonuses. Strategic Takeaway: Even modest 8% top-ups drastically expand high-earners' accumulation speed. Key Things to Know: Regulations, Taxes & Rules for Indian Investors Automating and managing a Step-Up SIP in India involves important operational and regulatory considerations: One-Time Mandate (OTM) Daily Limit: When setting up a Step-Up SIP with an AMC or platform (such as Groww, Zerodha Coin, Kuvera, or MF Central), your bank mandate (NACH or e-Mandate) must have a maximum debit ceiling high enough to accommodate future stepped-up amounts. If you begin with ₹10,000/month and step up 10% annually for 10 years, your year-10 monthly debit will be ₹23,579. Ensure your OTM limit is set to ₹50,000 or ₹1,00,000 initially. First-In, First-Out (FIFO) Taxation: Tax rules under the Indian Income Tax Act apply to each individual SIP installment independently. When you redeem units in the future, the oldest units (purchased in Year 1 at lower prices) are redeemed first. Equity Capital Gains Tax (FY 2026-27): Long-Term Capital Gains (LTCG): Units held for >12 months are taxed at 12.5% on annual gains exceeding ₹1.25 Lakh without indexation. Short-Term Capital Gains (STCG): Units held for ≤12 months are taxed at a flat 20%. Cap on Step-Up: Most Indian mutual funds allow investors to set a maximum ceiling cap (for example, stop stepping up once monthly SIP reaches ₹50,000). Contributions will then continue at ₹50,000/month indefinitely until maturity. Step-Up Frequency Options: While annual (every 12 months) is the most standard frequency aligned with salary appraisal cycles, some AMCs also offer semi-annual (every 6 months) step-up options. Common Mistakes Indian Investors Make with Step-Up SIPs Avoid these common traps to ensure your top-up strategy works smoothly: Keeping SIPs Static for Years Despite Career Growth: The single biggest wealth mistake in India is maintaining a flat ₹5,000 or ₹10,000 SIP for 10 years while one's salary triples from ₹30,000 to ₹1,00,000. Inflation eats away your compounding progress if you do not step up. Setting an Overly Aggressive Step-Up Rate (e.g. 30%-40%): Choosing an unsustainable step-up percentage can strain your monthly budget in Year 4 or 5, resulting in failed bank auto-debits and ECS bounce charges from your bank. Aim for a comfortable 10% to 15%. Setting Too Low an OTM Mandate Limit: If your bank NACH mandate limit is set to exactly your Year 1 SIP amount (e.g. ₹10,000), the automated top-up in Year 2 (₹11,000) will fail at the bank level. Always register a higher mandate limit. Pausing or Canceling Step-Ups During Market Dips: When markets correct, stepping up your SIP allows you to purchase significantly larger quantities of mutual fund units at bargain valuations. Canceling the top-up eliminates this prime advantage. Failing to Periodically Rebalance Across Asset Classes: As your equity SIP steps up and your corpus grows into crores, ensure you rebalance a portion into debt funds or Fixed Deposits as you approach major financial milestones. Frequently Asked Questions What is a Step-Up SIP (Top-Up SIP) in Indian mutual funds? A Step-Up SIP (also called Top-Up SIP) is a feature offered by Indian mutual fund houses that automatically increases your monthly SIP installment by a predefined percentage (for example, 10%) or a fixed rupee amount (for example, ₹1,000) every year. This ensures your investment contributions grow in tandem with your annual career salary increments, beating lifestyle inflation and vastly increasing your eventual compounding corpus. How much does a 10% annual step-up increase my final retirement corpus? A 10% annual step-up typically yields 60% to 100% more total wealth over a 15 to 20-year horizon compared to a flat, non-increasing SIP. As an illustration, a constant ₹10,000 monthly SIP over 20 years at 12% CAGR yields approximately ₹99.91 Lakh. Stepping up the same SIP by 10% annually produces an extraordinary maturity corpus of approximately ₹1.99 Crore (₹1,98,88,715), which is more than double the final wealth with manageable incremental contributions. Can I set an upper cap on my annual Step-Up SIP amount? Yes. Most Indian mutual fund AMCs and investment platforms allow you to set an upper ceiling limit (for example, stopping the automatic top-up once your monthly contribution reaches ₹50,000 or ₹1,00,000 per month). Once the cap is hit, your SIP continues at that fixed maximum level for the remainder of the tenure. How is a Step-Up SIP automated in Indian bank accounts? Step-Up SIPs are automated via an authorized One-Time Mandate (OTM) through the National Automated Clearing House (NACH) or UPI AutoPay. When configuring your initial mandate, ensure the registered maximum daily debit limit on your mandate is set sufficiently high (e.g. ₹50,000 or ₹1,00,000) so future stepped-up installments execute directly without rejection. What is the best annual step-up percentage for salaried Indian professionals? For salaried professionals in India receiving annual appraisals of 8% to 15%, setting an annual Step-Up rate of 10% is widely considered the ideal benchmark. It ensures that roughly half of your annual salary increment is redirected straight into wealth building before lifestyle inflation consumes the surplus. How are capital gains taxed on a Step-Up SIP in India? Taxation on Step-Up SIPs operates under the standard First-In, First-Out (FIFO) principle. Every individual monthly installment (whether from year 1 or stepped-up in year 10) is treated as an independent purchase. For equity funds, units held over 12 months qualify for LTCG at 12.5% on gains exceeding ₹1.25 Lakh per financial year. Units held for 12 months or less attract STCG at 20%. Sources and Regulatory References All formulas, tax rates, and regulatory mandates on this page are cross-referenced with official statutory publications: Association of Mutual Funds in India (AMFI): AMFI Mutual Fund & SIP Overview (official industry portal for mutual fund and SIP disclosures). Income Tax Department of India: Income Tax Department: Capital Gains Taxation (Section 112A & 111A) (verified First-In, First-Out unit tracking, 12.5% LTCG above ₹1.25 Lakh threshold, and 20% STCG). National Payments Corporation of India (NPCI): NPCI e-Mandate & AutoPay Guidelines (verified One-Time Mandate registration and automated execution parameters). The figures here were last checked in October 2026. Check the official source for the current value. Related Calculators & Educational Guides Explore related planning tools to optimize your investment architecture: Regular SIP Calculator Compare fixed monthly SIP projections against stepped-up trajectories to visualize your exact compounding acceleration. Salary Hike Investment Strategy Guide Learn tactical frameworks for allocating appraisals across emergency buffers, equity SIP step-ups, and prepaying high-cost debt. Goal Planner Calculator Back-calculate the starting SIP and annual step-up rate needed to reach a targeted ₹1 Crore, ₹2 Crore, or ₹5 Crore milestone. The Power of Compounding Guide Understand the Rule of 72, compounding frequencies, and multi-decade wealth tables for Indian investors. T Tejas Waghmare Student Developer & Creator of Calculatorship How to Read Your Result Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money. SIP Compounding Growth at ₹10,000/month (12% p.a.) Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20. Year 5 ₹8.25L Year 10 ₹23.23L Year 15 ₹50.46L Year 20 ₹99.91L Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested. Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ). The Step-Up SIP Corpus Multiplier: ₹10,000 Starter at 12% CAGR The table below shows what happens to the same ₹10,000 starting SIP across four different annual step-up rates over 20 years at 12% projected CAGR: Step-Up Rate Monthly Amount in Year 20 Total Amount Deposited Final Portfolio (20 Years @ 12%) 0% (Flat SIP) ₹10,000 ₹24,00,000 ₹99,91,000 5% Step-Up ₹25,270 ₹39,68,000 ₹1,36,43,000 10% Step-Up ← Recommended ₹61,160 ₹68,73,000 ₹1,91,13,000 15% Step-Up ₹1,43,620 ₹1,27,98,000 ₹3,10,42,000 The 10% Step-Up row is highlighted because 10% aligns with average corporate appraisal increments for mid-to-senior professionals in India. You are not stretching your budget, you are simply committing to invest the portion of your next increment that would otherwise disappear into lifestyle inflation. Official Sources & Regulatory References AMFI SIP & Top-Up Mandate Operational Guidelines: Association of Mutual Funds in India ( amfiindia.com ). Accessed: 23 November 2026. SEBI Mutual Fund Investment Regulations: Securities and Exchange Board of India ( sebi.gov.in ). Accessed: 23 November 2026. Capital Gains Taxation (Section 112A): Income Tax Department of India ( incometaxindia.gov.in ). Accessed: 23 November 2026. Interactive Step-Up SIP Calculator Script Analytics load only with consent. Read our Cookie Policy & Privacy Policy . Decline Accept Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules. Contact tejascopywrites@gmail.com Calculators SIP Calculator Lumpsum Calculator Home Loan EMI FD Calculator Income Tax Calculator PPF Calculator NPS Calculator In-Hand Salary Blog Categories Mutual Funds and SIP Tax Saving Loans and EMI Fixed Income Retirement Budgeting and Salary Company About Contact Editorial Policy Corrections Legal Disclaimer Privacy Policy Terms Cookie Policy Sitemap Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide. © 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30 We use cookies for analytics and ads. Manage your preference: Decline Accept We use cookies for analytics and ads. Manage your preference: Decline Accept"
+}

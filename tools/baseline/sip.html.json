@@ -1,0 +1,210 @@
+{
+  "canonical": [
+    "https://www.calculatorship.in/sip"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "SIP Calculator"
+    },
+    {
+      "tag": "h2",
+      "text": "Year-by-Year Breakdown"
+    },
+    {
+      "tag": "h2",
+      "text": "How it works"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h3",
+      "text": "How accurate is this SIP Calculator?"
+    },
+    {
+      "tag": "h3",
+      "text": "Do I need to sign up or share personal data to use it?"
+    },
+    {
+      "tag": "h3",
+      "text": "When were the rates and rules last checked?"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Blog Categories"
+    },
+    {
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "https://www.calculatorship.in/sip",
+    "/favicon.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/site.webmanifest",
+    "/style.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/contact",
+    "/sip",
+    "mailto:tejascopywrites@gmail.com",
+    "/sip",
+    "/lumpsum",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/income-tax-calculator",
+    "/ppf-calculator",
+    "/nps-calculator",
+    "/in-hand-salary-calculator",
+    "/blog#mutual-funds",
+    "/blog#tax-saving",
+    "/blog#loans-emi",
+    "/blog#fixed-income",
+    "/blog#retirement",
+    "/blog#budgeting",
+    "/about",
+    "/contact",
+    "/editorial-policy",
+    "/corrections",
+    "/disclaimer",
+    "/privacy",
+    "/terms",
+    "/cookies",
+    "/sitemap"
+  ],
+  "ids": [
+    "nav-toggle",
+    "nav-wrap",
+    "search-toggle",
+    "search-panel",
+    "site-search-input",
+    "site-search-results",
+    "main-article",
+    "sip-monthly",
+    "sip-rate",
+    "sip-years",
+    "sip-total",
+    "sip-invested",
+    "sip-gains",
+    "sip-chart",
+    "sip-table-body",
+    "faq",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept"
+  ],
+  "img_alts": [
+    {
+      "alt": "Calculatorship",
+      "src": "/logo.svg"
+    },
+    {
+      "alt": "Calculatorship",
+      "src": "/logo-white.svg"
+    }
+  ],
+  "json_ld": [],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.",
+      "name": "description"
+    },
+    {
+      "content": "index, follow",
+      "name": "robots"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "SIP Calculator India — Mutual Fund Return Estimator",
+      "property": "og:title"
+    },
+    {
+      "content": "Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.",
+      "property": "og:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/sip",
+      "property": "og:url"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "property": "og:image"
+    },
+    {
+      "content": "1200",
+      "property": "og:image:width"
+    },
+    {
+      "content": "630",
+      "property": "og:image:height"
+    },
+    {
+      "content": "SIP Calculator India — Mutual Fund Return Estimator",
+      "property": "og:image:alt"
+    },
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "content": "SIP Calculator India — Mutual Fund Return Estimator",
+      "name": "twitter:title"
+    },
+    {
+      "content": "Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.",
+      "name": "twitter:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "name": "twitter:image"
+    },
+    {
+      "content": "calculatorship-gsc",
+      "name": "google-site-verification"
+    },
+    {
+      "content": "ca-pub-7598871729388798",
+      "name": "google-adsense-account"
+    }
+  ],
+  "robots": [
+    "index, follow"
+  ],
+  "srcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798",
+    "/logo.svg",
+    "/logo-white.svg",
+    "/calculators.js"
+  ],
+  "title": "SIP Calculator India — Mutual Fund Return Estimator",
+  "visible_text": "SIP Calculator India — Mutual Fund Return Estimator Menu Calculators Blog About Contact Search Try SIP calculator Search calculators and guides SIP Calculator Estimate the future value of your monthly Systematic Investment Plan (SIP) in mutual funds. Monthly Investment (₹) Expected Annual Return (%) Time Period (Years) Estimated Total Value ₹23,23,391 Total Invested ₹12,00,000 Estimated Returns ₹11,23,391 Year-by-Year Breakdown Year Invested Est. Returns Total Value How it works SIP returns are calculated using the standard future value of an annuity-due formula: FV = P × [((1 + r)^n - 1) / r] × (1 + r) , where P is the monthly instalment, r is the monthly rate of return (annual rate / 12 / 100), and n is the total number of months. Frequently Asked Questions How accurate is this SIP Calculator? This calculator uses standard Indian financial formulas and the latest FY 2026-27 rules. Results are estimates for educational planning; verify exact figures with your bank, AMC, or tax advisor. Do I need to sign up or share personal data to use it? No. All calculations run directly in your browser with no sign-up, login, or data collection. When were the rates and rules last checked? All rates, tax slabs, and assumptions on Calculatorship are reviewed against official Income Tax, RBI, SEBI, and India Post circulars as of 30 Nov 2026. Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules. Contact tejascopywrites@gmail.com Calculators SIP Calculator Lumpsum Calculator Home Loan EMI FD Calculator Income Tax Calculator PPF Calculator NPS Calculator In-Hand Salary Blog Categories Mutual Funds and SIP Tax Saving Loans and EMI Fixed Income Retirement Budgeting and Salary Company About Contact Editorial Policy Corrections Legal Disclaimer Privacy Policy Terms Cookie Policy Sitemap Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide. © 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30 We use cookies for analytics and ads. Manage your preference: Decline Accept We use cookies for analytics and ads. Manage your preference: Decline Accept"
+}

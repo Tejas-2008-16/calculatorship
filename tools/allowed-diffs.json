@@ -1,0 +1,6 @@
+{
+  "allow_class_attributes": true,
+  "allow_meta_properties": ["og:image", "twitter:image"],
+  "removed_ai_images": [],
+  "allow_jsonld_image_for_removed": true
+}

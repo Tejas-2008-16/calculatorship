@@ -1,0 +1,336 @@
+{
+  "canonical": [
+    "https://www.calculatorship.in/emi-calculator"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Loan EMI & Prepayment Calculator"
+    },
+    {
+      "tag": "h2",
+      "text": "Enter Your Figures"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculated Breakdown"
+    },
+    {
+      "tag": "h3",
+      "text": "Year-by-Year Loan Amortization Schedule"
+    },
+    {
+      "tag": "h2",
+      "text": "What is a Loan EMI & Prepayment Strategy? A Complete Guide for Indian Borrowers"
+    },
+    {
+      "tag": "h2",
+      "text": "How to Use This Loan EMI Calculator: Step-by-Step Walkthrough"
+    },
+    {
+      "tag": "h2",
+      "text": "Math Behind the Calculator: Formula Explained"
+    },
+    {
+      "tag": "h3",
+      "text": "Step-by-Step Worked Mathematical Example in Indian Rupees"
+    },
+    {
+      "tag": "h2",
+      "text": "Real-World Indian Scenarios & Case Studies"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 1: an investor, Home Loan Prepayment Acceleration (Age 30)"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 2: a salaried employee, Car Loan 3-Year vs 5-Year Tenure Choice (Age 28)"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 3: an earner, High-Interest Personal Loan Foreclosure (Age 36)"
+    },
+    {
+      "tag": "h2",
+      "text": "Key Things to Know: Regulations, Taxes, and Rules for Indian Borrowers"
+    },
+    {
+      "tag": "h2",
+      "text": "Common Mistakes Indian Borrowers Make with Loans"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Sources and Regulatory References"
+    },
+    {
+      "tag": "h2",
+      "text": "Related Calculators & Educational Guides"
+    },
+    {
+      "tag": "h3",
+      "text": "Home Loan Prepayment vs SIP Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Debt-Free Strategy India Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "CIBIL Credit Score Improvement Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Joint Home Loan Tax Benefits Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 54F House Property Exemption"
+    },
+    {
+      "tag": "h3",
+      "text": "50-30-20 Budget Planner"
+    },
+    {
+      "tag": "h2",
+      "text": "3. Full Break-Even Worked Example (₹50 Lakh Loan: 9.25% vs 8.50%)"
+    },
+    {
+      "tag": "h2",
+      "text": "1. Verified Case Study: ₹50 Lakh Home Loan @ 8.75% (20 Years)"
+    },
+    {
+      "tag": "h2",
+      "text": "1. The Power of Dual Tax Benefits: Core Mathematical Advantage"
+    },
+    {
+      "tag": "h2",
+      "text": "How to Read Your Result"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Blog Categories"
+    },
+    {
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "https://www.calculatorship.in/emi-calculator",
+    "/favicon.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/site.webmanifest",
+    "/style.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/contact",
+    "/sip",
+    "#calculator-card",
+    "/",
+    "/",
+    "https://www.rbi.org.in",
+    "/about",
+    "/disclaimer",
+    "/",
+    "/step-up",
+    "/lumpsum",
+    "/goal",
+    "/sgb-calculator",
+    "/cumulative-fd-calculator",
+    "/fd-calculator",
+    "/ppf-calculator",
+    "/epf-calculator",
+    "/income-tax-calculator",
+    "/emi-calculator",
+    "/budget-planner",
+    "/calculators",
+    "https://www.rbi.org.in",
+    "https://incometaxindia.gov.in",
+    "https://nhb.org.in",
+    "/emi-calculator",
+    "/credit-score-guide-india",
+    "/credit-score-guide-india",
+    "/emi-calculator",
+    "/section-54f-capital-gains-tax-exemption-guide",
+    "/budget-planner",
+    "/emi-calculator",
+    "/",
+    "/contact",
+    "/corrections",
+    "/cookies",
+    "/privacy",
+    "mailto:tejascopywrites@gmail.com",
+    "/sip",
+    "/lumpsum",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/income-tax-calculator",
+    "/ppf-calculator",
+    "/nps-calculator",
+    "/in-hand-salary-calculator",
+    "/blog#mutual-funds",
+    "/blog#tax-saving",
+    "/blog#loans-emi",
+    "/blog#fixed-income",
+    "/blog#retirement",
+    "/blog#budgeting",
+    "/about",
+    "/contact",
+    "/editorial-policy",
+    "/corrections",
+    "/disclaimer",
+    "/privacy",
+    "/terms",
+    "/cookies",
+    "/sitemap"
+  ],
+  "ids": [
+    "nav-toggle",
+    "nav-wrap",
+    "search-toggle",
+    "search-panel",
+    "site-search-input",
+    "site-search-results",
+    "reading-progress",
+    "main-article",
+    "calculator-card",
+    "emi-principal-num",
+    "emi-principal",
+    "emi-rate-num",
+    "emi-rate",
+    "emi-tenure-num",
+    "emi-tenure",
+    "emi-prepay-num",
+    "emi-prepay",
+    "res-emi",
+    "res-total-interest",
+    "res-interest-saved",
+    "res-total-payable",
+    "donut-segment",
+    "donut-leg-gain",
+    "donut-leg-inv",
+    "schedule-tbody",
+    "back-to-top",
+    "cs-cookie-banner",
+    "cs-decline-cookies",
+    "cs-accept-cookies",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept"
+  ],
+  "img_alts": [
+    {
+      "alt": "Calculatorship",
+      "src": "/logo.svg"
+    },
+    {
+      "alt": "Calculatorship",
+      "src": "/logo-white.svg"
+    }
+  ],
+  "json_ld": [],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "Free loan EMI calculator India for home, car, and personal loans. Check monthly EMI, full amortization schedules, and part-prepayment interest savings.",
+      "name": "description"
+    },
+    {
+      "content": "index, follow",
+      "name": "robots"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "Loan EMI Calculator India: Home, Car & Prepayment Math",
+      "property": "og:title"
+    },
+    {
+      "content": "Free loan EMI calculator India for home, car, and personal loans. Check monthly EMI, full amortization schedules, and part-prepayment interest savings.",
+      "property": "og:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/emi-calculator",
+      "property": "og:url"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "property": "og:image"
+    },
+    {
+      "content": "1200",
+      "property": "og:image:width"
+    },
+    {
+      "content": "630",
+      "property": "og:image:height"
+    },
+    {
+      "content": "Loan EMI Calculator India: Home, Car & Prepayment Math",
+      "property": "og:image:alt"
+    },
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "content": "Loan EMI Calculator India: Home, Car & Prepayment Math",
+      "name": "twitter:title"
+    },
+    {
+      "content": "Free loan EMI calculator India for home, car, and personal loans. Check monthly EMI, full amortization schedules, and part-prepayment interest savings.",
+      "name": "twitter:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "name": "twitter:image"
+    },
+    {
+      "content": "calculatorship-gsc",
+      "name": "google-site-verification"
+    },
+    {
+      "content": "ca-pub-7598871729388798",
+      "name": "google-adsense-account"
+    }
+  ],
+  "robots": [
+    "index, follow"
+  ],
+  "srcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798",
+    "/logo.svg",
+    "/logo-white.svg"
+  ],
+  "title": "Loan EMI Calculator India: Home, Car & Prepayment MathHome Loan ₹50 Lakh @ 8.5% for 20 Years: Principal vs Interest",
+  "visible_text": "Loan EMI Calculator India: Home, Car & Prepayment Math Menu Calculators Blog About Contact Search Try SIP calculator Search calculators and guides Skip to calculator Home Calculators Loan EMI & Prepayment Calculator This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below. Loan EMI & Prepayment Calculator Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: RBI Master Directions on Interest Rates on Advances & EBLR Framework (Circular RBI/2019-20/53) ). Last verified: 2026-11-30. Written by Tejas Waghmare Last reviewed: 23 November 2026 Reading time: 8 min Educational calculation tool only. Not mortgage or debt counseling advice. Loan terms, interest rates, and foreclosure guidelines are governed by your lender and RBI circulars. Read our full disclaimer . SIP Calculator Step-Up SIP Lumpsum Goal Planner SGB Calculator Cumulative FD FD Calculator PPF EPF Tax FY 26-27 Loan EMI 50/30/20 Budget All 31 Tools Enter Your Figures Loan Amount (Principal) ₹ Annual Interest Rate (per annum) % Loan Tenure (Years) Yrs Extra Monthly Prepayment (₹) ₹ Calculated Breakdown Standard Monthly EMI ₹43,391 Total Normal Interest ₹54,13,879 Interest Saved via Prepay ₹13,89,250 Total Amount Payable ₹90,24,629 Principal: 55% Interest: 45% Copy result summary Print / Save PDF Reducing balance loan amortization model. Interest rates vary by bank and external benchmark lending rate (EBLR). Year-by-Year Loan Amortization Schedule Detailed annual breakdown illustrating principal repayment, interest component, prepayments, and outstanding loan balance. Year Opening Balance Principal Paid Interest Paid Closing Balance What is a Loan EMI & Prepayment Strategy? A Complete Guide for Indian Borrowers An Equated Monthly Installment (EMI) is a fixed monetary payment made by a borrower to a bank or financial institution on a designated date each calendar month. Indian borrowers utilize EMIs to repay home loans, car loans, education loans, and personal loans. Under the standard reducing-balance amortization method , every single EMI payment is split into two distinct components: (1) an interest payment on the outstanding loan balance, and (2) a principal repayment that reduces the outstanding debt. During the early years of a long-term loan (such as a 20 or 30-year home loan), interest constitutes nearly 70% to 80% of your monthly EMI, while principal reduction occurs at a crawl. Over a 20-year tenure at typical Indian mortgage rates (8.5% to 9.5%), a borrower frequently pays back more in total interest than the original loan amount borrowed ! For instance, on a ₹50 Lakh home loan at 8.5% for 20 years, total interest payable exceeds ₹54.13 Lakh, resulting in a total cash outflow of over ₹1.04 Crore. A structured Loan Prepayment Strategy is the most powerful tool an Indian borrower possesses to dismantle this interest burden. When you make a part-prepayment (whether through an extra ₹5,000 monthly contribution, an annual lump-sum prepayment using your Diwali bonus, or an extra EMI per year), 100% of the prepayment goes directly toward reducing the principal balance . Such prepayments instantly eliminate future compound interest on that amount, slashing your loan tenure by several years and saving lakhs of rupees in interest. Compound interest cuts both ways. While committing to a thirty-year home loan keeps initial monthly installments comfortably manageable for young salaried professionals, paying just one extra EMI toward the principal balance each year dramatically truncates total interest outgo. RBI regulations prohibit banks from levying any prepayment penalty on floating-rate home loans for individual borrowers. Our calculator allows you to model both your baseline EMI and the exact interest savings achieved through disciplined prepayments. How to Use This Loan EMI Calculator: Step-by-Step Walkthrough Our loan EMI calculator uses reducing-balance amortization algorithms to calculate monthly installments and prepayment impact. Follow these steps: Enter Your Loan Principal Amount (₹): Input the total loan amount borrowed or sanctioned (for example ₹25,00,000, ₹50,00,000, or ₹1,00,00,000). Specify the Annual Interest Rate (%): Enter your bank's current lending rate (for example SBI, HDFC, or ICICI External Benchmark Lending Rate, currently typically 8.5% to 9.5% for home loans, 9% to 10% for auto loans, and 11% to 14% for personal loans). Define the Loan Tenure (Years): Choose your repayment horizon (for example, 5 to 30 years). Add an Optional Extra Monthly Prepayment (₹): Enter an amount you can commit to prepaying every month (for example, ₹2,000, ₹5,000, or ₹10,000) beyond your regular EMI. Set to ₹0 to see standard loan numbers. Analyze EMI, Total Interest, and Savings: The simulation displays your Standard Monthly EMI , Total Interest Payable , Interest Saved via Prepayment , and the Accelerated Debt-Free Date . Our annual table below illustrates how prepayments accelerate principal reduction. Math Behind the Calculator: Formula Explained The Equated Monthly Installment is calculated using the standard mathematical formula for Amortized Annuity Payments : EMI = [ P × r × (1 + r) n ] / [ (1 + r) n - 1 ] Where the mathematical variables represent: P: Total Principal loan amount in Indian Rupees (₹). r: Monthly periodic interest rate, calculated as Annual Rate / (12 × 100) . n: Total number of monthly installments, calculated as Tenure in Years × 12 . Step-by-Step Worked Mathematical Example in Indian Rupees Let us calculate the EMI and total interest for a standard Indian home loan of ₹50,00,000 at 8.5% annual interest over a 20-year tenure (240 months): Loan Principal (P) = ₹50,00,000 Monthly Interest Rate (r) = 8.5 / (12 × 100) = 0.00708333 Total Months (n) = 20 × 12 = 240 months Compounding Factor = (1 + 0.00708333) 240 ≈ 5.441243 Numerator = ₹50,00,000 × 0.00708333 × 5.441243 ≈ ₹1,92,709.6 Denominator = 5.441243 - 1 = 4.441243 Monthly EMI = ₹1,92,709.6 / 4.441243 = ₹43,391 Total Repayment Breakdown Without Prepayment: Total Amount Paid over 20 Years = 240 months × ₹43,391 = ₹1,04,13,879 Total Interest Paid = ₹1,04,13,879 - ₹50,00,000 = ₹54,13,879 (Interest exceeds original borrowing!) Impact of Adding ₹5,000/Month Prepayment: By paying ₹48,391 instead of ₹43,391 each month, the loan is completely paid off in 187 months (15.58 years , saving 4.42 years of tenure) and your total interest drops to ₹40,24,629 — saving ₹13,89,250 . Real-World Indian Scenarios & Case Studies See how real Indian borrowers across different loan types use smart repayment strategies to achieve debt freedom: : Names such as an investor, a salaried employee, an earner, a taxpayer, a borrower, a saver, Investor A, Investor B, Taxpayer A, or Borrower A below refer to hypothetical calculation scenarios. Case Study 1: an investor, Home Loan Prepayment Acceleration (Age 30) Profile: an investor buys an apartment in Bengaluru with a ₹60 Lakh home loan at 8.75% for 20 years (EMI: ₹53,034). He decides to pay an extra ₹6,000 every month. Inputs: Principal: ₹60 Lakh | Rate: 8.75% | Tenure: 20 Yrs | Prepayment: ₹6,000/mo. Calculated Outcome: an investor slashes his loan tenure from 20 years down to 15.6 years (187 months), saving over ₹17.43 Lakh (₹17,42,913) in interest payments. Strategic Action: He aligns the extra ₹6,000 debit with his monthly salary cycle, becoming debt-free by age 45. Case Study 2: a salaried employee, Car Loan 3-Year vs 5-Year Tenure Choice (Age 28) Profile: a salaried employee purchases a compact SUV and requires a ₹10,00,000 auto loan at 9.0%. She evaluates a 5-year vs 3-year tenure. Inputs: Principal: ₹10 Lakh | Rate: 9.0% | 5-Year EMI: ₹20,758 (Interest: ₹2.45L) vs 3-Year EMI: ₹31,800 (Interest: ₹1.45L). Calculated Outcome: Opting for the 3-year tenure saves a salaried employee ₹1,00,711 in interest and frees up ₹31,800/month for equity SIPs 2 years earlier. Strategic Action: For depreciating assets like vehicles, shorter tenures minimize interest drag. Case Study 3: an earner, High-Interest Personal Loan Foreclosure (Age 36) Profile: an earner has an outstanding ₹8,00,000 personal loan at 13.5% interest for 4 years (EMI: ₹21,667). He receives an annual performance bonus of ₹3 Lakh. Inputs: Principal: ₹8 Lakh | Rate: 13.5% | Lumpsum Prepayment: ₹3 Lakh in Year 1. Calculated Outcome: Prepaying ₹3 Lakh cuts his remaining tenure by nearly 18 months and saves over ₹1.15 Lakh in interest. Strategic Action: Prioritizing high-interest unsecured debt (personal loans, credit cards) before investing avoids the highest compounding borrowing cost. Key Things to Know: Regulations, Taxes, and Rules for Indian Borrowers Understand the regulatory rules and tax advantages available to Indian home loan borrowers: RBI Zero Foreclosure Penalty Mandate: Under RBI guidelines, commercial banks and HFCs cannot charge any prepayment penalty or foreclosure fee on floating-rate home loans given to individual borrowers. You can prepay any amount, at any frequency, completely free of charge. Tax Benefits Under the Old Tax Regime: Section 24(b) (Interest Deduction): Deduct up to ₹2,00,000 per financial year on interest paid for a self-occupied home. At the 30% tax bracket, this saves up to ₹62,400 in annual taxes. Section 80C (old Act) / Section 123 (Income-tax Act, 2025) (Principal Repayment): Deduct up to ₹1,50,000 per financial year on principal repaid (along with stamp duty and registration charges in the year of purchase). New Tax Regime Implications: Under the New Tax Regime (Section 115BAC), Section 80C (old Act) / Section 123 (Income-tax Act, 2025) and Section 24(b) deductions for self-occupied properties are not available. Borrowers under the New Regime receive no tax subsidy on mortgage interest, making aggressive debt prepayment mathematically even more rewarding. Home Loan Overdraft (Maxgain) Accounts: Many Indian banks (like SBI Maxgain) offer home loan overdraft facilities. You can park surplus salary or emergency savings in the linked overdraft account. Lenders deduct your deposit balance from the outstanding principal when calculating daily interest, saving substantial interest while retaining 100% instant liquidity. Common Mistakes Indian Borrowers Make with Loans Avoid these costly borrowing errors: Opting for the Maximum 30-Year Tenure Without a Prepayment Plan: Extending tenure lowers your monthly EMI slightly but increases your total interest liability dramatically. A 30-year loan at 8.5% costs almost double the interest of a 20-year loan. Choosing 'Reduce EMI' Instead of 'Reduce Tenure' After Prepayment: When making a part-prepayment, banks often ask whether you want to reduce your monthly EMI or shorten your tenure. Always select Reduce Tenure - this keeps your EMI constant and maximizes long-term compound interest savings. Exhausting Emergency Funds to Prepay Debt: Never deplete your 6-month emergency reserve to prepay a home loan. If an emergency occurs, you cannot easily withdraw prepaid equity from the bank. Not Refinancing High-Rate Loans: When RBI lowers the repo rate or your credit score improves above 750, your existing bank may not automatically pass on the lowest rate. Periodically request your lender to reset your rate to prevailing market rates or transfer the loan. Ignoring Joint Home Loan Tax Benefits: If you and your spouse are co-owners and co-borrowers, both can claim independent tax deductions (up to ₹2L interest under Section 24b and ₹1.5L principal under 80C each), doubling household tax savings to ₹7 Lakh under the Old Regime. Frequently Asked Questions Are there any prepayment penalties on home loans in India? According to Reserve Bank of India (RBI) master circulars, all commercial banks, Non-Banking Financial Companies (NBFCs), and Housing Finance Companies (HFCs) are strictly prohibited from levying foreclosure charges or prepayment penalties on floating-rate home loans granted to individual borrowers, regardless of the prepaid amount. Should I prepay my home loan or invest that surplus into an equity SIP? Mathematically, if your home loan interest rate is 8.5% and diversified equity mutual funds deliver an expected 12% to 13% CAGR over 10+ years, investing surplus cash yields higher terminal wealth. However, prepaying your loan provides a deterministic 8.5% post-tax interest-cost saving (while your loan rate stays at 8.5%) and lowers debt obligations. Many Indian borrowers adopt a 50:50 strategy: allocating half their surplus to prepayments and the other half into an equity SIP. What is the mathematical formula used to calculate EMI in India? EMI is computed using the standard reducing-balance amortization formula: EMI = [P × r × (1 + r)^n] / [((1 + r)^n) - 1], where P is the Principal loan amount, r is the periodic monthly interest rate (Annual Rate / 12 / 100), and n is the total number of monthly installments (Tenure in Years × 12). Is it more advantageous to reduce loan tenure or reduce monthly EMI after making a prepayment? Reducing loan tenure saves significantly more interest than reducing your monthly EMI. When tenure is reduced, the compounding clock on the principal is shortened, saving lakhs of rupees in interest over the life of the loan. Reducing EMI provides immediate monthly cash flow relief but saves much less total interest. What tax deductions can I claim on home loans under Section 24(b) and Section 80C (old Act) / Section 123 (Income-tax Act, 2025)? For the Old Tax Regime, individual home loan borrowers can claim a tax deduction of up to ₹2,00,000 per financial year on interest paid for a self-occupied property under Section 24(b), and up to ₹1,50,000 on principal repayment under Section 80C (old Act) / Section 123 (Income-tax Act, 2025). Across the New Tax Regime, Section 24(b) deductions for self-occupied properties and Section 80C (old Act) / Section 123 (Income-tax Act, 2025) deductions are not available. How does an extra ₹5,000 monthly prepayment affect a 20-year home loan? On a typical ₹50 Lakh home loan at 8.5% interest for 20 years (normal EMI of ₹43,391), adding an extra monthly prepayment of just ₹5,000 reduces your total loan tenure by more than 4.5 years and saves over ₹12 Lakh to ₹14 Lakh in total interest payments. Sources and Regulatory References All formulas, lending benchmarks, and statutory mandates on this page are cross-referenced with official Reserve Bank of India and CBDT publications: Reserve Bank of India (RBI): RBI Master Directions on Interest Rates on Advances & EBLR Framework (Circular RBI/2019-20/53) (verified reducing-balance amortization mechanics and floating-rate prepayment fee waivers). Income Tax Department of India: Income Tax Department - Section 24(b) & Section 80C (old Act) / Section 123 (Income-tax Act, 2025) (verified ₹2.00 Lakh interest deduction and ₹1.50 Lakh principal repayment limits under Old Regime). National Housing Bank (NHB): NHB Housing Finance Regulatory Directions (verified retail mortgage underwriting standards and consumer disclosures). The figures here were last checked in October 2026. Check the official source for the current value. Related Calculators & Educational Guides Explore related calculators and debt optimization strategies: Home Loan Prepayment vs SIP Guide detailed mathematical comparison evaluating the financial returns of prepaying home debt versus investing in equity mutual funds. Debt-Free Strategy India Guide Step-by-step debt snowball vs debt avalanche methodology to eliminate credit card and personal loan debt in India. CIBIL Credit Score Improvement Guide How to raise your CIBIL score above 750 to secure the lowest home loan interest rates from Indian banks. Joint Home Loan Tax Benefits Guide How co-borrower spouses double tax deductions up to ₹4 Lakh under Section 24(b) and ₹3 Lakh under Section 80C (old Act) / Section 123 (Income-tax Act, 2025). Section 54F House Property Exemption Save capital gains tax from mutual funds or gold sales by reinvesting net proceeds into residential home property purchase. 50-30-20 Budget Planner Allocate your monthly salary effectively to ensure loan EMIs stay comfortably below 40% of net take-home pay. 3. Full Break-Even Worked Example (₹50 Lakh Loan: 9.25% vs 8.50%) Let us walk through an exact, step-by-step mathematical model. Consider a practical worked scenario of a homeowner evaluating a refinancing decision: Outstanding Principal: ₹50,00,000 Remaining Tenure: 18 years (216 months) Current Interest Rate: 9.25% per annum New Lender Offer: 8.50% per annum (a 75 bps reduction) Parameter Existing Bank (9.25%) New Bank (8.50%) Difference / Savings Monthly EMI ₹47,606 ₹45,273 ₹2,333 / month Total Interest Over 18 Yrs ₹52,82,886 ₹47,78,941 ₹5,03,945 saved Total Repayment Outgo ₹1,02,82,886 ₹97,78,941 ₹5,03,945 saved Switching banks is not free. Here are the realistic transactional charges Rajesh will incur during the transfer: 1. Verified Case Study: ₹50 Lakh Home Loan @ 8.75% (20 Years) Illustrative scenario (equity mutual fund returns are market-linked and not guaranteed; floating mortgage rates reset with RBI repo cycles): For a ₹50,00,000 home loan at 8.75% p.a. over 240 months, the exact reducing-balance EMI is ₹44,186/month , carrying ₹56,04,640 in scheduled 20-year interest. Compare allocating an extra ₹15,000/month surplus across the 20-year window: 20-Year Strategy (+₹15,000/Mo Surplus) Loan Closure Timeline Total Loan Interest Saved Year-20 Financial Corpus (@ 12% SIP Assumed) Trade-Off Profile Scenario A: Prepay Full ₹15,000/mo , then invest freed ₹59,186/mo for remaining 108 months 132 months ( 11.00 years ; 9 years early) ₹28,07,572 saved ₹1,15,30,706 (pre-tax) Debt-free 9 years earlier; deterministic 8.75% interest-cost savings on debt (at 8.75% rate) Scenario B: Parallel ₹15,000/mo SIP for full 240 months 240 months (20 years) ₹0 saved ₹1,49,87,219 (pre-tax) ₹34,56,513 higher gross financial corpus pre-LTCG tax; exposed to market swings Verify custom loan rates, extra monthly prepayments, and lump-sum reductions directly on our Home Loan EMI & Prepayment Calculator alongside our SIP Calculator . 1. The Power of Dual Tax Benefits: Core Mathematical Advantage When an individual takes a solo home loan for a self-occupied residential house in India, statutory tax deductions hit strict upper caps: a maximum of ₹2,00,000 for interest under Section 24(b) and ₹1,50,000 for principal repayment under Section 80C (old Act) / Section 123 (Income-tax Act, 2025). However, when a property is purchased jointly - such as by husband and wife, father and son, or two working siblings - and funded through a joint home loan, each co-owner is treated as a separate independent assessee under the Income Tax Act. Dual filing doubles eligible deduction limits: Deduction Head Income Tax Section Solo Borrower Limit Dual Co-Borrowers Limit Home Loan Interest Section 24(b) ₹2,00,000 / year ₹4,00,000 / year (₹2L each) Principal Repayment Section 80C (old Act) / Section 123 (Income-tax Act, 2025) ₹1,50,000 / year ₹3,00,000 / year (₹1.5L each) Total Combined Deduction Chapter VI-A + HP ₹3,50,000 / year ₹7,00,000 / year For a couple in the 30% tax bracket, claiming ₹7,00,000 in combined deductions delivers annual tax savings of up to ₹2,18,400 (including 4% cess). How to Read Your Result Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money. Home Loan ₹50 Lakh @ 8.5% for 20 Years: Principal vs Interest Total repayment breakdown showing ₹50.00L principal versus ₹54.14L interest, and ₹13.89L saved with ₹5,000/month prepayment. Principal Borrowed ₹50.00L Total Interest (Base) ₹54.14L Interest (+₹5k Prepay) ₹40.25L Takeaway: On a 20-year ₹50L loan at 8.5%, interest (₹54.14L) exceeds principal; adding ₹5,000/mo prepayment saves ₹13.89L in interest. Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ). Analytics load only with consent. Read our Cookie Policy & Privacy Policy . Decline Accept Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules. Contact tejascopywrites@gmail.com Calculators SIP Calculator Lumpsum Calculator Home Loan EMI FD Calculator Income Tax Calculator PPF Calculator NPS Calculator In-Hand Salary Blog Categories Mutual Funds and SIP Tax Saving Loans and EMI Fixed Income Retirement Budgeting and Salary Company About Contact Editorial Policy Corrections Legal Disclaimer Privacy Policy Terms Cookie Policy Sitemap Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide. © 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30 We use cookies for analytics and ads. Manage your preference: Decline Accept We use cookies for analytics and ads. Manage your preference: Decline Accept"
+}
