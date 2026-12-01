@@ -1,0 +1,58 @@
+[1201/235057.751:FATAL:gin\v8_initializer.cc:692] Error loading V8 startup snapshot file
+[1201/235057.813:FATAL:gin\v8_initializer.cc:692] Error loading V8 startup snapshot file
+[1201/235057.845:ERROR:ui\gl\angle_platform_impl.cc:34] Display.cpp:1610 (egl::Display::initialize): ANGLE Display::initialize error 0: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235057.846:ERROR:ui\gl\egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235057.846:ERROR:ui\gl\gl_display.cc:593] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+[1201/235057.847:ERROR:ui\gl\gl_display.cc:628] Initialization of all (1) EGL display types failed.
+[1201/235057.847:ERROR:ui\gl\init\gl_initializer_win.cc:155] GLDisplayEGL::Initialize failed.
+[1201/235057.848:ERROR:ui\gl\angle_platform_impl.cc:34] Display.cpp:1610 (egl::Display::initialize): ANGLE Display::initialize error 0: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235057.848:ERROR:ui\gl\egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235057.848:ERROR:ui\gl\gl_display.cc:593] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+[1201/235057.848:ERROR:ui\gl\gl_display.cc:628] Initialization of all (1) EGL display types failed.
+[1201/235057.848:ERROR:ui\gl\init\gl_initializer_win.cc:155] GLDisplayEGL::Initialize failed.
+[1201/235057.854:ERROR:components\viz\service\main\viz_main_impl.cc:192] Exiting GPU process due to errors during initialization
+[1201/235057.939:FATAL:gin\v8_initializer.cc:692] Error loading V8 startup snapshot file
+[1201/235058.010:ERROR:ui\gl\angle_platform_impl.cc:34] Display.cpp:1610 (egl::Display::initialize): ANGLE Display::initialize error 0: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235058.010:ERROR:ui\gl\egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235058.010:ERROR:ui\gl\gl_display.cc:593] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+[1201/235058.010:ERROR:ui\gl\gl_display.cc:628] Initialization of all (1) EGL display types failed.
+[1201/235058.010:ERROR:ui\gl\init\gl_initializer_win.cc:155] GLDisplayEGL::Initialize failed.
+[1201/235058.011:ERROR:ui\gl\angle_platform_impl.cc:34] Display.cpp:1610 (egl::Display::initialize): ANGLE Display::initialize error 0: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235058.011:ERROR:ui\gl\egl_util.cc:92] EGL Driver message (Critical) eglInitialize: Internal Vulkan error (-3): Initialization of an object could not be completed for implementation-specific reasons, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2590.
+[1201/235058.011:ERROR:ui\gl\gl_display.cc:593] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+[1201/235058.011:ERROR:ui\gl\gl_display.cc:628] Initialization of all (1) EGL display types failed.
+[1201/235058.011:ERROR:ui\gl\init\gl_initializer_win.cc:155] GLDisplayEGL::Initialize failed.
+[1201/235058.012:ERROR:components\viz\service\main\viz_main_impl.cc:192] Exiting GPU process due to errors during initialization
+[1201/235058.098:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1201/235103.009:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235120.244:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235125.257:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235135.269:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235148.836:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235153.843:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235201.181:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235203.859:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235206.197:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235216.210:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235543.344:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235548.353:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235558.357:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235904.630:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235909.638:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1201/235919.644:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/000158.484:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/000203.500:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/000213.528:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001053.093:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001058.108:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001108.118:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001128.538:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001133.546:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001143.558:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001213.911:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001218.928:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001228.938:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001248.964:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001253.977:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001303.989:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1202/001322.880:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
