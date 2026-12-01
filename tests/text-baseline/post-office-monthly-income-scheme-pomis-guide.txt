@@ -1,0 +1,91 @@
+Post Office Monthly Income Scheme (POMIS) Guide Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Fixed Income and Small Savings
+← Back to articles
+Fixed Income and Small Savings Post Office Monthly Income Scheme (POMIS) Guide
+Check POMIS interest rate (7.40% p.a. valid until 31 Dec 2026), ₹9L single / ₹15L joint limits, monthly payout table, premature rules, and tax impact.
+By Tejas Waghmare · Updated 2026-11-30 · 6 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+The Post Office Monthly Income Scheme (POMIS) is a sovereign-backed 5-year deposit paying 7.40% p.a. monthly (rates valid until 31 Dec 2026; check the official India Post portal for quarterly updates). A single account accepts up to ₹9,00,000 for ₹5,550 monthly income, while a joint account accepts up to ₹15,00,000 for ₹9,250 monthly income. Compare fixed monthly payouts with our Fixed Deposit Calculator .
+POMIS Interest Rate, Deposit Limits & Monthly Payout Table
+You can open a POMIS account with ₹1,000 (and additional multiples of ₹1,000) at any departmental post office. Interest is credited exactly one month from account opening into your linked Post Office Savings Account—not compounded into the POMIS principal.
+POMIS monthly, annual, and 5-year interest payouts at 7.40% p.a. Deposit Amount Account Type Monthly Payout Annual Interest Total 5-Yr Interest
+₹3,00,000 Single or Joint ₹1,850 ₹22,200 ₹1,11,000 (60 payments)
+₹6,00,000 Single / Joint ₹3,700 ₹44,400 ₹2,22,000
+₹9,00,000 Single Maximum ₹5,550 ₹66,600 ₹3,33,000
+₹15,00,000 Joint Maximum (2–3 adults) ₹9,250 ₹1,11,000 ₹5,55,000
+Takeaway: POMIS pays 7.40% p.a. monthly—up to ₹5,550/month for a single account (₹9L) and ₹9,250/month for a joint account (₹15L).
+Worked Rupee Math: Post-Tax Return & POMIS-to-RD Sweep
+On the ₹9,00,000 single maximum, gross annual interest is ₹66,600. Because POMIS interest is taxed at your marginal slab rate in Tax Year 2026-27 (with zero Section 123 / 80C tax break on deposit), a 0% slab retiree keeps the full ₹66,600, a 20% slab investor (20.8% with 4% cess) keeps ₹52,747, and a 30% slab investor (31.2% with cess) keeps ₹45,821—reducing effective post-tax yield to roughly 5.09%.
+If you do not need the ₹5,550 monthly cash immediately, you can set an automatic monthly sweep from your Post Office Savings Account into a 5-year Post Office Recurring Deposit at 6.70% p.a. (compounded quarterly). Over 60 months, ₹3,33,000 of swept interest compounds into ₹3,96,080 (earning ₹63,080 extra RD interest), lifting your combined 5-year maturity with the ₹9,00,000 principal to ₹12,96,080—model any RD rate in our RD calculator guide .
+POMIS vs SCSS vs Post Office Time Deposit: Decision Rule
+Comparing India Post fixed-income options (rates valid until 31 Dec 2026) Feature POMIS (7.40%) SCSS (8.20%) 5-Yr POTD (7.50%)
+Age / Eligibility Any resident adult; minors (age 10+) Age 60+ (55+ VRS / 50+ Defence) Any resident adult
+Payout frequency Monthly Quarterly Annual
+Max cap ₹9L single / ₹15L joint ₹30L per senior citizen No upper ceiling
+Section 123 (80C) Old Regime Not eligible Eligible up to ₹1.5L Eligible up to ₹1.5L
+Decision rule: If you are age 60 or older , fill Senior Citizens Savings Scheme (SCSS) up to ₹30 Lakh first because 8.20% beats POMIS 7.40% by 80 bps. Choose POMIS only if you are under 60 and specifically need monthly payouts—otherwise 5-Year Post Office Time Deposit pays 7.50% without a ₹9 Lakh cap.
+Premature Closure Penalties & Common Mistakes
+Takeaway: Closing POMIS between Year 1 and Year 3 deducts 2% (₹18,000 on ₹9L); Year 3 to Year 5 deducts 1% (₹9,000). Ignoring the combined ₹9 Lakh joint-share ceiling: Each joint holder is deemed to own an equal share. If you already hold ₹5,00,000 in a single POMIS account, your half-share in a ₹15,00,000 joint account (₹7,50,000) breaches your ₹9,00,000 personal cap and triggers excess-deposit refund at savings interest only.
+Leaving monthly payouts idle in 4% savings: Because POMIS interest stops earning return once credited to your savings account, idle cash loses compounding unless spent or swept into an RD or FD & fixed income ladder.
+Forgetting to report interest in ITR: India Post does not deduct TDS on POMIS payouts, but the interest still appears in AIS and must be declared under Income from Other Sources.
+How to Open a POMIS Account at India Post
+Open a Post Office Savings Account (POSA) first if you do not already hold one, as POMIS monthly interest is credited directly there.
+Submit Form-1 (Account Opening), Aadhaar, PAN, passport photographs, and nominee details along with a cheque or cash deposit (₹1,000 minimum) at your local post office or via India Post Internet Banking.
+Verify the maturity date (5 years from opening) and ECS mandate on your passbook; note that NRIs cannot open POMIS accounts.
+Frequently Asked Questions
+What is the current POMIS interest rate and how long is it valid? The Government of India has notified 7.40% per annum payable monthly for POMIS, valid until 31 Dec 2026. Once you open an account, that interest rate stays locked for the entire 5-year tenure.
+What is the maximum deposit limit in POMIS? A single adult account can hold up to ₹9,00,000, and a joint account (up to 3 adults) can hold up to ₹15,00,000. Your combined share across all POMIS accounts—including half of any joint account—cannot exceed ₹9,00,000.
+Is POMIS interest tax-free or does it qualify for Section 80C? Neither. POMIS does not qualify for Section 123 (Section 80C of the 1961 Act) deduction, and the monthly interest is fully taxable at your income tax slab rate. No TDS is deducted by India Post, so report it in your ITR.
+Official Portal References
+India Post (Department of Posts) — Post Office Monthly Income Scheme (MIS) Rates, Limits & Premature Rules.
+Reserve Bank of India (RBI) — Small Savings Interest Rate Notifications & ECS Credit Norms.
+Income Tax e-Filing Portal — Taxation of Post Office Interest Under Income from Other Sources.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+POMIS Interest Rate, Deposit Limits & Monthly Payout Table
+Worked Rupee Math: Post-Tax Return & POMIS-to-RD Sweep
+POMIS vs SCSS vs Post Office Time Deposit: Decision Rule
+Premature Closure Penalties & Common Mistakes
+How to Open a POMIS Account at India Post
+Frequently Asked Questions
+Official Portal References
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

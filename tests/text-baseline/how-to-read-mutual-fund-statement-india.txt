@@ -1,0 +1,97 @@
+How to Read Your Mutual Fund Statement (CAS) in India Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP How to Read Your Mutual Fund Statement (CAS) in India
+Decode your CAMS, KFintech, or NSDL Consolidated Account Statement (CAS): folio numbers, 0.005% stamp duty math, ARN codes, nominee status, and XIRR.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+A mutual fund Consolidated Account Statement (CAS) lists every folio linked to your PAN, showing opening and closing unit balances, transaction dates, 0.005% stamp duty deductions, ISIN codes, nominee status, and distributor ARN commissions. Reading five key fields on your CAS lets you catch hidden Regular-plan fees, missing KYC, and tax-lot errors within minutes. Check your SIP compounding alongside your statement with our SIP Calculator .
+How ₹10,000 SIP Turns Into Mutual Fund Units on Your CAS
+₹10,000 SIP
+-₹0.50 Stamp Duty
+₹9,999.50 / ₹52.40 NAV
+190.8302 Units
+Takeaway: Statutory 0.005% stamp duty (₹0.50 per ₹10,000) is deducted before dividing by the day's NAV to compute allotted units. Seven Key Fields Inside Every Indian Mutual Fund Statement
+What each line item on your CAMS / KFintech / NSDL CAS actually means CAS Field Where It Appears What to Verify
+Folio Number Header of each fund block Unique AMC account ID; one folio can hold multiple schemes
+ISIN & Scheme Name Scheme sub-header Confirm "Direct Plan – Growth" vs "Regular" or "IDCW"
+Advisor / ARN Code Next to scheme title "DIRECT" means 0% commission; "ARN-xxxxxx" means Regular plan
+Stamp Duty (0.005%) Below each purchase row Deducted before unit allotment since July 1, 2020
+Units & NAV Transaction table columns (Amount − Stamp Duty) ÷ Applicable Day NAV
+Nominee & KYC Status Folio details strip Must show "Nominee Registered" and "KYC Validated"
+Commission Paid (₹) Half-yearly SEBI CAS summary Shows exact rupee trail commission paid to distributor
+Worked Rupee Math: Stamp Duty, Unit Allotment & Hidden Fees
+Suppose your ₹10,000 monthly SIP clears on a day when the scheme NAV is ₹52.40. Under the statutory 0.005% stamp duty rule, ₹0.50 goes to stamp duty first, leaving ₹9,999.50 net invested. Dividing ₹9,999.50 by ₹52.40 allots exactly 190.8302 units (rounded to four decimal places on your CAS).
+Next, check the half-yearly SEBI disclosure block at the bottom of your CAS. On a ₹5,00,000 portfolio, a Direct plan charging 0.25% TER costs ₹1,250 per year, whereas a Regular plan charging 1.45% TER costs ₹7,250 per year—meaning ₹6,000 per year flows out silently as distributor trail commission. Compare the long-term impact in Direct vs Regular Mutual Funds .
+Takeaway: Your half-yearly SEBI CAS discloses distributor commission paid—on ₹5 Lakh, a 1.20% gap equals ₹6,000 every year.
+SoA CAS vs Demat CAS: Which Statement to Download
+Decision rule: Download a CAMS / KFintech / MFCentral CAS if you invest via AMC websites, MFCentral, Kuvera, or Groww (SoA mode) and want full transaction-level SIP and STP history. Download an NSDL or CDSL CAS if you hold ETFs, shares, or Demat mutual funds (such as Zerodha Coin) and want one combined net-worth view across equities, bonds, and funds.
+Common Mistakes When Reviewing Your Statement
+Confusing absolute return with XIRR: A statement showing 36% absolute gain over 5 years on a staggered SIP is roughly 13%–14% annualised, not 36% per year. Check exact annualised formulas in CAGR vs XIRR vs Absolute Return .
+Ignoring "KYC On-Hold" or missing nominee flags: If your folio shows "KYC Registered" instead of "KYC Validated" (or lacks a nominee), future redemptions or switch orders can be blocked until re-verified.
+Missing FIFO tax lots during partial redemption: Mutual fund units are redeemed on a First-In, First-Out (FIFO) basis per folio. Selling units bought inside 12 months triggers 20% STCG instead of 12.5% LTCG—verify dates in mutual fund taxation rules .
+Step-by-Step: Download Your CAS via MFCentral or CAMS
+Visit MFCentral (or the CAMS / KFintech CAS request page) and enter your PAN and registered email address.
+Select Detailed Statement (not Summary) and pick the full financial-year date range (e.g., April 1 to March 31 for ITR reconciliation).
+Verify via OTP; open the password-protected PDF sent to your email (CAMS/KFintech passwords are usually your PAN or registered email-defined key).
+Check every folio's ARN field, nominee registration, and capital-gains statement tab before filing taxes on the Income Tax e-Filing Portal .
+Edge Cases: Joint Folios, Minors, and Unclaimed Dividends
+In joint folios, only the first holder's PAN triggers CAS consolidation and tax reporting, even under "Either or Survivor" mode. For minor-held folios, the guardian's PAN and bank account appear on the statement until the child turns 18 and submits a Major-status KYC update. If your CAS lists old "IDCW Payout" lines that never reached a closed bank account, check nomination and folio update rules and claim unpaid amounts through the AMC's unclaimed dividend portal.
+Frequently Asked Questions
+What is the difference between a CAMS/KFintech CAS and an NSDL/CDSL CAS? A CAMS/KFintech CAS (or MFCentral statement) tracks all mutual fund folios held in Statement of Account (SoA) mode across RTAs. An NSDL or CDSL CAS consolidates all Demat holdings—stocks, ETFs, SGBs, and Demat mutual funds—along with SoA mutual funds linked to your PAN.
+How can I tell from my statement if my fund is Direct or Regular? Check two fields: the scheme name must contain the word 'Direct' (not 'Regular'), and the Advisor / ARN field must show 'DIRECT' or 'ARN-0000' instead of an ARN-xxxxxx distributor code.
+Why are the units allotted slightly less than SIP amount divided by NAV? Since July 1, 2020, a statutory 0.005% stamp duty applies to every mutual fund purchase. On a ₹10,000 SIP, ₹0.50 is deducted first, and ₹9,999.50 is divided by the NAV.
+Official Portal References
+Securities and Exchange Board of India (SEBI) — Consolidated Account Statement (CAS) & Trail Commission Disclosure Rules.
+Association of Mutual Funds in India (AMFI) — MFCentral, SoA vs Demat & Stamp Duty Investor Circulars.
+Income Tax Department of India — FIFO Capital Gains Accounting & AIS Mutual Fund Reporting.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Seven Key Fields Inside Every Indian Mutual Fund Statement
+Worked Rupee Math: Stamp Duty, Unit Allotment & Hidden Fees
+SoA CAS vs Demat CAS: Which Statement to Download
+Common Mistakes When Reviewing Your Statement
+Step-by-Step: Download Your CAS via MFCentral or CAMS
+Edge Cases: Joint Folios, Minors, and Unclaimed Dividends
+Frequently Asked Questions
+Official Portal References
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

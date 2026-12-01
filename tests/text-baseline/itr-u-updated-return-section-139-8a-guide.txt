@@ -1,0 +1,164 @@
+ITR-U Updated Return India: Sec 139(8A) Tax & Rules Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to article content Home
+Guides
+ITR-U Updated Return Guide: Section 139(8A) Rules, Timelines & Additional Tax Calculation
+ITR-U Updated Return Guide: Section 139(8A) Rules, Timelines & Additional Tax Calculation
+ITR-U Updated Return guide under Section 139(8A): filing window, Section 140B additional tax (25% or 50%), eligibility conditions, and refund limits.
+By Tejas Waghmare · Last verified: 2026-11-30
+Educational information, not personalised advice. Verify rates and rules with the official source linked below.
+Takeaway: ITR-U lets taxpayers correct missed income with 25%–70% additional tax, but cannot claim refunds or increase losses. In this guide
+What Is an Updated Return (ITR-U) Under Section 139(8A)?
+Why Section 139(8A) Was Introduced
+Who Can File ITR-U (Eligible Reasons)
+Absolute Prohibitions: When You CANNOT File ITR-U
+Statutory Timelines & Assessment Year Windows
+Additional Tax Calculation Under Section 140B (25% vs 50%)
+Worked Numerical Example: Missed Capital Gains & FD Interest
+Step-by-Step Process to File ITR-U on the e-Filing Portal
+Critical Traps & One-Time Filing Limitation
+Frequently Asked Questions
+Official Sources & References
+Key Takeaways at a Glance
+Second Chance Window: Allows taxpayers to report undisclosed income or correct missed returns for up to 24 months (and up to 48 months under recent legislative timelines) from the end of the relevant assessment year.
+Mandatory Price of Correction: Not a free pass: requires paying regular tax, interest under Sections 234A/B/C, plus an additional tax of 25% (within 12 months) or 50% (between 12 to 24 months) under Section 140B.
+No Refunds or Losses Allowed: You cannot use ITR-U to claim an income tax refund, increase an existing refund, or report a financial loss.
+Notice Immunity: Filing ITR-U voluntarily shields you from aggressive concealment penalties (50% to 200% under Section 270A) and criminal prosecution under Section 276C.
+1. What Is an Updated Return (ITR-U) Under Section 139(8A)?
+Parliament inserted Section 139(8A) into the Income Tax Act, 1961 by the Finance Act, 2022 to provide an institutionalized mechanism for taxpayers to update their tax filings voluntarily. Accompanied by Rule 12AC and the dedicated Form ITR-U , it allows individuals, HUFs, firms, and companies to file an updated return of income whether or not they originally filed a return for that assessment year.
+In simple terms, if you filed an original return under Section 139(1), a belated return under Section 139(4), a revised return under Section 139(5), or even if you failed to file any return at all, Section 139(8A) permits you to step forward, declare additional taxable income, and settle your tax dues amicably with the government.
+2. Why Section 139(8A) Was Introduced
+With the operationalization of the Annual Information Statement (AIS) , Taxpayer Information Summary (TIS) , and automated data sharing between SEBI, banks, registrar offices, and the Central Board of Direct Taxes (CBDT), the Income Tax Department has detailed visibility into every citizen's financial transactions. Discrepancies between what taxpayers file and what appears in AIS are flagged automatically by AI-driven automated risk management systems.
+Prior to Section 139(8A), if a taxpayer realized in February that they forgot to report ₹2 Lakh of capital gains from a share sale or ₹80,000 of fixed deposit interest from the previous financial year, they had zero legal avenue to rectify it because the revision window shut on December 31. The department had to initiate formal scrutiny under Section 148A, causing severe litigation costs for both citizens and tax officers. This mechanism creates a win-win: the government collects legitimate revenue with interest and additional tax, while the taxpayer avoids harassment, heavy penalty proceedings, and legal prosecution.
+3. Who Can File ITR-U (Eligible Reasons)
+When filling Form ITR-U on the e-filing portal, the taxpayer must select one of the statutorily approved reasons for updating the return:
+Return previously not filed: Completely missed filing original and belated returns, but total income crosses taxable thresholds.
+Income not reported correctly: Omitted specific income heads (such as savings bank interest, FD interest, foreign dividends, or rental income).
+Wrong heads of income chosen: Reported capital gains as business income or vice-versa, affecting applicable tax slabs or surcharge.
+Reduction of carried-forward loss: Correcting an erroneous loss claim that was unallowable.
+Reduction of unabsorbed depreciation: Correcting excessive depreciation schedules.
+Reduction of tax credit under Section 115JB / 115JC: Adjusting MAT/AMT credit claimed erroneously.
+Wrong tax rate applied: Correcting special tax rate errors on Virtual Digital Assets (crypto) or short-term capital gains.
+4. Absolute Prohibitions: When You CANNOT File ITR-U
+Section 139(8A) contains strict, non-negotiable statutory safeguards to prevent misuse. An Updated Return cannot be filed under any of the following circumstances:
+Filing for a Nil Tax Return or Loss: You cannot file ITR-U if the return is a return of loss, or if it results in zero additional tax liability.
+Claiming or Increasing a Tax Refund: You cannot use ITR-U to claim a tax refund that you forgot to claim earlier, nor can it increase an existing refund amount.
+Decreasing Total Tax Liability: If the updated calculation results in a lower tax liability than what was declared in the original, belated, or revised return, the return is legally void.
+Ongoing Search, Seizure, or Survey: If search proceedings have been initiated under Section 132, books have been requisitioned under Section 132A, or a survey has been conducted under Section 133A against you.
+Notice Already Issued: If an assessment, reassessment, recomputation, or revision order is pending or completed for that assessment year.
+Prosecution Initiated: If criminal prosecution proceedings have already been launched under the Income Tax Act prior to the date of filing.
+Already Filed an ITR-U: If you have already filed an updated return once for that specific assessment year.
+5. Statutory Timelines & Assessment Year Windows
+The time limit for filing an updated return is benchmarked against the relevant Assessment Year (AY):
+Under Section 139(8A), Form ITR-U can be submitted at any time within 24 months from the end of the relevant Assessment Year . Note carefully: the clock begins ticking from the end of the Assessment Year , not the financial year.
+Financial Year (FY) Assessment Year (AY) End of AY 25% Additional Tax Window 50% Additional Tax Window (Final Deadline)
+FY 2024-25 AY 2025-26 31 March 2026 1 April 2026 - 31 March 2027 1 April 2027 - 31 March 2028
+FY 2025-26 AY 2026-27 31 March 2027 1 April 2027 - 31 March 2028 1 April 2028 - 31 March 2029
+FY 2026-27 AY 2027-28 31 March 2028 1 April 2028 - 31 March 2029 1 April 2029 - 31 March 2030
+6. Additional Tax Calculation Under Section 140B (25% vs 50%)
+Filing an updated return requires payment of Tax + Interest + Late Filing Fee + Additional Tax before the return can be submitted on the portal. Statutory provisions under Section 140B govern this calculation:
+Step 1: Calculate Base Tax, Interest & Fee
+Additional Tax Payable: Tax computed on the newly disclosed income minus any prepaid taxes (TDS, TCS, or Advance Tax already credited).
+Interest under Section 234A: 1% per month for delay in filing the return.
+Interest under Section 234B & 234C: 1% per month for default or deferment of Advance Tax installments.
+Late Fee under Section 234F: If no return was filed earlier (up to ₹5,000).
+Step 2: Apply the Additional Tax Percentage
+The additional tax under Section 140B(3) is calculated as a flat percentage on the total aggregate of base tax plus interest :
+Window 1 (Within 12 months from end of AY): Additional Tax = 25% × (Base Tax + Accrued Interest) .
+Window 2 (Between 12 to 24 months from end of AY): Additional Tax = 50% × (Base Tax + Accrued Interest) .
+7. Worked Numerical Example: Missed Capital Gains & FD Interest
+Let us look at a realistic case study for an IT professional:
+Illustrative example, not a real person: Names such as an investor, an investor, Arun, an investor, an investor, an investor, an investor, Suresh, an investor, or Ramesh below refer to hypothetical calculation scenarios.
+Suresh filed his original ITR-1 on time in July 2025 for AY 2025-26 (FY 2024-25) . In November 2026 (14 months after the AY ended, falling into the 50% additional tax bracket), Suresh checks his AIS and realizes he failed to declare ₹1,50,000 of FD interest and ₹50,000 of Short-Term Capital Gains from stock trades.
+Unreported Income: ₹2,00,000
+Marginal Tax Slab (30% + 4% cess): ₹62,400 (Base Tax)
+Accrued Penal Interest (Sec 234B & 234C): ₹9,600
+Total Base Liability (Tax + Interest): ₹62,400 + ₹9,600 = ₹72,000
+Because Suresh is filing between April 2026 and March 2027 (Window 2: between 12 and 24 months from the end of AY 2025-26), the 50% Additional Tax applies:
+Additional Tax under Section 140B: 50% of ₹72,000 = ₹36,000
+Total Amount Payable by Suresh via Challan: ₹72,000 + ₹36,000 = ₹1,08,000
+While paying ₹1,08,000 is painful, Suresh eliminates the risk of an automated Section 148 notice where the penalty would have ranged between 50% and 200% of the unpaid tax (up to an additional ₹1,24,800 on top of prosecution anxiety).
+8. Step-by-Step Process to File ITR-U on the e-Filing Portal
+Filing an updated return requires combining the primary ITR utility with Form ITR-U:
+Reconcile AIS and 26AS: Log in to the Income Tax E-Filing Portal , download your detailed Annual Information Statement (AIS) and Form 26AS for the relevant financial year, and identify every unrecorded transaction.
+Download Offline Utility: Unlike regular ITRs which can be filed completely online in web browsers, ITR-U must be prepared using the official JSON Offline Utility for the relevant Assessment Year.
+Select Return Type: In the Part A General Information section, select filing under Section 139(8A) . Enter the acknowledgment number and date of your original/belated return (if filed).
+Complete Part A & B of Form ITR-U: Select the specific reason for updating your return.
+Enter the exact breakdown of additional income under respective schedules.
+The utility automatically computes additional tax under Section 140B (25% or 50%).
+Pay Self-Assessment Tax under Challan ITNS 280: Navigate to the e-Pay Tax tab. Select Minor Head (114) Tax on Updated Return (Section 140B) . Pay the exact computed sum.
+Enter BSR Code & Challan Details: Enter the BSR code, challan serial number, date of payment, and amount in Schedule IT of the utility.
+Generate JSON & Upload: Validate the utility, generate the final JSON file, log in to the e-filing portal, upload the file, and e-verify immediately via Aadhaar OTP or Net Banking EVC. Unverified ITR-U returns are treated as invalid.
+9. Critical Traps & One-Time Filing Limitation
+Keep these key rules in mind before filing Form ITR-U:
+No Revision of ITR-U: The law does not permit filing a revised return under Section 139(5) against an updated return filed under Section 139(8A). If you enter wrong figures or miss another income item in ITR-U, there is no second chance.
+Challan Head Error: Always select Minor Head (114) Tax on Updated Return on the e-Pay Tax portal. Paying under Minor Head (300) Self-Assessment Tax can cause automated processing mismatches.
+Mandatory Pre-Payment: The proof of payment must be entered in the return itself. An ITR-U submitted without full challan settlement is rejected immediately as defective under Section 139(9).
+11. Official Sources & References
+Income Tax Department of India: Income Tax Department Portal Statutory provisions of Section 139(8A) (Updated Return) and Section 140B (Payment of Tax on Updated Return) under the Income Tax Act, 1961.
+Income Tax e-Filing Portal: Official E-Filing Website Official e-filing portal hosting the JSON offline utilities, Form ITR-U schema, and e-Pay Tax payment gateway under Minor Head 114.
+Central Board of Direct Taxes (CBDT) Notification No. 48/2022 CBDT notification notifying Rule 12AC and the standardized format and verification procedures for Form ITR-U.
+Last reviewed: October 2026. Provisions under Section 139(8A) and Section 140B verified against the Income Tax Act, 1961 and prevailing CBDT administrative circulars for FY 2026-27 (AY 2027-28).
+Calculate Your Income Tax and Avoid Filing Errors
+Use our free income tax calculator to compare Old vs New Regimes, model accurate tax brackets, and verify deductions before submitting returns.
+Income Tax Calculator ITR-1 Filing Guide AIS & 26AS Guide
+Frequently Asked Questions (FAQs)
+What is the time limit for filing an Updated Return (ITR-U) under Section 139(8A)? An ITR-U can be filed within 24 months from the end of the relevant Assessment Year (AY). For instance, for FY 2023-24 (AY 2024-25), the 24-month window remains open until 31 March 2027.
+What is the additional tax rate payable under Section 140B when filing ITR-U? If the ITR-U is filed within 12 months from the end of the relevant Assessment Year, an additional tax of 25% is levied on the aggregate of tax payable plus interest. If filed after 12 months but before 24 months, the additional tax rate increases to 50%.
+Can an individual file ITR-U to claim a tax refund or declare a business loss? No. The provisos to Section 139(8A) explicitly prohibit filing an ITR-U if it results in claiming a refund, increasing an existing refund, declaring a loss, or reducing the total tax liability declared in an earlier return.
+Can I file an ITR-U if I did not file any original or belated return for that year? Yes. Section 139(8A) allows taxpayers who completely missed filing their original return under Section 139(1) and belated return under Section 139(4) to file an ITR-U, provided it results in net tax payable.
+When is a taxpayer barred from filing an Updated Return under Section 139(8A)? A taxpayer cannot file ITR-U if search/seizure operations (Section 132), survey proceedings (Section 133A), or criminal prosecution proceedings under the Income-tax Act have been initiated for that relevant assessment year.
+T
+Tejas Waghmare
+Founder & Creator, Calculatorship
+Tejas Waghmare is an independent student and web developer who builds free financial calculators for Indian taxpayers and retail investors. He writes these guides to explain statutory tax penalties, capital compounding mechanics, and commodity investing rules with code-verified precision.
+Explore Related Guides
+SIP & Mutual Funds Hub
+Tax Planning Hub
+FD & Fixed Income Hub
+Gold & SGB Hub
+Loans & EMI Hub
+Salary & Budgeting Hub
+Financial Calculators
+Run transparent rupee maths on SIP, FD, PPF, loan EMIs, and taxes.
+Browse All Calculators
+Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our Cookie Policy and Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

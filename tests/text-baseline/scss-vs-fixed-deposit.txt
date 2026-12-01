@@ -1,0 +1,91 @@
+SCSS vs Fixed Deposit: Which Pays More for Seniors? Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Fixed Income and Small Savings
+← Back to articles
+Fixed Income and Small Savings SCSS vs Fixed Deposit: Which Pays More for Seniors?
+Compare Senior Citizens Savings Scheme (8.20% p.a. valid until 31 Dec 2026) vs Senior Bank FDs: ₹30L cap, quarterly payout math, Section 80TTB, and tax.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+For retirees aged 60 and above, the Senior Citizens Savings Scheme (SCSS) at 8.20% p.a. (valid until 31 Dec 2026) beats almost every major bank Senior Citizen Fixed Deposit (typically 7.25%–7.75% p.a.) and carries a 100% sovereign guarantee. On the ₹30,00,000 cap, SCSS pays ₹61,500 every quarter—₹21,000 more per year than a 7.50% bank FD. Model payouts in our SCSS Calculator .
+SCSS vs Senior Citizen Bank FD: Key Rules Compared
+Comparing SCSS and Senior Citizen Bank Fixed Deposits (Tax Year 2026-27) Feature Senior Citizens Savings Scheme (SCSS) Senior Citizen Bank FD
+Interest Rate 8.20% p.a. (fixed for 5 yrs on deposit) 7.25%–7.75% p.a. (large banks)
+Maximum Limit ₹30,00,000 per senior citizen No upper limit (DICGC ₹5L per bank)
+Payout Options Quarterly only (1st Apr, Jul, Oct, Jan) Monthly, quarterly, or cumulative
+Tenure 5 years (extendable by 3 years) 7 days to 10 years
+Section 123 (80C) Old Regime Eligible up to ₹1,50,000 Only 5-yr Tax-Saver FD eligible
+Premature Exit Penalty 1.5% (<1 yr), 1% (1–2 yrs), 1% (2–5 yrs) Typically 0.50%–1.00% below applicable rate
+Worked Rupee Math: ₹30 Lakh in SCSS vs 7.50% Bank FD
+Suppose a retiree invests the full ₹30,00,000 SCSS limit for 5 years versus placing ₹30,00,000 in a non-cumulative quarterly-payout Senior Citizen Bank FD at 7.50% p.a.:
+SCSS at 8.20% p.a.: Pays ₹61,500 every quarter (₹2,46,000/year), totalling ₹12,30,000 in interest over 5 years.
+Senior Bank FD at 7.50% p.a.: Pays ₹56,250 every quarter (₹2,25,000/year), totalling ₹11,25,000 in interest over 5 years.
+Net SCSS advantage: ₹1,05,000 extra interest over 5 years (₹21,000 more every year) with sovereign backing.
+Takeaway: At the ₹30 Lakh cap, SCSS at 8.20% pays ₹61,500 per quarter and generates ₹1,05,000 more interest over 5 years than a 7.50% bank FD.
+Taxation, Section 80TTB & Decision Rule
+Interest from both SCSS and bank FDs is added to your taxable income in Tax Year 2026-27. Under the Old Tax Regime, senior citizens aged 60+ can deduct up to ₹50,000 per year of combined interest from banks, post offices, and SCSS under Section 80TTB. Under the New Tax Regime, total income up to the rebate threshold remains tax-free without needing 80TTB.
+Section 80TTB applies to interest from bank FDs, post office schemes, and SCSS collectively. This means if your combined senior-citizen interest income is ₹2,46,000 (SCSS on ₹30L), the ₹50,000 Section 80TTB deduction reduces net taxable interest to ₹1,96,000 in the Old Tax Regime—keeping effective yield meaningfully higher than a 7% pre-tax comparison suggests.
+Decision rule: Always fill SCSS up to ₹30,00,000 first (₹60,00,000 for a retired couple opening separate accounts). Use our Fixed Deposit Calculator for amounts above ₹30 Lakh, for cumulative growth where you do not want quarterly payouts, or for short 1–2 year parking.
+Common Mistakes Seniors Make With SCSS and FDs
+Concentrating ₹30 Lakh in one bank FD: Deposit insurance from DICGC caps out at ₹5 Lakh per institution, so spread extra FDs across 2 or 3 large scheduled banks instead of chasing high rates at co-operative banks.
+Missing the 3-month VRS window: Retired defence personnel (50+) and VRS retirees (55–59) must invest within 1 month (or 3 months for certain retirement benefits) of receiving retirement dues—missing this window forces you to wait until age 60.
+Skipping Form 15H when total income is below taxable limits: Submitting Form 15H at the start of every April prevents 10% TDS from being deducted unnecessarily on your bank FD or SCSS payouts. Compare other post-office options in our POMIS guide and FD & fixed income hub .
+How to Open an SCSS Account (Post Office or Authorised Bank)
+Check eligibility: You must be a resident Indian aged 60+, or 55–59 under VRS/superannuation, or 50+ for retired defence personnel. NRIs and HUFs cannot open SCSS accounts.
+Submit Form-1 with KYC: Visit any departmental post office or an authorised public/private bank branch with Aadhaar, PAN, age/retirement proof, and a cheque for your deposit (₹1,000 to ₹30,00,000).
+Link your savings account: Quarterly interest is credited automatically on 1 April, 1 July, 1 October, and 1 January directly to your linked savings account.
+Frequently Asked Questions
+Can a senior citizen hold both SCSS and a Bank Fixed Deposit? Yes. You can max out the ₹30,00,000 Senior Citizens Savings Scheme limit first to lock in 8.20% p.a., and place any surplus retirement corpus into Senior Citizen Bank Fixed Deposits.
+Is SCSS interest tax-free? No. SCSS interest is fully taxable at your income tax slab rate. However, under the Old Tax Regime, senior citizens aged 60+ can claim up to ₹50,000 per year in combined interest deduction under Section 80TTB.
+Can I extend SCSS after the 5-year maturity? Yes. You can extend your SCSS account for an additional block of 3 years within 1 year of maturity; the extended period earns the SCSS rate prevailing on the date of maturity.
+Official Portal References
+India Post (Department of Posts) — Senior Citizens Savings Scheme (SCSS) 8.20% Rate & ₹30 Lakh Limit.
+Reserve Bank of India (RBI) — Scheduled Bank Term Deposit Interest Rate Master Directions.
+Income Tax e-Filing Portal — Section 80TTB Senior Interest Deduction & Form 15H Rules.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+SCSS vs Senior Citizen Bank FD: Key Rules Compared
+Worked Rupee Math: ₹30 Lakh in SCSS vs 7.50% Bank FD
+Taxation, Section 80TTB & Decision Rule
+Common Mistakes Seniors Make With SCSS and FDs
+How to Open an SCSS Account (Post Office or Authorised Bank)
+Frequently Asked Questions
+Official Portal References
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

@@ -1,0 +1,88 @@
+8th Pay Commission Salary & Fitment Factor Guide Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Budgeting and Salary
+← Back to articles
+Budgeting and Salary 8th Pay Commission Salary & Fitment Factor Guide
+How the 8th Pay Commission fitment factor works in India: illustrative basic pay scenarios for Level 1 and Level 7, DA reset, and HRA impact.
+By Tejas Waghmare · Updated 2026-11-30 · 4 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 9 min read
+A Pay Commission fitment factor is the multiplier applied to your current 7th CPC basic pay to compute your revised basic pay under the 8th Central Pay Commission. Because Dearness Allowance (DA) resets to 0% on implementation, the actual net salary increase is smaller than the raw multiplier — for example, a 2.28x factor on Rs 18,000 basic pay yields Rs 41,040 basic pay.
+How the Fitment Factor Formula Works
+Under the 7th Pay Commission (effective 1 January 2016), the government applied a 2.57 fitment factor , raising the minimum Level 1 basic pay from Rs 7,000 (under 6th CPC) to Rs 18,000. Note that 125% DA had already accumulated by then, so the 2.57x multiplier absorbed that 125% DA and added a real basic-pay bump of roughly 14.22%.
+How Pay Commission Fitment Factor Works
+Take your current 7th CPC Basic Pay from the Pay Matrix
+Multiply by the notified Fitment Factor → New 8th CPC Basic Pay
+Dearness Allowance (DA) resets to 0% on the effective date
+HRA and Transport Allowance are recalculated on the new Basic Pay
+NPS (10% employee + 14% govt) or UPS contributions adjust to new Basic + DA
+Because DA resets to 0%, the real net salary jump is smaller than the raw fitment factor suggests. Illustrative 8th CPC Scenarios (Level 1 & Level 7)
+Because the official 8th CPC fitment factor awaits formal notification, the table below models three illustrative multipliers — 1.92x, 2.28x, and 2.57x — on 7th CPC Level 1 (Rs 18,000) and Level 7 (Rs 44,900) basic pay:
+Official 8th CPC fitment factor is not yet notified; these scenarios show how the multiplier scales basic pay. Pay Level (7th CPC Basic) At 1.92x At 2.28x At 2.57x
+Level 1 (Rs 18,000) Rs 34,560 Rs 41,040 Rs 46,260
+Level 7 (Rs 44,900) Rs 86,208 Rs 102,372 Rs 115,393
+Remember: when comparing your current gross pay (Basic + DA + HRA) against a projected 8th CPC gross pay, you must subtract your current DA from the comparison, because DA resets to 0% on day one of the new pay matrix.
+Impact on HRA, TA, and Pension
+House Rent Allowance (HRA) is calculated as a percentage of Basic Pay based on city classification (X, Y, or Z). When Basic Pay rises under a new Pay Commission, HRA in rupee terms rises proportionally, even if the percentage slab (for instance, 30%, 20%, 10% after DA crossed 50% under 7th CPC) is revised downward initially.
+For central government employees covered under the Unified Pension Scheme (UPS) or NPS, higher Basic Pay also increases monthly pension contributions (10% employee + 14% or 18.5% government share), boosting long-term retirement corpus.
+Income Tax Impact of a Pay Revision
+A higher Basic Pay and gross salary can push central government employees into a higher income tax slab, especially if arrears are paid in a lump sum. If you receive salary arrears for past months, you can claim relief under Section 89(1) of the Income Tax Act (by filing Form 10E) so the lump sum is not taxed at a higher marginal rate. Check your projected tax outgo with our Income Tax Calculator .
+Why DA Merger Is Not a Free Raise
+A common misconception among central government employees is that a 2.28x or 2.57x fitment factor doubles or triples take-home pay. In reality, most of the multiplier simply absorbs the Dearness Allowance that has already accumulated since 2016. For instance, if DA stands at 55% at the time of implementation, your current gross basic plus DA is already 1.55x of basic pay. A 1.92x fitment factor therefore represents a 23.8% real increase over your existing Basic + DA, not a 92% jump.
+Similarly, transport allowance, city compensatory allowance, and deputation allowances are reviewed separately by the Pay Commission. Always wait for the Gazette notification and Department of Expenditure Office Memoranda before making major loan or housing commitments based on projected pay hikes. Central government pensioners also receive corresponding revisions to their basic pension and Dearness Relief (DR) under the same fitment factor, though commuted pension portions are not re-commuted. Keep your service book and UAN/PRAN records updated so arrear calculations process smoothly once notified.
+Official Sources & References
+Reserve Bank of India (RBI) — Consumer Price Index (CPI) inflation benchmarks used for Dearness Allowance revisions.
+Income Tax e-Filing Portal — Form 10E and Section 89(1) arrear tax relief guidelines.
+SEBI Official Portal — Pension fund and NPS Tier-I investment framework norms.
+Note: The 8th Pay Commission fitment factors shown above are illustrative mathematical examples; no official multiplier has been notified yet. Always verify final pay matrix tables via official Department of Expenditure circulars. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "8th Pay Commission Salary & Fitment Factor Guide" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+How the Fitment Factor Formula Works
+Illustrative 8th CPC Scenarios (Level 1 & Level 7)
+Impact on HRA, TA, and Pension
+Income Tax Impact of a Pay Revision
+Why DA Merger Is Not a Free Raise
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

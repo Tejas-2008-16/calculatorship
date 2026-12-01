@@ -1,0 +1,98 @@
+EPF Withdrawal Rules: 25% Minimum Balance, Form 31 & TDS Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Retirement and Planning
+← Back to articles
+Retirement and Planning EPF Withdrawal Rules: 25% Minimum Balance, Form 31 & TDS
+Complete guide to EPF withdrawal rules in India: the 25% minimum balance rule, Form 31 vs Form 19, 5-year TDS rules, and online UAN claim steps.
+By Tejas Waghmare · Updated 2026-11-30 · 4 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+Under EPFO rules, you can withdraw up to 75% of your EPF balance after one month of unemployment (retaining at least 25% in the account) or take partial advances via Form 31 while employed for medical, housing, or marriage needs. Full withdrawal via Form 19 is allowed after two months of unemployment or retirement, and withdrawals before 5 years of continuous service attract 10% TDS.
+The 25% Minimum Balance Rule Explained
+When you leave a job and remain unemployed for one month, EPFO allows you to withdraw up to 75% of your accumulated corpus without closing the account. The remaining 25% stays in your EPF account, continuing to earn annual tax-free interest and keeping your UAN active for when you join your next employer. Full 100% settlement is permitted only after two continuous months of unemployment or upon reaching age 58.
+Keeping at least 25% in your EPF account preserves compounding and active UAN status. On an EPF balance of ₹8,00,000, the 75% partial withdrawal ceiling gives you ₹6,00,000 for immediate needs while leaving ₹2,00,000 (25%) compounding in your retirement account, so you do not start from zero at your next job.
+Form 31 vs Form 19: Which One Do You Need?
+Purpose EPFO Form Eligibility
+Medical emergency Form 31 Anytime; no minimum service required
+Home purchase / construction Form 31 5 years of EPF membership
+Marriage / higher education Form 31 7 years of EPF membership
+1-month unemployment (75%) Form 31 1 month without employment
+Final settlement (100%) Form 19 2 months unemployed or retirement
+TDS Rules on Early EPF Withdrawal
+EPF interest and maturity are tax-free only if you complete 5 years of continuous service (across all employers, provided you transferred your previous EPF balance via UAN rather than withdrawing it). If you withdraw ₹50,000 or more before completing 5 years:
+With PAN linked: 10% TDS is deducted. On a ₹6,00,000 withdrawal, TDS = ₹60,000, so you receive ₹5,40,000 net.
+Without PAN linked: 30% TDS (maximum marginal rate) is deducted—₹1,80,000 on ₹6,00,000.
+Exceptions: No TDS applies if withdrawal is due to ill health, termination by employer, or closure of the employer's business.
+Use our Income Tax Calculator to check your slab impact if your early EPF withdrawal becomes taxable. For building a liquid buffer so you never need to raid your EPF early, see our emergency fund guide .
+Why Transferring Beats Withdrawing When Switching Jobs
+When you change jobs, transferring your EPF balance from your old employer to your new employer using Form 13 keeps your 5-year continuous service clock running. If you withdraw the balance instead, the 5-year clock resets to zero, you lose tax-free compounding on that corpus, and you may owe 10% TDS immediately. Even if you have multiple Member IDs under one UAN, merging them online takes only a few minutes on the Unified Member Portal.
+Common EPF Claim Rejection Reasons
+Name or date-of-birth mismatch: Your Aadhaar, PAN, and EPFO UAN records must match letter-for-letter.
+Missing date of exit: For Form 19 final settlement, your previous employer must update your date of exit—or you can update it yourself two months after leaving.
+Cancelled cheque / bank KYC mismatch: Using a joint account where you are not the primary holder or an unverified IFSC triggers automatic rejection.
+How to Apply Online via UAN Portal
+How to Apply for Online EPF Withdrawal (Form 31 / 19)
+Ensure UAN is active and Aadhaar, PAN, bank account are KYC-verified
+Log in to EPFO Unified Member Portal (unifiedportal-mem.epfindia.gov.in)
+Go to Online Services -> Claim (Form-31, 19, 10C & 10D)
+Verify last 4 digits of bank account and select claim type
+Authenticate with Aadhaar OTP and submit
+Track claim status; funds credit in 7-20 working days
+Form 31 is for partial advances while employed; Form 19 is for final settlement after leaving service. Before submitting a claim, verify that your bank account IFSC, PAN, and Aadhaar are seeded and approved by your employer in the UAN portal. Mismatched names or unverified KYC are the top reasons EPFO rejects Form 31 and Form 19 claims. Once approved, most online claims settle directly into your linked bank account within 7 to 20 working days without any employer intervention.
+Official Sources & References
+Income Tax Department of India — Section 192A TDS rules on premature EPF withdrawal.
+Reserve Bank of India (RBI) — NEFT/RTGS settlement standards for direct bank credits.
+Securities and Exchange Board of India (SEBI) — Retirement planning and long-term corpus preservation guidelines.
+Note: EPFO claim rules and interest rates are updated periodically by the Ministry of Labour & Employment. Verify your UAN passbook and KYC status before submitting a claim in Tax Year 2026-27. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "EPF Withdrawal Rules: 25% Minimum Balance, Form 31 & TDS" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+The 25% Minimum Balance Rule Explained
+Form 31 vs Form 19: Which One Do You Need?
+TDS Rules on Early EPF Withdrawal
+Why Transferring Beats Withdrawing When Switching Jobs
+Common EPF Claim Rejection Reasons
+How to Apply Online via UAN Portal
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

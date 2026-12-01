@@ -1,0 +1,157 @@
+Form 26AS vs AIS vs TIS India: How to Reconcile Before ITR Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to article content Home
+Guides
+Form 26AS vs AIS vs TIS: How to Reconcile All Three Before Filing ITR
+Form 26AS vs AIS vs TIS: How to Reconcile All Three Before Filing ITR
+Compare Form 26AS vs AIS vs TIS in India: why figures mismatch across salary, interest, and stock sales, how to submit AIS feedback, and avoid notices.
+By Tejas Waghmare · Last verified: 2026-11-30
+Educational information, not personalised advice. Verify rates and rules with the official source linked below.
+Takeaway: Always reconcile AIS line items against your bank/broker statements before accepting pre-filled TIS figures in ITR. In this guide
+Why Does the Tax Department Have Three Separate Documents?
+Form 26AS: The Original TDS Statement
+AIS: The Full-Spectrum Information Feed
+TIS: The Ready-to-Use Summary
+Side-by-Side Comparison
+Where Mismatches Actually Come From
+The Reconciliation Process: Step by Step
+What to Do When You Find an Error
+Frequently Asked Questions
+Key Takeaways: What You Need to Know First
+Form 26AS is the official TDS/TCS statement under Section 203AA - your lenders, banks, and visa offices accept it as proof.
+Annual Information Statement (AIS) operates as a detailed feed of all financial data linked to your PAN - including mutual fund transactions, dividend payouts, property purchases, and foreign remittances.
+Taxpayer Information Summary (TIS) provides a cleaned-up, aggregated version of AIS - this is what pre-fills in your ITR if you use the e-filing portal's auto-fill feature.
+All three can show different numbers for the same income. Such discrepancies occur frequently, but every difference requires a clear explanation before you file.
+When filed ITR figures diverge from AIS, you risk receiving an automated notice under Section 143(1)(a) . Reconciling first prevents this entirely.
+Why Does the Tax Department Have Three Separate Documents?
+Historical evolution explains this transition. Introduced in the early 2000s, Form 26AS served as the primary compliance mechanism when TDS dominated Indian tax reporting - it was essentially a mirror of what your employer, bank, or buyer deducted from your income and deposited with the government. While helpful, the traditional 26AS was restricted in reach. Historically, it omitted income that faced no tax deduction at source, like dividends, mutual fund redemptions, or property transactions.
+As India's financial infrastructure matured and data reporting obligations expanded under the Finance Act 2020 and subsequent CBDT notifications, the Income Tax Department began receiving transaction-level data from brokers, registrars, mutual fund houses, banks, and property registrars. Detailed transactional data (far richer than the old TDS feed) needed a dedicated home. Take your time. That home became the Annual Information Statement (AIS) , launched in November 2021. And because AIS is raw and verbose (it sometimes shows the same transaction twice from two different sources), TIS was introduced as a summarized layer on top of it.
+So the hierarchy is: Form 26AS gives you the TDS picture. Complete financial records flow through AIS, while TIS translates those figures into a format directly comparable to ITR schedules. You need all three - and you need them to agree before you file.
+Form 26AS: The Original TDS Statement
+Form 26AS is the tax passbook that the Income Tax Department has maintained for each PAN since 2003. It is governed by Section 203AA of the Income Tax Act and Rule 31AB of the Income Tax Rules. Every time a deductor - your employer, a bank paying you FD interest, a tenant paying you rent above ₹50,000 per month, a buyer purchasing your property - deducts tax at source and deposits it with the government under your PAN, that entry appears in your Form 26AS.
+Form 26AS currently includes these core sections:
+Part A: TDS deducted by all deductors (salary, bank interest, rent, professional fees, etc.)
+Part A1: TDS on sale of immovable property (Section 194IA)
+Part B: TCS (Tax Collected at Source) on high-value transactions like foreign remittances, luxury car purchases, and overseas education
+Part C: Tax paid by you directly - advance tax and self-assessment tax challans
+Part D: Refunds issued in previous years
+Part E: High-value financial transactions (AIR data - Annual Information Return)
+Part F: TDS on sale of immovable property by buyer
+Part G: TDS defaults (if any deductor has not deposited the deducted amount)
+To download it: log in to incometax.gov.in → e-File → Income Tax Returns → View Form 26AS → Redirect to TRACES → Download as PDF or text.
+One important thing to understand: Form 26AS is only as good as what deductors have filed. Suppose your employer files an inaccurate TDS return: say, they applied the wrong PAN or made a challan error - your 26AS will reflect that wrong data. You cannot correct 26AS yourself. Only the deductor can correct it by filing a revised TDS return.
+AIS: The Full-Spectrum Information Feed
+The Annual Information Statement (AIS) is a far more ambitious document. Mandated under Section 285BB of the Income Tax Act, AIS aggregates data from dozens of reporting institutions and CBDT's Statement of Financial Transactions (SFT) framework. Reporting entities include banks, post offices, mutual fund registrars (CAMS and KFintech), depositories (NSDL and CDSL), the Registrar of Properties, insurance companies, foreign exchange dealers, and overseas financial institutions reporting under FATCA/CRS.
+In practical terms, if you bought ₹50,000 worth of mutual fund units in a month, AIS will know. Receive a dividend from an equity fund? Every transaction gets tracked in AIS. Buy a property? Property sub-registrars submit conveyance records automatically. Send ₹7 lakh abroad under LRS? Banks transmit the record automatically. None of these transactions appeared in old Form 26AS unless tax was deducted at source.
+Data in the statement is divided into several distinct categories:
+TDS/TCS Information - same as 26AS but more detailed
+SFT Information - mutual fund transactions, securities purchases, deposits above ₹10 lakh in savings accounts
+Payment of Taxes - advance tax and self-assessment tax
+Demand and Refund - pending demands and issued refunds
+Other Information - foreign remittances (Form 15CA/15CB), interest on income tax refund, salary reported by employer, rent received
+To access AIS: log in to incometax.gov.in → Services → Annual Information Statement (AIS) → Download as PDF or JSON.
+One critical quirk in AIS is occasional double-counting. A single dividend payment may appear both as reported by the company and as reported by your depository. A single mutual fund SIP may appear as twelve separate entries. That exact vulnerability gave birth to TIS — so reconciling AIS discrepancies well before the July filing window avoids delayed refunds.
+TIS: The Ready-to-Use Summary
+The Taxpayer Information Summary sits above AIS and is automatically derived from it. CBDT's system applies de-duplication rules, aggregates transactions of the same type, and presents the result in a format that maps directly to the schedules in your ITR. Where AIS is a raw transaction log, TIS is a cleaned summary by income head.
+Typical TIS summaries show figures like: total salary income as reported by employer, total interest income from banks, total dividend received, total mutual fund redemption proceeds, total capital gains (sometimes broken by STCG and LTCG). These aggregated figures are what the e-filing portal uses to pre-fill your ITR when you click the "Pre-fill ITR" button.
+Here is where taxpayers get confused: the pre-filled figures from TIS are not always correct. Because TIS aggregates underlying AIS data, it also inherits any reporting errors, and its de-duplication logic is automated and occasionally wrong. Always treat pre-filled ITR data as a starting draft, not a final answer.
+Side-by-Side Comparison
+Feature Form 26AS AIS TIS
+Legal basis Section 203AA, Rule 31AB Section 285BB Derived from AIS
+Primary data TDS, TCS, Self-assessment tax, Refunds TDS + SFT + dividends + MF + property + foreign remittances Aggregated & de-duplicated AIS
+Useful for TDS verification, bank/loan submission Checking what the IT Dept knows about you ITR pre-fill reference
+Can you provide feedback? No (deductor must correct) Yes - directly on portal Via AIS feedback
+Accepted by banks/lenders? Yes Rarely No
+Where Mismatches Actually Come From
+Understanding why these documents disagree saves you from panicking when they do. Frequent causes include:
+1. Employer filed a revised TDS return after a correction. When your company's payroll team corrected a challan error or updated your salary figures mid-year, the revised data may appear in AIS before it propagates to TRACES and Form 26AS. Both feeds can lag each other by weeks or months.
+2. Bank or mutual fund house reported transactions at different aggregation levels. A bank may report your FD interest as a single annual figure, while AIS shows individual quarterly accruals. Final totals often match even when presentations differ between reports.
+3. AIS double-counts the same transaction from two reporters. Dividends from listed companies are reported by both the company and the registrar (e.g., Link Intime or KFintech). Whenever AIS receives duplicate reporting from both the registrar and bank, it may show the dividend twice - TIS is supposed to de-duplicate this, but doesn't always succeed.
+4. High-value transactions flagged under SFT that were not income. Depositing ₹12 lakh in cash in your savings account (perhaps from selling a vehicle), AIS will flag it as a high-value cash deposit. Transfers between self-owned accounts do not constitute taxable income, yet AIS still records them as reportable transactions and needs to be addressed in your ITR with an explanation of the source.
+5. Old TDS wrongly mapped to your PAN. Occasionally, a deductor enters someone else's PAN by mistake, causing that TDS credit to land in your 26AS. Conversely, your legitimately deducted TDS may not show up if the deductor made a PAN entry error. Both situations require the deductor to file a correction.
+The Reconciliation Process: Step by Step
+Do this in this exact order before you start filling your ITR:
+Phase 1: Download all three documents for the relevant financial year. Log in to incometax.gov.in. Download Form 26AS from TRACES (under e-File menu). Download AIS and TIS from the AIS section under Services. Keep them open side by side, ideally in separate tabs.
+Step 2: Verify TDS credits in 26AS against your actual documents. Take your salary slips, Form 16 (Part A and Part B), bank interest certificates, and rent receipts. Review every TDS entry in Form 26AS - the employer's TAN, the deducted amount, the quarter - verify it against your source document. Should a TDS credit that your employer told you about go missing from 26AS, contact your payroll team immediately; the TDS may not have been deposited.
+Third step: Go through AIS income by income head. Inside AIS, open each income category: salary, interest, dividend, mutual fund, capital gains, foreign remittances. Check each entry to confirm whether you recognise the transaction, whether the amount matches your records, and whether the transaction is yours at all. Flag anything that looks incorrect, inflated, or completely unfamiliar.
+Next step: Compare AIS to TIS. Across each income head, check whether TIS's aggregated figure matches what you calculated by adding up AIS entries. Suppose TIS shows ₹38,000 in dividend while AIS entries add up to ₹34,000; there is a logic gap - either TIS has included something AIS doesn't display at your view level, or TIS has under-aggregated. Note every discrepancy.
+Fifth stage: Build your own income reconciliation sheet. Take a blank spreadsheet or even paper. Create rows for each income head: salary, other sources (interest, dividends), capital gains (STCG, LTCG), exempt income. Populate each row with three columns: what your personal documents say, what TIS says, and the difference. Your primary objective is explaining every rupee of difference before opening the ITR utility.
+Sixth step: Submit feedback on AIS for any incorrect entries. Whenever an entry in AIS is incorrect - not yours, duplicated, or showing wrong amount - click "Feedback" on that entry and select the appropriate option from the dropdown. Doing so logs a formal record of your objection. Note that feedback submission does not change TIS immediately; TIS updates may take a few days to reflect your feedback.
+Final step: File the ITR with your actual correct figures. Your ITR should reflect your actual income as supported by source documents - not blindly copied from TIS. When TIS displays higher income because of an AIS reporting error you already disputed, file with the correct figure and be prepared to explain the discrepancy if asked.
+Calculate Your Tax Liability Before You File
+Once you have reconciled your income, use our free calculator to compare Old vs New Regime tax liability with actual figures from your AIS.
+Open Tax Calculator Old vs New Regime Guide
+What to Do When You Find an Error
+If the error is in 26AS (TDS amount wrong, credit missing): Contact the deductor - your employer's payroll team, your bank's TDS department, or whoever deducted the tax. Provide them your PAN and the specific quarter. They need to file a revised TDS return (Form 24Q for salary, 26Q for others) with TRACES. Once the revised return is processed, 26AS updates automatically. Processing typically takes 7 to 15 working days.
+Where an error originates in AIS (transaction not yours, amount wrong, duplicate entry): Submit feedback directly on the AIS portal as described in Phase 6. Keep a screenshot of your feedback for your records. Should the discrepancy be a duplicate record, select "Income is included in other entry." If the transaction is not yours at all, mark it as "Income is not mine" and provide the reason.
+Uncollected or undeposited TDS (Part G of 26AS): This is serious. Such an entry means the deductor withheld tax from your income but failed to deposit it with the government. You cannot claim that TDS credit in your ITR. Raise the issue immediately with the deductor. Should employers remain unresponsive, log an official grievance on the TRACES portal or approach the assessing officer.
+Timing matters: If you find errors late, you may have to file your ITR with a note explaining the discrepancy and wait for a processing-level query or minor intimation under 143(1). As long as you have filed with correct figures and your feedback is on record, most routine mismatches resolve without penalty.
+Frequently Asked Questions
+Which document should I trust if Form 26AS and AIS show different TDS amounts? Neither blindly. Download both, identify the exact line-item difference, and cross-check with your salary slips or bank interest certificates. Always report in your ITR what you actually received and had tax deducted on - then raise a feedback on the AIS portal to flag any error so the tax department has your version on record.
+What is the difference between AIS and TIS? AIS is the detailed raw feed - it shows every transaction the Income Tax Department received information about under your PAN. TIS is a cleaned, consolidated summary derived from AIS that shows the net taxable value after removing duplicates and aggregating similar transactions. While TIS provides a convenient summary during ITR filing, you should always verify TIS figures against the underlying AIS entries.
+Is Form 26AS still relevant after AIS was launched? Yes. Form 26AS remains the primary TDS certificate document and is still used by banks, lenders, and visa authorities as official proof of tax deducted. Although AIS carries far broader information, Form 26AS remains the primary legally recognized document under Section 203AA. Check both before filing - AIS for detailed income coverage, 26AS as the official TDS record.
+What should I do if I find an error in my AIS? Submit feedback directly on the AIS portal on the Income Tax e-filing website. For each incorrect transaction, select the relevant feedback option such as "Income is not mine," "Income is included in other entry," or "Income is already included in ITR." The department reviews this feedback before processing your return. Filing feedback does not automatically correct the AIS, but it puts your objection on record.
+What happens if I ignore a mismatch between my ITR and AIS? Automated tax department systems compare your ITR against AIS. Significant mismatches - typically above ₹50,000 in unreported income - may trigger a notice under Section 143(1)(a). Larger or repeated mismatches can escalate to scrutiny assessment under Section 143(2). Reconciling before filing saves immense hassle compared to answering automated tax notices later.
+The Bottom Line: Reconcile First, File Once
+The three-document system exists because the Income Tax Department now collects financial information from dozens of sources - and it expects your ITR to be consistent with all of them. Taxpayers who receive notices are rarely people who committed fraud. They are mostly people who filed accurately from their own documents but didn't check what the department already knew from banks, brokers, and registrars. Spending one hour reconciling Form 26AS, AIS, and TIS before filing can save you six months of notice responses afterward.
+Pull all three documents together every year. Build the reconciliation habit. And when you find a discrepancy - flag it, explain it, and file with the correct figure regardless of what AIS says. Your source documents are always your primary defence.
+Our educational guide reflects statutory Income Tax Act provisions, CBDT notifications, and framework as applicable for FY 2026-27 (AY 2027-28). Consult a registered Chartered Accountant for return-specific guidance.
+Official Sources & Regulatory References
+Income Tax Department e-Filing Portal: Annual Information Statement & TIS Manuals ( incometax.gov.in ). Accessed: 23 November 2026.
+TRACES Portal: Form 26AS Tax Credit Statement ( tdscpc.gov.in ). Accessed: 23 November 2026.
+Central Board of Direct Taxes (CBDT): Section 285BB & Rule 114-I Notifications ( incometaxindia.gov.in ). Accessed: 23 November 2026.
+T
+Tejas Waghmare
+Founder & Creator, Calculatorship
+Tejas Waghmare is an independent builder and student who creates free financial calculators and guides for Indian earners. He is not SEBI-registered. He writes these articles to learn, share practical math, and help people ask the right questions before reconciling tax records.
+General educational information only. Not a SEBI-registered investment advisor, Chartered Accountant, or financial professional. Information can change when laws, tax codes, or official guidance are updated. Consult a qualified professional before making financial decisions.
+Explore Related Guides
+SIP & Mutual Funds Hub
+Tax Planning Hub
+FD & Fixed Income Hub
+Gold & SGB Hub
+Loans & EMI Hub
+Salary & Budgeting Hub
+Financial Calculators
+Run transparent rupee maths on SIP, FD, PPF, loan EMIs, and taxes.
+Browse All Calculators
+Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our Cookie Policy and Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

@@ -1,0 +1,866 @@
+{
+  "advance-tax-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "budget-planner.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "cagr-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "compound-interest-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-ci-interest": "₹44,995",
+        "res-ci-total": "₹1,44,995"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-ci-interest": "₹3,85,681",
+        "res-ci-total": "₹18,86,681"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-ci-interest": "₹59,04,517",
+        "res-ci-total": "₹94,05,517"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-ci-interest": "₹16,92,73,562",
+        "res-ci-total": "₹17,57,74,562"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-ci-interest": "₹2,20,54,92,883",
+        "res-ci-total": "₹2,21,39,93,883"
+      }
+    }
+  ],
+  "cumulative-fd-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-cfd-interest": "₹1,65,911",
+        "res-cfd-maturity": "₹5,65,911",
+        "res-cfd-tax": "₹1,14,147 • Within ₹50,000/yr TDS Limit"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-cfd-interest": "₹39,593",
+        "res-cfd-maturity": "₹4,19,593",
+        "res-cfd-tax": "₹27,240 • Within ₹50,000/yr TDS Limit"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-cfd-interest": "₹2,93,722",
+        "res-cfd-maturity": "₹11,73,722",
+        "res-cfd-tax": "₹2,93,722 • 10% TDS Triggers (>₹50,000/yr)"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-cfd-interest": "₹11,964/mo (Total: ₹11,81,924)",
+        "res-cfd-maturity": "₹16,25,000 Principal",
+        "res-cfd-tax": "₹11,20,464 • 10% TDS Triggers (>₹50,000/yr)"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-cfd-interest": "₹18,607/mo (Total: ₹23,66,100)",
+        "res-cfd-maturity": "₹21,25,000 Principal",
+        "res-cfd-tax": "₹18,73,951 • 10% TDS Triggers (>₹50,000/yr)"
+      }
+    }
+  ],
+  "emi-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-emi": "₹43,391",
+        "res-total-interest": "₹54,13,879",
+        "res-interest-saved": "₹13,89,250",
+        "res-total-payable": "₹90,24,629"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-emi": "₹1,53,087",
+        "res-total-interest": "₹16,35,207",
+        "res-interest-saved": "₹1,82,197",
+        "res-total-payable": "₹90,03,009"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-emi": "₹2,40,047",
+        "res-total-interest": "₹1,41,36,174",
+        "res-interest-saved": "₹35,93,099",
+        "res-total-payable": "₹2,80,93,075"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-emi": "₹5,01,576",
+        "res-total-interest": "₹8,78,78,299",
+        "res-interest-saved": "₹4,54,40,918",
+        "res-total-payable": "₹7,49,37,380"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-emi": "₹7,81,867",
+        "res-total-interest": "₹20,14,42,598",
+        "res-interest-saved": "₹13,46,27,048",
+        "res-total-payable": "₹10,93,15,549"
+      }
+    }
+  ],
+  "epf-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-epf-interest": "₹1,63,39,749",
+        "res-epf-total": "₹2,36,93,504"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-epf-interest": "₹7,15,89,564",
+        "res-epf-total": "₹9,74,34,052"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-epf-interest": "₹11,02,68,229",
+        "res-epf-total": "₹18,14,47,476"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-epf-interest": "₹6,05,56,718",
+        "res-epf-total": "₹13,94,76,017"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-epf-interest": "₹1,32,27,455",
+        "res-epf-total": "₹4,62,24,245"
+      }
+    }
+  ],
+  "fd-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-total": "₹7,07,389"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-total": "₹16,39,406"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-total": "₹44,82,981"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-total": "₹1,20,36,846"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-total": "₹2,17,94,216"
+      }
+    }
+  ],
+  "goal.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-total": "₹1,00,00,000"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-total": "₹1,51,00,000"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-total": "₹3,50,50,000"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-total": "₹6,50,50,000"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-total": "₹8,50,00,000"
+      }
+    }
+  ],
+  "gratuity-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-grat-taxable": "₹0"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-grat-taxable": "₹0"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-grat-taxable": "₹18,91,346"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-grat-taxable": "₹96,25,000"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-grat-taxable": "₹1,71,25,000"
+      }
+    }
+  ],
+  "gst-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-gst-tax": "₹1,800",
+        "res-gst-total": "₹11,800"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-gst-tax": "₹2,70,018",
+        "res-gst-total": "₹17,70,118"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-gst-tax": "₹6,30,018",
+        "res-gst-total": "₹41,30,118"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-gst-tax": "₹11,70,018",
+        "res-gst-total": "₹76,70,118"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-gst-tax": "₹15,30,018",
+        "res-gst-total": "₹1,00,30,118"
+      }
+    }
+  ],
+  "hra-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-hra-taxable": "₹84,000"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-hra-taxable": "₹1,79,000"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-hra-taxable": "₹3,67,000"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-hra-taxable": "₹6,64,000"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-hra-taxable": "₹8,52,000"
+      }
+    }
+  ],
+  "in-hand-salary-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-sal-tax": "₹0"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-sal-tax": "₹0"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-sal-tax": "₹2,99,052"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-sal-tax": "₹8,78,510"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-sal-tax": "₹12,85,944"
+      }
+    }
+  ],
+  "income-tax-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-new-tax": "₹97,500",
+        "res-old-tax": "₹1,40,400"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-new-tax": "₹1,40,400",
+        "res-old-tax": "₹2,76,120"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-new-tax": "₹6,94,200",
+        "res-old-tax": "₹8,06,520"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-new-tax": "₹15,99,000",
+        "res-old-tax": "₹15,94,320"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-new-tax": "₹22,07,400",
+        "res-old-tax": "₹21,24,720"
+      }
+    }
+  ],
+  "index.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "inflation-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "lumpsum.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-total": "₹3,10,585"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-total": "₹21,89,292"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-total": "₹1,67,69,986"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-total": "₹74,40,90,490"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-total": "₹19,20,01,93,409"
+      }
+    }
+  ],
+  "nps-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "ppf-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-total": "₹40,68,209"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-total": "₹5,79,804"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-total": "₹24,61,043"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-total": "₹99,98,906"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-total": "₹2,78,23,545"
+      }
+    }
+  ],
+  "salary-hike-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {}
+    },
+    {
+      "set": 1,
+      "outputs": {}
+    },
+    {
+      "set": 2,
+      "outputs": {}
+    },
+    {
+      "set": 3,
+      "outputs": {}
+    },
+    {
+      "set": 4,
+      "outputs": {}
+    }
+  ],
+  "scss-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "scss-total-int": "₹6,15,000"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "scss-total-int": "₹1,35,300"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "scss-total-int": "₹3,88,870"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "scss-total-int": "₹14,98,368"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "scss-total-int": "₹22,24,472"
+      }
+    }
+  ],
+  "sgb-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-sgb-tax": "₹0 (Exempt u/s 70)",
+        "res-sgb-total": "₹2,64,694"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-sgb-tax": "₹0",
+        "res-sgb-total": "₹3,47,220"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-sgb-tax": "₹19,713",
+        "res-sgb-total": "₹14,48,332"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-sgb-tax": "₹4,14,658",
+        "res-sgb-total": "₹68,07,156"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-sgb-tax": "₹13,89,579",
+        "res-sgb-total": "₹1,57,77,317"
+      }
+    }
+  ],
+  "simple-interest-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-si-interest": "₹24,000",
+        "res-si-total": "₹1,24,000"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-si-interest": "₹4,45,609",
+        "res-si-total": "₹19,46,609"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-si-interest": "₹49,86,737",
+        "res-si-total": "₹84,87,737"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-si-interest": "₹3,01,07,756",
+        "res-si-total": "₹3,66,08,756"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-si-interest": "₹6,66,58,466",
+        "res-si-total": "₹7,51,59,466"
+      }
+    }
+  ],
+  "sip.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "sip-total": "₹23,23,391"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "sip-total": "₹3,07,943"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "sip-total": "₹9,17,715"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "sip-total": "₹2,63,31,785"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "sip-total": "₹1,15,02,39,757"
+      }
+    }
+  ],
+  "ssy-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "ssy-maturity": "₹71,82,119",
+        "ssy-interest": "₹49,32,119"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "ssy-maturity": "₹7,96,215",
+        "ssy-interest": "₹4,54,965"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "ssy-maturity": "₹22,40,456",
+        "ssy-interest": "₹14,49,206"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "ssy-maturity": "₹56,59,772",
+        "ssy-interest": "₹41,97,272"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "ssy-maturity": "₹85,73,705",
+        "ssy-interest": "₹66,61,205"
+      }
+    }
+  ],
+  "step-up.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "row-real-total": "Inflation-Adjusted Value (Real) ₹18,84,206",
+        "res-real-total": "₹18,84,206",
+        "res-total": "₹33,74,326"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "row-real-total": "Inflation-Adjusted Value (Real) ₹1,62,89,262",
+        "res-real-total": "₹1,62,89,262",
+        "res-total": "₹1,93,62,813"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "row-real-total": "Inflation-Adjusted Value (Real) ₹21,17,62,741",
+        "res-real-total": "₹21,17,62,741",
+        "res-total": "₹47,27,55,341"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "row-real-total": "Inflation-Adjusted Value (Real) ₹9,80,88,21,453",
+        "res-real-total": "₹9,80,88,21,453",
+        "res-total": "₹1,16,90,32,65,703"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "row-real-total": "Inflation-Adjusted Value (Real) ₹2,38,95,97,01,242",
+        "res-real-total": "₹2,38,95,97,01,242",
+        "res-total": "₹1,52,40,23,78,53,245"
+      }
+    }
+  ],
+  "swp-calculator.html": [
+    {
+      "set": 0,
+      "outputs": {
+        "res-total": "₹2,00,18,303"
+      }
+    },
+    {
+      "set": 1,
+      "outputs": {
+        "res-total": "₹58,02,118"
+      }
+    },
+    {
+      "set": 2,
+      "outputs": {
+        "res-total": "₹59,39,527"
+      }
+    },
+    {
+      "set": 3,
+      "outputs": {
+        "res-total": "₹1,30,70,55,623"
+      }
+    },
+    {
+      "set": 4,
+      "outputs": {
+        "res-total": "₹52,68,45,44,741"
+      }
+    }
+  ]
+}

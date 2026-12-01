@@ -1,0 +1,25 @@
+{
+  "name": "calculatorship",
+  "version": "1.0.0",
+  "description": "",
+  "main": "calculators.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:calc": "node tests/calc-regression.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tejas-2008-16/calculatorship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tejas-2008-16/calculatorship/issues"
+  },
+  "homepage": "https://github.com/Tejas-2008-16/calculatorship#readme",
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

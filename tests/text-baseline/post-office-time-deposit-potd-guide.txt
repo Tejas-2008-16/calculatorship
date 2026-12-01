@@ -1,0 +1,96 @@
+Post Office Time Deposit (POTD): Rates, Tax & 5-Yr 80C Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Fixed Income and Small Savings
+← Back to articles
+Fixed Income and Small Savings Post Office Time Deposit (POTD): Rates, Tax & 5-Yr 80C
+Complete guide to Post Office Time Deposit (POTD) in India: 1 to 5 year interest rates, quarterly compounding payouts, Section 80C, and premature rules.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 9 min read
+The Post Office Time Deposit (POTD) is the Government of India's equivalent of a bank fixed deposit, offering sovereign-backed returns across 1, 2, 3, and 5-year tenures. Interest is compounded quarterly and paid out annually. Only the 5-year POTD qualifies for Section 80C tax deduction under the Old Tax Regime, and interest earned across all tenures is taxable at your slab rate.
+POTD Interest Rates & Effective Yields
+The Ministry of Finance reviews small savings rates every quarter. Because POTD interest is compounded quarterly but paid out once a year, your effective annual yield is slightly higher than the headline nominal rate:
+Tenure Nominal Rate Effective Annual Yield Annual Payout on ₹5L
+1-Year TD 6.9% 7.08% ₹35,403
+2-Year TD 7.0% 7.19% ₹35,930
+3-Year TD 7.1% 7.29% ₹36,456
+5-Year TD 7.5% 7.71% ₹38,568
+Interest is compounded quarterly and paid out annually. 5-Year TD also qualifies for Section 80C (Old Regime). On a ₹5,00,000 deposit in the 5-year POTD at 7.5%, you receive ₹38,568 per year , totalling ₹192,840 in interest over five years. Compare this against bank fixed deposits using our FD Calculator .
+Account Rules, Minimums & Eligibility
+Minimum deposit: ₹1,000 (and in multiples of ₹100 thereafter).
+Maximum deposit: No upper limit.
+Who can open: Any resident Indian adult (single or joint up to 3 adults), a guardian on behalf of a minor, or a minor aged 10+ in their own name. NRIs are not eligible to open new POTD accounts.
+Annual interest credit: Interest is credited annually to your linked Post Office Savings Account (POSA). If you do not withdraw it, it earns standard POSA interest—not the TD rate.
+Taxation & Section 80C Rules
+Under Section 123 (Section 80C of the 1961 Act), investments up to ₹1.5 lakh in a 5-year POTD qualify for deduction under the Old Tax Regime. The 1-year, 2-year, and 3-year tenures carry no Section 80C benefit at all. Under the New Tax Regime, no Section 80C deduction is available for any tenure, regardless of lock-in.
+No TDS, but taxable interest: India Post does not deduct TDS on POTD interest. However, the interest is fully taxable at your income tax slab rate and must be reported in your ITR under "Income from Other Sources" every financial year. Use our Income Tax Calculator to check your post-tax yield.
+Premature Closure & Penalty Rules
+Liquidity in a POTD is stricter than in a bank FD:
+Before 6 months: No premature withdrawal is permitted.
+Between 6 and 12 months: Only Post Office Savings Account interest (4% p.a.) is paid.
+After 1 year: Interest is paid at 2% below the applicable TD rate for completed years, and POSA rate for any fraction of a year.
+If you want a sovereign-backed 5-year scheme where interest compounds automatically without annual payouts, compare POTD with the National Savings Certificate (NSC).
+POTD vs Bank Fixed Deposit vs NSC
+While both POTD and bank FDs offer fixed returns, there are three practical differences:
+Safety & backing: POTD carries a 100% Government of India sovereign guarantee on the entire deposit. Bank FDs are insured up to ₹5 lakh per depositor per bank by DICGC.
+Senior citizen rates: Unlike banks, which typically offer an extra 0.50% to senior citizens on FDs, Post Office Time Deposits pay the same interest rate to all age groups. Senior citizens looking for higher sovereign returns should compare POTD against the Senior Citizens Savings Scheme (SCSS).
+TDS deduction: Banks deduct 10% TDS if FD interest exceeds ₹40,000 in a year (₹50,000 for senior citizens). India Post deducts zero TDS on POTD interest, though you must still report and pay tax on it in your ITR.
+How to Open & Renew a POTD Account
+You can open a POTD either by visiting any Post Office branch with your Aadhaar, PAN, and a cheque/cash, or online through India Post Internet Banking / IPPB Mobile App if you already hold a Post Office Savings Account (POSA). At maturity, you can extend the TD for the same tenure at the rate prevailing on the maturity date. If you do not renew or withdraw within the grace period, the matured amount earns only the standard 4% POSA savings rate. POTD suits conservative investors who want predictable annual income backed by a sovereign guarantee, and you can add a nominee at the time of opening or later at your branch.
+Official Sources & References
+India Post — Official Post Office Time Deposit scheme rules, forms, and interest rates.
+Reserve Bank of India (RBI) — Sovereign small savings framework and interest rate benchmarks.
+Income Tax Department of India — Section 80C eligibility and taxation of small savings interest.
+Note: Small savings interest rates are notified quarterly by the Ministry of Finance. Verify current rates at your nearest Post Office before investing in Tax Year 2026-27. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Post Office Time Deposit (POTD): Rates, Tax & 5-Yr 80C" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+POTD Interest Rates & Effective Yields
+Account Rules, Minimums & Eligibility
+Taxation & Section 80C Rules
+Premature Closure & Penalty Rules
+POTD vs Bank Fixed Deposit vs NSC
+How to Open & Renew a POTD Account
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

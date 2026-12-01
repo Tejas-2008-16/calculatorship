@@ -1,0 +1,92 @@
+HRA Exemption on Rent Paid to Parents: Rules & Math Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving HRA Exemption on Rent Paid to Parents: Rules & Math
+Can you claim HRA by paying rent to your parents in India? Yes, under the Old Tax Regime—learn the 3-limit formula, PAN rules, and worked tax math.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+Yes, salaried employees in India can legally claim House Rent Allowance (HRA) exemption by paying rent to their parents— only under the Old Tax Regime . The property must be owned by your parent (not you), rent must be paid via traceable bank transfer, and your parent must report that rent in their own Income Tax Return.
+Five Conditions for a Valid Claim
+Old Tax Regime only: The New Tax Regime does not allow HRA exemption. Compare both regimes in our Income Tax Calculator before choosing.
+Parent owns the house: The house must be registered in your mother's or father's name (or both). You cannot be a co-owner of the same property.
+Actual bank transfer: Pay rent monthly via UPI, NEFT, or cheque—avoid cash payments, as the Income Tax Department can demand bank statements during scrutiny.
+Rent agreement & receipts: Execute a simple 11-month rent agreement and keep signed monthly rent receipts.
+Parent's PAN & ITR: If annual rent exceeds ₹1,00,000, you must submit your parent's PAN to your employer, and your parent must declare the rent under "Income from House Property" (after claiming a flat 30% standard deduction).
+Worked Example: HRA Exemption & Family Tax Saving
+Suppose you live in a metro city (Mumbai, Delhi, Kolkata, or Chennai) with an annual Basic Salary of ₹8,00,000, receive ₹3,20,000 as HRA, and pay ₹20,000/month (₹2,40,000/year) as rent to your mother:
+The lowest of the three (Rs 160,000) is tax-exempt under the Old Tax Regime. Limit 1 (Actual HRA received): ₹320,000
+Limit 2 (50% of Basic Salary for metro): ₹400,000 (40% for non-metro)
+Limit 3 (Rent paid − 10% of Basic): ₹2,40,000 − ₹80,000 = ₹160,000
+Exempt HRA (minimum of the three): ₹160,000
+If you are in the 30% tax slab (31.2% with cess), this ₹160,000 exemption saves you ₹49,920 in tax. Meanwhile, your mother gets a 30% standard deduction on the ₹2,40,000 rent, leaving ₹168,000 as taxable income. If her total income is below the basic exemption limit, her tax is ₹0—giving the family a net tax saving of ₹49,920 .
+How Your Parent Reports the Rent in Their ITR
+Your parent must declare the rent received under Income from House Property in their Income Tax Return (usually ITR-1 if they have no business or capital gains income). They can automatically deduct 30% of the annual rent as a standard maintenance allowance under Section 24(a), plus any municipal property taxes paid during the year. Only the remaining 70% is added to their taxable income. If your parent is a senior citizen (60+) or has no other income, their total income often stays below the basic exemption limit, resulting in zero tax for them while you save 30% tax on your salary.
+Documents to Keep Ready for Form 16 & Scrutiny
+Signed rent agreement: A standard 11-month leave-and-licence or rental agreement on stamp paper mentioning the monthly rent, address, and your parent's name.
+Monthly rent receipts: Signed by your parent with revenue stamp (for cash, though bank transfer is strongly preferred) showing the month, amount, and PAN.
+Bank statements: Showing consistent monthly NEFT, IMPS, or UPI transfers from your account to your parent's account—never transfer rent back to yourself or your spouse.
+Metro vs Non-Metro City Rules
+Under Income Tax Rule 2A, only Mumbai, Delhi, Kolkata, and Chennai qualify for the 50% of Basic Salary cap. All other cities—including Bengaluru, Hyderabad, Pune, and Ahmedabad—are classified as non-metros with a 40% cap. The 40% vs 50% cap only affects Limit 2; if your rent minus 10% of basic salary is already lower than 40% of basic, your exempt HRA remains identical. Even if you miss submitting rent receipts to your employer before payroll cut-off, you can still claim the HRA exemption directly when filing your ITR.
+Three Mistakes That Trigger Tax Notices
+Paying rent to a spouse: Tax tribunals routinely reject HRA claims for rent paid to a spouse, as it lacks genuine commercial substance.
+Parent skipping ITR filing: Your employer reports your parent's PAN in Form 24Q, which reflects in your parent's AIS. If your parent does not file an ITR reporting that rent, they may receive a non-filing notice.
+Claiming both HRA and home loan interest on the same house: You cannot claim HRA on a house you co-own with your parents, as you cannot pay rent to yourself.
+Official Sources & References
+Income Tax Department of India — Section 10(13A) HRA exemption rules and Rule 2A computation.
+Reserve Bank of India (RBI) — Digital payment trail guidelines (NEFT/UPI) for verifiable rent transactions.
+Securities and Exchange Board of India (SEBI) — Personal finance and household tax-planning literacy.
+Note: HRA exemption is available only under the Old Tax Regime in Tax Year 2026-27. Keep your rent agreement, bank statements, and parent's PAN records ready for Form 16/ITR verification. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "HRA Exemption on Rent Paid to Parents: Rules & Math" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Five Conditions for a Valid Claim
+Worked Example: HRA Exemption & Family Tax Saving
+How Your Parent Reports the Rent in Their ITR
+Documents to Keep Ready for Form 16 & Scrutiny
+Metro vs Non-Metro City Rules
+Three Mistakes That Trigger Tax Notices
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

@@ -1,0 +1,166 @@
+Section 80GG Rent Deduction: ₹60,000 Rule & Form 10BA Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to article content Home
+Guides
+Section 80GG Rent Deduction Guide: Claim Rent Without HRA
+Section 80GG Rent Deduction Guide: Claim Rent Without HRA
+Claim house rent tax deduction without HRA under Section 80GG: ₹5,000/month cap, 3-tier formula, Form 10BA e-filing, and Old Regime rules.
+By Tejas Waghmare · Last verified: 2026-11-30
+Educational information, not personalised advice. Verify rates and rules with the official source linked below.
+Takeaway: Section 80GG allows the lowest of ₹5,000/mo, 25% of total income, or (Rent − 10% income) when no HRA is received. In this guide
+What is Section 80GG & Who Can Benefit?
+Statutory Eligibility Criteria: 4 Essential Checkpoints
+How Section 80GG is Calculated: The 3-Way Formula
+Understanding "Adjusted Total Income"
+Practical Numerical Scenarios: Freelancer vs Salaried
+Form 10BA: Online E-Filing Procedure Step-by-Step
+Key Disqualifications & Property Ownership Traps
+Section 80GG under Old vs New Tax Regime
+Frequently Asked Questions (FAQs)
+Official Statutory References & Legal Framework
+Key Takeaways & Executive Summary
+Maximum Deduction: ₹5,000 per month, translating to an annual ceiling of ₹60,000 (enhanced from ₹2,000/month by Finance Act 2016).
+Who Can Claim: Self-employed individuals, professionals, freelancers, and salaried employees who do not receive HRA from any employer during the financial year.
+The 3-Way Test: The deduction is strictly the lowest of: (1) ₹5,000/month, (2) 25% of Adjusted Total Income, or (3) Actual Rent Paid minus 10% of Adjusted Total Income.
+Mandatory E-Form: Taxpayers must furnish Form 10BA online on the Income Tax e-filing portal before submitting their tax return.
+Property Ownership Restriction: You, your spouse, your minor child, or your HUF must not own residential accommodation in the city of residence or employment.
+1. What is Section 80GG & Who Can Benefit?
+Under the Indian tax code, salaried employees receiving House Rent Allowance (HRA) as part of their cost-to-company (CTC) can claim tax exemptions under Section 10(13A). However, hundreds of thousands of productive economic participants do not receive HRA. Eligible filers include:
+Freelancers, Consultants & Independent Professionals: Software developers, legal counsels, designers, and medical professionals billing clients directly.
+Sole Proprietors & Traders: Small business owners living in rented residential apartments.
+Salaried Individuals Without HRA Component: Professionals whose employers provide a consolidated gross salary or stipend without structured allowances.
+Employees in Startups: Early-stage hires receiving lump-sum compensation structures.
+Section 80GG bridges this exact gap. Inserted into Chapter VI-A of the Income Tax Act, 1961, Section 80GG grants tax deductions on actual expenditure incurred towards rent paid for furnished or unfurnished residential accommodation occupied for personal residence.
+2. Statutory Eligibility Criteria: 4 Essential Checkpoints
+To substantiate a valid deduction under Section 80GG during assessment, the taxpayer must satisfy all four of the following legal conditions simultaneously:
+Condition Statutory Requirement Verification Protocol
+1. Taxpayer Category Applicable only to Individual taxpayers (both Resident and Non-Resident). Companies, LLPs, and Partnership Firms cannot claim. PAN entity status code must be "P" (Individual).
+2. No HRA Received The individual must not have received any HRA from any employer at any point during the entire financial year. Form 16 Part B / Salary slip check for allowance code Section 10(13A).
+3. No Local Property No residential house owned by the individual, spouse, minor child, or HUF at the place where the individual resides, works, or carries on business. Self-declaration in Form 10BA and municipal registry check.
+4. No Self-Occupied Claim Elsewhere If the assessee owns residential property at any other location, no concession/deduction under Section 24(b) (self-occupied status) must be claimed for it. Schedule HP (Income from House Property) in ITR.
+3. How Section 80GG is Calculated: The 3-Way Formula
+Section 80GG does not provide a blanket ₹60,000 exemption. By statutory design, the deduction is determined as the least of the following three calculations:
+Section 80GG Permitted Deduction = Least of:
+Statutory Monetary Ceiling: ₹5,000 per month (₹60,000 per annum).
+25% of Adjusted Total Income: 25% of the taxpayer's total income computed after specific adjustments.
+Excess Rent Formula: Actual Rent Paid minus 10% of Adjusted Total Income.
+If any of these three values computes to zero or negative, the permissible deduction becomes zero.
+4. Understanding "Adjusted Total Income"
+The term "Total Income" in Section 80GG has a precise statutory definition under the Income Tax Act. It is not your Gross Receipts or Gross Total Income. To compute Adjusted Total Income:
+Adjustment Component Income Tax Section Mathematical Impact
+Gross Total Income (GTI) Aggregate of all heads of income Starting Benchmark
+Less: Long-Term Capital Gains Section 112 & Section 112A Subtracted in full
+Less: Short-Term Capital Gains (Equity) Section 111A Subtracted in full
+Less: Incomes under Sec 115A to 115D Non-resident special tax provisions Subtracted if applicable
+Less: All Chapter VI-A Deductions (except 80GG) Sec 80C, 80D, 80CCD(1B), 80E, 80TTA, etc. Subtracted in full
+Equals: Adjusted Total Income Base for Section 80GG math Net Result
+5. Practical Numerical Scenarios: Freelancer vs Salaried
+Let us analyze two real-world case studies demonstrating how the three-way rule operates under actual financial numbers.
+Case Study A: Rohit (Independent Tech Consultant in Bengaluru)
+Gross Professional Receipts: ₹12,00,000 (Net taxable business profit: ₹8,50,000)
+Deductions under Section 80C + 80D: ₹1,50,000 + ₹25,000 = ₹1,75,000
+Adjusted Total Income: ₹8,50,000 − ₹1,75,000 = ₹6,75,000
+Actual House Rent Paid: ₹18,000/month (× 12 = ₹2,16,000/year)
+Applying the 3-Way Test:
+Statutory Ceiling: ₹5,000 × 12 = ₹60,000
+25% of Adjusted Income: 25% of ₹6,75,000 = ₹1,68,750
+Rent minus 10% Adjusted Income: ₹2,16,000 − (10% of ₹6,75,000) = ₹2,16,000 − ₹67,500 = ₹1,48,500
+Result: Rohit claims the least of (₹60,000, ₹1,68,750, ₹1,48,500) = ₹60,000 deduction under Section 80GG.
+Case Study B: Meera (Salaried Executive with Consolidated Pay in a Metro City)
+Consolidated Salary (No HRA): ₹5,00,000
+Section 80C Deduction (PPF + ELSS): ₹1,00,000
+Standard Deduction: ₹50,000
+Adjusted Total Income: ₹5,00,000 − ₹50,000 − ₹1,00,000 = ₹3,50,000
+Actual House Rent Paid: ₹6,000/month (× 12 = ₹72,000/year)
+Applying the 3-Way Test:
+Statutory Ceiling: ₹60,000
+25% of Adjusted Income: 25% of ₹3,50,000 = ₹87,500
+Rent minus 10% Adjusted Income: ₹72,000 − ₹35,000 = ₹37,000
+Result: Meera claims ₹37,000 because the excess rent calculation (Criterion 3) is lower than the ₹60,000 cap.
+6. Form 10BA: Online E-Filing Procedure Step-by-Step
+Unlike Section 80C or 80D which can simply be entered in the respective ITR schedules, Section 80GG legally mandates a separate electronic statutory declaration called Form 10BA . Under Rule 11B, filing Form 10BA before submitting your ITR is required to prevent immediate CPC processing defects.
+Login to Portal: Access incometax.gov.in with your PAN credentials and password.
+Navigate to Statutory Forms: Click on e-File → Income Tax Forms → File Income Tax Forms .
+Select Form 10BA: Search for "Form 10BA" (Declaration for Deduction under Section 80GG).
+Choose Assessment Year: Select the relevant Assessment Year (such as AY 2027-28 for FY 2026-27).
+Fill Rental Premises Details: Enter full residential address, tenure of stay, monthly rental amount, payment method (cheque/NEFT/UPI), and landlord details.
+Landlord PAN Requirement: Enter the Landlord's PAN if annual rent exceeds ₹1,00,000. If the landlord does not have a PAN, a formal declaration to that effect must be noted.
+Verification & Submission: E-verify using Aadhaar OTP, Net Banking, or Digital Signature Certificate (DSC) — and retain the digital Form 10BA acknowledgement receipt alongside rent payment proofs.
+7. Key Disqualifications & Property Ownership Traps
+Many taxpayers mistakenly claim Section 80GG and subsequently face demand notices during scrutiny. Review these major disqualification traps:
+Spouse or Minor Child Owns a Flat in the Same City: Even if the property is registered solely in your spouse's name, you cannot claim Section 80GG if that flat is in the municipal limits of your work city.
+Owning a House in Another City Claimed as "Self-Occupied": If you own a house in your hometown and claim interest deduction under Section 24(b) asserting it is "self-occupied" (annual value taken as Nil), Section 80GG specifically bars you from claiming rent deduction in your work city. You can only claim 80GG if your hometown property is treated as deemed let-out or let-out with rental income properly offered to tax.
+Paying Rent to Spouse: Unlike HRA where rent paid to parents is widely accepted with valid rental agreements and bank records, claiming Section 80GG for rent paid to a spouse is invalid because husband and wife are legally co-habitants of matrimonial residence.
+Rent Paid in Cash Without Receipts: Without registered agreements, rent receipts, and clear bank transaction trails, claims are routinely disallowed during computerized risk-management assessments.
+8. Section 80GG under Old vs New Tax Regime
+Under Section 115BAC (the New Tax Regime), virtually all Chapter VI-A deductions are removed in exchange for lower slab rates. Section 80GG is explicitly unavailable under the New Tax Regime.
+Feature Old Tax Regime New Tax Regime (Sec 115BAC)
+Section 80GG Eligibility Fully Eligible (up to ₹60,000/yr) Not Allowed (Nil Deduction)
+Form 10BA Requirement Mandatory before ITR filing Not Applicable
+Maximum Annual Tax Saved ₹18,720 (at 30% slab + 4% cess) ₹0
+Before opting for the Old Regime solely for Section 80GG, simulate your full tax liability using our Income Tax Calculator to verify whether the lower tax slabs under the New Regime outweigh your total itemized deductions.
+9. Frequently Asked Questions (FAQs)
+What is the maximum deduction allowed under Section 80GG? + The maximum deduction permitted under Section 80GG is ₹5,000 per month, which totals ₹60,000 per financial year, subject to the statutory 3-tier least-of-the-following formula.
+Who is eligible to claim a deduction under Section 80GG? + Section 80GG can be claimed by self-employed individuals, business proprietors, freelancers, and salaried employees who do not receive any House Rent Allowance (HRA) from their employers, under the Old Tax Regime.
+Is filing Form 10BA mandatory to claim Section 80GG? + Yes. Under Rule 11B of the Income Tax Rules, submitting Form 10BA online on the Income Tax e-filing portal is a mandatory statutory prerequisite before filing your ITR to validate rent payments.
+Can I claim Section 80GG if my spouse owns a house in the same city? + No. If you, your spouse, your minor child, or the HUF of which you are a member owns a residential accommodation in the city or town where you reside or work, you are legally disqualified from claiming Section 80GG.
+Can Section 80GG be claimed under the New Tax Regime (Section 115BAC)? + No. Section 80GG is part of Chapter VI-A itemized deductions and cannot be claimed under the default New Tax Regime. It is only accessible under the Old Tax Regime.
+10. Official Statutory References & Legal Framework
+Income Tax Act, 1961: Section 80GG Statutory provisions governing deductions in respect of rents paid for residential accommodation
+Income Tax Rules, 1962: Rule 11B & Form 10BA Regulatory procedure, conditions, and format for furnishing the declaration in Form 10BA
+Finance Act, 2016 (Act No. 28 of 2016) Parliamentary amendment raising the monthly deduction cap from ₹2,000 to ₹5,000 with effect from AY 2017-18
+Last reviewed: September 2026. Content is updated as statutory thresholds and Income Tax Rules are amended.
+T
+Tejas Waghmare
+Founder & Creator, Calculatorship
+Tejas Waghmare is an independent student and web developer who builds free financial calculators for Indian earners. He writes these guides to explain rent deductions, tax regime tradeoffs, and statutory rules with clear code-verified math.
+Explore Related Guides
+SIP & Mutual Funds Hub
+Tax Planning Hub
+FD & Fixed Income Hub
+Gold & SGB Hub
+Loans & EMI Hub
+Salary & Budgeting Hub
+Financial Calculators
+Run transparent rupee maths on SIP, FD, PPF, loan EMIs, and taxes.
+Browse All Calculators
+Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our Cookie Policy and Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

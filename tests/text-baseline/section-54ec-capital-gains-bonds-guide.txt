@@ -1,0 +1,103 @@
+Section 54EC Capital Gains Bonds Guide: 5.25% Rate, ₹50 Lakh Limit & 5-Year Lock-In Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Section 54EC Capital Gains Bonds Guide: 5.25% Rate, ₹50 Lakh Limit & 5-Year Lock-In
+Save up to ₹50 lakh in long-term capital gains tax on property sales with Section 54EC bonds. Check 5.25% interest, 5-year lock-in, and FD vs MF math.
+By Tejas Waghmare · Updated 2026-11-30 · 6 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+Educational guide only; verify your specific tax liability with a qualified Chartered Accountant before investing. Full disclaimer .
+Section 54EC capital gains bonds let you save 12.5% long-term capital gains (LTCG) tax plus 4% cess on the sale of land or a building by investing up to ₹50 lakh within 6 months of the sale date. The bonds are issued by government-backed entities such as REC, PFC, IRFC, and HUDCO, carry a 5.25% annual interest rate, and enforce a mandatory 5-year lock-in period.
+Who Can Claim Section 54EC Exemption and What Assets Qualify
+Under Section 54EC of the Income-tax Act, 1961 (applicable to Tax Year 2026-27 alongside the transitional rules of the Income-tax Act, 2025), any taxpayer—resident individual, HUF, NRI, or company—can claim this exemption, provided the gain comes strictly from selling land, a building, or both held for more than 24 months.
+You cannot use Section 54EC bonds to shelter gains from listed equity shares, equity mutual funds, debt funds, or physical gold. If you sold shares or mutual funds and want to save tax by buying a residential house instead, you would need to evaluate Section 54F capital gains exemption rather than 54EC bonds. You can also estimate your baseline tax liability first using our Income Tax Calculator .
+Key Rules: ₹50 Lakh Cap, 6-Month Deadline, and 5-Year Lock-In
+Maximum Investment: ₹50,00,000 per financial year and in aggregate for the capital gain from a single asset transfer.
+6-Month Window: You must invest within 6 months from the date of transfer (sale deed execution), not from the date you receive the final payment.
+5-Year Lock-In: Bonds issued on or after 1 April 2018 are locked in for 5 years. Selling, transferring, or taking a loan against these bonds before 5 years cancels the tax exemption.
+Interest & TDS: The coupon rate is 5.25% per annum, paid annually. While issuers do not deduct TDS, the interest is fully taxable at your income slab rate.
+Capital Gains Account Scheme (CGAS): Unlike Section 54 or 54F, you cannot park money in a CGAS account to extend the 54EC deadline.
+Section 54EC Bond Investment & Lock-In Timeline
+Sell land or building (held > 24 months)
+Invest up to ₹50 lakh within 6 months of sale
+Earn 5.25% annual interest (taxable at slab)
+Complete mandatory 5-year lock-in period
+Principal redeemed tax-free to bank account
+Missing the 6-month window or redeeming/pledging bonds before 5 years revokes the entire capital gains exemption. Worked Example: ₹40 Lakh Property LTCG — 54EC vs Bank FD vs Equity MF
+Suppose you sell a residential plot in Tax Year 2026-27 and book a long-term capital gain of ₹40,00,000 . Without indexation under the 12.5% LTCG regime (plus 4% health and education cess, making the effective rate 13%), your tax bill is ₹5,20,000 , leaving you with ₹34,80,000 to invest.
+If you instead invest the entire ₹40,00,000 in Section 54EC bonds at 5.25% p.a., you save ₹5,20,000 upfront and earn ₹2,10,000 in annual interest. Assuming you fall in the 30% tax bracket (31.2% including cess), your post-tax interest is ₹1,44,480 per year, or ₹7,22,400 over 5 years—bringing your final 5-year corpus to ₹47,22,400 .
+5-Year Strategy (30% Tax Slab) Upfront LTCG Tax Invested Principal 5-Year Post-Tax Corpus
+Section 54EC Bonds (5.25% p.a.) ₹0 ₹40,00,000 ₹47,22,400
+Pay Tax + 7.0% Bank FD ₹5,20,000 ₹34,80,000 ₹44,02,680
+Pay Tax + 11% Equity Mutual Fund ₹5,20,000 ₹34,80,000 ₹55,70,332
+54EC beats a 7% bank FD by ₹3,19,720 over 5 years in the 30% tax bracket, though an 11% equity fund can outperform if you accept market risk. Decision Rule: When to Choose 54EC vs Paying the 13% Tax
+Choose Section 54EC bonds if you are a conservative investor, retiree, or in the 20%–30% tax bracket who would otherwise park the sale proceeds in a bank fixed deposit or debt fund. Earning 5.25% on ₹40 lakh beats earning 7.0% on ₹34.80 lakh by ₹3,19,720 over 5 years.
+Pay the 13% LTCG tax and skip 54EC if you have a 7+ year horizon and plan to invest the proceeds in diversified equity mutual funds. Even after paying ₹5,20,000 upfront and 13% LTCG on exit, an 11% equity return leaves you with ₹55,70,332—ahead of 54EC bonds by ₹8,47,932. For a broader comparison of fixed deposits and market-linked funds, see our FD vs Mutual Funds guide .
+Common Mistakes That Cost Investors Lakhs
+Splitting ₹1 crore across two financial years: Many sellers assume they can invest ₹50 lakh in March and another ₹50 lakh in April for the same property sale. The law caps the total exemption per property transfer at ₹50 lakh, so the second ₹50 lakh will not qualify.
+Pledging bonds for a loan within 5 years: Using 54EC bonds as collateral for an overdraft or personal loan triggers deemed transfer rules, making the entire exempted capital gain taxable in that year.
+Waiting for the buyer's final cheque: If your sale agreement is registered on 10 June, your 6-month clock starts on 10 June—even if the buyer pays in instalments.
+How to Buy Section 54EC Bonds
+Download the application form from the official portal of REC, PFC, IRFC, or HUDCO, or apply through an authorised bank or demat broker.
+Choose between Demat mode (credited directly to your NSDL/CDSL account) or Physical certificate mode.
+Submit your PAN, Aadhaar, cancelled cheque, and a copy of the registered sale deed along with RTGS/NEFT payment before the 6-month deadline.
+Report the investment in Schedule CG of your Income Tax Return (ITR-2 or ITR-3) for the relevant Tax Year.
+Frequently Asked Questions
+Can I invest gains from mutual funds or shares in Section 54EC bonds?
+No. Section 54EC exemption applies strictly to long-term capital gains arising from the transfer of land, a building, or both. Equity shares, mutual funds, and gold are not eligible.
+Is the 5.25% interest earned on 54EC bonds tax-free?
+No. Only the capital gains principal invested is exempt from LTCG tax. The annual 5.25% interest is added to your total income and taxed at your marginal slab rate, though issuers do not deduct TDS on it.
+Can I invest ₹50 lakh each in two financial years for one property sale?
+No. The ₹50 lakh ceiling applies both per financial year and in total for the capital gain arising from the transfer of a single long-term asset.
+Sources
+Income Tax Department — Capital Gains & Exemption Rules
+Income Tax e-Filing Portal — Official Statutory Guidance
+Reserve Bank of India — Sovereign & Bond Market Benchmarks
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Who Can Claim Section 54EC Exemption and What Assets Qualify
+Key Rules: ₹50 Lakh Cap, 6-Month Deadline, and 5-Year Lock-In
+Worked Example: ₹40 Lakh Property LTCG — 54EC vs Bank FD vs Equity MF
+Decision Rule: When to Choose 54EC vs Paying the 13% Tax
+Common Mistakes That Cost Investors Lakhs
+How to Buy Section 54EC Bonds
+Frequently Asked Questions
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

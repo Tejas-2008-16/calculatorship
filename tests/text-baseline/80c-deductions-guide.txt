@@ -1,0 +1,91 @@
+Section 80C (Section 123) Deductions Guide India Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Section 80C (Section 123) Deductions Guide India
+Check eligible Section 123 (old 80C) investments up to ₹1.5 Lakh, lock-in periods, Old vs New Tax Regime breakeven math, and employer proof steps.
+By Tejas Waghmare · Updated 2026-11-30 · 6 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+Section 123 of the Income-tax Act, 2025 (formerly Section 80C of the 1961 Act) lets resident individuals and HUFs deduct up to ₹1,50,000 per financial year for specified investments and expenses—but only under the Old Tax Regime. In Tax Year 2026-27, the default New Tax Regime allows zero 80C deduction while offering a ₹0 tax bill up to ₹12,75,000 salaried income. Check which regime saves you more in our Income Tax Calculator .
+Eligible Instruments, Rates & Lock-In Periods
+Every qualifying item below shares the single ₹1,50,000 combined limit (rates valid until 31 Dec 2026 per PPF Calculator and official small-savings schedules):
+Popular Section 123 (80C) instruments compared by lock-in, return, and maturity tax Instrument Lock-In Current Rate / Return Maturity Tax Status
+EPF (Employee 12% share) Until retirement / 5 yrs service 8.25% p.a. (notified) Exempt (interest on >₹2.5L/yr taxable)
+PPF (Public Provident Fund) 15 years 7.10% p.a. EEE (100% tax-free)
+SSY (Sukanya Samriddhi) 21 yrs / girl age 18 marriage 8.20% p.a. EEE (100% tax-free)
+ELSS Mutual Fund 3 years (shortest) Market-linked equity 12.5% LTCG above ₹1.25L/yr
+NSC (5-Yr) & 5-Yr Tax-Saver FD 5 years 7.70% (NSC) / 6.5%–7.5% (FD) Interest taxable at slab rate
+Term Life Premium / Home Loan Principal / Children Tuition Policy / 5-yr property hold Protection / Expense Claimed up to ₹1.5L cap
+Worked Rupee Math: Tax Saved vs Old vs New Regime Breakeven
+If you already file under the Old Tax Regime, a full ₹1,50,000 deduction cuts your tax bill (including 4% cess) by ₹7,800 in the 5% slab, ₹31,200 in the 20% slab, and ₹46,800 in the 30% slab.
+Takeaway: Maxing out the ₹1,50,000 Section 123 (80C) cap saves up to ₹46,800 in tax, but only if you file under the Old Tax Regime. However, do not chase Section 80C blindly in Tax Year 2026-27. On a ₹15,00,000 gross salary, the New Tax Regime charges ₹97,500 (after the ₹75,000 standard deduction) with zero 80C investments required. Switching to the Old Regime with only ₹1,50,000 of 80C leaves ₹13,00,000 taxable and charges ₹2,10,600 —costing you ₹1,13,100 extra . Even if you stack ₹1.5L 80C + ₹50,000 NPS 80CCD(1B) + ₹25,000 health insurance 80D + ₹2,00,000 home loan interest (₹4.25L total deductions), Old Regime tax is ₹1,24,800—still ₹27,300 higher than the New Regime. Compare both options in Old vs New Tax Regime .
+Takeaway: At ₹15 Lakh salary, picking the Old Regime just to claim ₹1.5L under 80C costs ₹1,13,100 MORE tax than the New Regime.
+Decision Rule: Choosing Within the ₹1.5 Lakh Cap
+Decision rule: First count automatic deductions you already pay—employee EPF, pure term life premium, home loan principal, and children's school tuition fees. If those fill the ₹1,50,000 cap, do not lock extra money into 5-year FDs or endowment plans. If space remains and you are committed to the Old Regime, choose ELSS for 7+ year equity growth (shortest 3-year lock-in; see ELSS Tax Saving ), or choose PPF / SSY for guaranteed EEE fixed income.
+Three Common 80C Mistakes That Waste Money
+Locking cash into 80C purely to "save tax" while on the New Regime: Under the default New Regime, Section 123 (80C) gives ₹0 tax reduction. Buying a 5-year tax-saver FD or ULIP locks liquidity with zero tax benefit.
+Selling a house within 5 years of claiming stamp-duty / home-loan principal 80C: All prior 80C deductions claimed on that property's principal and stamp duty are reversed and added to your taxable income in the year of sale.
+Buying low-return endowment policies for 80C: Traditional money-back policies often yield 4%–5% over 20 years and penalise premature surrender heavily; keep insurance separate from investing.
+How to Submit Proofs and Claim Section 123 (80C) in ITR
+Verify with HR in April whether you opted for the Old or New Tax Regime for TDS deduction on salary.
+Upload PPF passbook receipts, ELSS statement, term-insurance premium receipt, and school tuition fee receipts on your employer's payroll portal before the January–February investment-proof cutoff.
+If you missed the payroll deadline, claim the deduction directly while filing your return on the Income Tax e-Filing Portal (Schedule VIA), and verify pre-filled entries against Form 26AS & AIS .
+Edge Cases: NRIs, Joint Home Loans, and Senior Citizens
+Non-Resident Indians (NRIs) can claim Section 123 (80C) under the Old Regime for ELSS, ULIPs, term life, and home loan principal, but cannot open new PPF or NSC accounts. On a joint home loan where both spouses are co-owners and co-borrowers, each co-borrower can separately claim up to ₹1,50,000 on principal repaid proportional to their share. Senior citizens choosing the Old Regime can invest in the 5-year Senior Citizens Savings Scheme (SCSS) for 80C principal deduction, though SCSS quarterly interest remains taxable.
+Frequently Asked Questions
+Is Section 80C / Section 123 available under the New Tax Regime in Tax Year 2026-27? No. Section 123 of the Income-tax Act, 2025 (Section 80C of the 1961 Act) is available only if you opt for the Old Tax Regime. Under the default New Tax Regime, you get a ₹75,000 standard deduction and lower slabs instead.
+What is the combined limit of Section 80C, 80CCC, and 80CCD(1)? The combined ceiling across Section 80C, 80CCC (annuity plans), and 80CCD(1) (employee NPS) is ₹1,50,000 per financial year. Only an extra ₹50,000 under 80CCD(1B) and employer NPS under 80CCD(2) sit outside this ₹1.5 Lakh cap.
+Should I buy an ELSS fund or endowment policy purely to save tax under 80C? Never buy a low-yield insurance plan purely for tax saving. At ₹15 Lakh income, switching to the Old Regime just for ₹1.5L of 80C actually increases your tax bill by ₹1,13,100 compared with the New Tax Regime.
+Official Portal References
+Income Tax Department of India — Chapter VI-A Deductions, Old vs New Regime & ITR Filing.
+Securities and Exchange Board of India (SEBI) — ELSS Mutual Fund 3-Year Lock-In Guidelines.
+Reserve Bank of India (RBI) — PPF & Small Savings Scheme Interest Notification Schedules.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Eligible Instruments, Rates & Lock-In Periods
+Worked Rupee Math: Tax Saved vs Old vs New Regime Breakeven
+Decision Rule: Choosing Within the ₹1.5 Lakh Cap
+Three Common 80C Mistakes That Waste Money
+How to Submit Proofs and Claim Section 123 (80C) in ITR
+Edge Cases: NRIs, Joint Home Loans, and Senior Citizens
+Frequently Asked Questions
+Official Portal References
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

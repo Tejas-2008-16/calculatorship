@@ -1,0 +1,99 @@
+Nifty 50 Index Fund Guide for Indian Investors Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP Nifty 50 Index Fund Guide for Indian Investors
+Learn how Nifty 50 index funds work in India: Direct vs Regular expense ratio math, tracking error checks, FY 2026-27 LTCG tax rules, and ETF comparison.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+A Nifty 50 Index Fund is an open-ended equity mutual fund that holds the 50 largest listed companies on the National Stock Exchange in exact index weights. Because it copies the benchmark rather than paying analysts to pick stocks, Direct plans charge roughly 0.15% to 0.25% a year and accept SIPs from ₹100 or ₹500 without needing a Demat account. You can test your own monthly SIP horizon using our SIP Calculator .
+How a Nifty 50 Index Fund Tracks the Benchmark
+Every Nifty 50 Index Fund replicates the Nifty 50 Total Return Index (TRI), which includes both share price changes and dividends reinvested. NSE Indices reviews constituent weights semi-annually in March and September based on free-float market capitalisation, so underperforming stocks are replaced automatically without fund-manager bias.
+Under SEBI's mutual fund categorisation rules, an index scheme must invest at least 95% of its total assets in securities of the underlying index. Cash drag is kept minimal—just enough to handle daily investor redemptions—and dividends received from the 50 companies are deployed back into the index basket.
+Worked Rupee Math: What Expense Ratio Costs Over 20 Years
+Assume a gross equity market return of 12.0% p.a. on a ₹10,000 monthly SIP. A Direct Nifty 50 Index Fund charging 0.20% Total Expense Ratio (TER) nets 11.80% p.a., a Regular Index Fund at 0.65% TER nets 11.35% p.a., and a typical Regular active large-cap fund at 1.85% TER nets 10.15% p.a. (assuming identical gross portfolio returns before fees). Compare your own Direct vs Regular gap in our Direct vs Regular Mutual Funds guide.
+₹10,000/month SIP value at 12.0% gross return across three TER tiers Horizon Total Invested Direct Index (0.20% TER) Regular Index (0.65% TER) Active Large-Cap Reg (1.85% TER)
+5 Years ₹6,00,000 ₹8,20,324 ₹8,10,221 ₹7,84,024
+10 Years ₹12,00,000 ₹22,95,920 ₹22,35,525 ₹20,83,616
+15 Years ₹18,00,000 ₹49,50,217 ₹47,42,855 ₹42,37,809
+20 Years ₹24,00,000 ₹97,24,759 ₹91,53,633 ₹78,08,580
+Takeaway: On ₹24.00 Lakh invested over 20 years, a 0.20% TER Direct Nifty 50 index fund compounds to ₹97.25 Lakh before tax. Takeaway: Paying 1.85% TER in a Regular active fund instead of 0.20% in a Direct Nifty 50 index fund costs ₹19.16 Lakh over 20 years.
+Nifty 50 Index Fund vs Nifty 50 ETF vs Active Large-Cap
+Practical differences for Indian retail investors Feature Nifty 50 Index Fund Nifty 50 ETF Active Large-Cap Fund
+Demat account needed No (SoA mode free) Yes (AMC + DP charges apply) No (SoA mode free)
+SIP automation Native NACH / UPI mandate Manual or broker stock SIP Native NACH / UPI mandate
+Typical Direct TER 0.15% – 0.25% 0.04% – 0.10% 0.60% – 1.10%
+Execution price End-of-day NAV (zero spread) Live market price (bid-ask spread) End-of-day NAV
+Decision rule: Choose a Direct Nifty 50 Index Fund if you invest monthly via SIP, do not want Demat maintenance fees, and prefer exact end-of-day NAV execution without worrying about exchange liquidity. Choose a Nifty 50 ETF only if you already hold an active Demat account, invest lump sums via limit orders during market hours, and pick a high-volume ETF with tight bid-ask spreads. Choose an Active Large-Cap Fund only if you accept manager risk and higher fees in pursuit of benchmark outperformance.
+Common Mistakes That Quietly Cost Lakhs
+Picking the lowest NAV fund: Buying a newly launched Nifty 50 fund at ₹10 NAV instead of an established fund at ₹200 NAV does not make it cheaper. Both track the exact same 50 stocks; percentage growth and tracking difference decide your return.
+Ignoring tracking difference: Two Direct Nifty 50 funds can charge the same 0.20% TER yet deliver different net returns because of cash drag or rebalancing execution. On a ₹5,00,000 lump sum over 10 years, a 0.55% annual lag (11.75% net vs 11.20% net) reduces final wealth from ₹15,18,607 to ₹14,45,499—a ₹73,108 loss.
+Buying Regular plans by mistake: Selecting a Regular plan (0.65% TER) instead of a Direct plan (0.20% TER) on a ₹10,000 monthly SIP reduces your 20-year corpus by ₹5,71,126 without adding any stock-selection benefit.
+Stopping SIPs in a 15%–20% fall: Pausing equity SIPs during market corrections stops unit accumulation at lower prices. Read what happens if you miss a SIP payment before altering your mandate.
+Step-by-Step: Starting a Direct Nifty 50 SIP via MFCentral
+Complete or verify CKYC status once using your PAN and Aadhaar on AMFI -linked KYC registration portals or MFCentral (powered jointly by CAMS and KFintech).
+Log in to MFCentral or your chosen AMC portal and select the Direct Plan – Growth option of a Nifty 50 Index Fund with low tracking error and at least ₹500 crore AUM.
+Authorise an e-NACH or UPI Autopay mandate with your bank account so monthly instalments debit automatically without manual intervention.
+Download your Consolidated Account Statement (CAS) quarterly to verify units allotted and check how to read your mutual fund statement .
+Taxation in Tax Year 2026-27 and Edge Cases
+Because Nifty 50 Index Funds hold over 65% in domestic listed equities, they qualify as equity-oriented funds under the Income-tax Act, 2025 (and Section 111A / Section 112A of the 1961 Act):
+Short-Term Capital Gains (STCG, held ≤ 12 months): Taxed at 20% plus 4% Health & Education Cess.
+Long-Term Capital Gains (LTCG, held > 12 months): Gains up to ₹1,25,000 in a financial year are exempt; gains above ₹1,25,000 are taxed at 12.5% plus 4% cess. On our 20-year Direct SIP example (₹97,24,759 corpus minus ₹24,00,000 invested = ₹73,24,759 gain), taxable LTCG after the ₹1,25,000 exemption is ₹71,99,759, resulting in ₹9,35,969 tax (including 4% cess) and ₹87,88,790 post-tax wealth. Check full rules in our mutual fund taxation guide .
+What changed after Finance (No. 2) Act, 2024 & Tax Year 2026-27: Equity STCG rose from 15% to 20%, equity LTCG rose from 10% to 12.5%, and the annual LTCG exemption increased from ₹1,00,000 to ₹1,25,000.
+NRIs, joint holders & senior citizens: NRIs investing via NRE or NRO accounts face TDS deduction at source on redemptions at applicable STCG/LTCG rates. Joint holders should register mode of operation ("Either or Survivor") and add nominees in SoA records.
+Frequently Asked Questions
+Is a Nifty 50 Index Fund better than an active large-cap mutual fund? For most long-term investors, yes. Under SEBI's large-cap mandate, active large-cap funds must keep 80% of assets in the top 100 stocks, making it hard to beat the Nifty 50 consistently after deducting a 1.50% to 2.00% Regular plan expense ratio.
+Do I need a Demat account to buy a Nifty 50 Index Fund? No. Open-ended Nifty 50 Index Funds can be bought in Statement of Account (SoA) form directly on AMC websites or MFCentral without any Demat account or annual maintenance charges. Only Nifty 50 ETFs require a Demat and trading account.
+How are Nifty 50 Index Fund gains taxed in Tax Year 2026-27? Equity index funds holding at least 65% in domestic equities attract 20% STCG (plus 4% cess) if sold within 12 months, and 12.5% LTCG (plus 4% cess) on gains above ₹1,25,000 per financial year if held over 12 months.
+Official Sources & Regulatory References
+Securities and Exchange Board of India (SEBI) — Mutual Fund Categorisation Circulars & TER Regulations.
+Association of Mutual Funds in India (AMFI) — Index Fund Investor Guide & Tracking Error Disclosures.
+Income Tax Department of India — Equity Capital Gains Tax Rates (STCG 20% / LTCG 12.5%).
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+How a Nifty 50 Index Fund Tracks the Benchmark
+Worked Rupee Math: What Expense Ratio Costs Over 20 Years
+Nifty 50 Index Fund vs Nifty 50 ETF vs Active Large-Cap
+Common Mistakes That Quietly Cost Lakhs
+Step-by-Step: Starting a Direct Nifty 50 SIP via MFCentral
+Taxation in Tax Year 2026-27 and Edge Cases
+Frequently Asked Questions
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

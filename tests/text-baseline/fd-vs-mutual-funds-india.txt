@@ -1,0 +1,91 @@
+FD vs Mutual Funds in India: Which Builds More Wealth? Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Fixed Income and Small Savings
+← Back to articles
+Fixed Income and Small Savings FD vs Mutual Funds in India: Which Builds More Wealth?
+Compare Fixed Deposits vs Mutual Funds in India: post-tax returns on ₹1 Lakh over 3 and 10 years, DICGC ₹5L safety, liquidity, and a clear decision rule.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+Choose a Fixed Deposit (FD) for guaranteed capital and goals under 3 years, and choose equity mutual funds for 5+ year goals where beating inflation matters. In the 30% tax slab, ₹1,00,000 in a 7.00% FD grows to ₹1,68,910 after tax in 10 years, versus ₹2,99,459 in an equity fund at 12% CAGR. Model your FD in our FD Calculator .
+FD vs Mutual Funds: Side-by-Side Comparison
+Comparing Bank Fixed Deposits and Mutual Funds in India (Tax Year 2026-27) Parameter Bank Fixed Deposit (FD) Equity Mutual Fund Debt Mutual Fund
+Capital Guarantee Yes (up to ₹5L per bank via DICGC) No (market-linked) No (interest-rate & credit risk)
+Typical Return 6.50%–7.75% p.a. 10%–13% long-term CAGR (variable) 6.50%–7.50% p.a. (variable)
+Taxation (30% Slab) Taxed annually at slab rate 12.5% LTCG (>12m, ₹1.25L exempt) Taxed at slab rate on redemption
+Liquidity Instant, but 0.5%–1% penalty T+1 to T+2 days; 1% exit load <1 yr T+1 day (instant up to ₹50k in liquid)
+Worked Rupee Comparison: ₹1,00,000 Over 3 Years & 10 Years
+Assuming you sit in the 30% tax bracket (31.2% effective rate with 4% cess) in Tax Year 2026-27, here is what ₹1,00,000 grows to after tax:
+Post-tax maturity of ₹1,00,000 in a 7.00% Bank FD vs 12% Equity Mutual Fund Horizon 7% FD Gross 7% FD Tax (31.2%) 7% FD Net 12% Equity MF Net
+3 Years ₹1,23,144 ₹7,221 ₹1,15,923 ₹1,40,493 (₹0 tax)
+10 Years ₹2,00,160 ₹31,250 ₹1,68,910 ₹2,99,459 (₹11,126 tax)
+Takeaway: Over 10 years in the 30% tax slab, an equity mutual fund at 12% leaves ₹2,99,459 after LTCG tax versus ₹1,68,910 in a 7% FD—a ₹1,30,549 gap.
+Decision Rule: When to Pick FD, Debt Fund, or Equity Fund
+Choose a Bank FD if: Your goal is 6 months to 3 years away (wedding, car down payment, emergency reserve), or you are in the 0%–5% tax slab where FD interest is effectively tax-free.
+Choose a Liquid or Arbitrage Mutual Fund if: You are in the 20%–30% tax slab and want to park cash for 3–24 months. Arbitrage funds are taxed like equity (12.5% LTCG after 12 months, 20% STCG), beating FDs post-tax.
+Choose an Equity Mutual Fund if: Your horizon is 5 to 15+ years and you can stay invested through temporary 15%–25% market drawdowns. Start with our SIP Calculator and mutual fund taxation guide .
+Common Mistakes When Choosing Between FD and Mutual Funds
+Judging an FD by pre-tax return alone: A 7.25% FD in the 30% slab yields just 4.99% post-tax—barely matching or trailing retail inflation.
+Putting 1-year money into equity funds: Equity markets can drop 20% in any 12-month window. Never park short-term house down payments in equity mutual funds.
+Ignoring the ₹5 Lakh DICGC limit: Deposit insurance covers ₹5,00,000 (principal + interest) per bank, so split large FD corpuses across multiple scheduled banks or explore FD & fixed income alternatives .
+How to Combine FDs and Mutual Funds Using a 3-Bucket Plan
+You do not have to pick exclusively one product. Most salaried households get better risk-adjusted outcomes by splitting savings into three time-horizon buckets:
+Bucket 1 (0–12 months — Emergency Reserve): Keep 6 months of living expenses in a sweep-in Bank FD or instant-redemption liquid mutual fund. Certainty and same-day access matter more than chasing an extra 1% return.
+Bucket 2 (1–3 years — Planned Near-Term Goals): Use Bank FDs, Recurring Deposits, or arbitrage funds (for 20%–30% slab earners) for known upcoming expenses such as annual school fees, car upgrades, or travel.
+Bucket 3 (5+ years — Retirement & Wealth Building): Direct monthly SIPs into diversified equity mutual funds so long-term compounding and the 12.5% LTCG rate work in your favour after inflation.
+For retirees aged 60+, Bucket 2 should prioritize senior-citizen FDs or government-backed Senior Citizens Savings Scheme (8.20% p.a.) before adding equity exposure, since regular quarterly cash flow matters more than aggressive growth.
+Frequently Asked Questions
+Which is safer: a Fixed Deposit or a Mutual Fund? Bank Fixed Deposits are insured up to ₹5,00,000 per depositor per bank by DICGC and guarantee your principal and interest rate. Mutual funds carry market risk and do not guarantee returns, though liquid and short-duration debt funds hold high-credit-quality instruments.
+Are debt mutual funds still better than FDs for tax? For new investments made on or after 1 April 2023, specified debt mutual funds (under 35% equity) are taxed at your slab rate—just like FDs. However, debt funds defer tax until redemption, whereas FD interest is taxed every year.
+When should I choose an FD over an equity mutual fund? Choose an FD whenever you need the money within 1 to 3 years, cannot tolerate temporary 15%–25% market drops, or are parking an emergency fund.
+Official Portal References
+Reserve Bank of India (RBI) — Bank Fixed Deposit Norms & DICGC ₹5 Lakh Deposit Insurance Framework.
+Securities and Exchange Board of India (SEBI) — Mutual Fund Risk-o-Meter & Investor Protection Rules.
+Income Tax e-Filing Portal — Taxation of FD Interest vs Mutual Fund Capital Gains.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+FD vs Mutual Funds: Side-by-Side Comparison
+Worked Rupee Comparison: ₹1,00,000 Over 3 Years & 10 Years
+Decision Rule: When to Pick FD, Debt Fund, or Equity Fund
+Common Mistakes When Choosing Between FD and Mutual Funds
+How to Combine FDs and Mutual Funds Using a 3-Bucket Plan
+Frequently Asked Questions
+Official Portal References
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

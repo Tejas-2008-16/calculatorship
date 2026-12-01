@@ -1,0 +1,90 @@
+Section 54F Capital Gains Exemption Guide India Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Section 54F Capital Gains Exemption Guide India
+Section 54F capital gains tax exemption in India: formula, Rs 10 crore cap, 1-house ownership rule, CGAS timelines, and worked LTCG examples.
+By Tejas Waghmare · Updated 2026-11-30 · 4 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+Section 54F of the Income Tax Act (Section 54F of the 1961 Act) exempts long-term capital gains (LTCG) from selling any non-residential asset — such as equity shares, mutual funds, gold, or commercial property — if you reinvest the entire net sale consideration into buying or constructing one residential house in India, subject to a Rs 10 crore cap.
+Who Can Claim Section 54F?
+Only individuals and Hindu Undivided Families (HUFs) can claim Section 54F. Companies, partnership firms, and LLPs are not eligible. In addition, you must satisfy these three conditions:
+Long-term asset only: The asset sold must qualify as a long-term capital asset (for example, listed equity/equity MFs held >12 months, or gold/unlisted assets/land held >24 months).
+One-house ownership rule: On the date of sale, you must not own more than one residential house (excluding the new house you are buying).
+No second purchase/construction: You cannot buy another residential house within 1 year, or construct another within 3 years, after the sale date.
+The Section 54F Formula (Worked Example)
+Unlike Section 54 (where reinvesting only the gain gives 100% exemption), Section 54F requires reinvesting the Net Sale Consideration (sale price minus brokerage/stamp duty):
+Exemption = LTCG × (Cost of New House / Net Sale Consideration)
+Under Section 54F, you must reinvest the entire Net Sale Consideration (not just the gain) for 100% exemption. Suppose you sell equity mutual funds for Rs 80,00,000 (net of STT/charges) that cost Rs 30,00,000, generating an LTCG of Rs 50,00,000 :
+Scenario A (Reinvest full Rs 80,00,000): Exemption = Rs 50,00,000 × (80L / 80L) = Rs 50,00,000 (100% tax-free).
+Scenario B (Reinvest Rs 60,00,000): Exemption = Rs 50,00,000 × (60L / 80L) = Rs 37,50,000 . The remaining Rs 12,50,000 LTCG is taxable at 12.5% (above the Rs 1.25 lakh annual equity LTCG exemption).
+Model your tax liability under both regimes with our Income Tax Calculator .
+Timelines and Capital Gains Account Scheme (CGAS)
+Section 54F Timelines for Buying or Constructing a House
+Sale of non-house long-term asset (equity shares, mutual funds, gold, commercial property)
+Purchase a residential house: within 1 year BEFORE or 2 years AFTER the sale date
+Construct a residential house: within 3 years AFTER the sale date
+If not yet invested before ITR due date: deposit unspent amount in Capital Gains Account Scheme (CGAS)
+Hold the new house for at least 3 years — selling earlier reverses the exemption
+Maximum exemption under Section 54F is capped at Rs 10 crore per assessee from FY 2023-24 onwards. If you have not finalised or paid for the new house before the ITR filing due date (typically 31 July) for the year of sale, deposit the unutilised net sale consideration in a Capital Gains Account Scheme (CGAS) at a designated public sector bank before filing your return. You can then withdraw from CGAS over the remaining 2-year or 3-year window to pay the builder or seller. If the CGAS balance remains unspent after 3 years, it becomes taxable as LTCG in the year the 3-year period expires.
+3-Year Lock-In and Clawback Rule
+You must hold the new residential house for at least 3 years from the date of purchase or construction. If you sell the new house within 3 years, the Section 54F exemption claimed earlier is revoked and taxed as long-term capital gains in the year you sell the new house. For comparison, if you want to save LTCG tax on property without buying another house, check our Section 54EC bonds guide (note that 54EC applies only to land/building LTCG, not shares or mutual funds).
+Joint Ownership and Inheritance Cases
+You can buy the new residential house jointly with your spouse or a family member and still claim Section 54F, provided your name appears on the registered sale deed and you funded the purchase from your own sale proceeds. If the assessee passes away before completing the purchase or construction within the 2-year or 3-year window, legal heirs are not penalised for the unspent CGAS balance. Similarly, if you receive shares or property through inheritance and later sell them, you can still claim Section 54F on the resulting long-term capital gains.
+Official Sources & References
+Income Tax Department of India — Section 54F statutory text, Rs 10 crore cap, and CGAS rules.
+Reserve Bank of India (RBI) — Capital Gains Account Scheme (CGAS) authorised bank guidelines.
+Securities and Exchange Board of India (SEBI) — Listed equity and mutual fund holding period definitions.
+Note: Section 54F claims are closely scrutinised during tax assessments; retain sale contract notes, bank statements, CGAS receipts, and registered purchase deeds for Tax Year 2026-27. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Section 54F Capital Gains Exemption Guide India" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Who Can Claim Section 54F?
+The Section 54F Formula (Worked Example)
+Timelines and Capital Gains Account Scheme (CGAS)
+3-Year Lock-In and Clawback Rule
+Joint Ownership and Inheritance Cases
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

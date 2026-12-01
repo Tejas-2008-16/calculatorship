@@ -1,0 +1,127 @@
+EPF Calculator India (8.25%): PF Corpus & EPS Split Tool Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Calculators
+EPF Calculator
+EPF Calculator (Employee Provident Fund)
+Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: Official Member Portal & Scheme Rules ). Last verified: 2026-11-30.
+Written by Tejas Waghmare Published: February 2026 Last reviewed: 23 November 2026 Statutory Rate: EPFO 8.25% p.a. (Section 10(12))
+Educational calculation tool only. Not official EPFO, tax, or investment advice. Interest rates are declared annually by the Central Board of Trustees (CBT) and ratified by the Ministry of Finance. Read our full disclaimer .
+The Employee Provident Fund (EPF) earns a government-notified statutory interest rate of 8.25% per annum for salaried employees in India. Contributions are split: 12% of Basic + DA from the employee, and 12% from the employer (where 8.33% up to ₹1,250/month goes to EPS and the remainder to EPF). Interest on annual employee contributions up to ₹2,50,000 is 100% tax-free under Section 10(12), with withdrawals completely exempt after 5 continuous years of service.
+Salary & Contribution Details
+Monthly Basic Salary + DA (₹)
+Current Age (Years)
+Existing EPF Balance (₹)
+Expected Annual Salary Hike (%)
+Statutory Interest Rate (% p.a.)
+Corpus at Age 58
+Your Total Contribution (12%) ₹38,26,878
+Employer Share to EPF (3.67%) ₹33,76,878
+Total Interest Earned ₹1,63,39,749
+Total EPF Retirement Corpus ₹2,36,93,504
+Compounds monthly; credited annually on March 31st by EPFO.
+Year-by-Year EPF Accumulation & Interest Progression
+Age Monthly Basic Annual Deposit Interest Credited Closing Balance
+How the EPF Calculation Formula Works
+The Employees' Provident Fund calculation operates on your Monthly Basic Salary + Dearness Allowance (DA):
+Employee Contribution: Exactly 12.0% of your Basic + DA goes directly into your EPF account.
+Company Contribution: Exactly 12.0% of your Basic + DA is split into two components: 8.33% goes to the Employees' Pension Scheme (EPS), subject to a statutory wage cap of ₹15,000 (i.e. capped at ₹1,250/month).
+The remaining 3.67% (plus any excess if basic exceeds ₹15,000) goes into your EPF account.
+Interest Calculation: Interest is calculated monthly on the running balance, but officially credited to your passbook on March 31st of each financial year. Because interest accrues on each month's closing balance, earlier contributions earn more across the financial year.
+2 Worked Mathematical Examples in Rupees
+Example 1: Entry Salaried Earner (Basic ₹30,000/month)
+Employee Share: 12% of ₹30,000 = ₹3,600/month.
+Company Matching: 12% of ₹30,000 = ₹3,600 total. EPS takes ₹1,250 (cap), and EPF takes ₹2,350/month.
+Total Monthly EPF Credit: ₹3,600 + ₹2,350 = ₹5,950/month.
+Over 15 years at 8.25% annual interest, the accumulated corpus reaches ~₹21.4 Lakh.
+Example 2: Mid-Career Professional (Basic ₹75,000/month)
+Employee Share: 12% of ₹75,000 = ₹9,000/month.
+Company EPF Portion: ₹9,000 - ₹1,250 = ₹7,750/month.
+Total Monthly EPF Credit: ₹9,000 + ₹7,750 = ₹16,750/month.
+Over 25 years with a 5% annual salary increment, the projected EPF retirement corpus reaches ~₹1.87 Crore.
+EPF vs PPF vs NPS: Side-by-Side Comparison
+Feature EPF PPF NPS (Tier 1)
+Eligibility Salaried Employees All Indian Citizens All Citizens (18-70 Yrs)
+Current Return 8.25% Sovereign Guaranteed 7.1% Sovereign Guaranteed 9% - 12% Market Linked
+Tax Status EEE (Up to ₹2.5 Lakh/yr employee share) EEE (Up to ₹1.5 Lakh/yr) 60% Tax-Free / 40% Taxable Annuity
+Employer Match Mandatory 12% match None Optional (Sec 80CCD(2))
+Source: Employees' Provident Fund Organisation (EPFO) Gazette Notifications. (Rates verified November 2026.)
+How Monthly EPF Interest Accrues Across a Financial Year
+Many salaried employees wonder why their EPF passbook stays flat through the year and then jumps suddenly after March. Even though EPFO credits interest once a year, it computes interest every single month using the monthly running balance at 8.25% / 12 = 0.6875% per month .
+Monthly Basic + DA Employee EPF (12%) Employer to EPS (8.33%, Capped) Employer to EPF (Balance) Total Monthly EPF Deposit
+₹15,000 ₹1,800 ₹1,250 ₹550 ₹2,350
+₹35,000 ₹4,200 ₹1,250 ₹2,950 ₹7,150
+₹50,000 ₹6,000 ₹1,250 ₹4,750 ₹10,750
+₹1,00,000 ₹12,000 ₹1,250 ₹10,750 ₹22,750
+Notice a key payroll rule: if your annual employee contribution crosses ₹2.50 Lakh (which starts around a monthly Basic of ₹1,73,612 at 12%, or earlier if you add VPF), EPFO splits your account into a taxable bucket and a non-taxable bucket so only interest earned on contributions above ₹2.50 Lakh is taxed at your slab rate.
+3 Common Mistakes When Planning EPF Returns
+1. The ₹2.5 Lakh Annual Employee Contribution Cap
+Under Section 10(11) and 10(12), if your annual employee contribution to EPF + VPF exceeds ₹2.50 Lakh, interest on the excess amount is fully taxable at your individual income tax slab rate.
+2. Premature Withdrawal Before 5 Years
+Withdrawing your EPF before completing 5 years of continuous service across all employers triggers retroactive taxation. Both company credits and accrued interest become taxable as ordinary salary income.
+3. Forgetting UAN Transfer on Job Switch
+When switching employers, ensure your previous Member ID is transferred to your new Member ID under the same Universal Account Number (UAN) to keep your 5-year continuous service clock running. Always submit Form 13 online on the EPFO Unified Member Portal so your prior service period carries forward cleanly.
+Frequently Asked Questions (FAQs)
+What is the current EPF interest rate?
+The EPFO has declared an interest rate of 8.25% p.a. for recent financial years, which continues to be credited to eligible subscriber passbooks.
+Can I contribute more than 12% to EPF?
+Yes. You can opt for Voluntary Provident Fund (VPF) and contribute up to 100% of your Basic Salary + DA at the same 8.25% interest rate, though annual employee contributions above ₹2.5 Lakh attract slab-rate tax on interest.
+Is EPF withdrawal completely tax-free at retirement?
+Yes. Provided you have completed at least 5 years of service, the full accumulated EPF corpus withdrawn upon retirement (after age 58) is 100% exempt from income tax.
+Authoritative Sources & References
+Employees' Provident Fund Organisation (EPFO): Official Member Portal & Scheme Rules
+Ministry of Labour and Employment: Employees' Provident Funds and Miscellaneous Provisions Act, 1952
+Income Tax Department of India: Tax Rules on PF Withdrawals (Section 10(12))
+Related Financial Calculators & Guides
+EPF vs PPF vs VPF Comparison EPF Withdrawal Rules Guide PPF Calculator NPS Calculator
+T
+Tejas Waghmare
+Founder & Creator, Calculatorship
+Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.
+General educational information only. Verify current limits with official portals and consult a qualified professional before acting.
+How to Read Your Result
+Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.
+Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%). Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Official Sources & Regulatory References
+EPFO Interest Rate & Contribution Guidelines: Employees' Provident Fund Organisation, Ministry of Labour and Employment, Govt of India ( epfindia.gov.in ). Accessed: 23 November 2026.
+Provident Fund Tax Exemption Threshold (Section 10(12) & Rule 9D): Income Tax Department of India ( incometaxindia.gov.in ). Accessed: 23 November 2026.
+Statutory Wage Ceiling Notification: Gazette of India (EPS contribution ceiling ₹15,000/month statutory wage). Accessed: 23 November 2026.
+Analytics load only with consent. Read our Cookie Policy & Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

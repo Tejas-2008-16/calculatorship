@@ -1,0 +1,67 @@
+Legal & Financial Disclaimer | Calculatorship Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Personal Finance
+Personal Finance Legal & Financial Disclaimer
+Read the legal and financial disclaimer for Calculatorship. Educational calculators and Indian personal finance guides authored by Tejas Waghmare.
+By Tejas Waghmare · Updated 2026-11-30 · 3 min read
+Legal & Regulatory Notice
+Last reviewed: November 2026 • Independent Educational Platform
+1. Educational Scope & No Regulated Advice
+Tejas Waghmare built and maintains Calculatorship from Pune while studying front-end web development. Calculators, loan amortization grids, worked tax slabs, and compounding charts live here purely for practice and financial awareness. Advice never comes with it.
+Neither Calculatorship nor its student creator holds registration with SEBI as an Investment Adviser (RIA) or Research Analyst (RA), nor am I a Chartered Accountant (CA), Certified Financial Planner (CFP), lawyer, or licensed tax consultant, so every number on screen must be treated strictly as educational arithmetic rather than a buy, sell, hold, tax-filing, or legal instruction.
+2. Market Risks & Return Illustrations
+Mutual funds, equities, index funds, ETFs, and corporate bonds carry market risk. Review scheme documents carefully before investing. Past CAGR returns never predict next decade's numbers across real-world equity drawdowns, bank deposit rate resets, or AMC expense ratio tweaks inside interactive SIP, SWP, and Lumpsum widgets that only chart steady hypothetical rates. Equity and debt markets experience unpredictable gains and drawdowns over time.
+3. Changing Tax Rules & Statutory Caps
+Annual Union Budgets regularly revise slabs, rebates, and small-savings rates. Income tax slabs, Section 80C (old Act) / Section 123 (Income-tax Act, 2025) deductions, STCG and LTCG levies under Sections 111A and 112A, Section 87A rebate ceilings, and small-savings rates get revised regularly through Finance Acts and Ministry of Finance circulars.
+Even with ongoing checks against the Income Tax Department portal and SEBI circular archive , mid-year gazette notifications change thresholds overnight, so confirm current limits straight from official notices and consult a qualified tax professional before submitting an ITR or locking capital away. Confirm applicable limits from primary government portals before acting.
+4. Local Browser Math & Zero Data Collection
+Client-side JavaScript calculates everything locally. Your inputs stay inside your browser session and are never transmitted. Monthly salaries, home loan principals, and goal inputs never leave your device screen or reach any server database.
+5. Independence & Official Portal Links
+No fund house, bank, or broker sponsors rankings or payouts on this domain. Fund houses, banks, brokerages, and insurers never pay commissions, affiliate cuts, or listing fees to influence calculators here, while external portal links go straight to regulators such as the Reserve Bank of India, SEBI, PFRDA, and CBDT for direct checking.
+Spotted an outdated rate? Send the exact URL through the Contact page form or write to Tejas by direct email .
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+1. Educational Scope & No Regulated Advice
+2. Market Risks & Return Illustrations
+3. Changing Tax Rules & Statutory Caps
+4. Local Browser Math & Zero Data Collection
+5. Independence & Official Portal Links
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept
