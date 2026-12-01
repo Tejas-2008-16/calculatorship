@@ -1,0 +1,24 @@
+name: Responsive & Smoke Tests
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [redesign/modern-light-ui]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run calculator formula smoke tests
+        run: node tests/calculators.smoke.test.js
+      - name: Install Playwright
+        run: npm install -D @playwright/test && npx playwright install chromium
+      - name: Serve static site & run Playwright responsive suite
+        run: |
+          npx serve -l 4173 . &
+          sleep 2
+          npx playwright test tests/responsive.spec.js

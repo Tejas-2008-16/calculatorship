@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAGR vs XIRR vs Absolute Return: Mutual Funds</title>
+<meta name="description" content="CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.">
+<link rel="canonical" href="https://www.calculatorship.in/cagr-vs-xirr-vs-absolute-return-guide-india">
+<meta name="robots" content="index, follow">
+<meta name="google-adsense-account" content="ca-pub-7598871729388798">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="CAGR vs XIRR vs Absolute Return: Mutual Funds">
+<meta property="og:description" content="CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.">
+<meta property="og:url" content="https://www.calculatorship.in/cagr-vs-xirr-vs-absolute-return-guide-india">
+<meta property="og:image" content="https://www.calculatorship.in/assets/og/cagr-vs-xirr-vs-absolute-return-guide-india.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CAGR vs XIRR vs Absolute Return: Mutual Funds">
+<meta name="twitter:description" content="CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.">
+<meta name="twitter:image" content="https://www.calculatorship.in/assets/og/cagr-vs-xirr-vs-absolute-return-guide-india.svg">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script>
+  (function(){
+    try {
+      var t = localStorage.getItem('cs-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/style.css">
+
+<!-- Google Consent Mode v2 + GA4 + AdSense -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0C93Q0VBQP');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+
+
+
+
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Calculatorship Home">
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <rect width="28" height="28" rx="6" fill="#0B2545"/>
+        <path d="M8 19V9h5.5a3.5 3.5 0 0 1 0 7H8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="19.5" cy="18.5" r="2.5" fill="#047857"/>
+      </svg>
+      <span class="brand-name">Calculatorship</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-invest">Invest</button>
+        <div class="mega-menu" id="mega-invest" hidden>
+          <div class="mega-col">
+            <p class="mega-heading">Mutual Funds &amp; SIP</p>
+            <a href="/sip">SIP Calculator</a>
+            <a href="/lumpsum">Lumpsum Calculator</a>
+            <a href="/step-up">Step-Up SIP Calculator</a>
+            <a href="/swp-calculator">SWP Calculator</a>
+            <a href="/cagr-calculator">CAGR Calculator</a>
+          </div>
+          <div class="mega-col">
+            <p class="mega-heading">Retirement &amp; Gold</p>
+            <a href="/nps-calculator">NPS Calculator</a>
+            <a href="/sgb-calculator">SGB Calculator</a>
+            <a href="/goal">Goal Planner</a>
+            <a href="/stock-average-calculator-guide-india">Stock Average Calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-tax">Tax &amp; Salary</button>
+        <div class="mega-menu" id="mega-tax" hidden>
+          <div class="mega-col">
+            <p class="mega-heading">Income Tax</p>
+            <a href="/income-tax-calculator">Income Tax Calculator</a>
+            <a href="/advance-tax-calculator">Advance Tax Calculator</a>
+            <a href="/hra-calculator">HRA Calculator</a>
+            <a href="/gst-calculator">GST Calculator</a>
+          </div>
+          <div class="mega-col">
+            <p class="mega-heading">Salary &amp; Benefits</p>
+            <a href="/in-hand-salary-calculator">In-Hand Salary Calculator</a>
+            <a href="/salary-hike-calculator">Salary Hike Calculator</a>
+            <a href="/gratuity-calculator">Gratuity Calculator</a>
+            <a href="/8th-pay-commission-salary-calculator-fitment-factor">8th Pay Commission</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-loans">Loans &amp; Savings</button>
+        <div class="mega-menu" id="mega-loans" hidden>
+          <div class="mega-col">
+            <p class="mega-heading">Loans &amp; Interest</p>
+            <a href="/emi-calculator">Home / Loan EMI</a>
+            <a href="/car-loan-emi-calculator-guide-india">Car Loan EMI</a>
+            <a href="/compound-interest-calculator">Compound Interest</a>
+            <a href="/simple-interest-calculator">Simple Interest</a>
+          </div>
+          <div class="mega-col">
+            <p class="mega-heading">Govt &amp; Fixed Income</p>
+            <a href="/ppf-calculator">PPF Calculator</a>
+            <a href="/epf-calculator">EPF Calculator</a>
+            <a href="/fd-calculator">FD Calculator</a>
+            <a href="/scss-calculator">SCSS Calculator</a>
+            <a href="/ssy-calculator">SSY Calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-link" href="/calculators">All Calculators</a>
+      <a class="nav-link" href="/blog">Guides</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="search-trigger" id="search-open-btn" type="button" aria-label="Search calculators and guides (Press / or Ctrl+K)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="search-label">Search</span>
+        <kbd class="search-kbd">/</kbd>
+      </button>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+
+      <button class="mobile-menu-btn" id="mobile-menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Search Modal -->
+<div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+  <div class="search-backdrop" id="search-backdrop"></div>
+  <div class="search-panel">
+    <div class="search-input-row">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="search-input" type="search" placeholder="Search calculators, tax rules, SIP, PPF..." aria-label="Search calculators and guides" autocomplete="off">
+      <button id="search-close-btn" type="button" class="search-close" aria-label="Close search">Esc</button>
+    </div>
+    <h2 id="search-modal-title" class="sr-only">Search Calculatorship</h2>
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</div>
+
+<!-- Mobile Drawer -->
+<div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="brand-name">Calculatorship</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="drawer-close">&times;</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile links">
+      <p class="drawer-group">Invest</p>
+      <a href="/sip">SIP Calculator</a>
+      <a href="/lumpsum">Lumpsum Calculator</a>
+      <a href="/nps-calculator">NPS Calculator</a>
+      <a href="/cagr-calculator">CAGR Calculator</a>
+      <p class="drawer-group">Tax &amp; Salary</p>
+      <a href="/income-tax-calculator">Income Tax Calculator</a>
+      <a href="/in-hand-salary-calculator">In-Hand Salary</a>
+      <a href="/hra-calculator">HRA Calculator</a>
+      <p class="drawer-group">Loans &amp; Savings</p>
+      <a href="/emi-calculator">EMI Calculator</a>
+      <a href="/ppf-calculator">PPF Calculator</a>
+      <a href="/fd-calculator">FD Calculator</a>
+      <p class="drawer-group">Explore</p>
+      <a href="/calculators">All Calculators</a>
+      <a href="/blog">All Guides</a>
+    </nav>
+  </div>
+</div>
+
+  
+<!-- HEADER -->
+
+<!-- /HEADER -->
+<main id="main-article">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li>Mutual Funds and SIP</li>
+      </ol>
+    </nav>
+    <div class="article-wrap">
+      <article class="article-main">
+        <div class="article-top-bar"><a class="btn btn-secondary btn-sm" href="/blog">&larr; Back to articles</a></div>
+<span class="article-cat">Mutual Funds and SIP</span>
+        <h1>CAGR vs XIRR vs Absolute Return: Mutual Funds</h1>
+        <p class="article-summary">CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.</p>
+        <div class="byline">By Tejas Waghmare &middot; Updated 2026-11-30 &middot; 5 min read</div>
+        <figure class="article-hero"><img src="/assets/covers/cagr-vs-xirr-vs-absolute-return-guide-india.svg" alt="Return calculation notebook and financial notes" width="1600" height="900" fetchpriority="high"></figure>
+<div class="notice"><strong>Educational disclaimer:</strong> This guide is for educational purposes only and is not personalised investment, tax, or legal advice.</div>
+        <article>
+<header>
+<div>
+
+
+<div>By Tejas Waghmare · Updated 2026-11-30 · 8 min read</div>
+</div>
+</header>
+
+<div>
+<p>Use <strong>Absolute Return</strong> for investments held under 1 year, <strong>CAGR (Compound Annual Growth Rate)</strong> for a single lump sum held over 1 year, and <strong>XIRR (Extended Internal Rate of Return)</strong> for SIPs, STPs, or multiple cash flows. For example, Rs 1 lakh growing to Rs 1.76 lakh in 5 years is <strong>76.23% Absolute Return</strong> but <strong>12.00% CAGR</strong>.</p>
+<h2 id="sec-1">Quick Rule: Which Metric Applies When?</h2>
+<figure>
+<div class="flow-steps-wrap"><div class="flow-steps-title">Which Return Metric Should You Use?</div><ol class="flow-steps"><li>Holding period < 1 year (e.g., 6-month FD or short-term trade) → Use Absolute Return</li><li>Single lump-sum investment held > 1 year → Use CAGR</li><li>SIP, STP, SWP, or multiple irregular top-ups/withdrawals → Use XIRR</li></ol></div>
+<figcaption>Using CAGR on a SIP is a common mistake because each monthly instalment compounds for a different duration.</figcaption>
+</figure>
+<h2 id="sec-2">Formulas and Worked Examples</h2>
+<table>
+<thead><tr><th>Metric</th><th>Formula</th><th>Best Used For</th></tr></thead>
+<tbody>
+<tr><td>Absolute Return</td><td>(Ending Value − Cost) / Cost × 100</td><td>Holding period &lt; 1 year</td></tr>
+<tr><td>CAGR</td><td>(Ending Value / Beginning Value)^(1/n) − 1</td><td>Single lump sum &gt; 1 year</td></tr>
+<tr><td>XIRR</td><td>Internal rate of return solving NPV = 0 for dated cash flows</td><td>SIPs, SWPs, multiple top-ups</td></tr>
+</tbody>
+</table>
+<figure>
+<svg aria-label="Same 5-Year Lump Sum (Rs 1L → Rs 1.76L): Absolute vs CAGR" role="img" viewBox="0 0 600 140">
+<title>Same 5-Year Lump Sum (Rs 1L → Rs 1.76L): Absolute vs CAGR</title>
+<desc>Absolute return ignores time; CAGR converts multi-year growth into an annualised rate.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="8" y="22">Same 5-Year Lump Sum (Rs 1L → Rs 1.76L): Absolute vs CAGR</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="52">Absolute Return</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="38"></rect>
+<rect fill="#D97706" height="18" rx="4" width="240" x="215" y="38"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="52">76.23% total</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="94">CAGR (Annualised)</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="80"></rect>
+<rect fill="#0D7A5F" height="18" rx="4" width="37" x="215" y="80"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="94">12.0% p.a.</text>
+</svg>
+<figcaption>Absolute return ignores time; CAGR converts multi-year growth into an annualised rate.</figcaption>
+</figure>
+<p>Consider two real-world cases:</p>
+<ul>
+<li><strong>Lump Sum Case:</strong> You invest Rs 100,000 once and it grows to Rs 176,234 in 5 years. Your Absolute Return is <strong>76.23%</strong>, while your annualised CAGR is <strong>12.0% p.a.</strong> Comparing 76.23% against a 7% bank FD is misleading unless you convert it to 12.00% CAGR.</li>
+<li><strong>SIP Case:</strong> You invest Rs 10,000/month for 5 years (total invested: Rs 600,000) and end with Rs 824,864. Your Absolute Return is 37.48%, but your true annualised return (<strong>XIRR</strong>) is <strong>12.0%</strong> because your 60th instalment was only invested for 1 month, not 5 years.</li>
+</ul>
+<p>Compute your own lump-sum growth rate using our <a href="/cagr-calculator">CAGR Calculator</a> or project SIP wealth with the <a href="/compound-interest-calculator">Compound Interest Calculator</a>.</p>
+<h2 id="sec-3">How to Calculate XIRR in Excel or Google Sheets</h2>
+<p>You can verify your broker app's XIRR in 60 seconds using Excel or Google Sheets:</p>
+<ol>
+<li>Put all transaction dates in Column A (oldest to newest) and cash flows in Column B.</li>
+<li>Enter every investment (SIP or lump-sum purchase) as a <strong>negative number</strong> (for example, -10000).</li>
+<li>Enter any partial redemptions or dividends received as <strong>positive numbers</strong>.</li>
+<li>In the final row, enter today's date in Column A and your current portfolio value as a <strong>positive number</strong> in Column B.</li>
+<li>Use the formula <code>=XIRR(B1:B61, A1:A61)</code> and format the cell as a percentage.</li>
+</ol>
+<h2 id="sec-4">Common Return-Reading Mistakes</h2>
+<p>First, never annualise returns for periods shorter than 12 months — a 3% gain in 1 month does not mean 36% annual return, which is why SEBI bans annualised return ads for equity funds under 1 year. Second, always check whether your app displays <strong>pre-tax</strong> or <strong>post-tax</strong> XIRR, and compare your Direct plan XIRR against a benchmark index like Nifty 50 TRI rather than looking at absolute rupees alone. See our mutual fund statement guide to locate your folio-level XIRR.</p>
+<h2 id="sec-5">When Each Metric Misleads You</h2>
+<p>Each return metric has a scenario where it flatters or misleads. CAGR looks great for a fund that crashed and recovered — the start and end points are clean, but the ride was terrible. If you invested a lump sum at the peak and held for five years, the CAGR may still look decent while your emotional experience was a 50% drawdown in year one.</p>
+<p>Absolute return misleads when time frames are compared casually. A 60% return sounds extraordinary until you learn it took 12 years — an annualised rate of roughly 4%, which a fixed deposit beats. Always convert absolute returns to CAGR when comparing across different holding periods.</p>
+<p>XIRR misleads when cash flows are entered incorrectly. A common error is entering redemptions as positive numbers instead of negative (money coming back to you). If signs are wrong, XIRR either errors out or returns a nonsensical number. Always use the convention: investments are negative (cash out of your pocket), redemptions are positive (cash back to you).</p>
+<h2 id="sec-6">Tax-Adjusted Return: One Extra Step Worth Doing</h2>
+<p>All three metrics measure pre-tax returns unless you explicitly adjust. For equity funds held over one year, long-term capital gains (LTCG) above ₹1.25 lakh are taxed at 12.5% (Budget 2024 rate). For debt funds, gains are taxed at your income-tax slab rate. When comparing equity XIRR with FD interest (taxable as income), use post-tax numbers on both sides. A 12% XIRR from equity in the 30% slab is roughly 11.1% after LTCG tax on the gain — still likely better than a 7.5% FD after 30% tax (5.25% net), but the gap narrows considerably.</p>
+<h2 id="sec-7">Official Sources &amp; References</h2>
+<ul>
+<li><a href="https://www.sebi.gov.in/" rel="noopener noreferrer" target="_blank">SEBI Official Portal</a> — Mutual fund performance advertisement norms and TRI benchmark rules.</li>
+<li><a href="https://www.amfiindia.com/" rel="noopener noreferrer" target="_blank">AMFI Investor Portal</a> — Standardised CAGR and trailing return disclosures.</li>
+<li><a href="https://www.incometax.gov.in/iec/foportal/" rel="noopener noreferrer" target="_blank">Income Tax e-Filing Portal</a> — Capital gains computation on FIFO basis for mutual fund redemptions.</li>
+</ul>
+<p><em>Note: Return metrics measure past performance and do not guarantee future mutual fund returns; always compare XIRR against an appropriate Total Return Index (TRI) benchmark. Read our full <a href="/disclaimer">disclaimer</a>.</em></p>
+</div>
+</article>
+        <section class="faq-section" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3>Are the rules in "CAGR vs XIRR vs Absolute Return: Mutual Funds" applicable for FY 2026-27?</h3>
+    <p>Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Where can I verify these numbers?</h3>
+    <p>You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.</p>
+  </div>
+</section>
+<div class="author-box">
+          <strong>Tejas Waghmare</strong> &mdash; Student and personal-finance writer at Calculatorship. <a href="/about">About the author &amp; methodology</a>.
+        </div>
+      </article>
+      <aside class="article-toc" aria-label="Table of contents">
+  <h2>In this guide</h2>
+  <ul><li><a href="#sec-1">Quick Rule: Which Metric Applies When?</a></li>
+<li><a href="#sec-2">Formulas and Worked Examples</a></li>
+<li><a href="#sec-3">How to Calculate XIRR in Excel or Google Sheets</a></li>
+<li><a href="#sec-4">Common Return-Reading Mistakes</a></li>
+<li><a href="#sec-5">When Each Metric Misleads You</a></li>
+<li><a href="#sec-6">Tax-Adjusted Return: One Extra Step Worth Doing</a></li></ul>
+</aside>
+    </div>
+  </div>
+</main>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+
+
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="/">
+        <span class="brand-name">Calculatorship</span>
+      </a>
+      <p class="footer-tagline">Independent Indian personal finance calculators and plain-English guides by Tejas Waghmare.</p>
+      <p class="footer-note">Educational tools only — verify statutory figures with official portals before filing.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Calculators</h3>
+      <ul>
+        <li><a href="/sip">SIP Calculator</a></li>
+        <li><a href="/income-tax-calculator">Income Tax (FY 2025-26)</a></li>
+        <li><a href="/emi-calculator">Home Loan EMI</a></li>
+        <li><a href="/ppf-calculator">PPF Calculator</a></li>
+        <li><a href="/fd-calculator">FD Calculator</a></li>
+        <li><a href="/calculators">All 27+ Calculators</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Guides</h3>
+      <ul>
+        <li><a href="/old-vs-new-tax-regime">Old vs New Tax Regime</a></li>
+        <li><a href="/80c-deductions-guide">Section 80C Deductions</a></li>
+        <li><a href="/emergency-fund-guide-india">Emergency Fund Guide</a></li>
+        <li><a href="/ctc-vs-in-hand-salary-explained">CTC vs In-Hand Salary</a></li>
+        <li><a href="/blog">All 65+ Guides</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Trust &amp; Legal</h3>
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/editorial-policy">Editorial Policy</a></li>
+        <li><a href="/corrections">Corrections</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms of Use</a></li>
+        <li><a href="/disclaimer">Disclaimer</a></li>
+        <li><a href="/cookies">Cookie Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Calculatorship.in &middot; Built for Indian savers &amp; taxpayers.</p>
+    <p><a href="/sitemap">HTML Sitemap</a></p>
+  </div>
+</footer>
+
+  <!-- ConsentBanner managed via site.js & Google Consent Mode v2 -->
+
+  <script src="/site.js" defer></script>
+  
+</body>
+</html>

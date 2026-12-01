@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAGR Calculator India: Compound Annual Growth Rate Tool</title>
+<meta name="description" content="Free CAGR calculator India to compute Compound Annual Growth Rate and future value for stocks and mutual funds with clear formulas and rupee examples.">
+<link rel="canonical" href="https://www.calculatorship.in/cagr-calculator">
+<meta name="robots" content="index, follow">
+<meta name="google-adsense-account" content="ca-pub-7598871729388798">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="CAGR Calculator India: Compound Annual Growth Rate Tool">
+<meta property="og:description" content="Free CAGR calculator India to compute Compound Annual Growth Rate and future value for stocks and mutual funds with clear formulas and rupee examples.">
+<meta property="og:url" content="https://www.calculatorship.in/cagr-calculator">
+<meta property="og:image" content="https://www.calculatorship.in/assets/og/cagr-calculator.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CAGR Calculator India: Compound Annual Growth Rate Tool">
+<meta name="twitter:description" content="Free CAGR calculator India to compute Compound Annual Growth Rate and future value for stocks and mutual funds with clear formulas and rupee examples.">
+<meta name="twitter:image" content="https://www.calculatorship.in/assets/og/cagr-calculator.svg">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script>
+  (function(){
+    try {
+      var t = localStorage.getItem('cs-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/style.css">
+
+<!-- Google Consent Mode v2 + GA4 + AdSense -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0C93Q0VBQP');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+
+
+
+
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Calculatorship Home">
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <rect width="28" height="28" rx="6" fill="#0B2545"/>
+        <path d="M8 19V9h5.5a3.5 3.5 0 0 1 0 7H8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="19.5" cy="18.5" r="2.5" fill="#047857"/>
+      </svg>
+      <span class="brand-name">Calculatorship</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-invest">Invest</button>
+        <div class="mega-menu" id="mega-invest" hidden>
+          <div class="mega-col">
+            <p class="mega-heading">Mutual Funds &amp; SIP</p>
+            <a href="/sip">SIP Calculator</a>
+            <a href="/lumpsum">Lumpsum Calculator</a>
+            <a href="/step-up">Step-Up SIP Calculator</a>
+            <a href="/swp-calculator">SWP Calculator</a>
+            <a href="/cagr-calculator">CAGR Calculator</a>
+          </div>
+          <div class="mega-col">
+            <p class="mega-heading">Retirement &amp; Gold</p>
+            <a href="/nps-calculator">NPS Calculator</a>
+            <a href="/sgb-calculator">SGB Calculator</a>
+            <a href="/goal">Goal Planner</a>
+            <a href="/stock-average-calculator-guide-india">Stock Average Calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-tax">Tax &amp; Salary</button>
+        <div class="mega-menu" id="mega-tax" hidden>
+          <div class="mega-col">
+            <p class="mega-heading">Income Tax</p>
+            <a href="/income-tax-calculator">Income Tax Calculator</a>
+            <a href="/advance-tax-calculator">Advance Tax Calculator</a>
+            <a href="/hra-calculator">HRA Calculator</a>
+            <a href="/gst-calculator">GST Calculator</a>
+          </div>
+          <div class="mega-col">
+            <p class="mega-heading">Salary &amp; Benefits</p>
+            <a href="/in-hand-salary-calculator">In-Hand Salary Calculator</a>
+            <a href="/salary-hike-calculator">Salary Hike Calculator</a>
+            <a href="/gratuity-calculator">Gratuity Calculator</a>
+            <a href="/8th-pay-commission-salary-calculator-fitment-factor">8th Pay Commission</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item has-mega">
+        <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-loans">Loans &amp; Savings</button>
+        <div class="mega-menu" id="mega-loans" hidden>
+          <div class="mega-col">
+            <p class="mega-heading">Loans &amp; Interest</p>
+            <a href="/emi-calculator">Home / Loan EMI</a>
+            <a href="/car-loan-emi-calculator-guide-india">Car Loan EMI</a>
+            <a href="/compound-interest-calculator">Compound Interest</a>
+            <a href="/simple-interest-calculator">Simple Interest</a>
+          </div>
+          <div class="mega-col">
+            <p class="mega-heading">Govt &amp; Fixed Income</p>
+            <a href="/ppf-calculator">PPF Calculator</a>
+            <a href="/epf-calculator">EPF Calculator</a>
+            <a href="/fd-calculator">FD Calculator</a>
+            <a href="/scss-calculator">SCSS Calculator</a>
+            <a href="/ssy-calculator">SSY Calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-link" href="/calculators">All Calculators</a>
+      <a class="nav-link" href="/blog">Guides</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="search-trigger" id="search-open-btn" type="button" aria-label="Search calculators and guides (Press / or Ctrl+K)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="search-label">Search</span>
+        <kbd class="search-kbd">/</kbd>
+      </button>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+
+      <button class="mobile-menu-btn" id="mobile-menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Search Modal -->
+<div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+  <div class="search-backdrop" id="search-backdrop"></div>
+  <div class="search-panel">
+    <div class="search-input-row">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="search-input" type="search" placeholder="Search calculators, tax rules, SIP, PPF..." aria-label="Search calculators and guides" autocomplete="off">
+      <button id="search-close-btn" type="button" class="search-close" aria-label="Close search">Esc</button>
+    </div>
+    <h2 id="search-modal-title" class="sr-only">Search Calculatorship</h2>
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</div>
+
+<!-- Mobile Drawer -->
+<div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="brand-name">Calculatorship</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="drawer-close">&times;</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile links">
+      <p class="drawer-group">Invest</p>
+      <a href="/sip">SIP Calculator</a>
+      <a href="/lumpsum">Lumpsum Calculator</a>
+      <a href="/nps-calculator">NPS Calculator</a>
+      <a href="/cagr-calculator">CAGR Calculator</a>
+      <p class="drawer-group">Tax &amp; Salary</p>
+      <a href="/income-tax-calculator">Income Tax Calculator</a>
+      <a href="/in-hand-salary-calculator">In-Hand Salary</a>
+      <a href="/hra-calculator">HRA Calculator</a>
+      <p class="drawer-group">Loans &amp; Savings</p>
+      <a href="/emi-calculator">EMI Calculator</a>
+      <a href="/ppf-calculator">PPF Calculator</a>
+      <a href="/fd-calculator">FD Calculator</a>
+      <p class="drawer-group">Explore</p>
+      <a href="/calculators">All Calculators</a>
+      <a href="/blog">All Guides</a>
+    </nav>
+  </div>
+</div>
+
+  
+<!-- HEADER -->
+
+<!-- /HEADER -->
+
+<section class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/calculators">Calculators</a></li>
+<li aria-current="page">CAGR Calculator</li>
+</ol>
+</nav>
+</section>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>CAGR Calculator India (Compound Annual Growth Rate)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.sebi.gov.in" rel="noopener noreferrer" target="_blank">Mutual Fund Performance Disclosure Regulations</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<p class="article-byline">
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
+<span>Published: February 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Performance Metrics: Formula CAGR = (FV/IV)^(1/t) - 1 &amp; Point-to-Point Analysis</span>
+</p>
+<p class="article-disclaimer-note">
+    Educational investment metric calculation tool only. Not personal financial or investment advice. CAGR assumes a smooth annual rate of growth and does not reflect intra-period market volatility or sequence of returns. Read our full <a href="/disclaimer">disclaimer</a>.
+  </p>
+<p class="lead">
+    The CAGR Calculator computes the Compound Annual Growth Rate of an investment over multiple years using the formula CAGR = (Ending Value / Beginning Value)^(1/years) - 1. Unlike absolute return which ignores the passage of time, CAGR standardizes multi-year performance: an asset growing from ₹2,00,000 to ₹5,50,000 over 7 years delivers an absolute gain of 175.0% but an annualized CAGR of 15.55%.
+  </p>
+</section>
+<!-- Interactive Calculator Widget -->
+<div class="calc-grid">
+<div class="calc-inputs">
+<h2>Investment Parameters</h2>
+<div>
+<div>
+<label for="cagr-initial">Initial Investment (₹)</label>
+<input id="cagr-initial" inputmode="decimal" max="10000000" min="1000" step="1000" type="number" value="100000"/>
+</div>
+<input id="cagr-initial-slider" max="10000000" min="1000" step="1000" type="range" value="100000"/>
+</div>
+<div>
+<div>
+<label for="cagr-final">Final / Current Value (₹)</label>
+<input id="cagr-final" inputmode="decimal" max="50000000" min="1000" step="5000" type="number" value="250000"/>
+</div>
+<input id="cagr-final-slider" max="50000000" min="1000" step="5000" type="range" value="250000"/>
+</div>
+<div>
+<div>
+<label for="cagr-years">Holding Period (Years)</label>
+<input id="cagr-years" inputmode="decimal" max="40" min="1" step="0.5" type="number" value="5"/>
+</div>
+<input id="cagr-years-slider" max="40" min="1" step="0.5" type="range" value="5"/>
+</div>
+</div>
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Return Analysis</h3>
+<div>
+<span>Absolute Gain</span>
+<span id="res-gain">₹1,50,000</span>
+</div>
+<div>
+<span>Absolute Return</span>
+<span id="res-abs-return">150.00%</span>
+</div>
+<div>
+<span>Compound Annual Growth (CAGR)</span>
+<span id="res-cagr">20.11%</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
+      Geometric annualized rate. Valid strictly for lumpsum cash flows.
+    </div>
+</section>
+</div>
+<!-- Year by Year Compounding Curve -->
+<section>
+<h2>Projected Year-by-Year Compounding Curve</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Beginning Balance</th>
+<th scope="col">Annual Growth at CAGR</th>
+<th scope="col">Ending Balance</th>
+</tr>
+<tbody id="cagr-schedule-body">
+<!-- populated by JS -->
+</tbody>
+</th></table>
+</figure>
+</div>
+</section>
+<!-- Educational Deep Dive Guide -->
+<article class="calc-guide-content">
+<h2>What Is CAGR and How Does It Work in India?</h2>
+<p>When you invest in Indian equity mutual funds, direct stocks, or real estate, your money does not grow in a straight line. One year the Nifty 50 might rally by 22%, the following year it might drop by 8%, and the third year it might gain 14%. Relying purely on simple averages yields an inaccurate picture of actual wealth creation.</p>
+<p>Compound Annual Growth Rate solves this problem by calculating the single annual growth rate that would take your investment from its beginning balance to its ending balance over the specified number of years. It tells you what your investment compounded to each year, smoothing out all intermediate volatility.</p>
+<h2>The Exact Mathematical Formula</h2>
+<p>The standard CAGR formula is written as:</p>
+<div>
+    CAGR = (Ending Value / Beginning Value) ^ (1 / Tenure in Years) - 1
+  </div>
+<p>Where:</p>
+<ul>
+<li><strong>Ending Value (A):</strong> The current or final liquidation value of your asset.</li>
+<li><strong>Beginning Value (P):</strong> The initial cost or principal capital you invested.</li>
+<li><strong>Tenure (t):</strong> The elapsed time in years (can be fractional, such as 3.5 years).</li>
+</ul>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Equity Mutual Fund Lumpsum (6 Years)</h3>
+<p>Suppose you invested <strong>₹3,00,000</strong> in a flexi-cap mutual fund in January 2018. By January 2024 (exactly 6.0 years), your portfolio Net Asset Value (NAV) reached <strong>₹6,50,000</strong>.</p>
+<ul>
+<li>Ratio = ₹6,50,000 / ₹3,00,000 = 2.1667</li>
+<li>Power exponent = 1 / 6 = 0.1667</li>
+<li>Calculation: (2.1667) ^ 0.1667 - 1 = 1.1376 - 1 = <strong>13.76% p.a.</strong></li>
+</ul>
+<p>Even though the absolute gain is ₹3,50,000 (116.67% absolute return), your money compounded at an annual rate of 13.76%.</p>
+</div>
+<div>
+<h3>Example 2: Residential Apartment Case (8.5 Years)</h3>
+<p>You purchased an apartment for an all-inclusive cost of <strong>₹45,00,000</strong> in mid-2015 and sold it for <strong>₹82,00,000</strong> after 8.5 years in late 2023.</p>
+<ul>
+<li>Ratio = ₹82,00,000 / ₹45,00,000 = 1.8222</li>
+<li>Power exponent = 1 / 8.5 = 0.1176</li>
+<li>Calculation: (1.8222) ^ 0.1176 - 1 = 1.0731 - 1 = <strong>7.31% p.a.</strong></li>
+</ul>
+<p>While the profit of ₹37 Lakh feels massive in absolute rupees, the annualized return of 7.31% barely beat bank Fixed Deposits after factoring in property taxes and maintenance.</p>
+</div>
+<h2>CAGR vs XIRR vs Absolute Return: Side-by-Side Comparison</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Metric</th>
+<th scope="col">Best Used For</th>
+<th scope="col">Accounts for Cash Timing?</th>
+<th scope="col">Formula Core</th>
+</tr>
+<tbody>
+<tr>
+<td>CAGR</td>
+<td>Single lumpsum held across multiple years</td>
+<td>No (only start and end)</td>
+<td>(End / Start)^(1/t) - 1</td>
+</tr>
+<tr>
+<td>XIRR</td>
+<td>Systematic Investment Plans (SIPs) &amp; partial withdrawals</td>
+<td>Yes (exact date for each cashflow)</td>
+<td>Newton-Raphson cashflow IRR</td>
+</tr>
+<tr>
+<td>Absolute Return</td>
+<td>Holding periods under 12 months</td>
+<td>No (ignores time entirely)</td>
+<td>(Gain / Cost) * 100</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+<p>Source: Association of Mutual Funds in India (AMFI) Performance Measurement Guidelines.  (Rates verified November 2026.)</p>
+</div>
+<h2>Who This Is NOT For and When to Avoid CAGR</h2>
+<div>
+<ul>
+<li><strong>Avoid CAGR for ongoing SIP investments:</strong> When you invest ₹10,000 every month, your first instalment compounds for 5 years, while your 60th instalment compounds for only 30 days. Standard compounding formulas treat all capital as if deposited on day one, producing heavily distorted figures. You must use XIRR instead.</li>
+<li><strong>Do not use CAGR for tenures under 1 year:</strong> Annualizing returns over a 2-month period creates deceptive numbers. When a stock gains 5% in 20 days, annualizing it yields over 140%, which is statistically misleading.</li>
+<li><strong>Do not use CAGR to assess risk or drawdowns:</strong> Two funds can have an identical 12% CAGR over 5 years. However, Fund A might have had smooth 12% gains every year, while Fund B crashed by 40% in year two before recovering. Interim volatility stays completely hidden.</li>
+</ul>
+</div>
+<h2>3 Common Mistakes When Analyzing CAGR</h2>
+<div>
+<div>
+<h3>1. Falling for the Base Year Fallacy</h3>
+<p>Because CAGR only measures point A and point B, selecting a start date during a major market trough (e.g. March 2020) inflates your annualized return artificially. Check rolling 3-year and 5-year returns to evaluate genuine consistency.</p>
+</div>
+<div>
+<h3>2. Ignoring Capital Gains Tax (LTCG)</h3>
+<p>Under the Finance Act 2024/2025, Long-Term Capital Gains on equity funds exceeding ₹1.25 Lakh per financial year are taxed at 12.5%. A gross 12% CAGR drops to roughly 10.6% post-tax.</p>
+</div>
+<div>
+<h3>3. Confusing Nominal CAGR with Real Purchasing Power</h3>
+<p>If your mutual fund delivers a 10% CAGR over a decade while urban Indian consumer inflation averages 6.0%, your real purchasing power expands at only ~3.77% per year, not 10%.</p>
+</div>
+</div>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>What is a good CAGR for mutual funds in India?</h3>
+<p>Over multi-decade periods, broad Indian equity indices (Nifty 50 TRI and BSE Sensex TRI) have experienced wide 10-year rolling return dispersion rather than a fixed annual rate. Financial planners commonly test conservative 10% to 12% illustrative pre-tax assumptions for long-term equity projections rather than assuming past index returns will repeat.</p>
+</div>
+<div>
+<h3>Can CAGR be negative?</h3>
+<p>Yes. Whenever the final value falls below the original principal, the resulting CAGR turns negative, representing the smoothed annual percentage loss of your portfolio.</p>
+</div>
+<div>
+<h3>Why is CAGR preferred over average annual return?</h3>
+<p>Average annual returns create severe mathematical distortion. If you invest ₹100 and it gains 100% in year one (₹200) and drops 50% in year two (₹100), your average return is +25%, but your real wealth gained nothing. The annualized calculation correctly reports 0.0%.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Securities and Exchange Board of India (SEBI): <a href="https://www.sebi.gov.in" rel="noopener noreferrer" target="_blank">Mutual Fund Performance Disclosure Regulations</a></li>
+<li>Association of Mutual Funds in India (AMFI): <a href="https://www.amfiindia.com" rel="noopener noreferrer" target="_blank">Investor Education &amp; Standard Return Definitions</a></li>
+<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Historical Inflation &amp; Macroeconomic Indicators</a></li>
+</ul>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/cagr-vs-xirr-vs-absolute-return-guide-india">CAGR vs XIRR Guide</a>
+<a href="/how-to-start-your-first-sip-step-by-step">SIP Investing Guide</a>
+<a href="/compound-interest-calculator">Compound Interest Calculator</a>
+<a href="/lumpsum">Lumpsum Mutual Fund Calculator</a>
+</div>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.</p>
+<p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
+</div>
+</article>
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
+<svg aria-label="SIP Compounding Growth at ₹10,000/month (12% p.a.)" role="img" style="width:100%; height:auto; display:block;" viewBox="0 0 600 208">
+<title>SIP Compounding Growth at ₹10,000/month (12% p.a.)</title><desc>Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Year 5</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="28" x="170" y="20"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">₹8.25L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">Year 10</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="79" x="170" y="62"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">₹23.23L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">Year 15</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="172" x="170" y="104"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹50.46L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="160">Year 20</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="146"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹99.91L</text>
+</svg><figcaption>Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+</main>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
+<ul>
+<li><strong>SEBI Performance Presentation Standards for Mutual Funds:</strong> Securities and Exchange Board of India (<a href="https://www.sebi.gov.in" rel="noopener noreferrer" target="_blank">sebi.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>AMFI Factsheet Reporting Standards (CAGR vs XIRR):</strong> Association of Mutual Funds in India (<a href="https://www.amfiindia.com" rel="noopener noreferrer" target="_blank">amfiindia.com</a>). Accessed: 23 November 2026.</li>
+</ul>
+</section>
+
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<section class="cs-cookie-inner">
+<p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
+<p class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</p>
+</section>
+</aside>
+<script>
+  (function() {
+    const initVal = document.getElementById('cagr-initial');
+    const initSlider = document.getElementById('cagr-initial-slider');
+    const finalVal = document.getElementById('cagr-final');
+    const finalSlider = document.getElementById('cagr-final-slider');
+    const yearsVal = document.getElementById('cagr-years');
+    const yearsSlider = document.getElementById('cagr-years-slider');
+
+    const resGain = document.getElementById('res-gain');
+    const resAbs = document.getElementById('res-abs-return');
+    const resCagr = document.getElementById('res-cagr');
+    const tableBody = document.getElementById('cagr-schedule-body');
+
+    function fmtINR(n) {
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calculate() {
+      const p = parseFloat(initVal.value) || 0;
+      const a = parseFloat(finalVal.value) || 0;
+      const t = parseFloat(yearsVal.value) || 1;
+
+      if (p <= 0 || a <= 0 || t <= 0) return;
+
+      const gain = a - p;
+      const absReturn = (gain / p) * 100;
+      const cagr = (Math.pow(a / p, 1 / t) - 1) * 100;
+
+      resGain.textContent = fmtINR(gain);
+      resAbs.textContent = absReturn.toFixed(2) + '%';
+      resCagr.textContent = cagr.toFixed(2) + '%';
+
+      // Build schedule table
+      let html = '';
+      let curr = p;
+      const rateDecimal = cagr / 100;
+      const wholeYears = Math.min(Math.floor(t), 20);
+
+      for (let y = 1; y <= wholeYears; y++) {
+        const growth = curr * rateDecimal;
+        const end = curr + growth;
+        html += `<tr style="border-bottom:1px solid #f1f5f9;">
+          <td style="padding:0.6rem 1rem; font-weight:600;">Year ${y}</td>
+          <td style="padding:0.6rem 1rem;">${fmtINR(curr)}</td>
+          <td style="padding:0.6rem 1rem; color:#059669;">+${fmtINR(growth)}</td>
+          <td style="padding:0.6rem 1rem; font-weight:700;">${fmtINR(end)}</td>
+        </tr>`;
+        curr = end;
+      }
+      tableBody.innerHTML = html;
+    }
+
+    function sync(input, slider) {
+      input.addEventListener('input', () => { slider.value = input.value; calculate(); });
+      slider.addEventListener('input', () => { input.value = slider.value; calculate(); });
+    }
+
+    sync(initVal, initSlider);
+    sync(finalVal, finalSlider);
+    sync(yearsVal, yearsSlider);
+
+    calculate();
+  })();
+</script>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+
+
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="/">
+        <span class="brand-name">Calculatorship</span>
+      </a>
+      <p class="footer-tagline">Independent Indian personal finance calculators and plain-English guides by Tejas Waghmare.</p>
+      <p class="footer-note">Educational tools only — verify statutory figures with official portals before filing.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Calculators</h3>
+      <ul>
+        <li><a href="/sip">SIP Calculator</a></li>
+        <li><a href="/income-tax-calculator">Income Tax (FY 2025-26)</a></li>
+        <li><a href="/emi-calculator">Home Loan EMI</a></li>
+        <li><a href="/ppf-calculator">PPF Calculator</a></li>
+        <li><a href="/fd-calculator">FD Calculator</a></li>
+        <li><a href="/calculators">All 27+ Calculators</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Guides</h3>
+      <ul>
+        <li><a href="/old-vs-new-tax-regime">Old vs New Tax Regime</a></li>
+        <li><a href="/80c-deductions-guide">Section 80C Deductions</a></li>
+        <li><a href="/emergency-fund-guide-india">Emergency Fund Guide</a></li>
+        <li><a href="/ctc-vs-in-hand-salary-explained">CTC vs In-Hand Salary</a></li>
+        <li><a href="/blog">All 65+ Guides</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Trust &amp; Legal</h3>
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/editorial-policy">Editorial Policy</a></li>
+        <li><a href="/corrections">Corrections</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms of Use</a></li>
+        <li><a href="/disclaimer">Disclaimer</a></li>
+        <li><a href="/cookies">Cookie Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Calculatorship.in &middot; Built for Indian savers &amp; taxpayers.</p>
+    <p><a href="/sitemap">HTML Sitemap</a></p>
+  </div>
+</footer>
+
+  <!-- ConsentBanner managed via site.js & Google Consent Mode v2 -->
+
+  <script src="/site.js" defer></script>
+  
+</body>
+</html>
