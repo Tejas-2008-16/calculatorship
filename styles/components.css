@@ -405,3 +405,27 @@ svg, canvas { max-width: 100%; height: auto; }
 .cs-prose h1, .cs-prose h2, .cs-prose h3 { line-height: 1.25; margin-top: var(--cs-space-6); }
 .cs-prose p, .cs-prose li { color: var(--cs-text); }
 
+/* Cookie / Consent Banner */
+.cs-consent {
+  position: fixed;
+  bottom: var(--cs-space-4);
+  left: var(--cs-space-4);
+  right: var(--cs-space-4);
+  z-index: var(--cs-z-modal);
+  max-width: 720px;
+  margin-inline: auto;
+  background: var(--cs-bg);
+  border: 1px solid var(--cs-border-strong);
+  border-radius: var(--cs-radius-lg);
+  box-shadow: var(--cs-shadow-lg);
+  padding: var(--cs-space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--cs-space-3);
+}
+.cs-consent[hidden] { display: none; }
+.cs-consent__text { font-size: var(--cs-text-sm); color: var(--cs-text); margin: 0; flex: 1 1 280px; }
+.cs-consent__actions { display: flex; gap: var(--cs-space-2); flex-wrap: wrap; }
+

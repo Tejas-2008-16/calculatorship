@@ -67,4 +67,41 @@
       }
     });
   }
+
+  // 5. Cookie Consent & Gated AdSense Loading
+  function loadAdSense() {
+    if (document.querySelector('script[data-cs-adsense]')) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    s.dataset.csAdsense = '1';
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798';
+    document.head.appendChild(s);
+  }
+
+  var consent = localStorage.getItem('cs_consent');
+  if (consent === 'accepted') {
+    loadAdSense();
+  } else if (!consent) {
+    var banner = document.createElement('div');
+    banner.className = 'cs-consent';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-label', 'Cookie Consent');
+    banner.innerHTML =
+      '<p class="cs-consent__text">We use cookies for analytics and Google AdSense. See our <a href="/privacy">Privacy</a> and <a href="/cookies">Cookie Policy</a>.</p>' +
+      '<div class="cs-consent__actions">' +
+      '<button type="button" class="cs-btn cs-btn--secondary" data-cs-decline>Decline</button>' +
+      '<button type="button" class="cs-btn cs-btn--primary" data-cs-accept>Accept</button>' +
+      '</div>';
+    document.body.appendChild(banner);
+    banner.querySelector('[data-cs-accept]').addEventListener('click', function () {
+      localStorage.setItem('cs_consent', 'accepted');
+      banner.hidden = true;
+      loadAdSense();
+    });
+    banner.querySelector('[data-cs-decline]').addEventListener('click', function () {
+      localStorage.setItem('cs_consent', 'declined');
+      banner.hidden = true;
+    });
+  }
 })();
