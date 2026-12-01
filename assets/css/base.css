@@ -117,3 +117,17 @@ a:hover {
     scroll-behavior: auto;
   }
 }
+
+
+/* Phase 2: Improved Desktop Container Width & Reading Column */
+.container {
+  width: 100%;
+  max-width: 1380px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 2.5vw, 32px);
+}
+
+.article-main,
+.prose-col {
+  max-width: 860px;
+}
