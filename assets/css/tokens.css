@@ -1,0 +1,115 @@
+/* Design tokens: light-only palette, spacing, fluid type, radii, shadows, z-index */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/fonts/inter-latin-var.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Segoe UI");
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/jetbrains-mono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/jetbrains-mono-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Breakpoints (mobile-first):
+ * sm: 480px
+ * md: 768px
+ * lg: 1024px
+ * xl: 1280px
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Colours */
+  --bg: #F1F5F4;
+  --surface: #FFFFFF;
+  --surface-muted: #F8FAFC;
+  --border: #E2E8F0;
+  --ink: #0F172A;
+  --ink-soft: #475569;
+  --ink-faint: #566579;
+  --green: #047857;
+  --green-strong: #065F46;
+  --mint: #10D9A0;
+  --mint-tint: #E3F6EE;
+  --notice-bg: #FEF9E7;
+  --notice-border: #F59E0B;
+  --notice-ink: #7C2D12;
+  --cat-blue: #1D4ED8;
+  --cat-green: #16A34A;
+  --cat-sky: #0284C7;
+  --cat-amber: #D97706;
+  --night: #0B1120;
+  --night-soft: #0F172A;
+  --night-line: #1E293B;
+  --night-ink: #94A3B8;
+  --link-on-night: #38BDF8;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --shadow-card: 0 8px 30px rgba(15, 23, 42, 0.06);
+  --shadow-pop: 0 16px 40px rgba(15, 23, 42, 0.14);
+
+  /* Typography */
+  --font-sans: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.06rem + 0.35vw, 1.25rem);
+  --text-h4: clamp(1.125rem, 1.02rem + 0.5vw, 1.375rem);
+  --text-h3: clamp(1.25rem, 1.12rem + 0.7vw, 1.625rem);
+  --text-h2: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
+  --text-h1: clamp(2.25rem, 1.65rem + 2.5vw, 3.75rem);
+
+  /* Spacing Scale (4px steps) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-dropdown: 40;
+  --z-modal: 60;
+  --z-toast: 80;
+
+  /* Motion */
+  --ease-ui: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
