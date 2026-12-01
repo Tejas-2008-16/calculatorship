@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="/" aria-label="Calculatorship Home">
+      <img src="/logo.svg" alt="Calculatorship" width="176" height="32">
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap">Menu</button>
+    <nav class="nav-wrap" id="nav-wrap" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="/calculators">Calculators</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <button class="search-btn" id="search-toggle" type="button" aria-label="Search site">Search</button>
+        <a class="btn btn-primary btn-sm" href="/sip">Try SIP calculator</a>
+      </div>
+    </nav>
+  </div>
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="container">
+      <div class="search-input-row">
+        <label class="sr-only" for="site-search-input">Search calculators and guides</label>
+        <input class="input" id="site-search-input" type="search" placeholder="Search calculators or guides (e.g. SIP, 80C, EMI, PPF)...">
+      </div>
+      <div class="search-results" id="site-search-results"></div>
+    </div>
+  </div>
+</header>

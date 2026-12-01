@@ -1,0 +1,472 @@
+---json
+{
+  "layout": "layouts/calculator.njk",
+  "permalink": "/epf-calculator.html",
+  "slug": "epf-calculator",
+  "title": "EPF Calculator India (8.25%): PF Corpus &amp; EPS Split Tool",
+  "description": "Free EPF calculator India at 8.25% interest. Compute Employee Provident Fund maturity corpus, monthly EPS pension split, and Section 10(12) tax limits.",
+  "canonical": "https://www.calculatorship.in/epf-calculator",
+  "ogType": "website",
+  "ogImage": "https://www.calculatorship.in/images/og-default.jpg",
+  "robots": "index, follow",
+  "jsonLd": "",
+  "extraHead": ""
+}
+---
+{% raw %}
+<!-- HEADER -->
+
+<!-- /HEADER -->
+
+<section class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/calculators">Calculators</a></li>
+<li aria-current="page">EPF Calculator</li>
+</ol>
+</nav>
+</section>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>EPF Calculator (Employee Provident Fund)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">Official Member Portal &amp; Scheme Rules</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<p class="article-byline">
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
+<span>Published: February 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Statutory Rate: EPFO 8.25% p.a. (Section 10(12))</span>
+</p>
+<p class="article-disclaimer-note">
+    Educational calculation tool only. Not official EPFO, tax, or investment advice. Interest rates are declared annually by the Central Board of Trustees (CBT) and ratified by the Ministry of Finance. Read our full <a href="/disclaimer">disclaimer</a>.
+  </p>
+<p class="lead">
+    The Employee Provident Fund (EPF) earns a government-notified statutory interest rate of 8.25% per annum for salaried employees in India. Contributions are split: 12% of Basic + DA from the employee, and 12% from the employer (where 8.33% up to ₹1,250/month goes to EPS and the remainder to EPF). Interest on annual employee contributions up to ₹2,50,000 is 100% tax-free under Section 10(12), with withdrawals completely exempt after 5 continuous years of service.
+  </p>
+</section>
+<!-- Interactive Calculator Widget -->
+<div class="calc-grid">
+<div class="calc-inputs">
+<h2>Salary &amp; Contribution Details</h2>
+<div>
+<div>
+<label for="epf-basic">Monthly Basic Salary + DA (₹)</label>
+<input id="epf-basic" inputmode="numeric" max="1000000" min="5000" step="1000" type="number" value="40000"/>
+</div>
+<input id="epf-basic-slider" max="1000000" min="5000" step="1000" type="range" value="40000"/>
+</div>
+<div>
+<div>
+<label for="epf-age">Current Age (Years)</label>
+<input id="epf-age" inputmode="numeric" max="57" min="18" step="1" type="number" value="28"/>
+</div>
+<input id="epf-age-slider" max="57" min="18" step="1" type="range" value="28"/>
+</div>
+<div>
+<div>
+<label for="epf-balance">Existing EPF Balance (₹)</label>
+<input id="epf-balance" inputmode="numeric" max="5000000" min="0" step="10000" type="number" value="150000"/>
+</div>
+<input id="epf-balance-slider" max="5000000" min="0" step="10000" type="range" value="150000"/>
+</div>
+<div>
+<div>
+<label for="epf-hike">Expected Annual Salary Hike (%)</label>
+<input id="epf-hike" inputmode="numeric" max="20" min="0" step="0.5" type="number" value="5"/>
+</div>
+<input id="epf-hike-slider" max="20" min="0" step="0.5" type="range" value="5"/>
+</div>
+<div>
+<div>
+<label for="epf-rate">Statutory Interest Rate (% p.a.)</label>
+<input id="epf-rate" inputmode="decimal" max="10" min="7" step="0.05" type="number" value="8.25"/>
+</div>
+<input id="epf-rate-slider" max="10" min="7" step="0.05" type="range" value="8.25"/>
+</div>
+</div>
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Corpus at Age 58</h3>
+<div>
+<span>Your Total Contribution (12%)</span>
+<span id="res-epf-emp">₹38,26,878</span>
+</div>
+<div>
+<span>Employer Share to EPF (3.67%)</span>
+<span id="res-epf-empr">₹33,76,878</span>
+</div>
+<div>
+<span>Total Interest Earned</span>
+<span id="res-epf-interest">₹1,63,39,749</span>
+</div>
+<div>
+<span>Total EPF Retirement Corpus</span>
+<span class="result-val highlight" id="res-epf-total">₹2,36,93,504</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
+      Compounds monthly; credited annually on March 31st by EPFO.
+    </div>
+</section>
+</div>
+<!-- Year-by-Year EPF Table -->
+<section>
+<h2>Year-by-Year EPF Accumulation &amp; Interest Progression</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Age</th>
+<th scope="col">Monthly Basic</th>
+<th scope="col">Annual Deposit</th>
+<th scope="col">Interest Credited</th>
+<th scope="col">Closing Balance</th>
+</tr>
+<tbody id="epf-schedule-body">
+<!-- populated by JS -->
+</tbody>
+</th></table>
+</figure>
+</div>
+</section>
+<!-- Deep Dive Guide -->
+<article class="calc-guide-content">
+<h2>How the EPF Calculation Formula Works</h2>
+<p>The Employees' Provident Fund calculation operates on your Monthly Basic Salary + Dearness Allowance (DA):</p>
+<ul>
+<li><strong>Employee Contribution:</strong> Exactly 12.0% of your Basic + DA goes directly into your EPF account.</li>
+<li><strong>Company Contribution:</strong> Exactly 12.0% of your Basic + DA is split into two components:
+      <ul>
+<li>8.33% goes to the Employees' Pension Scheme (EPS), subject to a statutory wage cap of ₹15,000 (i.e. capped at ₹1,250/month).</li>
+<li>The remaining 3.67% (plus any excess if basic exceeds ₹15,000) goes into your EPF account.</li>
+</ul>
+</li>
+<li><strong>Interest Calculation:</strong> Interest is calculated monthly on the running balance, but officially credited to your passbook on March 31st of each financial year. Because interest accrues on each month's closing balance, earlier contributions earn more across the financial year.</li>
+</ul>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Entry Salaried Earner (Basic ₹30,000/month)</h3>
+<ul>
+<li><strong>Employee Share:</strong> 12% of ₹30,000 = ₹3,600/month.</li>
+<li><strong>Company Matching:</strong> 12% of ₹30,000 = ₹3,600 total. EPS takes ₹1,250 (cap), and EPF takes ₹2,350/month.</li>
+<li><strong>Total Monthly EPF Credit:</strong> ₹3,600 + ₹2,350 = ₹5,950/month.</li>
+<li>Over 15 years at 8.25% annual interest, the accumulated corpus reaches ~₹21.4 Lakh.</li>
+</ul>
+</div>
+<div>
+<h3>Example 2: Mid-Career Professional (Basic ₹75,000/month)</h3>
+<ul>
+<li><strong>Employee Share:</strong> 12% of ₹75,000 = ₹9,000/month.</li>
+<li><strong>Company EPF Portion:</strong> ₹9,000 - ₹1,250 = ₹7,750/month.</li>
+<li><strong>Total Monthly EPF Credit:</strong> ₹9,000 + ₹7,750 = ₹16,750/month.</li>
+<li>Over 25 years with a 5% annual salary increment, the projected EPF retirement corpus reaches ~₹1.87 Crore.</li>
+</ul>
+</div>
+<h2>EPF vs PPF vs NPS: Side-by-Side Comparison</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">EPF</th>
+<th scope="col">PPF</th>
+<th scope="col">NPS (Tier 1)</th>
+</tr>
+<tbody>
+<tr>
+<td>Eligibility</td>
+<td>Salaried Employees</td>
+<td>All Indian Citizens</td>
+<td>All Citizens (18-70 Yrs)</td>
+</tr>
+<tr>
+<td>Current Return</td>
+<td>8.25% Sovereign Guaranteed</td>
+<td>7.1% Sovereign Guaranteed</td>
+<td>9% - 12% Market Linked</td>
+</tr>
+<tr>
+<td>Tax Status</td>
+<td>EEE (Up to ₹2.5 Lakh/yr employee share)</td>
+<td>EEE (Up to ₹1.5 Lakh/yr)</td>
+<td>60% Tax-Free / 40% Taxable Annuity</td>
+</tr>
+<tr>
+<td>Employer Match</td>
+<td>Mandatory 12% match</td>
+<td>None</td>
+<td>Optional (Sec 80CCD(2))</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+<p>Source: Employees' Provident Fund Organisation (EPFO) Gazette Notifications.  (Rates verified November 2026.)</p>
+</div>
+<h2>How Monthly EPF Interest Accrues Across a Financial Year</h2>
+<p>Many salaried employees wonder why their <strong>EPF passbook</strong> stays flat through the year and then jumps suddenly after March. Even though EPFO credits interest once a year, it computes interest every single month using the monthly running balance at <strong>8.25% / 12 = 0.6875% per month</strong>.</p>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Monthly Basic + DA</th>
+<th scope="col">Employee EPF (12%)</th>
+<th scope="col">Employer to EPS (8.33%, Capped)</th>
+<th scope="col">Employer to EPF (Balance)</th>
+<th scope="col">Total Monthly EPF Deposit</th>
+</tr>
+<tbody>
+<tr>
+<td>₹15,000</td>
+<td>₹1,800</td>
+<td>₹1,250</td>
+<td>₹550</td>
+<td><strong>₹2,350</strong></td>
+</tr>
+<tr>
+<td>₹35,000</td>
+<td>₹4,200</td>
+<td>₹1,250</td>
+<td>₹2,950</td>
+<td><strong>₹7,150</strong></td>
+</tr>
+<tr>
+<td>₹50,000</td>
+<td>₹6,000</td>
+<td>₹1,250</td>
+<td>₹4,750</td>
+<td><strong>₹10,750</strong></td>
+</tr>
+<tr>
+<td>₹1,00,000</td>
+<td>₹12,000</td>
+<td>₹1,250</td>
+<td>₹10,750</td>
+<td><strong>₹22,750</strong></td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+</div>
+<p>Notice a key payroll rule: if your annual employee contribution crosses <strong>₹2.50 Lakh</strong> (which starts around a monthly Basic of ₹1,73,612 at 12%, or earlier if you add VPF), EPFO splits your account into a taxable bucket and a non-taxable bucket so only interest earned on contributions above ₹2.50 Lakh is taxed at your slab rate.</p>
+<h2>3 Common Mistakes When Planning EPF Returns</h2>
+<div>
+<div>
+<h3>1. The ₹2.5 Lakh Annual Employee Contribution Cap</h3>
+<p>Under Section 10(11) and 10(12), if your annual employee contribution to EPF + VPF exceeds ₹2.50 Lakh, interest on the excess amount is fully taxable at your individual income tax slab rate.</p>
+</div>
+<div>
+<h3>2. Premature Withdrawal Before 5 Years</h3>
+<p>Withdrawing your EPF before completing 5 years of continuous service across all employers triggers retroactive taxation. Both company credits and accrued interest become taxable as ordinary salary income.</p>
+</div>
+<div>
+<h3>3. Forgetting UAN Transfer on Job Switch</h3>
+<p>When switching employers, ensure your previous Member ID is transferred to your new Member ID under the same Universal Account Number (UAN) to keep your 5-year continuous service clock running. Always submit Form 13 online on the EPFO Unified Member Portal so your prior service period carries forward cleanly.</p>
+</div>
+</div>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>What is the current EPF interest rate?</h3>
+<p>The EPFO has declared an interest rate of 8.25% p.a. for recent financial years, which continues to be credited to eligible subscriber passbooks.</p>
+</div>
+<div>
+<h3>Can I contribute more than 12% to EPF?</h3>
+<p>Yes. You can opt for Voluntary Provident Fund (VPF) and contribute up to 100% of your Basic Salary + DA at the same 8.25% interest rate, though annual employee contributions above ₹2.5 Lakh attract slab-rate tax on interest.</p>
+</div>
+<div>
+<h3>Is EPF withdrawal completely tax-free at retirement?</h3>
+<p>Yes. Provided you have completed at least 5 years of service, the full accumulated EPF corpus withdrawn upon retirement (after age 58) is 100% exempt from income tax.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Employees' Provident Fund Organisation (EPFO): <a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">Official Member Portal &amp; Scheme Rules</a></li>
+<li>Ministry of Labour and Employment: <a href="https://labour.gov.in" rel="noopener noreferrer" target="_blank">Employees' Provident Funds and Miscellaneous Provisions Act, 1952</a></li>
+<li>Income Tax Department of India: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Tax Rules on PF Withdrawals (Section 10(12))</a></li>
+</ul>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/ppf-calculator">EPF vs PPF vs VPF Comparison</a>
+<a href="/epf-withdrawal-rules-25-percent-minimum-balance">EPF Withdrawal Rules Guide</a>
+<a href="/ppf-calculator">PPF Calculator</a>
+<a href="/nps-calculator">NPS Calculator</a>
+</div>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.</p>
+<p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
+</div>
+</article>
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
+<svg aria-label="Q3 Tax Year 2026-27 Government Small Savings Rates" role="img" style="width:100%; height:auto; display:block;" viewBox="0 0 600 250">
+<title>Q3 Tax Year 2026-27 Government Small Savings Rates</title><desc>Official interest rates valid until 31 Dec 2026 across SSY, SCSS, NSC, POMIS, and PPF.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">SSY / SCSS</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="20"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">8.20%</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">NSC (5-Yr)</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="319" x="170" y="62"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">7.70%</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">5-Yr POTD / KVP</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
+<rect fill="var(--chart-2)" height="20" rx="4" width="311" x="170" y="104"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">7.50%</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="160">POMIS</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
+<rect fill="var(--chart-2)" height="20" rx="4" width="307" x="170" y="146"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">7.40%</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="202">PPF (15-Yr EEE)</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="188"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="294" x="170" y="188"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="202">7.10%</text>
+</svg><figcaption>Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%).</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+</main>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
+<ul>
+<li><strong>EPFO Interest Rate &amp; Contribution Guidelines:</strong> Employees' Provident Fund Organisation, Ministry of Labour and Employment, Govt of India (<a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">epfindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Provident Fund Tax Exemption Threshold (Section 10(12) &amp; Rule 9D):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Statutory Wage Ceiling Notification:</strong> Gazette of India (EPS contribution ceiling ₹15,000/month statutory wage). Accessed: 23 November 2026.</li>
+</ul>
+</section>
+
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<section class="cs-cookie-inner">
+<p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
+<p class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</p>
+</section>
+</aside>
+<script>
+  (function() {
+    const basicInput = document.getElementById('epf-basic');
+    const basicSlider = document.getElementById('epf-basic-slider');
+    const ageInput = document.getElementById('epf-age');
+    const ageSlider = document.getElementById('epf-age-slider');
+    const balInput = document.getElementById('epf-balance');
+    const balSlider = document.getElementById('epf-balance-slider');
+    const hikeInput = document.getElementById('epf-hike');
+    const hikeSlider = document.getElementById('epf-hike-slider');
+    const rateInput = document.getElementById('epf-rate');
+    const rateSlider = document.getElementById('epf-rate-slider');
+
+    const resEmp = document.getElementById('res-epf-emp');
+    const resEmpr = document.getElementById('res-epf-empr');
+    const resInt = document.getElementById('res-epf-interest');
+    const resTot = document.getElementById('res-epf-total');
+    const schedBody = document.getElementById('epf-schedule-body');
+
+    function fmtINR(n) {
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calculate() {
+      let basic = Math.min(1000000, Math.max(5000, parseFloat(basicInput.value) || 5000));
+      const age = Math.min(57, Math.max(18, parseInt(ageInput.value, 10) || 18));
+      const initBal = Math.min(5000000, Math.max(0, parseFloat(balInput.value) || 0));
+      let currBalance = initBal;
+      const hike = Math.min(20, Math.max(0, parseFloat(hikeInput.value) || 0)) / 100;
+      const rate = Math.min(10, Math.max(7, parseFloat(rateInput.value) || 7)) / 100;
+
+      const tenure = Math.max(1, 58 - age);
+
+      let totalEmp = 0;
+      let totalEmpr = 0;
+      let html = '';
+
+      for (let y = 1; y <= tenure; y++) {
+        const empMonth = basic * 0.12;
+        const empYear = empMonth * 12;
+        // EPS is 8.33% of basic capped at Rs 1,250/mo (Rs 15,000 wage ceiling); remainder goes to EPF
+        const epsMonth = Math.min(basic * 0.0833, 1250);
+        const emprEpfMonth = empMonth - epsMonth;
+        const emprYear = emprEpfMonth * 12;
+
+        totalEmp += empYear;
+        totalEmpr += emprYear;
+
+        const monthlyDeposit = empMonth + emprEpfMonth;
+        const yearDeposit = empYear + emprYear;
+        let interestEarned = 0;
+        for (let m = 1; m <= 12; m++) {
+          currBalance += monthlyDeposit;
+          interestEarned += currBalance * (rate / 12);
+        }
+        currBalance += interestEarned;
+
+        if (y <= 15 || y === tenure) {
+          html += `<tr style="border-bottom:1px solid #f1f5f9;">
+            <td style="padding:0.6rem 1rem; font-weight:600;">Age ${age + y}</td>
+            <td style="padding:0.6rem 1rem;">${fmtINR(basic)}</td>
+            <td style="padding:0.6rem 1rem;">${fmtINR(yearDeposit)}</td>
+            <td style="padding:0.6rem 1rem; color:#059669;">+${fmtINR(interestEarned)}</td>
+            <td style="padding:0.6rem 1rem; font-weight:700;">${fmtINR(currBalance)}</td>
+          </tr>`;
+        }
+
+        basic *= (1 + hike);
+      }
+
+      const totalInterest = currBalance - totalEmp - totalEmpr - initBal;
+
+      resEmp.textContent = fmtINR(totalEmp);
+      resEmpr.textContent = fmtINR(totalEmpr);
+      resInt.textContent = fmtINR(totalInterest);
+      resTot.textContent = fmtINR(currBalance);
+      schedBody.innerHTML = html;
+    }
+
+    function sync(input, slider) {
+      input.addEventListener('input', () => { slider.value = input.value; calculate(); });
+      slider.addEventListener('input', () => { input.value = slider.value; calculate(); });
+    }
+
+    sync(basicInput, basicSlider);
+    sync(ageInput, ageSlider);
+    sync(balInput, balSlider);
+    sync(hikeInput, hikeSlider);
+    sync(rateInput, rateSlider);
+
+    calculate();
+  })();
+</script>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+{% endraw %}

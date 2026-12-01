@@ -1,0 +1,467 @@
+---json
+{
+  "layout": "layouts/calculator.njk",
+  "permalink": "/compound-interest-calculator.html",
+  "slug": "compound-interest-calculator",
+  "title": "Compound Interest Calculator India: Formula &amp; Rupee Tables",
+  "description": "Free compound interest calculator India with annual, quarterly, and monthly compounding modes, exact formulas, Rule of 72 checks, and worked INR tables.",
+  "canonical": "https://www.calculatorship.in/compound-interest-calculator",
+  "ogType": "website",
+  "ogImage": "https://www.calculatorship.in/images/og-default.jpg",
+  "robots": "index, follow",
+  "jsonLd": "",
+  "extraHead": ""
+}
+---
+{% raw %}
+<!-- HEADER -->
+
+<!-- /HEADER -->
+
+<section class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/calculators">Calculators</a></li>
+<li aria-current="page">Compound Interest Calculator</li>
+</ol>
+</nav>
+</section>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>Compound Interest Calculator India</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Master Direction - Deposit Rates on Rupee Accounts</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<p class="article-byline">
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
+<span>Published: February 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Interest Mathematics: Formula A = P(1+r/n)^(nt) &amp; Effective Annual Rate</span>
+</p>
+<p class="article-disclaimer-note">
+    Educational mathematical calculation tool only. Not personal financial or investment advice. Actual interest accruals vary based on compounding frequency (quarterly for bank FDs, annual for PPF) and applicable tax brackets. Read our full <a href="/disclaimer">disclaimer</a>.
+  </p>
+<p class="lead">
+    The Compound Interest Calculator computes the accumulated maturity amount and total interest earned using the universal formula A = P(1+r/n)^(nt), where interest earns interest over time. In India, bank Fixed Deposits (FDs) compound quarterly (n=4), raising an 8.0% nominal rate to an Effective Annual Rate (EAR) of 8.243%, while government PPF accounts compound annually (n=1) on monthly minimum balances.
+  </p>
+</section>
+<!-- Interactive Calculator Widget -->
+<div class="calc-grid">
+<div class="calc-inputs">
+<h2>Configure Investment Parameters</h2>
+<div>
+<div>
+<label for="ci-principal">Principal Amount (₹)</label>
+<input id="ci-principal" inputmode="numeric" max="10000000" min="1000" step="5000" type="number" value="100000"/>
+</div>
+<input id="ci-principal-slider" max="10000000" min="1000" step="5000" type="range" value="100000"/>
+</div>
+<div>
+<div>
+<label for="ci-rate">Annual Interest Rate (% p.a.)</label>
+<input id="ci-rate" inputmode="decimal" max="25" min="1" step="0.1" type="number" value="7.5"/>
+</div>
+<input id="ci-rate-slider" max="25" min="1" step="0.1" type="range" value="7.5"/>
+</div>
+<div>
+<div>
+<label for="ci-tenure">Investment Tenure (Years)</label>
+<input id="ci-tenure" inputmode="numeric" max="30" min="1" step="1" type="number" value="5"/>
+</div>
+<input id="ci-tenure-slider" max="30" min="1" step="1" type="range" value="5"/>
+</div>
+<div>
+<label for="ci-frequency">Compounding Frequency</label>
+<select id="ci-frequency">
+<option selected="" value="4">Quarterly (Standard Indian Bank FD)</option>
+<option value="1">Annually (PPF / Sovereign Gold Bonds)</option>
+<option value="2">Half-Yearly (Senior Citizen Savings Scheme)</option>
+<option value="12">Monthly</option>
+<option value="365">Daily</option>
+</select>
+</div>
+</div>
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Simulation Results</h3>
+<div>
+<span>Principal Invested</span>
+<span id="res-ci-principal">₹1,00,000</span>
+</div>
+<div>
+<span>Total Compound Interest</span>
+<span id="res-ci-interest">₹44,995</span>
+</div>
+<div>
+<span>Total Maturity Amount</span>
+<span id="res-ci-total">₹1,44,995</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
+      Pre-tax maturity projection based on exact compound formula.
+    </div>
+</section>
+</div>
+<!-- Year-by-Year Schedule -->
+<section>
+<h2>Year-by-Year Compound Accumulation Schedule</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Opening Balance</th>
+<th scope="col">Interest Earned (Annual)</th>
+<th scope="col">Cumulative Interest</th>
+<th scope="col">Closing Balance</th>
+</tr>
+<tbody id="ci-schedule-body">
+<!-- populated by JS -->
+</tbody>
+</th></table>
+</figure>
+</div>
+</section>
+<!-- Deep Dive Guide -->
+<article class="calc-guide-content">
+<h2>The Compound Interest Formula Explained</h2>
+<p>Compound interest is often referred to as "interest on interest." Unlike simple interest where your earnings remain constant year after year, compound interest adds your earned interest back into the principal pool at the conclusion of each conversion period.</p>
+<div>
+    A = P * (1 + r / n) ^ (n * t)
+  </div>
+<p>Where:</p>
+<ul>
+<li><strong>A:</strong> Total final maturity amount (Principal + Accumulated Interest).</li>
+<li><strong>P:</strong> Initial principal amount deposited.</li>
+<li><strong>r:</strong> Annual nominal interest rate expressed in decimal form (e.g. 7.5% = 0.075).</li>
+<li><strong>n:</strong> Number of compounding periods per year (Quarterly n=4; Annually n=1; Monthly n=12).</li>
+<li><strong>t:</strong> Total tenure in years.</li>
+</ul>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Bank Fixed Deposit with Quarterly Compounding</h3>
+<p>You deposit <strong>₹5,00,000</strong> in a 5-year bank FD at <strong>7.25% p.a.</strong> with quarterly compounding (mandated RBI standard for Indian scheduled commercial banks).</p>
+<ul>
+<li>P = ₹5,00,000, r = 0.0725, n = 4, t = 5</li>
+<li>Rate per quarter (r/n) = 0.0725 / 4 = 0.018125</li>
+<li>Total conversion periods (n*t) = 4 * 5 = 20 quarters</li>
+<li>Multiplier = (1 + 0.018125)^20 = (1.018125)^20 = 1.43166</li>
+<li>Maturity = ₹5,00,000 * 1.43166 = <strong>₹7,15,830</strong></li>
+<li>Total Compound Interest = ₹7,15,830 - ₹5,00,000 = <strong>₹2,15,830</strong></li>
+</ul>
+<p>Under simple interest, the payout would have been only ₹1,81,250. Compounding yields an extra ₹34,580 in pure interest.</p>
+</div>
+<div>
+<h3>Example 2: Sovereign Gold Bond (SGB) / Corporate Bond (10 Years)</h3>
+<p>You invest <strong>₹10,00,000</strong> in a high-rated corporate infrastructure bond paying <strong>8.50% p.a.</strong> compounding annually for 10 years.</p>
+<ul>
+<li>P = ₹10,00,000, r = 0.085, n = 1, t = 10</li>
+<li>Multiplier = (1.085)^10 = 2.26098</li>
+<li>Maturity = ₹10,00,000 * 2.26098 = <strong>₹22,60,980</strong></li>
+<li>Total Compound Interest = <strong>₹12,60,980</strong> (your interest exceeds your original deposit)</li>
+</ul>
+</div>
+<h2>Impact of Compounding Frequency on ₹10 Lakh Deposit (7.5% for 5 Years)</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Frequency (n)</th>
+<th scope="col">Maturity Amount</th>
+<th scope="col">Total Interest</th>
+<th scope="col">Effective Annual Yield</th>
+</tr>
+<tbody>
+<tr>
+<td>Annually (n=1)</td>
+<td>₹14,35,629</td>
+<td>₹4,35,629</td>
+<td>7.50%</td>
+</tr>
+<tr>
+<td>Half-Yearly (n=2)</td>
+<td>₹14,45,044</td>
+<td>₹4,45,044</td>
+<td>7.64%</td>
+</tr>
+<tr>
+<td>Quarterly (n=4 - RBI Standard)</td>
+<td>₹14,49,948</td>
+<td>₹4,49,948</td>
+<td>7.71%</td>
+</tr>
+<tr>
+<td>Monthly (n=12)</td>
+<td>₹14,53,294</td>
+<td>₹4,53,294</td>
+<td>7.76%</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+<p>Source: Reserve Bank of India Master Direction on Interest Rates on Deposits.  (Rates verified November 2026.)</p>
+</div>
+<h2>Who This Is NOT For and When It Is a Bad Idea</h2>
+<div>
+<ul>
+<li><strong>Do not apply fixed compound interest to volatile equity funds:</strong> Stocks and equity mutual funds do not compound at a fixed interest rate. Their growth fluctuates with market conditions. Use CAGR or XIRR for equities.</li>
+<li><strong>High tax bracket investors seeking wealth creation:</strong> Interest on fixed compounding instruments (FDs, corporate bonds) is added directly to your taxable income and taxed at your slab rate (up to 30% + surcharge + cess). After tax and 6% inflation, real returns on standard bank FDs are often zero or slightly negative.</li>
+</ul>
+</div>
+<h2>3 Common Mistakes When Planning Compound Interest</h2>
+<div>
+<div>
+<h3>1. Confusing Compounding Frequency with Deposit Frequency</h3>
+<p>Bank Fixed Deposits compound quarterly even if payout is cumulative at the end. PPF calculates monthly on the lowest balance between the 5th and end of the month, but compounds annually on March 31st.</p>
+</div>
+<div>
+<h3>2. Overlooking TDS under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025)</h3>
+<p>Banks deduct 10% TDS if cumulative FD interest exceeds ₹50,000 in a financial year (₹1,00,000 for senior citizens). If you fail to submit Form 15G/15H, TDS deducted directly reduces your compounding principal.</p>
+</div>
+<div>
+<h3>3. Early Premature Withdrawal Penalties</h3>
+<p>Withdrawing a cumulative FD before maturity breaks the compounding curve and triggers a penalty (typically 0.5% to 1.0% interest reduction on the run rate), drastically shrinking final payouts.</p>
+</div>
+</div>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>How often do Indian banks compound FD interest?</h3>
+<p>By RBI guidelines, Indian banks compound Fixed Deposit interest quarterly (every 3 months: March, June, September, and December). Special short-term deposits below 91 days may follow simple interest.</p>
+</div>
+<div>
+<h3>Is compound interest on PPF tax-free?</h3>
+<p>Yes. Public Provident Fund operates under the Exempt-Exempt-Exempt (EEE) tax regime where the principal, compounded interest, and maturity withdrawal are 100% tax-free under Section 10(11).</p>
+</div>
+<div>
+<h3>What is the Rule of 72?</h3>
+<p>The Rule of 72 is a mental shortcut to estimate how many years it takes for your money to double with compound interest: divide 72 by the annual interest rate. At 8% interest, your capital doubles in approximately 9 years (72 / 8 = 9).</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Master Direction - Deposit Rates on Rupee Accounts</a></li>
+<li>National Savings Institute (India Post): <a href="https://www.indiapost.gov.in" rel="noopener noreferrer" target="_blank">Small Savings Interest Rates and Compounding Rules</a></li>
+<li>Income Tax Department of India: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS on Bank Deposits</a></li>
+</ul>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/simple-interest-calculator">Simple Interest Calculator</a>
+<a href="/fd-calculator">Fixed Deposit (FD) Calculator</a>
+<a href="/ppf-calculator">PPF Calculator</a>
+<a href="/cagr-calculator">CAGR Calculator</a>
+</div>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.</p>
+<p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
+</div>
+</article>
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
+<svg aria-label="SIP Compounding Growth at ₹10,000/month (12% p.a.)" role="img" style="width:100%; height:auto; display:block;" viewBox="0 0 600 208">
+<title>SIP Compounding Growth at ₹10,000/month (12% p.a.)</title><desc>Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Year 5</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="28" x="170" y="20"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">₹8.25L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">Year 10</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="79" x="170" y="62"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">₹23.23L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">Year 15</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="172" x="170" y="104"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹50.46L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="160">Year 20</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="146"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹99.91L</text>
+</svg><figcaption>Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+</main>
+<section class="merged-section">
+<h2>Quick Reference Table</h2>
+<p>Use this reference to quickly look up doubling, tripling and quadrupling times for common Indian return scenarios:</p>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Asset / Rate</th>
+<th scope="col">Return Rate</th>
+<th scope="col">Double (÷72)</th>
+<th scope="col">Triple (÷114)</th>
+<th scope="col">Quadruple (÷144)</th>
+</tr>
+<tbody>
+<tr>
+<td>Savings Account</td>
+<td>3.5%</td>
+<td>20.6 yrs</td>
+<td>32.6 yrs</td>
+<td>41.1 yrs</td>
+</tr>
+<tr>
+<td>Bank FD</td>
+<td>7%</td>
+<td>10.3 yrs</td>
+<td>16.3 yrs</td>
+<td>20.6 yrs</td>
+</tr>
+<tr>
+<td>Large-Cap Fund</td>
+<td>10%</td>
+<td>7.2 yrs</td>
+<td>11.4 yrs</td>
+<td>14.4 yrs</td>
+</tr>
+<tr>
+<td>Diversified Equity</td>
+<td>12%</td>
+<td>6.0 yrs</td>
+<td>9.5 yrs</td>
+<td>12.0 yrs</td>
+</tr>
+<tr>
+<td>Small-Cap Fund</td>
+<td>15%</td>
+<td>4.8 yrs</td>
+<td>7.6 yrs</td>
+<td>9.6 yrs</td>
+</tr>
+<tr>
+<td>Inflation (enemy)</td>
+<td>6%</td>
+<td>12 yrs ↓</td>
+<td>19 yrs ↓</td>
+<td>24 yrs ↓</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+</div>
+<p><em>(Inflation rows show how quickly purchasing power falls, not rises.)</em></p>
+<div class="callout warn">
+<strong>Important:</strong> The Rule of The numbers 72, 114, and 144 are handy approximations, not precise ledger figures. They assume consistent, uninterrupted annual compounding and do not account for taxes, inflation, or variable returns. For accurate projections of your actual SIP or lumpsum investments, always use a dedicated calculator.
+    </div>
+</section>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
+<ul>
+<li><strong>RBI Master Directions on Interest Rates on Rupee Deposits (Quarterly Compounding):</strong> Reserve Bank of India (<a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">rbi.org.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Public Provident Fund Scheme, 2019 Interest Compounding Rules:</strong> Ministry of Finance, Govt of India (<a href="https://financialservices.gov.in" rel="noopener noreferrer" target="_blank">financialservices.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Income Tax on Interest Income (Section 56 &amp; Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+</ul>
+</section>
+
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<section class="cs-cookie-inner">
+<p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
+<p class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</p>
+</section>
+</aside>
+<script>
+  (function() {
+    const pInput = document.getElementById('ci-principal');
+    const pSlider = document.getElementById('ci-principal-slider');
+    const rInput = document.getElementById('ci-rate');
+    const rSlider = document.getElementById('ci-rate-slider');
+    const tInput = document.getElementById('ci-tenure');
+    const tSlider = document.getElementById('ci-tenure-slider');
+    const freqSelect = document.getElementById('ci-frequency');
+
+    const resP = document.getElementById('res-ci-principal');
+    const resI = document.getElementById('res-ci-interest');
+    const resT = document.getElementById('res-ci-total');
+    const scheduleBody = document.getElementById('ci-schedule-body');
+
+    function fmtINR(n) {
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calculate() {
+      const p = parseFloat(pInput.value) || 0;
+      const r = (parseFloat(rInput.value) || 0) / 100;
+      const t = parseFloat(tInput.value) || 1;
+      const n = parseInt(freqSelect.value) || 4;
+
+      if (p <= 0 || r <= 0 || t <= 0) return;
+
+      const maturity = p * Math.pow(1 + r / n, n * t);
+      const interest = maturity - p;
+
+      resP.textContent = fmtINR(p);
+      resI.textContent = fmtINR(interest);
+      resT.textContent = fmtINR(maturity);
+
+      let html = '';
+      let curr = p;
+      const wholeYears = Math.min(Math.floor(t), 30);
+      let cumInterest = 0;
+
+      for (let y = 1; y <= wholeYears; y++) {
+        const next = p * Math.pow(1 + r / n, n * y);
+        const annualInt = next - curr;
+        cumInterest += annualInt;
+        html += `<tr style="border-bottom:1px solid #f1f5f9;">
+          <td style="padding:0.6rem 1rem; font-weight:600;">Year ${y}</td>
+          <td style="padding:0.6rem 1rem;">${fmtINR(curr)}</td>
+          <td style="padding:0.6rem 1rem; color:#059669;">+${fmtINR(annualInt)}</td>
+          <td style="padding:0.6rem 1rem;">${fmtINR(cumInterest)}</td>
+          <td style="padding:0.6rem 1rem; font-weight:700;">${fmtINR(next)}</td>
+        </tr>`;
+        curr = next;
+      }
+      scheduleBody.innerHTML = html;
+    }
+
+    function sync(input, slider) {
+      input.addEventListener('input', () => { slider.value = input.value; calculate(); });
+      slider.addEventListener('input', () => { input.value = slider.value; calculate(); });
+    }
+
+    sync(pInput, pSlider);
+    sync(rInput, rSlider);
+    sync(tInput, tSlider);
+    freqSelect.addEventListener('change', calculate);
+
+    calculate();
+  })();
+</script>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+{% endraw %}

@@ -3,7 +3,9 @@ const path = require('path');
 const http = require('http');
 const { chromium } = require('playwright');
 
-const ROOT = path.resolve(__dirname, '..');
+const REPO_ROOT = path.resolve(__dirname, '..');
+const SITE_DIR = path.join(REPO_ROOT, '_site');
+const ROOT = fs.existsSync(SITE_DIR) ? SITE_DIR : REPO_ROOT;
 const BASELINE_PATH = path.join(__dirname, 'baseline.json');
 
 const MIME = {

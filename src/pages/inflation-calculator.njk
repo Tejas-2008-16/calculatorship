@@ -1,0 +1,389 @@
+---json
+{
+  "layout": "layouts/calculator.njk",
+  "permalink": "/inflation-calculator.html",
+  "slug": "inflation-calculator",
+  "title": "Inflation Calculator India: Future Cost &amp; Purchasing Power",
+  "description": "Free inflation calculator India to see how CPI inflation erodes rupee purchasing power and estimate future education, healthcare, and retirement costs.",
+  "canonical": "https://www.calculatorship.in/inflation-calculator",
+  "ogType": "website",
+  "ogImage": "https://www.calculatorship.in/images/og-default.jpg",
+  "robots": "index, follow",
+  "jsonLd": "",
+  "extraHead": ""
+}
+---
+{% raw %}
+<!-- HEADER -->
+
+<!-- /HEADER -->
+
+<section class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/calculators">Calculators</a></li>
+<li aria-current="page">Inflation Calculator</li>
+</ol>
+</nav>
+</section>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>Inflation Calculator India (CPI Purchasing Power)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Monetary Policy Framework &amp; Inflation Targeting</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<p class="article-byline">
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
+<span>Published: February 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Macroeconomic Benchmarks: MoSPI Consumer Price Index (CPI Combined)</span>
+</p>
+<p class="article-disclaimer-note">
+    Educational macroeconomic calculation tool only. Not personal financial or investment advice. Inflation metrics are based on MoSPI CPI historical releases and RBI monetary policy target bands. Read our full <a href="/disclaimer">disclaimer</a>.
+  </p>
+<p class="lead">
+    The Inflation Calculator computes how price rises erode the purchasing power of the Indian Rupee over time using the future cost formula FV = PV(1+r)^t. At an average 6% annual Consumer Price Index (CPI) inflation rate, a monthly household expenditure of ₹50,000 today will surge to ₹89,542 in 10 years and ₹1,60,357 in 20 years, eroding 44.16% of idle cash purchasing power within a single decade.
+  </p>
+</section>
+<!-- Interactive Calculator Widget -->
+<div class="calc-grid">
+<div class="calc-inputs">
+<h2>Expense &amp; Inflation Parameters</h2>
+<div>
+<div>
+<label for="inf-expense">Current Expense / Amount (₹)</label>
+<input id="inf-expense" inputmode="numeric" max="5000000" min="1000" step="1000" type="number" value="50000"/>
+</div>
+<input id="inf-expense-slider" max="5000000" min="1000" step="1000" type="range" value="50000"/>
+</div>
+<div>
+<div>
+<label for="inf-rate">Expected Annual Inflation Rate (%)</label>
+<input id="inf-rate" inputmode="decimal" max="15" min="1" step="0.25" type="number" value="6.0"/>
+</div>
+<input id="inf-rate-slider" max="15" min="1" step="0.25" type="range" value="6.0"/>
+</div>
+<div>
+<div>
+<label for="inf-tenure">Time Horizon (Years)</label>
+<input id="inf-tenure" inputmode="numeric" max="40" min="1" step="1" type="number" value="15"/>
+</div>
+<input id="inf-tenure-slider" max="40" min="1" step="1" type="range" value="15"/>
+</div>
+</div>
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Inflation Impact Overview</h3>
+<div>
+<span>Current Living Cost</span>
+<span id="res-inf-current">₹50,000</span>
+</div>
+<div>
+<span>Future Required Amount</span>
+<span id="res-inf-future">₹1,19,828</span>
+</div>
+<div>
+<span>Purchasing Power of Current ₹100</span>
+<span id="res-inf-power">₹41.73</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
+      Future cost rises by 2.40x. Real purchasing power declines by 58.27%.
+    </div>
+</section>
+</div>
+<!-- Year-by-Year Schedule -->
+<section>
+<h2>Year-by-Year Cost Escalation &amp; Rupee Erosion Schedule</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Future Equivalent Cost</th>
+<th scope="col">Cost Multiplier</th>
+<th scope="col">Purchasing Power of ₹100 Today</th>
+</tr>
+<tbody id="inf-schedule-body">
+<!-- populated by JS -->
+</tbody>
+</th></table>
+</figure>
+</div>
+</section>
+<!-- Deep Dive Guide -->
+<article class="calc-guide-content">
+<h2>The True Impact of Inflation on Indian Household Savings</h2>
+<p>Inflation functions as an invisible tax on cash savings. In India, retail inflation is measured primarily through the Consumer Price Index (CPI), published monthly by the Ministry of Statistics and Programme Implementation (MoSPI). The Reserve Bank of India (RBI) operates under a flexible inflation targeting mandate of 4.0% with a +/- 2.0% tolerance band. While keeping savings in simple fixed deposits provides psychological safety during volatile equity markets, failing to earn returns above the prevailing six percent annual consumer inflation rate silently diminishes household wealth year after year.</p>
+<p>However, personal inflation frequently exceeds headline CPI. Specific high-growth expenses (such as private schooling and college tuition inflating at 8% to 10% annually, or specialized healthcare inflating at 12% to 14% annually) erode family purchasing power far more rapidly than general food and fuel staples.</p>
+<h2>The Core Mathematical Formulas</h2>
+<div>
+    Future Cost (FV) = Present Cost (PV) * (1 + Inflation Rate) ^ Tenure<br/><br/>
+    Purchasing Power of ₹100 = 100 / (1 + Inflation Rate) ^ Tenure
+  </div>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Household Grocery &amp; Living Expenses (15 Years)</h3>
+<p>A family currently spends <strong>₹40,000/month</strong> on household utilities, groceries, and domestic upkeep. They plan their living budget 15 years ahead at <strong>6.0% annual inflation</strong>.</p>
+<ul>
+<li>Multiplier = (1 + 0.06)^15 = (1.06)^15 = 2.3966</li>
+<li>Future Required Monthly Budget = ₹40,000 * 2.3966 = <strong>₹95,864/month</strong></li>
+<li>To purchase the exact same basket of household items, the family will need nearly ₹96,000 every single month.</li>
+</ul>
+</div>
+<div>
+<h3>Example 2: Child Higher Education Funding (12 Years)</h3>
+<p>A premier 4-year engineering or management degree costs <strong>₹25,00,000</strong> today. With education inflation running at <strong>8.5% p.a.</strong>, how much will you need when your child finishes high school in 12 years?</p>
+<ul>
+<li>Multiplier = (1 + 0.085)^12 = (1.085)^12 = 2.6617</li>
+<li>Future College Fee = ₹25,00,000 * 2.6617 = <strong>₹66,54,250</strong></li>
+<li>If you only target the current ₹25 Lakh price tag, your college fund will suffer a shortfall of over ₹41.5 Lakh.</li>
+</ul>
+</div>
+<h2>Historical Asset Class Returns vs 6% Inflation in India</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Asset Class</th>
+<th scope="col">Nominal Return (Pre-Tax)</th>
+<th scope="col">Post-Tax Return (30% Slab)</th>
+<th scope="col">Real Return (After 6% Inflation)</th>
+</tr>
+<tbody>
+<tr>
+<td>Equity Mutual Funds (Nifty 50)</td>
+<td>12.0% - 13.5%</td>
+<td>~10.5% - 11.8% (12.5% LTCG)</td>
+<td>+4.5% to +5.8% (Wealth Expander)</td>
+</tr>
+<tr>
+<td>Public Provident Fund (PPF)</td>
+<td>7.1%</td>
+<td>7.1% (EEE Tax-Free)</td>
+<td>+1.1% (Capital Preserver)</td>
+</tr>
+<tr>
+<td>Bank Fixed Deposit (5 Yrs)</td>
+<td>7.25%</td>
+<td>~5.0% (Slab Rate Tax)</td>
+<td>-1.0% (Purchasing Power Loss)</td>
+</tr>
+<tr>
+<td>Savings Bank Account</td>
+<td>2.70% - 3.00%</td>
+<td>~2.1%</td>
+<td>-3.9% (Rapid Wealth Destruction)</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+<p>Source: RBI Bulletin &amp; AMFI Historical Performance Database.  (Rates verified November 2026.)</p>
+</div>
+<h2>3 Common Mistakes When Factoring Inflation</h2>
+<div>
+<div>
+<h3>1. Using Headline CPI for Specific Life Goals</h3>
+<p>Using national headline CPI (around 5% - 6%) to plan for children's higher education or medical funds creates huge shortfalls, because education and medical inflation compound at 8% to 14%.</p>
+</div>
+<div>
+<h3>2. Leaving Long-Term Capital in Bank Accounts</h3>
+<p>Keeping emergency buffers in a 3% savings account is necessary, but holding long-term retirement capital in debt FDs guarantees wealth erosion after paying slab-rate taxes.</p>
+</div>
+<div>
+<h3>3. Forgetting Lifestyle Inflation</h3>
+<p>As your income grows, your family's standard of living expands (upgrading cars, travel, dining). Total expenditure growth is Price Inflation + Lifestyle Upgrades.</p>
+</div>
+</div>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>What is the historical average inflation rate in India?</h3>
+<p>Over the past two decades, India's Consumer Price Index (CPI) inflation has averaged approximately 6.0% to 6.5% annually, with periods of higher spikes during commodity shocks.</p>
+</div>
+<div>
+<h3>How does inflation impact retirement planning?</h3>
+<p>Inflation drastically increases the total corpus needed for retirement. If you spend ₹60,000/month today and retire in 20 years, your first-year retirement spending will require roughly ₹1,92,000/month at 6% inflation.</p>
+</div>
+<div>
+<h3>Which assets protect against inflation in India?</h3>
+<p>Equities (mutual funds and index ETFs) have historically been the most effective asset class for delivering post-tax returns that outpace inflation over 7+ year horizons, followed by physical gold and commercial real estate.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Reserve Bank of India (RBI): <a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">Monetary Policy Framework &amp; Inflation Targeting</a></li>
+<li>Ministry of Statistics and Programme Implementation (MoSPI): <a href="https://www.mospi.gov.in" rel="noopener noreferrer" target="_blank">Monthly Consumer Price Index (CPI) Data</a></li>
+</ul>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/salary-hike-calculator">Salary Hike Calculator (Real Inflation Check)</a>
+<a href="/inflation-calculator">Inflation Impact Guide</a>
+<a href="/step-up">Step-Up SIP Calculator</a>
+<a href="/retirement-planning-india">Retirement Planning Guide</a>
+</div>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.</p>
+<p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
+</div>
+</article>
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
+<svg aria-label="SIP Compounding Growth at ₹10,000/month (12% p.a.)" role="img" style="width:100%; height:auto; display:block;" viewBox="0 0 600 208">
+<title>SIP Compounding Growth at ₹10,000/month (12% p.a.)</title><desc>Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Year 5</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="28" x="170" y="20"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">₹8.25L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">Year 10</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="79" x="170" y="62"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">₹23.23L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">Year 15</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="172" x="170" y="104"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹50.46L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="160">Year 20</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="146"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹99.91L</text>
+</svg><figcaption>Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+</main>
+<section class="merged-section">
+<h2>The Purchasing Power Destruction Table: ₹1 Lakh at 6% Inflation</h2>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Year</th>
+<th scope="col">Nominal Value (Savings)</th>
+<th scope="col">Real Purchasing Power</th>
+<th scope="col">Purchasing Power Lost</th>
+</tr>
+<tbody>
+<tr><td>Today (Year 0)</td><td>₹1,00,000</td><td>₹1,00,000</td><td> - </td></tr>
+<tr><td>Year 5</td><td>₹1,00,000</td><td>₹74,726</td><td>-25.3%</td></tr>
+<tr><td>Year 10</td><td>₹1,00,000</td><td>₹55,839</td><td>-44.2%</td></tr>
+<tr><td>Year 15</td><td>₹1,00,000</td><td>₹41,727</td><td>-58.3%</td></tr>
+<tr><td>Year 20</td><td>₹1,00,000</td><td>₹31,180</td><td>-68.8%</td></tr>
+</tbody>
+</th></table>
+</figure>
+</div>
+</section>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
+<ul>
+<li><strong>Consumer Price Index (CPI Combined, Base 2012=100):</strong> Ministry of Statistics and Programme Implementation (MoSPI) (<a href="https://www.mospi.gov.in" rel="noopener noreferrer" target="_blank">mospi.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Monetary Policy Framework &amp; 4% Inflation Target:</strong> Reserve Bank of India (<a href="https://www.rbi.org.in" rel="noopener noreferrer" target="_blank">rbi.org.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Cost Inflation Index (CII) Notifications:</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+</ul>
+</section>
+
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<section class="cs-cookie-inner">
+<p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
+<p class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</p>
+</section>
+</aside>
+<script>
+  (function() {
+    const expInput = document.getElementById('inf-expense');
+    const expSlider = document.getElementById('inf-expense-slider');
+    const rateInput = document.getElementById('inf-rate');
+    const rateSlider = document.getElementById('inf-rate-slider');
+    const tenInput = document.getElementById('inf-tenure');
+    const tenSlider = document.getElementById('inf-tenure-slider');
+
+    const resCur = document.getElementById('res-inf-current');
+    const resFut = document.getElementById('res-inf-future');
+    const resPow = document.getElementById('res-inf-power');
+    const schedBody = document.getElementById('inf-schedule-body');
+
+    function fmtINR(n) {
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calculate() {
+      const pv = parseFloat(expInput.value) || 0;
+      const r = (parseFloat(rateInput.value) || 0) / 100;
+      const t = parseFloat(tenInput.value) || 1;
+
+      if (pv <= 0 || r <= 0 || t <= 0) return;
+
+      const fv = pv * Math.pow(1 + r, t);
+      const power100 = 100 / Math.pow(1 + r, t);
+
+      resCur.textContent = fmtINR(pv);
+      resFut.textContent = fmtINR(fv);
+      resPow.textContent = '₹' + power100.toFixed(2);
+
+      let html = '';
+      const wholeYears = Math.min(Math.floor(t), 30);
+
+      for (let y = 1; y <= wholeYears; y++) {
+        const yearCost = pv * Math.pow(1 + r, y);
+        const mult = Math.pow(1 + r, y).toFixed(2) + 'x';
+        const yearPower = (100 / Math.pow(1 + r, y)).toFixed(2);
+
+        html += `<tr style="border-bottom:1px solid #f1f5f9;">
+          <td style="padding:0.6rem 1rem; font-weight:600;">Year ${y}</td>
+          <td style="padding:0.6rem 1rem; font-weight:700; color:#dc2626;">${fmtINR(yearCost)}</td>
+          <td style="padding:0.6rem 1rem;">${mult}</td>
+          <td style="padding:0.6rem 1rem; font-weight:600; color:#006B47;">₹${yearPower}</td>
+        </tr>`;
+      }
+      schedBody.innerHTML = html;
+    }
+
+    function sync(input, slider) {
+      input.addEventListener('input', () => { slider.value = input.value; calculate(); });
+      slider.addEventListener('input', () => { input.value = slider.value; calculate(); });
+    }
+
+    sync(expInput, expSlider);
+    sync(rateInput, rateSlider);
+    sync(tenInput, tenSlider);
+
+    calculate();
+  })();
+</script>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+{% endraw %}
