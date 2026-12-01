@@ -43,38 +43,56 @@
 :root {
   color-scheme: light;
 
-  /* Colours */
-  --bg: #F1F5F4;
+  /* Colours — Original Calculatorship Green & White Palette */
+  --bg: #F6F8F6;
+  --bg-page: #F6F8F6;
   --surface: #FFFFFF;
-  --surface-muted: #F8FAFC;
-  --border: #E2E8F0;
+  --bg-card: #FFFFFF;
+  --surface-muted: #F8FAF9;
+  --bg-elevated: #F8FAF9;
+  --bg-hover: #EFF4F1;
+  --border: #DFE6E2;
+  --border-soft: #DFE6E2;
+  --border-color: #D8E0DC;
+  --border-medium: #C4D0C9;
   --ink: #0F172A;
-  --ink-soft: #475569;
-  --ink-faint: #566579;
-  --green: #047857;
-  --green-strong: #065F46;
-  --mint: #10D9A0;
-  --mint-tint: #E3F6EE;
-  --notice-bg: #FEF9E7;
+  --text-primary: #0F172A;
+  --ink-soft: #2B3A4E;
+  --text-secondary: #2B3A4E;
+  --ink-faint: #526275;
+  --text-muted: #526275;
+  --green: #009B72;
+  --emerald: #009B72;
+  --green-strong: #006B47;
+  --emerald-dark: #006B47;
+  --color-primary: #006B47;
+  --brand: #006B47;
+  --mint: #009B72;
+  --mint-tint: #ECF6F1;
+  --emerald-soft: #ECF6F1;
+  --emerald-border: #BBDCCB;
+  --notice-bg: #FFFBEB;
   --notice-border: #F59E0B;
-  --notice-ink: #7C2D12;
+  --notice-ink: #92400E;
   --cat-blue: #1D4ED8;
-  --cat-green: #16A34A;
+  --cat-green: #006B47;
   --cat-sky: #0284C7;
   --cat-amber: #D97706;
   --night: #0B1120;
   --night-soft: #0F172A;
   --night-line: #1E293B;
   --night-ink: #94A3B8;
-  --link-on-night: #38BDF8;
+  --link-on-night: #00E6A8;
 
   /* Radii & Shadows */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-pill: 999px;
-  --shadow-card: 0 8px 30px rgba(15, 23, 42, 0.06);
-  --shadow-pop: 0 16px 40px rgba(15, 23, 42, 0.14);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-card: 0 4px 12px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-pop: 0 12px 28px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.03);
 
   /* Typography */
   --font-sans: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
