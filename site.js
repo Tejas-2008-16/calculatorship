@@ -67,6 +67,36 @@
   var storedConsent = null;
   try { storedConsent = localStorage.getItem('calc_consent'); } catch (e) {}
 
+    // Phase 4: Enhance consent-banner into compact dialog with Customize preferences
+  if (banner && !banner.querySelector('.v3-consent-head')) {
+    banner.innerHTML =
+      '<div class="v3-consent-head">Cookie &amp; Privacy Preferences</div>' +
+      '<p class="v3-consent-body">We use necessary cookies for core site functionality, and optional cookies for analytics and advertising. Read our <a href="/privacy">Privacy Policy</a> and <a href="/cookies">Cookie Policy</a>.</p>' +
+      '<div class="v3-consent-prefs" id="v3-consent-prefs">' +
+        '<div class="v3-pref-row"><span><strong>Necessary</strong> (Core site &amp; consent state)</span><span>Always active</span></div>' +
+        '<label class="v3-pref-row"><input type="checkbox" id="v3-pref-opt"> <span><strong>Analytics &amp; Advertising</strong> (Optional)</span></label>' +
+      '</div>' +
+      '<div class="consent-actions">' +
+        '<button type="button" id="consent-customize">Customize</button>' +
+        '<button type="button" id="consent-decline" class="btn btn-secondary btn-sm">Reject optional</button>' +
+        '<button type="button" id="consent-accept" class="btn btn-primary btn-sm">Accept all</button>' +
+      '</div>';
+    acceptBtn = document.getElementById('consent-accept');
+    declineBtn = document.getElementById('consent-decline');
+    var custBtn = document.getElementById('consent-customize');
+    var prefsBox = document.getElementById('v3-consent-prefs');
+    var optCheck = document.getElementById('v3-pref-opt');
+    if (custBtn && prefsBox) {
+      custBtn.addEventListener('click', function () {
+        var open = prefsBox.classList.toggle('is-open');
+        if (open && acceptBtn) {
+          acceptBtn.textContent = 'Save preferences';
+          acceptBtn.onclick = function () { setConsent(!!(optCheck && optCheck.checked)); };
+        }
+      });
+    }
+  }
+
   if (banner && !storedConsent) {
     banner.removeAttribute('hidden');
   }

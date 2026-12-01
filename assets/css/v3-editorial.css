@@ -662,3 +662,112 @@
     padding: 22px 16px !important;
   }
 }
+
+
+/* Phase 4: Refined Category Buttons & Centered Cookie Consent Dialog */
+.v3-cat-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px !important;
+  border-radius: 9999px !important;
+  border: 1px solid #D8E0DC !important;
+  background: #FFFFFF !important;
+  color: #2B3A4E !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+}
+
+.v3-cat-btn:hover {
+  background: #EFF4F1 !important;
+  border-color: #BBDCCB !important;
+  color: #0F172A !important;
+}
+
+.v3-cat-btn.active {
+  background: #006B47 !important;
+  border-color: #006B47 !important;
+  color: #FFFFFF !important;
+}
+
+/* Centered Compact Cookie Consent Dialog */
+.consent-banner {
+  position: fixed !important;
+  bottom: 20px !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  width: min(600px, calc(100vw - 24px)) !important;
+  max-width: 600px !important;
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #DFE6E2 !important;
+  border-top: 1px solid #DFE6E2 !important;
+  border-radius: 12px !important;
+  padding: 20px 22px !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+  z-index: 1000 !important;
+}
+
+.consent-banner[hidden] {
+  display: none !important;
+}
+
+.v3-consent-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+}
+
+.v3-consent-body {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #2B3A4E;
+  margin: 0;
+}
+
+.v3-consent-prefs {
+  border-top: 1px solid #DFE6E2;
+  padding-top: 12px;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.v3-consent-prefs.is-open {
+  display: flex;
+}
+
+.v3-pref-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: #2B3A4E;
+}
+
+.consent-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  justify-content: flex-end !important;
+}
+
+#consent-customize {
+  background: transparent !important;
+  color: #2B3A4E !important;
+  border: 1px solid transparent !important;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 8px 10px;
+}
