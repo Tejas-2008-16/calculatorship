@@ -61,6 +61,31 @@
   ],
   "redirects": [
     {
+      "source": "/income-tax-calculator",
+      "destination": "/?calc=tax#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/fd-calculator",
+      "destination": "/?calc=fd#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/emi-calculator",
+      "destination": "/?calc=emi#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/lumpsum",
+      "destination": "/?calc=lumpsum#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/sip",
+      "destination": "/?calc=sip#home-calc-widget",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
