@@ -112,3 +112,162 @@
     });
   }
 })();
+
+/* === Calculatorship v3 UI Controller (Dark Mode, Mega Menu, Search, Drawer, Motion) === */
+(function () {
+  // 1. Dark Mode Toggle
+  var themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    var syncThemeAria = function () {
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    };
+    syncThemeAria();
+    themeBtn.addEventListener('click', function () {
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('cs-theme', next); } catch (e) {}
+      syncThemeAria();
+    });
+  }
+
+  // 2. Mega Menu
+  var megaTriggers = document.querySelectorAll('.nav-trigger');
+  var closeAllMegas = function () {
+    megaTriggers.forEach(function (btn) {
+      btn.setAttribute('aria-expanded', 'false');
+      var id = btn.getAttribute('aria-controls');
+      var panel = id && document.getElementById(id);
+      if (panel) panel.hidden = true;
+    });
+  };
+  megaTriggers.forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      closeAllMegas();
+      if (!expanded) {
+        btn.setAttribute('aria-expanded', 'true');
+        var panel = document.getElementById(btn.getAttribute('aria-controls'));
+        if (panel) panel.hidden = false;
+      }
+    });
+  });
+  document.addEventListener('click', closeAllMegas);
+
+  // 3. Search Modal (/ or Ctrl+K)
+  var searchModal = document.getElementById('search-modal');
+  var searchInput = document.getElementById('search-input');
+  var searchResults = document.getElementById('search-results');
+  var searchOpenBtn = document.getElementById('search-open-btn');
+  var searchCloseBtn = document.getElementById('search-close-btn');
+  var searchBackdrop = document.getElementById('search-backdrop');
+  var searchIndex = null;
+
+  var renderResults = function (q) {
+    if (!searchResults || !searchIndex) return;
+    var term = (q || '').trim().toLowerCase();
+    var matches = term
+      ? searchIndex.filter(function (item) {
+          return (
+            item.title.toLowerCase().indexOf(term) !== -1 ||
+            item.category.toLowerCase().indexOf(term) !== -1 ||
+            item.description.toLowerCase().indexOf(term) !== -1
+          );
+        })
+      : searchIndex.slice(0, 8);
+    matches = matches.slice(0, 10);
+    if (matches.length === 0) {
+      searchResults.innerHTML = '<p class="search-empty">No matching calculators or guides found.</p>';
+      return;
+    }
+    searchResults.innerHTML = matches
+      .map(function (m) {
+        return (
+          '<a class="search-hit" href="' + m.slug + '" role="option">' +
+          '<span class="search-hit-cat">' + m.category + '</span>' +
+          '<span class="search-hit-title">' + m.title + '</span>' +
+          '</a>'
+        );
+      })
+      .join('');
+  };
+
+  var openSearch = function () {
+    if (!searchModal) return;
+    searchModal.hidden = false;
+    if (searchInput) {
+      searchInput.value = '';
+      searchInput.focus();
+    }
+    if (!searchIndex) {
+      fetch('/search-index.json')
+        .then(function (r) { return r.json(); })
+        .then(function (data) { searchIndex = data; renderResults(''); })
+        .catch(function () {});
+    } else {
+      renderResults('');
+    }
+  };
+  var closeSearch = function () {
+    if (searchModal) searchModal.hidden = true;
+  };
+  if (searchOpenBtn) searchOpenBtn.addEventListener('click', openSearch);
+  if (searchCloseBtn) searchCloseBtn.addEventListener('click', closeSearch);
+  if (searchBackdrop) searchBackdrop.addEventListener('click', closeSearch);
+  if (searchInput) {
+    searchInput.addEventListener('input', function () { renderResults(searchInput.value); });
+  }
+
+  // 4. Mobile Drawer with Focus Trap & Escape
+  var drawer = document.getElementById('mobile-drawer');
+  var drawerOpen = document.getElementById('mobile-menu-open');
+  var drawerClose = document.getElementById('mobile-menu-close');
+  var drawerBackdrop = document.getElementById('drawer-backdrop');
+  var closeDrawer = function () {
+    if (!drawer) return;
+    drawer.hidden = true;
+    if (drawerOpen) {
+      drawerOpen.setAttribute('aria-expanded', 'false');
+      drawerOpen.focus();
+    }
+  };
+  if (drawerOpen && drawer) {
+    drawerOpen.addEventListener('click', function () {
+      drawer.hidden = false;
+      drawerOpen.setAttribute('aria-expanded', 'true');
+      if (drawerClose) drawerClose.focus();
+    });
+  }
+  if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+  if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeAllMegas();
+      closeSearch();
+      closeDrawer();
+    }
+    if ((e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+      e.preventDefault();
+      openSearch();
+    }
+  });
+
+  // 5. Subtle Section Reveals (respects prefers-reduced-motion)
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+  }
+})();

@@ -7,6 +7,7 @@ module.exports = function (eleventyConfig) {
     "ads.txt",
     "robots.txt",
     "sitemap.xml",
+    "search-index.json",
     "fonts",
     "favicon.ico",
     "favicon.svg",
