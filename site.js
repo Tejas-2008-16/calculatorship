@@ -152,3 +152,14 @@
     });
   }
 })();
+
+
+// Phase 8: Support ?calc=sip|lumpsum|emi|fd|tax deep-linking on homepage
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var c = params.get('calc');
+  if (c) {
+    var btn = document.querySelector('#home-calc-widget .calc-tab[data-tab="' + c + '"]');
+    if (btn) btn.click();
+  }
+})();
