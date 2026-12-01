@@ -1,0 +1,101 @@
+Mutual Fund Categories in India: SEBI Classification Guide Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP Mutual Fund Categories in India: SEBI Classification Guide
+Understand SEBI's mutual fund categories in India—equity, debt, hybrid, solution-oriented, and index funds—with risk levels, taxation, and examples.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 10 min read
+SEBI classifies all Indian mutual funds into five broad groups : Equity, Debt, Hybrid, Solution-Oriented, and Other schemes (Index Funds and ETFs). Under SEBI's categorisation rules, every fund house must follow strict portfolio mandates for each label—so a "Large Cap Fund" from two different AMCs follows the exact same 80% top-100-stock rule. Choosing the right category starts with matching your time horizon to the asset class.
+1. Equity Mutual Funds (5+ Year Horizon)
+Equity funds invest at least 65% of their portfolio in shares of listed companies. They carry higher short-term volatility but offer the strongest inflation-beating potential over 5 to 10+ years.
+Category SEBI Mandate Best Suited For
+Large Cap 80%+ in top 100 companies Core stability with moderate equity risk
+Mid Cap 65%+ in 101st–250th companies Higher growth; 7+ year horizon
+Small Cap 65%+ in 251st+ companies Aggressive growth; high volatility
+Flexi Cap 65%+ in equity across any cap All-weather core equity allocation
+ELSS 80%+ in equity; 3-year lock-in Tax saving under Old Regime Section 80C
+If you want a deeper look at flexible equity mandates, read our flexi cap fund guide for beginners . For tax-saving equity, note that ELSS deductions apply only under the Old Tax Regime.
+2. Debt Mutual Funds (0–3 Year Horizon)
+Debt funds invest in fixed-income instruments such as government securities, treasury bills, commercial paper, and corporate bonds. SEBI defines 16 debt categories primarily by Macaulay duration (how sensitive the bond portfolio is to interest rate changes) and credit quality.
+Overnight & Liquid Funds: Invest in securities maturing in 1 day to 91 days. Suitable for parking an emergency fund or short-term cash.
+Short Duration Funds: Portfolio duration of 1 to 3 years. Better suited than FDs when you need partial liquidity without premature-withdrawal penalties.
+Corporate Bond & Gilt Funds: Corporate Bond funds hold at least 80% in AA+ and above rated bonds; Gilt funds hold at least 80% in government securities (zero credit risk, higher interest-rate sensitivity).
+For units purchased since April 2023, debt scheme profits are added to your annual income and taxed at your marginal slab, regardless of how long you hold them. See our mutual fund taxation guide for full rules.
+3. Hybrid, Solution-Oriented & Other Schemes
+Hybrid funds mix equity and debt in one portfolio. Aggressive Hybrid funds hold 65%–80% equity (qualifying for equity taxation), while Conservative Hybrid funds hold 75%–90% debt. Balanced Advantage Funds (BAFs) dynamically shift between equity and debt based on market valuations.
+Solution-Oriented schemes include Retirement Funds and Children's Funds, both carrying a mandatory 5-year lock-in (or until retirement/majority). Other schemes cover Index Funds, Exchange-Traded Funds (ETFs), and Fund of Funds (FoFs) that passively track indices like the Nifty 50 or Sensex at low expense ratios. Index funds are especially useful for investors who want market returns without worrying about fund-manager underperformance or style drift.
+Worked Example: Building a 3-Fund Portfolio
+Suppose you invest ₹25,000 per month via SIP for 10 years (total invested: ₹30,00,000) split across three SEBI categories:
+Total invested: Rs 30.0 lakh. Illustrative 10-year corpus: Rs 53.5 lakh. 50% in Nifty 50 Index Fund (₹12,500/month): At an illustrative 11% CAGR, 10-year corpus = ₹2,737,341.
+30% in Flexi Cap Fund (₹7,500/month): At an illustrative 12% CAGR, 10-year corpus = ₹1,742,543.
+20% in Short Duration Debt Fund (₹5,000/month): At an illustrative 7% CAGR, 10-year corpus = ₹870,472.
+Combined illustrative corpus after 10 years: ₹5,350,356 . You can model different monthly amounts and return rates using the Calculatorship compound interest tool.
+How to Pick the Right Category
+Match your investment horizon and risk tolerance to the right SEBI category before looking at past returns:
+Under 1 year: Stick to Overnight or Liquid funds—never equity.
+1 to 3 years: Short Duration Debt or Conservative Hybrid funds.
+3 to 5 years: Aggressive Hybrid or Balanced Advantage funds.
+5+ years: Nifty 50 Index Fund or Flexi Cap Fund as your core, adding Mid/Small Cap only if you can tolerate 30%–40% drawdowns.
+Three Common Category Mistakes
+Buying 5 funds in the same category: Holding three different Large Cap funds does not diversify your portfolio—it just duplicates the same top 50 stocks while increasing tracking complexity.
+Using Small Cap funds for 2-year goals: Small Cap funds can fall 40% in a bad year. Never put short-term money into high-beta equity categories.
+Ignoring Direct vs Regular plans: Every SEBI category is offered in both Direct (lower expense ratio) and Regular (commission-paying) plans. Always verify the plan type before starting a SIP.
+Official Sources & References
+Securities and Exchange Board of India (SEBI) — Circular on Categorization and Rationalization of Mutual Fund Schemes.
+Association of Mutual Funds in India (AMFI) — Official scheme categories, NAVs, and investor education.
+Reserve Bank of India (RBI) — Interest rate policy impacting debt fund yields and duration risk.
+Note: Mutual fund investments are subject to market risks. Illustrative CAGR figures above are mathematical examples, not guaranteed returns. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Mutual Fund Categories in India: SEBI Classification Guide" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+1. Equity Mutual Funds (5+ Year Horizon)
+2. Debt Mutual Funds (0–3 Year Horizon)
+3. Hybrid, Solution-Oriented & Other Schemes
+Worked Example: Building a 3-Fund Portfolio
+How to Pick the Right Category
+Three Common Category Mistakes
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

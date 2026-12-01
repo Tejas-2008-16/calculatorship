@@ -1,0 +1,177 @@
+Income Tax Calculator India FY 2026-27: Old vs New Regime Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to calculator Home
+Calculators
+Income Tax Calculator (Old vs New Regime)
+Income Tax Calculator (Old vs New Regime)
+Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: Income Tax Department: Section 115BAC Slabs & Allowances ). Last verified: 2026-11-30.
+Written by Tejas Waghmare Last reviewed: 23 November 2026 Reading time: 9 min
+Educational calculation tool only. Not tax or legal advice. Final assessment and return filing must be completed on the official Income Tax Department e-Filing portal according to applicable Finance Acts and CBDT circulars. Read our full disclaimer .
+SIP Calculator Step-Up SIP Lumpsum Goal Planner SGB Calculator Cumulative FD FD Calculator PPF EPF Tax FY 26-27 Loan EMI 50/30/20 Budget All 31 Tools
+Enter Your Figures
+Gross Annual Salary / Income ₹
+Section 80C (old Act) / Section 123 (Income-tax Act, 2025) (PPF, EPF, ELSS - Max ₹1.5L) ₹
+Section 80D (Health Insurance Premium) ₹
+HRA / Home Loan Interest (Sec 24b) ₹
+Tax Regime Comparison
+New Regime Tax (₹75k Std Ded) ₹97,500
+Old Regime Tax (With Deductions) ₹1,40,400
+Optimal Regime Recommendation New Regime saves ₹42,900
+New: 41%
+Old: 59%
+Copy result summary Print / Save PDF
+Calculated for FY 2026-27 (AY 2027-28) including 4% Health & Education Cess and applicable Section 87A rebates.
+Detailed Old vs New Regime Tax Breakdown
+Side-by-side computation of gross income, allowable deductions, taxable income, slab tax, and cess.
+Component New Tax Regime (Sec 115BAC) Old Tax Regime
+What is the Difference Between Old vs New Tax Regime?: A Complete Guide for Indian Taxpayers (FY 2026-27)
+In India, taxpayers have the legal choice to compute their personal income tax liability under two distinct regulatory regimes: the Old Tax Regime and the New Tax Regime (Section 115BAC) . India's New Tax Regime operates as the default system, designed to simplify filing by offering significantly lower income tax slab rates in exchange for eliminating most traditional itemized deductions and exemptions.
+Under the revised New Tax Regime for FY 2026-27 (AY 2027-28) , salaried individuals receive an enhanced Standard Deduction of ₹75,000 (up from ₹50,000) and a generous tax rebate under Section 87A for taxable incomes up to ₹12,00,000 (plus marginal relief above ₹12 Lakh). This means a resident salaried employee earning up to ₹12,75,000 pays zero income tax (₹0) under the New Regime without investing a single rupee in insurance policies, PPF, or ELSS funds.
+On the other hand, the Old Tax Regime has higher slab rates (reaching the top 30% rate on income above ₹10 Lakh), but allows taxpayers to claim extensive deductions: Section 80C (old Act) / Section 123 (Income-tax Act, 2025) (up to ₹1.5 Lakh), Section 80D (health insurance up to ₹25,000 to ₹1,00,000), Section 24(b) (home loan interest up to ₹2 Lakh for self-occupied properties), House Rent Allowance (HRA under Section 10(13A)), and Leave Travel Allowance (LTA). For taxpayers who pay substantial home loan EMIs and high rent, the Old Regime can still deliver superior tax savings.
+Which regime wins depends strictly on your eligible Old Regime deductions relative to the higher New Regime tax brackets. Our calculator evaluates both sides to find your exact breakeven point.
+How to Use This Income Tax Calculator: Step-by-Step Walkthrough
+Follow these steps to compare your tax obligations under both regimes:
+Enter Gross Annual Income (₹): Input your total annual gross salary or business earnings (e.g. ₹8,00,000, ₹15,00,000, or ₹25,00,000).
+Enter Section 80C (old Act) / Section 123 (Income-tax Act, 2025) Deductions (₹): Input your investments in EPF, PPF, ELSS mutual funds, life insurance premiums, and home loan principal (maximum statutory cap is ₹1,50,000).
+Enter Section 80D Medical Insurance (₹): Enter medical health insurance premiums paid for yourself, family, and senior citizen parents (typically ₹25,000 to ₹75,000).
+Enter HRA Exemption or Home Loan Interest (₹): Enter your eligible House Rent Allowance exemption (Section 10(13A)) or self-occupied home loan interest paid (Section 24(b) capped at ₹2,00,000).
+Review Side-by-Side Tax Comparison & Recommendation: The calculator computes your exact tax under both regimes (including 4% cess and Section 87A rebate) and clearly highlights which regime saves you more money.
+The Math Behind the Calculator: Slabs & Rebates Explained
+The mathematical computation follows the official slab structures notified by the Central Board of Direct Taxes (CBDT) for FY 2026-27:
+1. New Tax Regime Slabs (Section 115BAC): Default
+Standard Deduction for Salaried / Pensioners: ₹75,000
+₹0 to ₹4,00,000: NIL (0%)
+₹4,00,001 to ₹8,00,000: 5%
+₹8,00,001 to ₹12,00,000: 10%
+₹12,00,001 to ₹16,00,000: 15%
+₹16,00,001 to ₹20,00,000: 20%
+₹20,00,001 to ₹24,00,000: 25%
+Above ₹24,00,000: 30%
+Section 87A Rebate & Marginal Relief: Full tax rebate up to ₹60,000 if taxable income does not exceed ₹12,00,000 (zero tax up to ₹12,75,000 gross salary), with marginal relief just above ₹12,00,000.
+2. Old Tax Regime Slabs
+Standard Deduction for Salaried: ₹50,000
+₹0 to ₹2,50,000: NIL (0%)
+₹2,50,001 to ₹5,00,000: 5%
+₹5,00,001 to ₹10,00,000: 20%
+Above ₹10,00,000: 30%
+Section 87A Rebate: Full tax rebate up to ₹12,500 if taxable income does not exceed ₹5,00,000.
+Step-by-Step Worked Mathematical Example in Indian Rupees
+Let us compare a salaried individual with a Gross Salary of ₹15,00,000 with ₹1.5L (80C) , ₹25k (80D) , and ₹2.0L (Home Loan Interest Sec 24b) :
+Under New Tax Regime:
+Gross Salary = ₹15,00,000 | Standard Deduction = -₹75,000 | Taxable Income = ₹14,25,000
+₹0 to ₹4,00,000 = ₹0
+₹4,00,001 to ₹8,00,000 (₹4L @ 5%) = ₹20,000
+₹8,00,001 to ₹12,00,000 (₹4L @ 10%) = ₹40,000
+₹12,00,001 to ₹14,25,000 (₹2.25L @ 15%) = ₹33,750
+Base Tax = ₹93,750 | Plus 4% Cess (₹3,750) = ₹97,500 Total Tax
+Under Old Tax Regime:
+Gross Salary = ₹15,00,000
+Total Deductions = Standard Ded (₹50k) + 80C (₹1.5L) + 80D (₹25k) + Sec 24b (₹2.0L) = -₹4,25,000
+Taxable Income = ₹15,00,000 - ₹4,25,000 = ₹10,75,000
+₹0 to ₹2.5L = ₹0 | ₹2.5L to ₹5L (5%) = ₹12,500 | ₹5L to ₹10L (20%) = ₹1,00,000 | ₹10L to ₹10.75L (30%) = ₹22,500
+Base Tax = ₹1,35,000 | Plus 4% Cess (₹5,400) = ₹1,40,400 Total Tax
+Result: Even with ₹4.25 Lakh in deductions, the New Tax Regime saves ₹42,900 in hard cash under FY 2026-27 slabs!
+Illustrative Indian Tax Scenarios (Not Real People)
+: These hypothetical salary profiles show how taxpayers across different deduction levels compare both regimes for FY 2026-27:
+Scenario 1: Entry-Level Engineer (an investor — ₹10,00,000 Gross)
+: Suppose an investor earns ₹10,00,000 gross salary and claims no extra deductions beyond basic standard deduction.
+New Regime Computation (FY 2026-27): Gross ₹10.00L minus ₹75,000 Standard Deduction = ₹9,25,000 Taxable (slab tax ₹32,500 reduced 100% to ₹0 Tax by the ₹60,000 Section 87A rebate).
+Old Regime Computation: ₹9,50,000 taxable equals ₹1,06,600 total tax (including 4% cess).
+Verdict: New Regime saves an investor ₹1,06,600 without requiring any tax-saving lock-ins.
+Scenario 2: Homeowner With Heavy Deductions (a salaried employee — ₹18,00,000 Gross)
+: Suppose a salaried employee claims ₹50k Std Ded + ₹1.5L (80C) + ₹50k (80D) + ₹2L (Home Loan Interest Sec 24b) + ₹2.5L (HRA) = Total deductions of ₹7,00,000 (₹11,00,000 Old taxable).
+Comparison (FY 2026-27): New Regime Tax (₹17.25L taxable) = ₹1,50,800 vs Old Regime Tax = ₹1,48,200 (whereas with ₹5.5L deductions, Old tax rises to ₹1,95,000).
+Verdict: Deductions only pay off above ~₹7 Lakh total deductions at this income; here, the Old Regime saves a salaried employee ₹2,600 .
+Scenario 3: Senior Executive (an earner — ₹30,00,000 Gross)
+: Suppose an earner earns ₹30 Lakh and claims ₹2.5 Lakh total Old Regime deductions (₹1.5L 80C + ₹50k 80D + ₹50k Std Ded).
+Comparison (FY 2026-27): New Regime Tax (₹29.25L taxable) = ₹4,75,800 vs Old Regime Tax (₹27.50L taxable) = ₹6,63,000.
+Verdict: The New Regime saves an earner ₹1,87,200 in taxes while removing investment-proof documentation.
+Key Things to Know: Regulations, Deductions & Surcharges for Indian Taxpayers
+Important statutory rules to consider when filing your Income Tax Return (ITR):
+Breakeven Deduction Benchmark: For an income of ₹15 Lakh in FY 2026-27, total Old Regime deductions (Standard Deduction + 80C + 80D + HRA/Home Loan) must reach approximately ₹5,93,750 (~₹5.94 Lakh) to match the ₹97,500 New Regime tax. Below that threshold, the New Regime stays ahead mathematically.
+Employer NPS Benefit (Section 80CCD(2)): Employer contributions to NPS under Section 80CCD(2) are deductible up to 14% of Basic + DA under the New Tax Regime (for both government and private-sector employees following Finance (No. 2) Act, 2024) and up to 10% for private-sector employees (14% for government) under the Old Tax Regime . NPS contributions represent one of the very few itemized deductions retained under Section 115BAC.
+Switching Regimes Rules (Form 10-IEA): Salaried individuals with no business income can switch regimes freely every year directly in their ITR form. Freelancers, consultants, and business owners filing ITR-3 or ITR-4 must file Form 10-IEA to opt out of the New Regime and can switch back to the New Regime only once.
+Surcharge Rates on High Incomes: For super-high earners (taxable income exceeding ₹5 Crore), the highest surcharge rate under the New Tax Regime is capped at 25% (reducing the maximum effective tax rate from 42.74% down to 39%), whereas under the Old Regime, the surcharge reaches up to 37%.
+Common Mistakes Indian Taxpayers Make
+Avoid these costly tax filing blunders:
+Assuming the New Regime is Automatically Worse: Many taxpayers blindly stick to the Old Regime out of habit, buying unnecessary low-return traditional insurance policies just to save 80C tax, when the New Regime would save them more tax with zero investment lock-in.
+Missing Employer HR Investment Proof Deadlines: If you plan to use the Old Regime, failing to submit your rent receipts, home loan provisional interest certificates, or 80C proofs to your employer HR by January/February leads to substantial TDS deductions in March. (You can still claim it when filing your ITR).
+Failing to Account for Section 87A Marginal Relief: In the New Regime, if taxable income is ₹12,05,000 (just ₹5,000 over ₹12 Lakh), marginal relief caps your tax before cess strictly at the ₹5,000 incremental excess (₹5,200 with 4% cess) rather than charging full slab tax.
+Ignoring Capital Gains Tax Differences: LTCG and STCG on shares and mutual funds are taxed identically under both Old and New Regimes (12.5% LTCG above ₹1.25L, 20% STCG). Deductions like 80C cannot be set off against capital gains income.
+Frequently Asked Questions
+What is the Standard Deduction for salaried employees in FY 2026-27? For salaried employees and pensioners, the Standard Deduction is ₹75,000 under the New Tax Regime (Section 115BAC) and ₹50,000 under the Old Tax Regime. Standard deductions apply automatically against gross salary without requiring expense receipts or investment proofs.
+What is the tax rebate threshold under Section 87A in the New Tax Regime? Under the New Tax Regime, resident individual taxpayers with taxable income up to ₹12,00,000 receive a full Section 87A tax rebate up to ₹60,000 (plus marginal relief just above ₹12 Lakh). Combined with the ₹75,000 Standard Deduction, salaried individuals earning up to ₹12,75,000 pay zero income tax. Under the Old Regime, the Section 87A rebate is capped at ₹12,500 for taxable income up to ₹5,00,000.
+Which deductions can be claimed under the Old Tax Regime but not the New Regime? Traditional tax rules permit major deductions including Section 80C (old Act) / Section 123 (Income-tax Act, 2025) (up to ₹1.5 Lakh for EPF, PPF, ELSS, life insurance, home loan principal), Section 80D (health insurance up to ₹25k/₹50k), Section 24(b) (home loan interest up to ₹2 Lakh for self-occupied property), Section 10(13A) (House Rent Allowance / HRA exemption), Leave Travel Allowance (LTA), and Section 80TTA/80TTB (savings and FD interest). In the New Tax Regime, these deductions are forfeited in exchange for lower slab rates.
+Can an individual switch between Old and New Tax Regimes every year? Salaried individuals who have no income from business or profession can choose between the Old and New Tax Regimes every financial year at the time of filing their ITR return under Section 139(1). However, individuals having income from business or profession can switch out of the New Regime only once in their lifetime.
+Is employer NPS contribution deductible under the New Tax Regime? Yes. Employer contributions to the National Pension System (NPS) under Section 80CCD(2) (up to 14% of Basic Salary + DA for government employees and up to 14% for corporate employees) remain fully deductible under both the New and Old Tax Regimes.
+How is the 4% Health and Education Cess calculated? A 4% Health and Education Cess is calculated on total income tax payable (after applying slab rates, surcharges, and Section 87A rebates). It is added to your tax liability under both the Old and New Regimes.
+Sources and Regulatory References
+All tax slabs, rebate formulas, and statutory deduction allowances on this page are cross-referenced directly with official Ministry of Finance and CBDT publications:
+Income Tax Department of India: Income Tax Department: Section 115BAC Slabs & Allowances (verified New Tax Regime rates, ₹75,000 standard deduction under Section 16(ia), and Section 87A rebate rules).
+Press Information Bureau (PIB) / Ministry of Finance: Union Budget Notifications (verified AY 2025-26 and Tax Year 2026-27 direct tax framework and salaried threshold updates).
+National Portal of India / Legislative Department: The Income-tax Act, 1961 (verified statutory language of Section 80C (old Act) / Section 123 (Income-tax Act, 2025), 80D, 24(b), and 80CCD(2)).
+The figures here were last checked in October 2026. Check the official source for the current value.
+Related Calculators & Educational Guides
+Explore companion tax guides and financial planning tools:
+Old vs New Tax Regime Guide
+detailed breakdown with salary-wise comparison tables and deduction breakeven analysis.
+Income Tax Slabs 2026 Guide
+Official Union Budget slab thresholds, Section 87A rebates, and surcharge rates explained.
+Capital Gains Tax India Guide
+Understand STCG (20%) and LTCG (12.5%) taxation across equity, mutual funds, real estate, and gold.
+Advance Tax India Guide
+Learn quarterly due dates (15%, 45%, 75%, 100%), ₹10,000 threshold rules, and Section 234B (old Act) / Section 424 (Income-tax Act, 2025)/234C interest penalties.
+Section 44ADA Presumptive Taxation
+Presumptive 50% profit declaration rules for freelance professionals, doctors, and software developers under ₹75 Lakh receipts.
+Section 80DD Disability Deductions
+Flat ₹75,000 and ₹1,25,000 deduction limits for maintenance and care of disabled dependents and Form 10-IA filing.
+Section 80CCD(2) Corporate NPS Guide
+How employer NPS contributions of up to 14% create extra tax deductions above the ₹1.5 Lakh 80C ceiling in both regimes.
+CTC vs In-Hand Salary Guide
+Step-by-step breakdown explaining why a ₹12 LPA offer letter produces ₹75k-85k in monthly bank account credit.
+Gratuity Tax Exemption Guide
+Master the 15/26 formula and ₹20 Lakh tax-free limit under Section 10(10) of the Income Tax Act.
+50-30-20 Budget Planner
+Plan your take-home monthly budget after post-tax income is calculated.
+How to Read Your Result
+Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.
+Takeaway: Salaried taxpayers up to ₹12.75 Lakh pay ₹0 tax under New Regime; at ₹15L tax is ₹97,500 and at ₹25L it is ₹3,19,800. Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Analytics load only with consent. Read our Cookie Policy & Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

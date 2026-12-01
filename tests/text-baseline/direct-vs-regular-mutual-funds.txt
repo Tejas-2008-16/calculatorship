@@ -1,0 +1,110 @@
+Direct vs Regular Mutual Funds: Expense Ratio & Returns Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP Direct vs Regular Mutual Funds: Expense Ratio & Returns
+Compare Direct vs Regular mutual funds in India: how a 1% trail commission reduces 20-year SIP wealth, how to check your plan, and how to switch.
+By Tejas Waghmare · Updated 2026-11-30 · 6 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+Direct mutual fund plans charge a lower Total Expense Ratio (TER) because you invest directly with the AMC or via zero-commission platforms, whereas Regular plans include a 0.5%–1.2% annual trail commission paid to a distributor. Both plans hold the exact same portfolio, yet over 20 years that 1% fee gap can cost you lakhs in compounded wealth.
+Direct vs Regular: Side-by-Side Comparison
+Feature Direct Plan Regular Plan
+Portfolio & Fund Manager Identical Identical
+Distributor Commission 0% ~0.5% to 1.2% every year
+NAV Higher (grows faster) Lower
+Advisory Support DIY (or fee-only SEBI RIA) Included via distributor/bank
+Where to Buy MFCentral, AMC site, Coin, Groww, Kuvera Banks, NJ, Prudent, traditional brokers
+Worked Example: What 1% Commission Costs Over 20 Years
+Suppose you run a ₹15,000/month SIP for 20 years (total invested: ₹36,00,000) in an equity fund earning 12% gross:
+A 1% annual commission gap compounds into Rs 18.84 lakh less wealth over 20 years. Direct Plan (12.0% net return): Final corpus = ₹14,987,219 .
+Regular Plan (11.0% net return after 1% commission): Final corpus = ₹13,103,596 .
+Wealth lost to commission: ₹1,883,623 —more than 50% of your entire ₹36 lakh principal!
+Model your own SIP numbers with our Compound Interest Calculator .
+How to Check Which Plan You Hold
+Open your Consolidated Account Statement (CAS) or your investment app. Every Direct scheme explicitly has the word "Direct" in its name (for example, Nifty 50 Index Fund - Direct Plan - Growth ). If it says "Regular" or does not mention "Direct", you are paying trail commissions every year—even on old lump-sum investments you made years ago. See our mutual fund statement guide to spot this in 30 seconds.
+How to Switch from Regular to Direct Without Pain
+Switching is treated as a sale + fresh buy, so capital gains tax and exit loads apply. Follow this clean two-step approach:
+Stop Regular SIPs immediately: Cancel your ongoing Regular SIPs and restart them in the Direct plan of the same fund. This stops new money from paying commissions.
+Switch existing units in tranches: Redeem units that are more than 12 months old (zero exit load, and up to ₹1.25 lakh LTCG per year is tax-free for equity funds), then reinvest in the Direct plan.
+When a Regular Plan Still Makes Sense
+If you are a first-time investor who needs hand-holding to avoid panic-selling during a 30% market crash, a good distributor who keeps you invested can easily earn their 1% fee. However, once you understand asset allocation and SIP discipline, moving to Direct plans (or hiring a flat-fee SEBI Registered Investment Adviser) saves substantial money.
+Typical TER Ranges by Fund Category
+SEBI mandates that every AMC offer a Direct plan for every scheme, and caps maximum TER based on assets under management (AUM). For equity funds managing more than Rs 50,000 crore, the cap is 1.05% for Regular plans and 0.80% for Direct plans. In practice, actual TERs are much lower for index and passive funds:
+Category Direct TER Regular TER
+Large Cap / Index Fund 0.10%–0.30% 0.70%–1.00%
+Flexi Cap / Mid Cap 0.40%–0.80% 0.90%–1.60%
+Debt / Liquid 0.05%–0.25% 0.30%–0.60%
+International / Thematic 0.30%–0.75% 0.80%–1.75%
+These numbers shift as fund AUM changes. Always check the exact TER for any scheme in its Key Information Memorandum (KIM) or on the respective AMC's website before investing. AMFI publishes monthly updated TERs for all schemes on its portal.
+How to Switch Regular to Direct Without a Big Tax Hit
+Cancel Regular plan SIPs immediately — stop new commission payments
+Identify units older than 12 months — these qualify for LTCG (not STCG)
+Redeem up to Rs 1.25 lakh LTCG worth of gains per FY — tax-free under exemption
+Reinvest redeemed amount in Direct plan of the same fund on the same day
+Repeat each financial year until all Regular units are migrated
+Spreading the switch over 2–3 years keeps each year's LTCG within the Rs 1.25 lakh exemption. Capital Gains Tax When Switching Plans
+Switching from a Regular plan to a Direct plan triggers a deemed redemption for tax purposes. For equity-oriented funds, the rates under the Finance Act 2024 are:
+Short-Term Capital Gains (STCG): Units held 12 months or fewer are taxed at 20% on the gain.
+Long-Term Capital Gains (LTCG): Units held more than 12 months face 12.5% LTCG tax on gains above Rs 1.25 lakh per financial year (the exemption threshold).
+Exit loads: Most equity funds charge 1% if redeemed before completing 12 months. Switching before the 12-month mark therefore attracts both the exit load and STCG tax.
+To reduce the tax cost of switching, spread redemptions across two or more financial years so each year's gains stay below the Rs 1.25 lakh LTCG exemption. Start by switching only units that have already crossed the 12-month mark and have minimal unrealised gains relative to their current value. Fresh SIPs should immediately start in the Direct plan, so at least new money stops paying commissions from day one while you migrate existing units methodically.
+Consult a qualified tax professional before triggering a large switch, since your overall capital-gains position across all investments in that financial year affects the final tax liability. Model different redemption scenarios across years using our compound interest calculator before you commit to a large switch.
+Official Sources & References
+Securities and Exchange Board of India (SEBI) — Total Expense Ratio (TER) caps and mandatory Direct plan offering rules.
+Association of Mutual Funds in India (AMFI) — Distributor commission disclosures and Direct vs Regular NAV rules.
+Income Tax Department of India — Capital gains rules on switching between Regular and Direct plans.
+Note: Expense ratios vary by AMC and scheme size. Always check the Scheme Information Document (SID) and your annual LTCG exemption in Tax Year 2026-27 before switching units. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Direct vs Regular Mutual Funds: Expense Ratio & Returns" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Direct vs Regular: Side-by-Side Comparison
+Worked Example: What 1% Commission Costs Over 20 Years
+How to Check Which Plan You Hold
+How to Switch from Regular to Direct Without Pain
+When a Regular Plan Still Makes Sense
+Typical TER Ranges by Fund Category
+Capital Gains Tax When Switching Plans
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

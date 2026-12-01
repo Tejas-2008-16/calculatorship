@@ -1,0 +1,95 @@
+US Stocks India Tax: Schedule FA, FSI & DTAA Guide Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving US Stocks India Tax: Schedule FA, FSI & DTAA Guide
+Tax rules for Indian residents holding US stocks: Schedule FA disclosure, 25% dividend WHT, DTAA credit, LTCG rates, and ITR filing steps explained.
+By Tejas Waghmare · Updated 2026-11-30 · 4 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 9 min read
+Indian residents investing in US stocks face two separate tax obligations : a 25% dividend withholding tax in the US, and Indian income tax on dividends and capital gains. The India-US DTAA prevents double taxation if you file Schedule FA, Schedule FSI, and Schedule TR in your ITR. Skipping these schedules triggers Black Money Act penalties.
+What Is Schedule FA and Who Must File It?
+Schedule FA (Foreign Assets) is a mandatory disclosure in ITR-2 and ITR-3 for every Indian resident who holds any foreign asset at any point during the calendar year. This includes US stocks, ETFs, US mutual funds, ESOPs, options, and foreign bank accounts. You must report the peak value of each asset during the year, not just the year-end value. Even if you held a stock for one day and sold it, that holding must appear in Schedule FA for that year. Failure to disclose can attract a ₹10 lakh penalty per year under the Black Money Act.
+Schedule FSI (Foreign Source Income) is where you report dividends and capital gains earned from those foreign assets. Schedule TR (Tax Relief) is where you claim the DTAA credit for taxes already paid abroad. All three schedules work together, and you must also file Form 67 before submitting your ITR to claim foreign tax credit.
+How US Dividend Withholding Tax Works
+When a US company pays a dividend to an Indian resident, the broker withholds 25% under the India-US DTAA (the standard treaty rate for portfolio investors). This means:
+How US Stock Dividends Are Taxed for Indian Investors
+US company declares dividend
+US broker withholds 25% (India-US DTAA rate)
+Net dividend credited to your account
+Declare full dividend in Schedule FSI (ITR-2/3)
+Pay India tax at slab rate; claim 25% DTAA credit in Schedule TR
+Net extra India tax = slab rate minus 25% already paid
+Under DTAA, you are never taxed twice — but you must file Schedule FA, FSI, and TR every year. Total tax = Rs 30,000 on Rs 1 lakh dividend. DTAA prevents double taxation; you pay the difference in India. On a dividend of ₹1,00,000, the US withholds ₹25,000 (25%).
+You receive ₹75,000 in your brokerage account.
+You declare the full ₹1,00,000 in Schedule FSI under Indian law.
+India taxes dividends at your slab rate (up to 30%). On ₹1,00,000 at 30%, Indian tax = ₹30,000.
+Claim ₹25,000 as DTAA credit in Schedule TR. India collects only the ₹5,000 difference.
+Total tax paid = ₹30,000 (25% US + 5% India). Effective rate = 30%.
+Capital Gains on US Stocks
+Under Finance Act 2024 amendments effective from Tax Year 2024-25:
+Short-term capital gains (STCG): Gains on US stocks held for fewer than 12 months are taxed at your applicable income tax slab rate (up to 30%).
+Long-term capital gains (LTCG): Gains on US stocks held for 12 months or more are taxed at a flat 12.5% without indexation , with no basic exemption. The ₹1.25 lakh LTCG exemption that applies to Indian listed equity does not apply to foreign stocks.
+DTAA does not eliminate capital gains tax on US stocks — it only addresses dividend withholding. Capital gains from selling US stocks are taxed entirely in India at the rates above. Use our Income Tax Calculator to estimate your total liability including capital gains.
+ITR Filing Steps for US Stock Investors
+Download your Form 1099-DIV and 1042-S from your US broker (or the equivalent transaction report). These show dividends paid and US taxes withheld.
+Convert all amounts to INR using the RBI reference rate on the date of receipt for dividends, and the date of sale for capital gains.
+File ITR-2 or ITR-3 (not ITR-1). ITR-1 does not have Schedule FA.
+Fill Schedule FA with each foreign holding: account/asset type, country code (US), peak value during the year in INR.
+Fill Schedule FSI with income type (dividend or capital gains), country, gross income, and tax paid abroad.
+Fill Schedule TR with the DTAA credit claim. For dividends, this is the US tax withheld, capped at the Indian tax on the same income.
+Official Sources & References
+Income Tax Department of India — ITR forms, Schedule FA/FSI/TR instructions, and DTAA texts.
+Reserve Bank of India (RBI) — RBI reference rates for INR conversion of foreign income and LRS remittance rules.
+Securities and Exchange Board of India (SEBI) — Guidelines for Indian residents investing in overseas securities.
+Note: Tax rules on foreign assets change frequently. This guide covers rules as applicable in Tax Year 2026-27. Verify current treaty rates and ITR schema with the Income Tax Department before filing. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "US Stocks India Tax: Schedule FA, FSI & DTAA Guide" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+What Is Schedule FA and Who Must File It?
+How US Dividend Withholding Tax Works
+Capital Gains on US Stocks
+ITR Filing Steps for US Stock Investors
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

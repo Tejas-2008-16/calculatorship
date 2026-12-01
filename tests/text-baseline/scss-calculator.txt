@@ -1,0 +1,82 @@
+SCSS Calculator India 8.2%: Quarterly Payout & TDS Check Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to calculator Home
+Calculators
+SCSS Calculator
+Senior Citizen Savings Scheme (SCSS) Calculator
+At 8.20% p.a. (payable quarterly), a ₹15,00,000 SCSS deposit pays ₹30,750 every quarter (₹6,15,000 total interest over 5 years, or ₹9,84,000 if extended for 3 more years). Annual interest above ₹1,00,000 is subject to TDS under Section 393(1) of the Income-tax Act, 2025 (old Section 194A).
+By Tejas Waghmare · Last verified: 2026-11-30
+Educational information, not personalised advice. Verify with the official source linked below.
+Key numbers (Last verified: 2026-11-30): Rate: 8.20% p.a. (quarterly payout) · Deposit range: ₹1,000 to ₹30,00,000 · Tenure: 5 years (+3-yr optional extension) · Senior TDS threshold: ₹1,00,000/yr u/s 393(1) (old 194A) · Source: India Post (indiapost.gov.in) . Rates valid until 31 Dec 2026; check the official source for updates.
+Lump-Sum Deposit (₹1,000–₹30,00,000) − +
+Tenure
+5 Years (Standard Maturity) 8 Years (5 Years + 3-Year Extension) Interest Rate (% p.a.)
+Quarterly Interest Payout
+₹30,750
+Print / PDF
+Annual Interest Income ₹1,23,000
+Total Interest Over Tenure ₹6,15,000
+Principal Returned at Maturity ₹15,00,000
+TDS Check (₹1,00,000 Limit u/s 393(1) / old 194A) TDS applies (> ₹1,00,000/yr; submit Form 15H if eligible)
+Formula & Worked Example
+SCSS pays simple interest quarterly without compounding: Quarterly Payout = Principal × (Annual Rate / 100) / 4 . Total interest equals Quarterly Payout × 4 × Years (20 quarters for 5 years, or 32 quarters if extended by 3 years).
+Worked Example: On ₹15,00,000 at 8.20%, quarterly payout is ₹15,00,000 × 0.082 / 4 = ₹30,750 . Annual interest is ₹1,23,000 , which crosses the ₹1,00,000 TDS threshold under Section 393(1) of the Income-tax Act, 2025 (old Section 194A). Over 5 years, total interest is ₹6,15,000 ; extending once by 3 years adds 12 quarters ( ₹9,84,000 total interest).
+How to Read Your Result
+Because SCSS pays interest quarterly directly into your linked savings account, your principal remains unchanged at maturity. If your annual SCSS interest exceeds ₹1,00,000 and your total taxable income is below the taxable limit, file Form 15H to avoid 10% TDS.
+Related Calculators & Guides
+SCSS vs Senior Citizen Bank FD Comparison
+Bank FD Calculator & TDS Check
+PPF Calculator (7.1% EEE)
+Income Tax Calculator (Tax Year 2026-27)
+Sources
+India Post (indiapost.gov.in) — Senior Citizens Savings Scheme Rules
+National Savings Institute (nsiindia.gov.in) — Q3 FY 2026-27 Rates
+Income Tax Department (incometax.gov.in) — Section 393(1) Senior Citizen TDS Limit
+Rates valid until 31 Dec 2026; check the official source for updates.
+Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%). Updates and corrections: Last reviewed: 2026-11-30. Spot an error? Report it on our Contact page .
+Frequently Asked Questions
+How accurate is this Senior Citizen Savings Scheme (SCSS) Calculator?
+This calculator uses standard Indian financial formulas and the latest FY 2026-27 rules. Results are estimates for educational planning; verify exact figures with your bank, AMC, or tax advisor.
+Do I need to sign up or share personal data to use it?
+No. All calculations run directly in your browser with no sign-up, login, or data collection.
+When were the rates and rules last checked?
+All rates, tax slabs, and assumptions on Calculatorship are reviewed against official Income Tax, RBI, SEBI, and India Post circulars as of 30 Nov 2026.
+Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our Cookie Policy and Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

@@ -1,0 +1,85 @@
+Rule of 72, 114 & 144: How Fast Your Money Doubles, Triples, or Quadruples Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP Rule of 72, 114 & 144: How Fast Your Money Doubles, Triples, or Quadruples
+Use the Rule of 72, 114, and 144 to estimate how fast your money doubles, triples, or quadruples in India. See exact math for FD, PPF, and 12% equity.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+Mental-math estimates for educational use; verify exact maturity values with a compounding calculator. Full disclaimer .
+Divide 72 by your annual return rate to estimate how many years it takes to double a lumpsum investment, divide 114 to triple it, and divide 144 to quadruple it. At 12% p.a., ₹5,00,000 doubles to ₹10,00,000 in about 6 years, triples in 9.5 years, and quadruples in 12 years. Check exact figures with our Compound Interest Calculator .
+Why These Three Numbers Work
+In exact mathematics, the time t required for an investment to grow by a factor of k at an annual rate r is t = ln(k) / ln(1 + r) . Because ln(2) ≈ 0.693 , ln(3) ≈ 1.099 , and ln(4) ≈ 1.386 , multiplying by 100 and nudging slightly upward to 72, 114, and 144 gives clean numbers divisible by 2, 3, 4, 6, 8, 9, and 12.
+That slight upward adjustment compensates for the difference between continuous compounding and annual compounding, making the rules remarkably close for typical Indian interest rates between 6% and 12%. For inflation or continuous compounding, some analysts use 70 instead of 72 because ln(2) = 0.693 sits closer to 70, though 72 remains easier to divide mentally. For example, at 7% inflation, 70 divided by 7 gives 10 years.
+Worked Comparison: Rule Estimate vs Exact Compounding Math
+The table below compares the quick mental-math estimate against exact annual compounding across four common Indian investment rates: a 6.5% bank FD, 7.1% PPF, 8.2% SCSS/SSY, and a 12% equity mutual fund.
+Annual Return Rate Double (72/r vs Exact) Triple (114/r vs Exact) Quadruple (144/r vs Exact)
+6.5% (Bank FD) 11.08 vs 11.01 yrs 17.54 vs 17.45 yrs 22.15 vs 22.01 yrs
+7.1% (PPF) 10.14 vs 10.11 yrs 16.06 vs 16.02 yrs 20.28 vs 20.21 yrs
+8.2% (SCSS / SSY) 8.78 vs 8.80 yrs 13.90 vs 13.94 yrs 17.56 vs 17.59 yrs
+12.0% (Equity Fund) 6.00 vs 6.12 yrs 9.50 vs 9.69 yrs 12.00 vs 12.23 yrs
+Higher compounding rates shrink doubling time dramatically: 12% doubles your money nearly 5 years faster than a 6.5% FD. Once your money doubles in 6 years, it takes only 3.5 more years to triple and 6 more years to quadruple. Decision Rule: Using the Rule of 72 for Inflation and Tax
+Apply the Rule of 72 to post-tax returns, not headline rates, if you invest in taxable fixed deposits. A 7.0% FD in the 30% tax bracket (31.2% with cess) yields only 4.82% post-tax—meaning your money takes 72 / 4.82 = 14.9 years to double, not 10.3 years.
+Divide 72 by 6% inflation to see purchasing-power erosion: prices double roughly every 12 years. If your post-tax return barely matches 6%, your real wealth is standing still. Compare taxable fixed income against equity compounding in our FD vs Mutual Funds guide .
+Common Mistakes When Using Mental-Math Doubling Rules
+Applying 72/r to monthly SIPs: A ₹10,000 monthly SIP at 12% does not double your total invested capital in 6 years, because only your first instalment compounds for all 72 months. Use our SIP Calculator for recurring investments.
+Ignoring expense ratios and exit loads: A mutual fund delivering 12.5% gross with a 1.5% regular-plan expense ratio compounds at 11%, pushing your doubling time from 6.12 years to 6.64 years.
+Using 72 at extreme rates (>20% or <3%): At 24%, 72 / 24 = 3.0 years , whereas exact compounding takes 3.22 years.
+If you are planning a long-term goal on a fixed salary, see how compounding time affects your target in our 1 crore corpus guide .
+Frequently Asked Questions
+Does the Rule of 72 work for monthly SIPs?
+No. The Rule of 72, 114, and 144 apply only to a one-time lumpsum investment where the entire principal compounds from day one. Monthly SIPs require a dedicated SIP calculator because later instalments compound for shorter periods.
+When is the Rule of 72 most accurate?
+It is most accurate for annual interest rates between 6% and 10%, where the error compared to exact logarithmic compounding is under 0.1 years.
+Can I use the Rule of 72 for inflation as well?
+Yes. Dividing 72 by the annual inflation rate tells you roughly how many years it takes for your purchasing power to drop by half. At 6% inflation, ₹1 lakh today buys ₹50,000 worth of goods in 12 years.
+Sources
+Reserve Bank of India — Compounding & Deposit Rate Benchmarks
+Securities and Exchange Board of India — Investor Education & CAGR Disclosures
+Association of Mutual Funds in India — Long-Term Compounding Concepts
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Why These Three Numbers Work
+Worked Comparison: Rule Estimate vs Exact Compounding Math
+Decision Rule: Using the Rule of 72 for Inflation and Tax
+Common Mistakes When Using Mental-Math Doubling Rules
+Frequently Asked Questions
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

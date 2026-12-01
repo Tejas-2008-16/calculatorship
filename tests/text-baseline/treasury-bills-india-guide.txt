@@ -1,0 +1,93 @@
+Treasury Bills India Guide: T-Bill Yield, Discount Pricing, Tax & How to Buy Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP Treasury Bills India Guide: T-Bill Yield, Discount Pricing, Tax & How to Buy
+Treasury Bills (T-bills) in India: 91, 182 and 364-day tenures, discount pricing, 6.9-7.1% auction yields, slab-rate tax, and buying via RBI Retail Direct.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+Yield figures are indicative; actual auction cut-off yields vary. Full disclaimer .
+Treasury Bills (T-bills) are short-term Government of India debt instruments with zero credit risk, available in 91-day, 182-day, and 364-day tenures. Issued at a discount to face value, a 91-day T-bill with ₹1,00,000 face value is typically bought at approximately ₹98,309 at a 6.9% yield, returning the full ₹1,00,000 at maturity—a gain of ₹1,691. Retail investors can buy directly via RBI Retail Direct with no brokerage or commission.
+How T-Bill Pricing Works: Discount and Yield
+Unlike fixed deposits that pay periodic interest, T-bills carry no coupon. You buy at a discount and receive the full face value at maturity. The issue price is calculated as:
+Price = Face Value / (1 + Yield × Days / 365)
+At 6.9% yield and 91 days on ₹1,00,000: ₹1,00,000 / (1 + 0.069 × 91/365) = ₹98,308.82 . The ₹1,691 gain is entirely received at maturity—no reinvestment decisions needed.
+T-Bill Tenure Indicative Yield Issue Price (₹1 Lakh Face) Gain at Maturity
+91 Days 6.90% p.a. ₹98,309 ₹1,691
+182 Days 7.00% p.a. ₹96,627 ₹3,373
+364 Days 7.10% p.a. ₹93,388 ₹6,612
+In the 30% bracket, a 6.9% gross T-bill yield falls to ~4.66% post-tax—comparable to a 6.6% FD after TDS, but with government credit quality. T-Bill Taxation: Slab Rate on Short-Term Gains
+Because all T-bills mature within 364 days (under the 12-month holding threshold for debt), the discount gain is treated as Short-Term Capital Gains (STCG) and taxed at your income slab rate. There is no TDS deduction, but you must declare the gain in your ITR under Schedule CG.
+In the 30% slab (31.2% with cess), the ₹1,691 gain on a 91-day ₹1 lakh T-bill attracts ₹528 tax, leaving a post-tax gain of ₹1,163—equivalent to an annualised post-tax yield of approximately 4.66% . Compare this against a 7.0% bank FD in the same bracket: post-tax yield ≈ 4.82% (after TDS and slab). T-bills win on credit quality; FDs win marginally on post-tax yield. Explore more FD alternatives in our comparison guide.
+Decision Rule: T-Bills vs Liquid Mutual Funds vs Short-Term FDs
+Choose T-bills if you want absolute government credit guarantee, predictable maturity value with no exit-load risk, and you are comfortable with the ITR-filing process for capital gains. Good for parking funds of ₹10 lakh+ for 90–365 days between planned expenses.
+Choose Liquid Mutual Funds if you need same-day redemption flexibility (T+1 settlement), amounts under ₹10 lakh, or want LTCG treatment after 3 years in a debt fund. See how debt funds compare in our mutual fund taxation guide .
+Choose a Short-Term FD if you want TDS auto-managed, prefer not to open an RBI Retail Direct account, and your bank offers competitive rates within ₹5 lakh DICGC insurance coverage.
+How to Buy a T-Bill via RBI Retail Direct
+Register free on RBI Retail Direct (retaildirect.rbi.org.in)
+Link your bank account and complete video KYC
+Bid at RBI non-competitive auction on Wednesday (91/182-day) or Tuesday (364-day)
+Pay the discounted issue price from your linked account
+At maturity, face value credited automatically to your bank account
+Non-competitive bidders always get allotment at the weighted average price from the competitive auction—no yield guesswork needed. Common T-Bill Mistakes
+Confusing face value with investment amount: You bid on ₹10,000 face-value lots and pay the discounted price—not the full ₹10,000. Your broker or RBI Retail Direct deducts the issue price from your bank account, not the face value.
+Forgetting to declare the gain in ITR: Since there is no TDS on T-bills, the AIS may not auto-populate the gain. You must calculate and report it in Schedule CG every Tax Year.
+Assuming T-bills are tax-free like PPF: Only PPF and specified government bonds carry tax exemptions. T-bill gains are fully taxable at slab rate every year of maturity.
+If you hold investments across multiple government instruments, our Income Tax Calculator can help model total slab-rate liability.
+Frequently Asked Questions
+Is T-bill interest tax-free in India?
+No. The discount on a Treasury Bill is treated as short-term capital gains and taxed at your income slab rate. There is no TDS, but the gain must be declared in your ITR.
+What is the minimum investment in a T-bill?
+Face value is ₹10,000 per T-bill, in multiples of ₹10,000. Through RBI Retail Direct, non-competitive bids go up to ₹2 crore per auction per security.
+Can I sell a T-bill before maturity?
+Yes. T-bills trade on the NDS-OM secondary market and on BSE/NSE. RBI Retail Direct also has a secondary market window, though liquidity for small retail lots can be limited.
+Sources
+Reserve Bank of India — Treasury Bills Auctions & RBI Retail Direct
+RBI Master Directions — Government Securities & Market Conventions
+Income Tax Department — Short-Term Capital Gains on Debt Securities
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+How T-Bill Pricing Works: Discount and Yield
+T-Bill Taxation: Slab Rate on Short-Term Gains
+Decision Rule: T-Bills vs Liquid Mutual Funds vs Short-Term FDs
+Common T-Bill Mistakes
+Frequently Asked Questions
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

@@ -1,0 +1,160 @@
+---json
+{
+  "layout": "layouts/article.njk",
+  "permalink": "/cagr-vs-xirr-vs-absolute-return-guide-india.html",
+  "slug": "cagr-vs-xirr-vs-absolute-return-guide-india",
+  "title": "CAGR vs XIRR vs Absolute Return: Mutual Funds",
+  "description": "CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.",
+  "canonical": "https://www.calculatorship.in/cagr-vs-xirr-vs-absolute-return-guide-india",
+  "ogType": "article",
+  "ogImage": "https://www.calculatorship.in/assets/og/cagr-vs-xirr-vs-absolute-return-guide-india.svg",
+  "robots": "index, follow",
+  "jsonLd": "",
+  "extraHead": ""
+}
+---
+{% raw %}
+<!-- HEADER -->
+
+<!-- /HEADER -->
+<main id="main-article">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li>Mutual Funds and SIP</li>
+      </ol>
+    </nav>
+    <div class="article-wrap">
+      <article class="article-main">
+        <div class="article-top-bar"><a class="btn btn-secondary btn-sm" href="/blog">&larr; Back to articles</a></div>
+<span class="article-cat">Mutual Funds and SIP</span>
+        <h1>CAGR vs XIRR vs Absolute Return: Mutual Funds</h1>
+        <p class="article-summary">CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.</p>
+        <div class="byline">By Tejas Waghmare &middot; Updated 2026-11-30 &middot; 5 min read</div>
+        <figure class="article-hero"><img src="/assets/covers/cagr-vs-xirr-vs-absolute-return-guide-india.svg" alt="Return calculation notebook and financial notes" width="1600" height="900" fetchpriority="high"></figure>
+<div class="notice"><strong>Educational disclaimer:</strong> This guide is for educational purposes only and is not personalised investment, tax, or legal advice.</div>
+        <article>
+<header>
+<div>
+
+
+<div>By Tejas Waghmare · Updated 2026-11-30 · 8 min read</div>
+</div>
+</header>
+
+<div>
+<p>Use <strong>Absolute Return</strong> for investments held under 1 year, <strong>CAGR (Compound Annual Growth Rate)</strong> for a single lump sum held over 1 year, and <strong>XIRR (Extended Internal Rate of Return)</strong> for SIPs, STPs, or multiple cash flows. For example, Rs 1 lakh growing to Rs 1.76 lakh in 5 years is <strong>76.23% Absolute Return</strong> but <strong>12.00% CAGR</strong>.</p>
+<h2 id="sec-1">Quick Rule: Which Metric Applies When?</h2>
+<figure>
+<div class="flow-steps-wrap"><div class="flow-steps-title">Which Return Metric Should You Use?</div><ol class="flow-steps"><li>Holding period < 1 year (e.g., 6-month FD or short-term trade) → Use Absolute Return</li><li>Single lump-sum investment held > 1 year → Use CAGR</li><li>SIP, STP, SWP, or multiple irregular top-ups/withdrawals → Use XIRR</li></ol></div>
+<figcaption>Using CAGR on a SIP is a common mistake because each monthly instalment compounds for a different duration.</figcaption>
+</figure>
+<h2 id="sec-2">Formulas and Worked Examples</h2>
+<table>
+<thead><tr><th>Metric</th><th>Formula</th><th>Best Used For</th></tr></thead>
+<tbody>
+<tr><td>Absolute Return</td><td>(Ending Value − Cost) / Cost × 100</td><td>Holding period &lt; 1 year</td></tr>
+<tr><td>CAGR</td><td>(Ending Value / Beginning Value)^(1/n) − 1</td><td>Single lump sum &gt; 1 year</td></tr>
+<tr><td>XIRR</td><td>Internal rate of return solving NPV = 0 for dated cash flows</td><td>SIPs, SWPs, multiple top-ups</td></tr>
+</tbody>
+</table>
+<figure>
+<svg aria-label="Same 5-Year Lump Sum (Rs 1L → Rs 1.76L): Absolute vs CAGR" role="img" viewBox="0 0 600 140">
+<title>Same 5-Year Lump Sum (Rs 1L → Rs 1.76L): Absolute vs CAGR</title>
+<desc>Absolute return ignores time; CAGR converts multi-year growth into an annualised rate.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="8" y="22">Same 5-Year Lump Sum (Rs 1L → Rs 1.76L): Absolute vs CAGR</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="52">Absolute Return</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="38"></rect>
+<rect fill="#D97706" height="18" rx="4" width="240" x="215" y="38"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="52">76.23% total</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="94">CAGR (Annualised)</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="80"></rect>
+<rect fill="#0D7A5F" height="18" rx="4" width="37" x="215" y="80"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="94">12.0% p.a.</text>
+</svg>
+<figcaption>Absolute return ignores time; CAGR converts multi-year growth into an annualised rate.</figcaption>
+</figure>
+<p>Consider two real-world cases:</p>
+<ul>
+<li><strong>Lump Sum Case:</strong> You invest Rs 100,000 once and it grows to Rs 176,234 in 5 years. Your Absolute Return is <strong>76.23%</strong>, while your annualised CAGR is <strong>12.0% p.a.</strong> Comparing 76.23% against a 7% bank FD is misleading unless you convert it to 12.00% CAGR.</li>
+<li><strong>SIP Case:</strong> You invest Rs 10,000/month for 5 years (total invested: Rs 600,000) and end with Rs 824,864. Your Absolute Return is 37.48%, but your true annualised return (<strong>XIRR</strong>) is <strong>12.0%</strong> because your 60th instalment was only invested for 1 month, not 5 years.</li>
+</ul>
+<p>Compute your own lump-sum growth rate using our <a href="/cagr-calculator">CAGR Calculator</a> or project SIP wealth with the <a href="/compound-interest-calculator">Compound Interest Calculator</a>.</p>
+<h2 id="sec-3">How to Calculate XIRR in Excel or Google Sheets</h2>
+<p>You can verify your broker app's XIRR in 60 seconds using Excel or Google Sheets:</p>
+<ol>
+<li>Put all transaction dates in Column A (oldest to newest) and cash flows in Column B.</li>
+<li>Enter every investment (SIP or lump-sum purchase) as a <strong>negative number</strong> (for example, -10000).</li>
+<li>Enter any partial redemptions or dividends received as <strong>positive numbers</strong>.</li>
+<li>In the final row, enter today's date in Column A and your current portfolio value as a <strong>positive number</strong> in Column B.</li>
+<li>Use the formula <code>=XIRR(B1:B61, A1:A61)</code> and format the cell as a percentage.</li>
+</ol>
+<h2 id="sec-4">Common Return-Reading Mistakes</h2>
+<p>First, never annualise returns for periods shorter than 12 months — a 3% gain in 1 month does not mean 36% annual return, which is why SEBI bans annualised return ads for equity funds under 1 year. Second, always check whether your app displays <strong>pre-tax</strong> or <strong>post-tax</strong> XIRR, and compare your Direct plan XIRR against a benchmark index like Nifty 50 TRI rather than looking at absolute rupees alone. See our mutual fund statement guide to locate your folio-level XIRR.</p>
+<h2 id="sec-5">When Each Metric Misleads You</h2>
+<p>Each return metric has a scenario where it flatters or misleads. CAGR looks great for a fund that crashed and recovered — the start and end points are clean, but the ride was terrible. If you invested a lump sum at the peak and held for five years, the CAGR may still look decent while your emotional experience was a 50% drawdown in year one.</p>
+<p>Absolute return misleads when time frames are compared casually. A 60% return sounds extraordinary until you learn it took 12 years — an annualised rate of roughly 4%, which a fixed deposit beats. Always convert absolute returns to CAGR when comparing across different holding periods.</p>
+<p>XIRR misleads when cash flows are entered incorrectly. A common error is entering redemptions as positive numbers instead of negative (money coming back to you). If signs are wrong, XIRR either errors out or returns a nonsensical number. Always use the convention: investments are negative (cash out of your pocket), redemptions are positive (cash back to you).</p>
+<h2 id="sec-6">Tax-Adjusted Return: One Extra Step Worth Doing</h2>
+<p>All three metrics measure pre-tax returns unless you explicitly adjust. For equity funds held over one year, long-term capital gains (LTCG) above ₹1.25 lakh are taxed at 12.5% (Budget 2024 rate). For debt funds, gains are taxed at your income-tax slab rate. When comparing equity XIRR with FD interest (taxable as income), use post-tax numbers on both sides. A 12% XIRR from equity in the 30% slab is roughly 11.1% after LTCG tax on the gain — still likely better than a 7.5% FD after 30% tax (5.25% net), but the gap narrows considerably.</p>
+<h2 id="sec-7">Official Sources &amp; References</h2>
+<ul>
+<li><a href="https://www.sebi.gov.in/" rel="noopener noreferrer" target="_blank">SEBI Official Portal</a> — Mutual fund performance advertisement norms and TRI benchmark rules.</li>
+<li><a href="https://www.amfiindia.com/" rel="noopener noreferrer" target="_blank">AMFI Investor Portal</a> — Standardised CAGR and trailing return disclosures.</li>
+<li><a href="https://www.incometax.gov.in/iec/foportal/" rel="noopener noreferrer" target="_blank">Income Tax e-Filing Portal</a> — Capital gains computation on FIFO basis for mutual fund redemptions.</li>
+</ul>
+<p><em>Note: Return metrics measure past performance and do not guarantee future mutual fund returns; always compare XIRR against an appropriate Total Return Index (TRI) benchmark. Read our full <a href="/disclaimer">disclaimer</a>.</em></p>
+</div>
+</article>
+        <section class="faq-section" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3>Are the rules in "CAGR vs XIRR vs Absolute Return: Mutual Funds" applicable for FY 2026-27?</h3>
+    <p>Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Where can I verify these numbers?</h3>
+    <p>You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.</p>
+  </div>
+</section>
+<div class="author-box">
+          <strong>Tejas Waghmare</strong> &mdash; Student and personal-finance writer at Calculatorship. <a href="/about">About the author &amp; methodology</a>.
+        </div>
+      </article>
+      <aside class="article-toc" aria-label="Table of contents">
+  <h2>In this guide</h2>
+  <ul><li><a href="#sec-1">Quick Rule: Which Metric Applies When?</a></li>
+<li><a href="#sec-2">Formulas and Worked Examples</a></li>
+<li><a href="#sec-3">How to Calculate XIRR in Excel or Google Sheets</a></li>
+<li><a href="#sec-4">Common Return-Reading Mistakes</a></li>
+<li><a href="#sec-5">When Each Metric Misleads You</a></li>
+<li><a href="#sec-6">Tax-Adjusted Return: One Extra Step Worth Doing</a></li></ul>
+</aside>
+    </div>
+  </div>
+</main>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+{% endraw %}

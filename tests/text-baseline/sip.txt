@@ -1,0 +1,59 @@
+SIP Calculator India — Mutual Fund Return Estimator Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+SIP Calculator
+Estimate the future value of your monthly Systematic Investment Plan (SIP) in mutual funds.
+Monthly Investment (₹)
+Expected Annual Return (%)
+Time Period (Years)
+Estimated Total Value
+₹23,23,391
+Total Invested ₹12,00,000
+Estimated Returns ₹11,23,391
+Year-by-Year Breakdown
+Year Invested Est. Returns Total Value
+How it works
+SIP returns are calculated using the standard future value of an annuity-due formula: FV = P × [((1 + r)^n - 1) / r] × (1 + r) , where P is the monthly instalment, r is the monthly rate of return (annual rate / 12 / 100), and n is the total number of months.
+Frequently Asked Questions
+How accurate is this SIP Calculator?
+This calculator uses standard Indian financial formulas and the latest FY 2026-27 rules. Results are estimates for educational planning; verify exact figures with your bank, AMC, or tax advisor.
+Do I need to sign up or share personal data to use it?
+No. All calculations run directly in your browser with no sign-up, login, or data collection.
+When were the rates and rules last checked?
+All rates, tax slabs, and assumptions on Calculatorship are reviewed against official Income Tax, RBI, SEBI, and India Post circulars as of 30 Nov 2026.
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

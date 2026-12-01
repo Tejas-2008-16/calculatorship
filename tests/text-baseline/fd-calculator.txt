@@ -1,0 +1,186 @@
+FD Calculator India: Fixed Deposit Interest, Post-Tax & TDS Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to calculator Home
+Calculators
+Fixed Deposit (FD) Calculator
+Fixed Deposit (FD) Calculator
+Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: RBI Master Directions on Interest Rates on Deposits ). Last verified: 2026-11-30.
+Written by Tejas Waghmare Last reviewed: 23 November 2026 Compounding: Standard RBI Quarterly Model
+Educational calculation tool only. Not banking or tax advice. Fixed deposit rates, compounding frequencies, and premature penalty terms vary across scheduled commercial banks. Read our full disclaimer .
+Direct Answer: Bank Fixed Deposits (FDs) in India calculate interest using standard quarterly compounding according to the formula A = P × (1 + r / 400) 4t . For a ₹5,00,000 deposit at 7.25% for 3 years, the maturity value is ₹6,20,274 (yielding ₹1,20,274 in total interest). FD interest is fully taxable at your marginal slab rate, with TDS deducted under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) at 10% if annual bank interest exceeds ₹50,000 (₹1,00,000 for senior citizens).
+SIP Calculator Step-Up SIP Lumpsum Goal Planner SGB Calculator Cumulative FD FD Calculator PPF EPF Tax FY 26-27 Loan EMI 50/30/20 Budget All 31 Tools
+Enter Your Figures
+Fixed Deposit Amount (₹) ₹
+₹1L ₹5L ₹10L ₹25L
+Annual Interest Rate (% p.a.) %
+Tenure (Years) Yrs
+Calculated Breakdown
+Principal Deposited ₹5,00,000
+Total Interest Earned ₹2,07,389
+Total Maturity Amount ₹7,07,389
+Interest: 29%
+Principal: 71%
+Copy result summary Print / Save PDF
+Quarterly compounding cumulative FD calculation. Pre-tax returns; actual interest subject to statutory TDS rules.
+Year-by-Year Fixed Deposit Compounding Schedule
+Detailed annual accumulation breakdown illustrating quarterly interest additions and progressive closing balance.
+Year Opening Balance Annual Compounded Interest Closing Balance
+What is a Bank Fixed Deposit (FD)? A Complete Guide for Indian Savers
+A Bank Fixed Deposit (FD), also known as a term deposit, is one of the oldest, most established, and trusted financial savings instruments in India. Provided by scheduled public sector banks, private commercial banks, small finance banks, and post offices, an FD allows an investor to deposit a specific lump sum of capital for a fixed tenure - ranging from 7 days up to 10 years - at a fixed, predetermined interest rate that remains locked for the entire duration.
+While fixed deposits in scheduled commercial banks provide complete capital safety and predictable quarterly compounding, salaried investors in higher tax brackets often discover that post-tax interest fails to keep pace with long-term retail inflation. Before locking significant household liquidity into long-term fixed deposits, calculating your effective post-tax yield under your applicable income tax slab rate prevents unexpected real-income erosion against prevailing consumer price index inflation. Fixed Deposits play a foundational role in Indian household balance sheets as a zero-market-risk asset. Bank deposits are backed by the Deposit Insurance and Credit Guarantee Corporation (DICGC) , a 100% subsidiary of the Reserve Bank of India (RBI). Under DICGC rules, every depositor is insured up to a maximum of ₹5,00,000 (inclusive of principal and accrued interest) across all accounts held in a single banking institution, ensuring rock-solid capital safety even in the unlikely event of bank liquidation.
+FDs are offered in two primary variants: Cumulative FDs (where interest is compounded quarterly and paid out along with the principal upon maturity) and Non-Cumulative FDs (where interest is paid out monthly, quarterly, or semi-annually into your savings account to provide steady cash flow for senior citizens). Additionally, Indian banks provide a standard 0.50% interest rate premium for senior citizens (aged 60 and above), making FDs a popular debt tool for retiree cash flow management.
+Calculators compute the exact pre-tax maturity corpus on cumulative bank fixed deposits using the official quarterly compounding convention mandated by Indian commercial banks.
+How to Use This FD Calculator: Step-by-Step Walkthrough
+Our online Fixed Deposit calculator models quarterly compounding growth instantly. Follow these steps to evaluate your bank deposit:
+Step 1: Enter Your Deposit Principal (₹): Input the total lump sum you wish to deposit (e.g. ₹50,000, ₹5,00,000, or ₹25,00,000).
+Step 2: Enter the Annual Interest Rate (%): Input the stated interest rate offered by your bank for your chosen tenure. (e.g. 6.8% to 7.25% for general citizens, 7.3% to 7.75% for senior citizens, or up to 8.5% in Small Finance Banks).
+Step 3: Select Your Tenure (Years): Choose your deposit horizon from 1 to 10 years.
+Step 4: Inspect Maturity and Interest Earnings: The calculator outputs your Principal Deposited , Total Interest Earned , and Final Maturity Amount . Visual breakdown charts display the proportion of your final payout that consists of pure compounding interest.
+Step 5: Review the Annual Accumulation Schedule: Scroll through the table below to see how your balance grows year after year with quarterly compounded interest accruals.
+Mathematical Mechanics: Formula Explained
+In accordance with Indian banking norms, interest on cumulative fixed deposits is compounded quarterly (4 times per year) . The exact mathematical equation for the maturity amount is:
+Maturity Value (A) = P × [ 1 + ( r / 4 ) ] ( 4 × n )
+Where the mathematical variables represent:
+A: Total maturity amount receivable at the end of the tenure in Indian Rupees (₹).
+P: Principal deposit amount (₹).
+r: Annual interest rate expressed as a decimal (e.g. 7.0% is 7.0 / 100 = 0.07 ).
+r / 4: Quarterly interest rate (e.g. 0.07 / 4 = 0.0175 ).
+4 × n: Total number of quarterly compounding periods (Tenure in Years × 4).
+Step-by-Step Worked Mathematical Example in Indian Rupees
+Let us calculate the maturity value for a fixed deposit of ₹5,00,000 invested for 5 years at an annual interest rate of 7.0% p.a. :
+Principal (P) = ₹5,00,000
+Quarterly Interest Rate = 0.07 / 4 = 0.0175
+Total Compounding Quarters = 5 years × 4 = 20 quarters
+Compound Multiplier = (1 + 0.0175) 20 = (1.0175) 20 ≈ 1.414778
+Maturity Amount (A) = ₹5,00,000 × 1.414778 = ₹7,07,389
+Wealth Summary:
+Principal Deposited = ₹5,00,000 . Total Interest Earned across 5 Years = ₹7,07,389 - ₹5,00,000 = ₹2,07,389 . Effective Annual Yield: Due to quarterly compounding, the effective annual yield is 7.186% (higher than the 7.0% nominal rate!).
+Real-World Indian Scenarios & Case Studies
+See how Indian savers implement Fixed Deposits across emergency, retirement, and laddering planning:
+: Names such as an investor, a salaried employee, an earner, a taxpayer, a borrower, a saver, Investor A, Investor B, Taxpayer A, or Borrower A below refer to hypothetical calculation scenarios.
+Case Study 1: an investor, Parking Emergency Fund in a 1-Year FD (Age 26)
+Profile: an investor builds a 6-month emergency reserve of ₹3,00,000 and parks it in a 1-year auto-renewing cumulative bank FD at 6.8% interest.
+Inputs: Principal: ₹3,00,000 | Rate: 6.8% | Tenure: 1 Year.
+Calculated Outcome: Maturity value after 1 year = ₹3,20,924 , generating ₹20,924 in interest.
+Strategic Action: He links this to his net-banking with instant online premature withdrawal facility, ensuring liquidity within 60 seconds during emergencies.
+Case Study 2: a salaried employee, Senior Citizen Parents' Non-Cumulative FD (Age 32)
+Profile: a salaried employee's retired parents deposit ₹15,00,000 in a 5-year senior citizen fixed deposit at 7.50% (+0.50% senior premium) with monthly interest payout.
+Inputs: Principal: ₹15,00,000 | Rate: 7.50% (Senior) | Monthly Payout Mode.
+Calculated Outcome: Generates a Fixed monthly pension payout of ₹9,375 per month (₹1,12,500/year) directly into their savings account.
+Strategic Action: Since their total family income is below taxable limits, they submit Form 15H annually to ensure zero TDS deduction by the bank.
+Case Study 3: an earner, 5-Year FD Laddering Strategy (Age 44)
+Profile: an earner has ₹25,00,000 in low-risk surplus. Instead of locking all of it in a single 5-year FD, he divides it into 5 equal FDs of ₹5 Lakh each with maturities of 1, 2, 3, 4, and 5 years.
+Inputs: 5 FDs of ₹5 Lakh each across 1 to 5-year buckets | Blended Rate: 7.2%.
+Calculated Outcome: Every year, one ₹5 Lakh FD matures with accrued interest. He rolls it over for another 5 years at prevailing rates.
+Strategic Action: This ladder gives an earner annual liquidity, averages interest rate fluctuations, and eliminates early withdrawal penalties.
+Key Things to Know: Regulations, Taxes, and Rules for Indian Savers
+Understanding taxation, deposit insurance, and statutory banking rules is essential for managing Fixed Deposits in India:
+DICGC Insurance Protection: Every scheduled bank depositor is insured up to ₹5 Lakh per bank for both principal and interest under the DICGC Act. By staggering fixed deposits across multiple staggered maturity dates rather than locking an entire corpus into a single long-term contract, investors maintain steady annual liquidity while hedging against future interest rate movements. Holding ₹20 Lakh in FDs and spreading them across 4 different commercial banks (e.g. ₹5L in SBI, ₹5L in HDFC, ₹5L in ICICI, ₹5L in Kotak) ensures 100% of your capital is sovereign-insured.
+Taxation of FD Interest: FD interest is fully taxable every financial year on an accrual basis at your marginal income tax slab rate (up to 30% plus cess). Unlike equity mutual funds which enjoy preferential 12.5% LTCG rates, high earners in the 30% tax bracket realize a net post-tax return of only ~4.9% on a 7.0% FD.
+TDS Rules Under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025): General Individuals: Banks deduct 10% TDS if annual interest across all branches exceeds ₹50,000 in a financial year.
+Senior Citizens: The Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS threshold is enhanced to ₹1,00,000 (and aged 60+ taxpayers can claim up to ₹50,000 interest deduction under Section 80TTB only if filing under the Old Regime), and interest up to ₹50,000 is deductible under Section 80TTB under the Old Tax Regime.
+Form 15G & Form 15H: If your total estimated taxable income for the financial year is below the basic exemption threshold, submit Form 15G (for individuals <60 years) or Form 15H (for senior citizens ≥60 years) at the beginning of each financial year to request the bank not to deduct TDS.
+5-Year Tax-Saving FDs (Section 80C (old Act) / Section 123 (Income-tax Act, 2025)): Deposits in special 5-year tax-saver FDs qualify for tax deductions up to ₹1.50 Lakh under Section 80C (old Act) / Section 123 (Income-tax Act, 2025) (Old Regime). However, these FDs have a mandatory 5-year lock-in with zero premature withdrawal or loan facility.
+Common Mistakes Indian Investors Make with Fixed Deposits
+Avoid these common financial mistakes when investing in Fixed Deposits:
+Ignoring Post-Tax Real Returns: If an FD pays 7% and you are in the 30% tax bracket, your post-tax return is ~4.9%. With inflation running at 6%, your real purchasing power is eroding by -1.1% every year. Long-term wealth must be invested in inflation-beating equity funds.
+Keeping Over ₹5 Lakh in a Single Small Cooperative Bank: Chasing an extra 0.5% interest in an unrated cooperative bank and exceeding the ₹5 Lakh DICGC insurance limit exposes your principal to severe solvency risk.
+Forgetting to Submit Form 15G / 15H Annually: Failing to submit Form 15G/15H in April forces retirees with non-taxable incomes to file ITR returns and wait months for income tax TDS refunds.
+Premature FD Break Penalties: Breaking an FD before maturity typically incurs an interest penalty of 0.5% to 1.0% below the applicable rate. Using an FD ladder or sweep-in account prevents this loss.
+Failing to Update Nomination Details: Always ensure clear nominee registration across all bank fixed deposits to ensure hassle-free transmission of funds to family members.
+Pre-Tax vs Post-Tax FD Yield by Slab (7.0% Nominal, 4% Cess)
+Need non-cumulative monthly/quarterly interest payouts or odd day-count tenures? Use our Cumulative & Payout FD Calculator . Below is what a 7.00% p.a. bank FD earns after marginal income tax:
+Tax Slab Effective Tax (incl. 4% Cess) Net Post-Tax Yield Net 5-Yr Gain on ₹5,00,000
+0% (Within Sec 87A Rebate) 0.00% 7.00% ₹2,07,389
+10% Marginal Bracket 10.40% 6.27% ₹1,85,821
+20% Marginal Bracket 20.80% 5.54% ₹1,64,252
+30% Marginal Bracket 31.20% 4.82% ₹1,42,684
+Frequently Asked Questions
+What is the compounding frequency used for Bank Fixed Deposits in India? In India, commercial banks (such as SBI, HDFC, ICICI, and Punjab National Bank) universally compound interest on a quarterly basis (4 times per financial year) for cumulative Fixed Deposits. Because of this, the effective annual yield is slightly higher than the nominal stated interest rate.
+What is the DICGC insurance limit on bank fixed deposits in India? Under the Deposit Insurance and Credit Guarantee Corporation (DICGC) Act, a subsidiary of the Reserve Bank of India, every depositor is insured up to a maximum of ₹5,00,000 (inclusive of both principal and accrued interest) per bank across all branches of that commercial or cooperative bank.
+Do senior citizens receive higher interest rates on Fixed Deposits? Yes. Indian banks typically offer senior citizens (individuals aged 60 years and above) an additional interest rate premium of 0.50% (50 basis points) above standard retail rates. Many banks also provide special 'Super Senior' schemes (for ages 80+) offering an extra 0.75% to 0.80% premium.
+When is Tax Deducted at Source (TDS) applicable on FD interest in India? Under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) of the Income Tax Act, banks deduct TDS at 10% if total interest earned across all FD accounts in that bank exceeds ₹50,000 in a financial year for general individuals (₹1,00,000 for senior citizens). If PAN is not provided, TDS is deducted at 20%. If your total income is below the taxable threshold, you can submit Form 15G (for general citizens) or Form 15H (for senior citizens) to prevent TDS.
+What is the difference between Cumulative and Non-Cumulative Fixed Deposits? In a Cumulative FD (reinvestment plan), interest is compounded quarterly and paid out as a lump sum along with principal at maturity, maximizing total returns. In a Non-Cumulative FD, interest is paid out periodically (monthly, quarterly, or annually) directly to your savings account, which is suited for individuals needing regular cash flow.
+What is an FD Laddering Strategy and why is it beneficial? FD Laddering is a strategy where you divide a total lump sum into multiple smaller Fixed Deposits with staggered maturities (e.g. 1 year, 2 years, 3 years, 4 years, and 5 years). As each FD matures, it is renewed for the longest tenure. This provides ongoing liquidity every year while protecting against interest rate cycles and preventing early withdrawal penalties.
+Sources and Regulatory References
+All formulas, interest rate guidelines, and statutory mandates on this page are cross-referenced with official Government of India and RBI publications:
+Reserve Bank of India (RBI): RBI Master Directions on Interest Rates on Deposits (verified quarterly compounding convention on cumulative term deposits).
+Deposit Insurance and Credit Guarantee Corporation (DICGC): DICGC Deposit Insurance Scheme (verified ₹5.00 Lakh statutory insurance protection per depositor per bank).
+Income Tax Department of India: Income Tax Department - Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) & Section 80TTB (verified TDS thresholds and ₹50,000 senior citizen interest deduction).
+The figures here were last checked in October 2026. Check the official source for the current value.
+Related Calculators & Educational Guides
+Explore companion fixed-income calculators and tax guides:
+FD Laddering Strategy Guide
+detailed step-by-step framework to maximize liquidity and interest yield across changing RBI repo rate cycles.
+Senior Citizen FD Rates Guide
+Compare top bank special tenure rates, 0.5% to 0.8% senior premiums, and Section 80TTB tax deduction benefits.
+FD vs Debt Mutual Funds Guide
+Analyze post-tax returns, liquidity timelines, and credit risks between bank term deposits and debt mutual funds.
+RBI Floating Rate Savings Bonds (FRSB)
+Sovereign 8.05% taxable bonds with semi-annual coupon reset linked to National Savings Certificate yield + 35 bps.
+Treasury Bills (T-Bills) India Guide
+Zero-default sovereign money market instruments for 91, 182, and 364 days with zero counterparty credit risk.
+RBI Retail Direct Scheme Guide
+How retail Indian investors open a direct gilt account with the Reserve Bank of India with zero brokerage fees.
+PPF Calculator
+Compare 100% tax-free 7.1% EEE government returns with taxable bank Fixed Deposits.
+Side-by-Side Comparison
+Feature Section 80TTA Section 80TTB
+Who can claim it Individuals below 60 & HUFs Resident senior citizens (60+)
+Maximum exemption ₹10,000 per year ₹50,000 per year
+Savings account interest Covered Covered
+Fixed / Recurring Deposit interest Not covered Covered
+Available under New Tax Regime No No
+Can both be claimed together No, mutually exclusive based on age
+How a 5-Year FD Ladder Works: Step-by-Step guide
+Suppose you have ₹10 Lakh to invest in fixed deposits. Instead of opening a single ₹10 Lakh FD, you divide it into five equal tranches of ₹2,00,000 each:
+Tranche Deposit Amount Initial Maturity Period Reinvestment Action at Maturity
+FD 1 ₹2,00,000 1 Year Matures at Year 1 → Reinvest for 5 Years
+FD 2 ₹2,00,000 2 Years Matures at Year 2 → Reinvest for 5 Years
+FD 3 ₹2,00,000 3 Years Matures at Year 3 → Reinvest for 5 Years
+FD 4 ₹2,00,000 4 Years Matures at Year 4 → Reinvest for 5 Years
+FD 5 ₹2,00,000 5 Years Matures at Year 5 → Reinvest for 5 Years
+By Year 5, you achieve financial equilibrium: every single year, an FD matures that was locked in for 5 full years at peak long-term rates . You enjoy constant liquidity every 12 months without ever sacrificing the higher interest rates of long-duration deposits.
+How to Read Your Result
+Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.
+Rates valid until 31 Dec 2026; check the official source for updates.
+Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%). Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Analytics load only with consent. Read our Cookie Policy & Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

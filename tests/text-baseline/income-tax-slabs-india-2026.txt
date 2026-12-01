@@ -1,0 +1,101 @@
+Income Tax Slabs India 2026-27: New vs Old Regime Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Income Tax Slabs India 2026-27: New vs Old Regime
+Complete Tax Year 2026-27 income tax slabs in India for New and Old Regimes, including ₹75,000 standard deduction, ₹12L rebate, and worked salary examples.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Last reviewed: 2026-11-30 · 6 min read
+For Tax Year 2026-27 , India's default New Tax Regime charges 0% up to ₹4 lakh, 5% from ₹4–8 lakh, 10% from ₹8–12 lakh, 15% from ₹12–16 lakh, 20% from ₹16–20 lakh, 25% from ₹20–24 lakh, and 30% above ₹24 lakh. With the ₹75,000 standard deduction and Section 87A rebate, salaried income up to ₹12,75,000 is tax-free.
+New Tax Regime Slabs (Tax Year 2026-27)
+The New Tax Regime is the default option for all individual taxpayers. It offers lower slab rates and a higher ₹75,000 standard deduction for salaried employees, but removes most exemptions such as House Rent Allowance (HRA), Leave Travel Allowance (LTA), and Section 80C deductions.
+Taxable Income Slab Tax Rate Notes
+Up to ₹4,00,000 Nil Basic exemption limit
+₹4,00,001 – ₹8,00,000 5% Eligible for 87A rebate if total taxable income ≤ ₹12L
+₹8,00,001 – ₹12,00,000 10% Zero tax up to ₹12L taxable income (₹12.75L salary)
+₹12,00,001 – ₹16,00,000 15% Marginal relief applies just above ₹12L
+₹16,00,001 – ₹20,00,000 20% 4% Health & Education Cess applies on total tax
+₹20,00,001 – ₹24,00,000 25% 4% Health & Education Cess applies on total tax
+Above ₹24,00,000 30% Surcharge applies above ₹50 lakh
+Old Tax Regime Slabs (Below 60 Years)
+The Old Tax Regime remains available if you explicitly opt for it when filing your return. It retains deductions under Section 123 (Section 80C of the 1961 Act) up to ₹1.5 lakh, health insurance under Section 80D, HRA, and home loan interest, alongside a ₹50,000 standard deduction.
+Taxable Income Slab Tax Rate Senior Citizens (60–80 yrs)
+Up to ₹2,50,000 Nil Nil up to ₹3,00,000
+₹2,50,001 – ₹5,00,000 5% 5% (₹3L – ₹5L); 87A rebate up to ₹5L
+₹5,00,001 – ₹10,00,000 20% 20%
+Above ₹10,00,000 30% 30%
+Worked Salary Examples: New vs Old Regime
+Assuming a salaried taxpayer claims ₹2,00,000 in deductions under the Old Regime (for example, ₹1.5 lakh under 80C plus ₹50,000 under 80D or NPS), here is how the total tax payable—including 4% cess—compares across three salary levels:
+Includes 4% Health & Education Cess. New Regime includes ₹75,000 standard deduction. ₹12,75,000 gross salary: New Regime tax is ₹0 (₹12,00,000 taxable after ₹75,000 standard deduction, fully covered by Section 87A rebate). Old Regime tax with ₹2 lakh deductions is ₹1,24,800 .
+₹15,00,000 gross salary: New Regime tax is ₹97,500 (₹93,750 base tax + ₹3,750 cess). Old Regime tax with ₹2 lakh deductions is ₹1,95,000 .
+₹24,00,000 gross salary: New Regime tax is ₹2,92,500 (₹2,81,250 base tax + ₹11,250 cess). Old Regime tax with ₹2 lakh deductions is ₹4,75,800 .
+To test your exact deductions—including HRA and home loan interest—use our Income Tax Calculator or read our detailed Old vs New Tax Regime comparison .
+When Does the Old Regime Still Win?
+Because the New Regime raised the zero-tax threshold to ₹12.75 lakh and widened the 15%–25% slabs, the Old Regime only wins if your total eligible deductions are very large—typically ₹4.5 lakh to ₹7 lakh or more depending on your salary bracket. Taxpayers with substantial HRA claims in metro cities, full ₹1.5 lakh Section 80C, ₹2 lakh home loan interest, and ₹50,000+ health insurance should run both calculations before choosing.
+Keep in mind that employer NPS contributions under Section 80CCD(2) are allowed in both regimes, making corporate NPS one of the few deductions available under the New Regime. For more on reducing tax legally, see our Section 80C deductions guide .
+Surcharge, Cess, and Marginal Relief
+Beyond the base slab rates, two additional rules affect your final tax outgo:
+4% Health & Education Cess: Applied on top of your income tax (and surcharge, if applicable) under both regimes.
+Marginal Relief at ₹12 Lakh: If your taxable income under the New Regime slightly exceeds ₹12,00,000 (for instance, ₹12,10,000), your tax before cess is capped at the amount by which your income exceeds ₹12,00,000 (₹10,000 plus cess), preventing a sudden cliff in take-home pay.
+Surcharge for High Earners: Surcharge starts at 10% for income above ₹50 lakh, 15% above ₹1 crore, and 25% above ₹2 crore. Under the New Regime, the maximum surcharge rate is capped at 25% even for incomes above ₹5 crore (compared to 37% under the Old Regime).
+How to Switch Regimes When Filing ITR
+Salaried individuals without business or professional income can switch freely between the New and Old Tax Regimes every year when filing their Income Tax Return (ITR-1 or ITR-2) before the due date. Even if your employer deducted TDS under the New Regime during the year, you can still opt for the Old Regime at the time of filing—and vice versa—provided you file within the statutory deadline.
+Taxpayers with business or professional income (filing ITR-3 or ITR-4) face a stricter rule: once they opt out of the New Tax Regime, they can switch back to it only once in their lifetime.
+Official Sources & References
+Income Tax Department of India — e-Filing Portal — Official tax slabs, standard deduction, and Section 87A rebate rules.
+Income Tax Department — Individual Return & Regime Selection Help — Guidelines on opting out of the default New Tax Regime.
+Reserve Bank of India (RBI) — Banking and notified tax-saving instrument framework.
+Note: Tax rules and slab thresholds above reflect Tax Year 2026-27; verify your exact ITR eligibility with a qualified Chartered Accountant. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Income Tax Slabs India 2026-27: New vs Old Regime" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+New Tax Regime Slabs (Tax Year 2026-27)
+Old Tax Regime Slabs (Below 60 Years)
+Worked Salary Examples: New vs Old Regime
+When Does the Old Regime Still Win?
+Surcharge, Cess, and Marginal Relief
+How to Switch Regimes When Filing ITR
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

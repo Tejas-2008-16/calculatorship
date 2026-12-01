@@ -1,0 +1,92 @@
+Repo Rate Hike: Impact on Home Loan EMI India Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Loans and EMI
+← Back to articles
+Loans and EMI Repo Rate Hike: Impact on Home Loan EMI India
+How RBI repo rate hikes raise your home loan EMI in India, with a worked Rs 50 lakh example, and three strategies to cut your interest cost.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 6 min read
+When the RBI raises the repo rate, banks increase their lending rates within weeks, and your floating-rate home loan EMI rises at the next reset date. On a Rs 50 lakh loan at 20 years, moving from 8.5% to 9.5% adds over Rs 3,216 to your monthly outgo — and costs lakhs more in total interest if left unaddressed.
+How the Repo Rate Affects Your Home Loan
+The RBI's repo rate is the overnight rate at which commercial banks borrow funds from the RBI. When this rises, banks' cost of funds increases. For home loans linked to the external benchmark (RLLR — Repo-Linked Lending Rate), the rate change is mandatory and fast: lenders must reset within three months of an RBI rate change. For MCLR-linked loans, the reset happens at your contracted reset interval (typically 6–12 months).
+What Happens When RBI Raises the Repo Rate?
+RBI raises the repo rate (the rate at which banks borrow from RBI)
+Banks' cost of funds rises — they raise their MCLR and RLLR (Repo-Linked Lending Rate)
+Your floating-rate home loan rate resets upward at the next reset date
+Your EMI increases OR your tenure extends — depends on your loan agreement
+Total interest paid over the life of the loan increases significantly
+Most floating-rate loans reset every 3 or 6 months; check your sanction letter for the reset frequency. Worked Example: Rs 50 Lakh Loan, 20 Years
+All figures below are computed using the standard EMI formula. Total invested = Rs 5,000,000, tenure = 20 years (240 monthly instalments):
+Each 0.5% hike adds roughly Rs 1,595/month to your EMI on a Rs 50 lakh loan. Rate Monthly EMI Total Interest Paid
+8.5% Rs 43,391 Rs 5,413,840
+9.0% Rs 44,986 Rs 5,796,640
+9.5% Rs 46,607 Rs 6,185,680
+10.0% Rs 48,251 Rs 6,580,240
+A single 0.5% hike adds Rs 382,800 to the total interest on a Rs 50 lakh loan over 20 years — almost Rs 3 lakh in extra cost. Use our EMI Calculator to run the numbers on your exact loan amount and remaining tenure.
+Fixed-Rate vs Floating-Rate Loans
+Fixed-rate home loan EMIs do not change when the repo rate moves. The trade-off is that fixed rates are typically 0.5%–1.5% higher than current floating rates at the time of sanction, and most lenders reset them every 3–5 years anyway. Floating-rate loans currently dominate the Indian market because they are cheaper when rates are falling. If rates are at a cyclical high and expected to fall, floating rates work in your favour.
+Three Strategies to Offset a Rate Hike
+Three Ways to Respond to a Rate Hike
+Option 1 — Accept higher EMI: fastest path, no tenure extension, higher monthly outgo
+Option 2 — Extend tenure: same EMI, but you pay more total interest over a longer period
+Option 3 — Part-prepay the loan: reduces outstanding principal, neutralises the hike impact, saves the most interest
+Part-prepayment is usually the best option if you have surplus savings — most banks allow it free of charge on floating-rate loans. Part-prepayment typically gives the best outcome. The RBI mandates that banks cannot charge prepayment penalties on floating-rate home loans taken by individuals. Even prepaying Rs 1–2 lakh in a lump sum right after a rate hike can reduce your effective loan tenor by 1–3 years and save lakhs in interest, depending on how early in the tenure you do it.
+MCLR vs RLLR: Which Loan Type Resets Faster?
+All home loans sanctioned after 1 October 2019 are mandatorily linked to an external benchmark — typically the RBI repo rate — through the Repo-Linked Lending Rate (RLLR). These reset within three months of an RBI rate change. Older loans sanctioned before this date may be on the MCLR (Marginal Cost of Funds Based Lending Rate), which resets every 6 or 12 months depending on your sanction letter. If you are on MCLR, your rate hike impact comes with a lag but is just as real. You can request your bank to switch your MCLR loan to an RLLR loan — usually for a one-time fee of Rs 2,000 to Rs 5,000 — which benefits you when rates fall.
+Official Sources & References
+Reserve Bank of India (RBI) — Repo rate announcements, RLLR guidelines, and prepayment penalty rules for floating-rate loans.
+Income Tax Department of India — Section 24(b) deduction on home loan interest (up to Rs 2 lakh for self-occupied property).
+Securities and Exchange Board of India (SEBI) — Regulated mortgage-backed securities and housing finance transparency norms.
+Note: EMI figures are illustrative and computed using the standard reducing-balance formula. Actual EMIs depend on your lender, sanction terms, and processing fees. Rates shown are for Tax Year 2026-27. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Repo Rate Hike: Impact on Home Loan EMI India" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+How the Repo Rate Affects Your Home Loan
+Worked Example: Rs 50 Lakh Loan, 20 Years
+Fixed-Rate vs Floating-Rate Loans
+Three Strategies to Offset a Rate Hike
+MCLR vs RLLR: Which Loan Type Resets Faster?
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

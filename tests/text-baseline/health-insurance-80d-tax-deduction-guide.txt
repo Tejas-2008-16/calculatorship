@@ -1,0 +1,91 @@
+Section 80D Health Insurance Tax Deduction Guide Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Section 80D Health Insurance Tax Deduction Guide
+Check Section 103 (80D) health insurance deduction limits (₹25k to ₹1L), senior parent rules, ₹5,000 check-up cap, and Old vs New Regime eligibility.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+Under Section 103 (Section 80D of the 1961 Act) , individuals opting for the Old Tax Regime in Tax Year 2026-27 can deduct up to ₹25,000 for self, spouse, and dependent children, plus an extra ₹25,000 for parents below 60 or ₹50,000 for senior-citizen parents. Compare your total tax liability with our Income Tax Calculator .
+Section 103 (80D) Deduction Limits & Tax Savings Table
+Your maximum deduction depends on the age of the insured family members. Unlike Section 123 (Section 80C) deductions , health insurance premiums sit in a completely separate bucket, so maxing out ₹1,50,000 in PPF or ELSS does not reduce your 80D eligibility.
+Section 103 (80D) maximum deduction and tax saved (Old Tax Regime, Tax Year 2026-27) Family Coverage Scenario Self & Family Cap Parents Cap Total Max Deduction Tax Saved (20% / 30% Slab)
+Self & Family (<60 only) ₹25,000 — ₹25,000 ₹5,200 / ₹7,800
+Self (<60) + Parents (<60) ₹25,000 ₹25,000 ₹50,000 ₹10,400 / ₹15,600
+Self (<60) + Senior Parents (60+) ₹25,000 ₹50,000 ₹75,000 ₹15,600 / ₹23,400
+Senior Self (60+) + Senior Parents (60+) ₹50,000 ₹50,000 ₹1,00,000 ₹20,800 / ₹31,200
+Takeaway: Under the Old Tax Regime, covering senior-citizen parents doubles your parental cap from ₹25,000 to ₹50,000, raising max tax savings to ₹31,200 at the 30% slab.
+Preventive Health Check-Ups, CGHS & Uninsured Senior Parents
+₹5,000 preventive check-up sub-limit: You can claim up to ₹5,000 per family (not per person) for annual health check-ups. This ₹5,000 sits inside the ₹25,000 or ₹50,000 cap—not on top of it—and is the only 80D expense you can pay in cash.
+Uninsured senior parents (60+): If your parents are 60 or older and do not hold any health insurance policy, actual medical bills (doctor fees, medicines, diagnostics) paid via UPI, card, or bank transfer qualify up to ₹50,000 per year.
+CGHS & notified schemes: Contributions to Central Government Health Scheme (CGHS) or similar notified schemes qualify within the ₹25,000 self-and-family cap, but not for parents.
+Multi-Year Policies & Common 80D Mistakes
+Multi-Year Health Policy Proportionate Deduction (₹60,000 for 3 Years)
+Pay ₹60,000 Lump Sum
+Divide by 3 Policy Years
+Claim ₹20,000 in Yr 1
+Claim ₹20,000 in Yr 2
+Claim ₹20,000 in Yr 3
+Takeaway: Multi-year health insurance premiums cannot be claimed all at once; divide the total premium equally across the years of cover. If you buy a 3-year health insurance policy for ₹60,000 to lock in a multi-year discount, you cannot deduct ₹60,000 in Year 1. Under the proportionate deduction rule, you claim ₹20,000 each year across the 3-year coverage period.
+Claiming 80D under the New Tax Regime: Section 103 (80D) is disallowed in the New Tax Regime. If your total deductions (80C + 80D + HRA) are small, check whether the New Regime's lower slabs still beat the Old Regime in our Tax Planning Hub .
+Paying premiums in cash: Paying even ₹1 of health insurance premium in cash disqualifies the entire premium receipt from deduction.
+Claiming employer-paid group cover: You can only claim premiums you paid yourself—not the portion paid by your employer, and not premiums for siblings, grandparents, or parents-in-law.
+How to Claim Section 80D in Your ITR
+Download the Section 80D tax certificate from your insurer's portal (it splits base premium from GST; both qualify together up to the cap).
+Submit the receipt to your employer's payroll portal before January to avoid excess TDS, or claim directly when filing ITR-1/ITR-2 on the e-Filing portal under Schedule VIA.
+Keep bank/UPI transaction proofs alongside the insurer receipt for 6 years in case of an automated AIS mismatch query.
+Frequently Asked Questions
+Is Section 80D deduction available in the New Tax Regime? No. Health insurance deductions under Section 103 (Section 80D of the 1961 Act) apply strictly to taxpayers choosing the Old Tax Regime. The New Tax Regime offers lower slab rates but disallows health insurance premium deductions.
+Can I claim Section 80D if I pay my parents' premium in cash? No. Health insurance premiums must be paid via non-cash modes (UPI, net banking, card, or cheque) to qualify. Only the ₹5,000 preventive health check-up sub-limit allows cash payment.
+Are medical bills of uninsured senior parents deductible? Yes. If your parents are aged 60 or above and have no active health insurance policy, you can claim up to ₹50,000 per year for their actual medical expenditure paid via non-cash modes.
+Official Portal References
+Income Tax e-Filing Portal — Section 103 (Section 80D) Health Insurance Deduction Rules & ITR Schedule VIA.
+Reserve Bank of India (RBI) — Digital Payment & Banking Channel Norms for Non-Cash Tax Deductions.
+Securities and Exchange Board of India (SEBI) — Personal Finance & Investor Tax Awareness Guidelines.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Section 103 (80D) Deduction Limits & Tax Savings Table
+Preventive Health Check-Ups, CGHS & Uninsured Senior Parents
+Multi-Year Policies & Common 80D Mistakes
+How to Claim Section 80D in Your ITR
+Frequently Asked Questions
+Official Portal References
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

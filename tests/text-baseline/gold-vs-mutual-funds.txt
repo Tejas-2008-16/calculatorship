@@ -1,0 +1,95 @@
+Gold vs Mutual Funds: Returns, Tax & Risk India Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Gold
+← Back to articles
+Gold Gold vs Mutual Funds: Returns, Tax & Risk India
+Gold vs mutual funds in India 2026-27: 15-year SIP return comparison, LTCG and STCG tax rules, liquidity, and ideal portfolio allocation today.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 7 min read
+Equity mutual funds are better for long-term wealth creation (typically 11%–13% CAGR over 15+ years), while gold is better as a 10%–15% portfolio hedge against inflation, rupee depreciation, and equity crashes. On a Rs 10,000/month SIP for 15 years, equity at 12% builds Rs 50.46 lakh versus Rs 38.12 lakh in gold at 9%.
+Gold vs Equity Mutual Funds: Key Differences
+Parameter Gold (ETF / Gold Fund / Physical) Equity Mutual Funds
+Primary Role Inflation & crisis hedge Long-term wealth compounding
+Cash Flow / Earnings Zero intrinsic cash flow Backed by corporate profits & dividends
+Historical 15-Yr CAGR ~8%–10% ~11%–13%
+LTCG Holding Period >12 mo (ETF/MF) / >24 mo (Physical) >12 months
+LTCG Tax Rate 12.5% (no indexation) 12.5% above Rs 1.25L annual exemption
+Liquidity High for ETFs/MFs; spread loss on physical High (T+1 to T+2 settlement)
+Worked Example: 15-Year SIP Comparison
+Suppose you invest Rs 10,000 per month for 15 years (total invested: Rs 1,800,000):
+Over 15 years, a 3% return gap creates Rs 12.33 lakh more wealth in equity mutual funds. Equity Mutual Fund (12% p.a.): Final corpus = Rs 5,045,760 (Rs 50.46 lakh).
+Gold ETF / Gold Fund (9% p.a.): Final corpus = Rs 3,812,438 (Rs 38.12 lakh).
+Difference: Rs 1,233,322 more wealth in equity mutual funds.
+Test your own monthly SIP amount and tenure using our Compound Interest Calculator .
+Taxation Rules for Tax Year 2026-27
+The Finance Act 2024 simplified capital gains taxation for both asset classes. Listed Gold ETFs and Gold Mutual Funds now qualify for long-term capital gains after 12 months , taxed at 12.5% without indexation. Physical gold (bars, coins, jewellery) requires a 24-month holding period for 12.5% LTCG. Short-term gains on gold are taxed at your income tax slab rate. Equity mutual funds also enjoy a Rs 1.25 lakh annual LTCG exemption , which gold does not get. See our mutual fund taxation guide for full slab details.
+How to Use Both Together
+How to Combine Gold and Mutual Funds in One Portfolio
+Core growth (70%–80%): Diversified equity mutual funds (Nifty 50 / Flexi-cap) for long-term wealth
+Hedge & diversification (10%–15%): Gold ETFs or Gold Mutual Funds to cushion equity crashes
+Stability & liquidity (10%–15%): Liquid or short-duration debt funds for emergencies
+Rebalance once a year: trim gold when it rallies past 15% and add to equity, or vice versa
+Gold performs best as a 10%–15% portfolio hedge rather than your primary wealth-building engine. Instead of treating gold vs mutual funds as an either-or choice, hold 10%–15% of your portfolio in Gold ETFs (or Gold Mutual Funds if you do not have a Demat account) and 70%–80% in diversified equity mutual funds. When equities fall sharply, gold often rises or holds steady — letting you rebalance out of gold into cheap equity units.
+Gold ETF vs Gold Mutual Fund vs Physical Gold
+If you decide to allocate 10% to 15% of your portfolio to gold, how you hold it matters as much as the allocation itself. Physical gold (jewellery, coins, or bars) carries making charges of 8% to 20%, GST of 3%, and storage or locker costs — all of which eat into your net return. Gold ETFs track domestic gold prices closely with an expense ratio of roughly 0.30% to 0.50% and zero making charges, though they require a Demat and trading account.
+Gold Mutual Funds (Fund of Funds investing in Gold ETFs) let you invest via monthly SIPs without a Demat account, at a slightly higher total expense ratio (around 0.50% to 0.80%). Both Gold ETFs and Gold Mutual Funds qualify for 12.5% LTCG tax after 12 months, whereas physical gold requires 24 months.
+When Gold Outperforms Equity Mutual Funds
+Gold tends to outperform equities during periods of high inflation, currency depreciation, geopolitical shocks, or prolonged equity bear markets (such as 2008–2013 or 2020). However, over 15-year to 20-year horizons, gold rarely matches productive equity businesses because gold generates no earnings, dividends, or cash flows. Using gold strictly as a rebalancing counterweight — rather than chasing it after a sharp rally — keeps your long-term compounding intact. For example, if gold surges 25% while equities stay flat, trimming the excess gold above 15% and shifting it into your equity mutual fund automatically enforces a disciplined buy-low, sell-high rule without needing to time the market.
+Official Sources & References
+SEBI Official Portal — Gold ETF and equity mutual fund regulation and expense ratio caps.
+Association of Mutual Funds in India (AMFI) — Mutual fund category definitions and NAV disclosures.
+Income Tax Department of India — Capital gains holding periods and LTCG/STCG rates.
+Note: Gold and equity returns vary significantly across 5-year and 10-year market cycles. Past returns do not guarantee future performance. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Gold vs Mutual Funds: Returns, Tax & Risk India" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Gold vs Equity Mutual Funds: Key Differences
+Worked Example: 15-Year SIP Comparison
+Taxation Rules for Tax Year 2026-27
+How to Use Both Together
+Gold ETF vs Gold Mutual Fund vs Physical Gold
+When Gold Outperforms Equity Mutual Funds
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

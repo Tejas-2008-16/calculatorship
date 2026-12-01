@@ -1,0 +1,139 @@
+Compound Interest Calculator India: Formula & Rupee Tables Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Calculators
+Compound Interest Calculator
+Compound Interest Calculator India
+Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: Master Direction - Deposit Rates on Rupee Accounts ). Last verified: 2026-11-30.
+Written by Tejas Waghmare Published: February 2026 Last reviewed: 23 November 2026 Interest Mathematics: Formula A = P(1+r/n)^(nt) & Effective Annual Rate
+Educational mathematical calculation tool only. Not personal financial or investment advice. Actual interest accruals vary based on compounding frequency (quarterly for bank FDs, annual for PPF) and applicable tax brackets. Read our full disclaimer .
+The Compound Interest Calculator computes the accumulated maturity amount and total interest earned using the universal formula A = P(1+r/n)^(nt), where interest earns interest over time. In India, bank Fixed Deposits (FDs) compound quarterly (n=4), raising an 8.0% nominal rate to an Effective Annual Rate (EAR) of 8.243%, while government PPF accounts compound annually (n=1) on monthly minimum balances.
+Configure Investment Parameters
+Principal Amount (₹)
+Annual Interest Rate (% p.a.)
+Investment Tenure (Years)
+Compounding Frequency Quarterly (Standard Indian Bank FD) Annually (PPF / Sovereign Gold Bonds) Half-Yearly (Senior Citizen Savings Scheme) Monthly Daily
+Simulation Results
+Principal Invested ₹1,00,000
+Total Compound Interest ₹44,995
+Total Maturity Amount ₹1,44,995
+Pre-tax maturity projection based on exact compound formula.
+Year-by-Year Compound Accumulation Schedule
+Year Opening Balance Interest Earned (Annual) Cumulative Interest Closing Balance
+The Compound Interest Formula Explained
+Compound interest is often referred to as "interest on interest." Unlike simple interest where your earnings remain constant year after year, compound interest adds your earned interest back into the principal pool at the conclusion of each conversion period.
+A = P * (1 + r / n) ^ (n * t)
+Where:
+A: Total final maturity amount (Principal + Accumulated Interest).
+P: Initial principal amount deposited.
+r: Annual nominal interest rate expressed in decimal form (e.g. 7.5% = 0.075).
+n: Number of compounding periods per year (Quarterly n=4; Annually n=1; Monthly n=12).
+t: Total tenure in years.
+2 Worked Mathematical Examples in Rupees
+Example 1: Bank Fixed Deposit with Quarterly Compounding
+You deposit ₹5,00,000 in a 5-year bank FD at 7.25% p.a. with quarterly compounding (mandated RBI standard for Indian scheduled commercial banks).
+P = ₹5,00,000, r = 0.0725, n = 4, t = 5
+Rate per quarter (r/n) = 0.0725 / 4 = 0.018125
+Total conversion periods (n*t) = 4 * 5 = 20 quarters
+Multiplier = (1 + 0.018125)^20 = (1.018125)^20 = 1.43166
+Maturity = ₹5,00,000 * 1.43166 = ₹7,15,830
+Total Compound Interest = ₹7,15,830 - ₹5,00,000 = ₹2,15,830
+Under simple interest, the payout would have been only ₹1,81,250. Compounding yields an extra ₹34,580 in pure interest.
+Example 2: Sovereign Gold Bond (SGB) / Corporate Bond (10 Years)
+You invest ₹10,00,000 in a high-rated corporate infrastructure bond paying 8.50% p.a. compounding annually for 10 years.
+P = ₹10,00,000, r = 0.085, n = 1, t = 10
+Multiplier = (1.085)^10 = 2.26098
+Maturity = ₹10,00,000 * 2.26098 = ₹22,60,980
+Total Compound Interest = ₹12,60,980 (your interest exceeds your original deposit)
+Impact of Compounding Frequency on ₹10 Lakh Deposit (7.5% for 5 Years)
+Frequency (n) Maturity Amount Total Interest Effective Annual Yield
+Annually (n=1) ₹14,35,629 ₹4,35,629 7.50%
+Half-Yearly (n=2) ₹14,45,044 ₹4,45,044 7.64%
+Quarterly (n=4 - RBI Standard) ₹14,49,948 ₹4,49,948 7.71%
+Monthly (n=12) ₹14,53,294 ₹4,53,294 7.76%
+Source: Reserve Bank of India Master Direction on Interest Rates on Deposits. (Rates verified November 2026.)
+Who This Is NOT For and When It Is a Bad Idea
+Do not apply fixed compound interest to volatile equity funds: Stocks and equity mutual funds do not compound at a fixed interest rate. Their growth fluctuates with market conditions. Use CAGR or XIRR for equities.
+High tax bracket investors seeking wealth creation: Interest on fixed compounding instruments (FDs, corporate bonds) is added directly to your taxable income and taxed at your slab rate (up to 30% + surcharge + cess). After tax and 6% inflation, real returns on standard bank FDs are often zero or slightly negative.
+3 Common Mistakes When Planning Compound Interest
+1. Confusing Compounding Frequency with Deposit Frequency
+Bank Fixed Deposits compound quarterly even if payout is cumulative at the end. PPF calculates monthly on the lowest balance between the 5th and end of the month, but compounds annually on March 31st.
+2. Overlooking TDS under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025)
+Banks deduct 10% TDS if cumulative FD interest exceeds ₹50,000 in a financial year (₹1,00,000 for senior citizens). If you fail to submit Form 15G/15H, TDS deducted directly reduces your compounding principal.
+3. Early Premature Withdrawal Penalties
+Withdrawing a cumulative FD before maturity breaks the compounding curve and triggers a penalty (typically 0.5% to 1.0% interest reduction on the run rate), drastically shrinking final payouts.
+Frequently Asked Questions (FAQs)
+How often do Indian banks compound FD interest?
+By RBI guidelines, Indian banks compound Fixed Deposit interest quarterly (every 3 months: March, June, September, and December). Special short-term deposits below 91 days may follow simple interest.
+Is compound interest on PPF tax-free?
+Yes. Public Provident Fund operates under the Exempt-Exempt-Exempt (EEE) tax regime where the principal, compounded interest, and maturity withdrawal are 100% tax-free under Section 10(11).
+What is the Rule of 72?
+The Rule of 72 is a mental shortcut to estimate how many years it takes for your money to double with compound interest: divide 72 by the annual interest rate. At 8% interest, your capital doubles in approximately 9 years (72 / 8 = 9).
+Authoritative Sources & References
+Reserve Bank of India (RBI): Master Direction - Deposit Rates on Rupee Accounts
+National Savings Institute (India Post): Small Savings Interest Rates and Compounding Rules
+Income Tax Department of India: Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS on Bank Deposits
+Related Financial Calculators & Guides
+Simple Interest Calculator Fixed Deposit (FD) Calculator PPF Calculator CAGR Calculator
+T
+Tejas Waghmare
+Founder & Creator, Calculatorship
+Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.
+General educational information only. Verify current limits with official portals and consult a qualified professional before acting.
+How to Read Your Result
+Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.
+Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested. Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Quick Reference Table
+Use this reference to quickly look up doubling, tripling and quadrupling times for common Indian return scenarios:
+Asset / Rate Return Rate Double (÷72) Triple (÷114) Quadruple (÷144)
+Savings Account 3.5% 20.6 yrs 32.6 yrs 41.1 yrs
+Bank FD 7% 10.3 yrs 16.3 yrs 20.6 yrs
+Large-Cap Fund 10% 7.2 yrs 11.4 yrs 14.4 yrs
+Diversified Equity 12% 6.0 yrs 9.5 yrs 12.0 yrs
+Small-Cap Fund 15% 4.8 yrs 7.6 yrs 9.6 yrs
+Inflation (enemy) 6% 12 yrs ↓ 19 yrs ↓ 24 yrs ↓
+(Inflation rows show how quickly purchasing power falls, not rises.)
+Important: The Rule of The numbers 72, 114, and 144 are handy approximations, not precise ledger figures. They assume consistent, uninterrupted annual compounding and do not account for taxes, inflation, or variable returns. For accurate projections of your actual SIP or lumpsum investments, always use a dedicated calculator.
+Official Sources & Regulatory References
+RBI Master Directions on Interest Rates on Rupee Deposits (Quarterly Compounding): Reserve Bank of India ( rbi.org.in ). Accessed: 23 November 2026.
+Public Provident Fund Scheme, 2019 Interest Compounding Rules: Ministry of Finance, Govt of India ( financialservices.gov.in ). Accessed: 23 November 2026.
+Income Tax on Interest Income (Section 56 & Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS): Income Tax Department of India ( incometaxindia.gov.in ). Accessed: 23 November 2026.
+Analytics load only with consent. Read our Cookie Policy & Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

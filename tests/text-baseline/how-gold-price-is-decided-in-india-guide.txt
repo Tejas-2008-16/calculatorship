@@ -1,0 +1,102 @@
+How Gold Price Is Decided in India Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Gold
+← Back to articles
+Gold How Gold Price Is Decided in India
+See how gold rates in India are calculated from international USD spot, rupee exchange rate, 6% customs duty, 3% GST, IBJA 999 quotes, and making charges.
+By Tejas Waghmare · Updated 2026-11-30 · 7 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+India imports almost all of its gold, so domestic gold prices start with the London Bullion Market Association (LBMA) dollar spot rate converted into rupees using the daily USD/INR exchange rate. Import duties (5% basic customs duty plus 1% AIDC), 3% GST, local bullion spreads, and jeweller making charges are then added on top. To evaluate paper gold returns instead, run our SGB Calculator .
+How International Spot Price Converts to Your Local Jewellery Bill
+LBMA USD/oz
+USD/INR Rate
++6% Import Duty
++3% GST + Making
+Takeaway: Indian retail gold starts with London USD spot converted at the rupee rate, then adds 6% customs duty, 3% GST, and making charges. Four Price Drivers Behind Daily Indian Gold Rates
+Because Indian bullion banks import physical bars in US dollars, a move in either global gold or the rupee shifts your local 10-gram quote immediately:
+LBMA global spot (USD per troy ounce): One troy ounce equals 31.1035 grams. Global rate cuts, central bank buying, and US Treasury yields drive this base dollar price.
+USD/INR exchange rate: Even when international gold stays flat in dollars, a 2% rupee depreciation lifts Indian gold prices by roughly 2% in rupee terms.
+Customs duty and AIDC (6% total): In the July 2024 Union Budget, India cut total import duty on gold bars from 15% to 6% (5% Basic Customs Duty plus 1% Agriculture Infrastructure and Development Cess).
+Goods and Services Tax (3% GST): Retail buyers pay 3% GST on both the gold value and jewellery making charges.
+Worked Rupee Buildup: From USD Spot to 10g Retail Quote
+To see how the arithmetic works, take an illustrative international spot price of $2,650 per troy ounce and an exchange rate of ₹84.50 per US dollar. Dividing $2,650 by 31.1035 grams, multiplying by ₹84.50, and scaling to 10 grams gives an import parity base of ₹71,994 before duties.
+Illustrative 24K (999) gold price buildup per 10 grams in India Pricing Layer Rate / Formula Rupee Impact (10g) Running Total
+Import parity base ($2,650 / 31.1035) × ₹84.50 × 10 ₹71,994 ₹71,994
+Customs duty + AIDC 5% BCD + 1% AIDC (6% total) ₹4,320 ₹76,314
+Goods & Services Tax 3% GST on landed bullion ₹2,289 ₹78,603
+Notice why physical gold jewellery costs far more than bullion quotes suggest. For 22K (916 purity) ornaments, the metal rate scales to 91.6% of the pre-GST 24K landed rate—₹69,904 per 10 grams in this example. On a 20-gram necklace (₹1,39,808 metal value), a 10% making charge adds ₹13,981 plus ₹4,614 GST for a ₹1,58,403 invoice, whereas a 20% making charge pushes the total to ₹1,72,803—an extra ₹14,400 paid purely for craftsmanship and GST on that higher fee.
+Takeaway: Paying 20% making charges instead of 10% on 20g of 22K gold adds ₹14,400 (including extra 3% GST) to the final bill.
+Comparing Buying Formats: Jewellery vs Coins vs ETFs vs SGB
+Spread, tax, and liquidity across Indian gold formats Format Pricing Benchmark Entry Overhead Capital Gains Tax (Tax Year 2026-27)
+22K Jewellery Local jeweller 916 rate 8%–25% making + 3% GST 12.5% LTCG (>24 mos); STCG at slab
+24K Coins / Bars IBJA / bank bullion rate 2%–6% minting + 3% GST 12.5% LTCG (>24 mos); STCG at slab
+Gold ETF (Listed) Domestic spot bullion 0.30%–0.70% TER + brokerage 12.5% LTCG (>12 mos); STCG at slab
+Sovereign Gold Bond IBJA 999 3-day average 0% making; 2.50% annual interest Primary 8-yr RBI redemption exempt; secondary 12.5% LTCG (>12 mos)
+Decision rule: Buy 22K hallmarked jewellery only for personal wear, never as a pure return vehicle. Buy Gold ETFs or existing secondary-market Sovereign Gold Bonds when your goal is portfolio allocation without losing 11% to 28% upfront in GST and making charges. Compare gold allocation against equity funds in Gold vs Mutual Funds or inspect silver taxation in Silver ETF vs Gold ETF .
+Common Mistakes When Checking Gold Quotes
+Ignoring making-charge GST: Buyers often negotiate 2% off the gold rate while missing a 18%–22% making charge that also attracts 3% GST. On 20 grams of 22K gold, every 5% extra making fee costs roughly ₹7,200.
+Skipping BIS HUID verification: Always verify the 6-digit alphanumeric Hallmark Unique ID (HUID) using the official BIS Care app before paying. Unhallmarked ornaments face steep melting deductions when resold.
+Assuming 24K and 22K resell at the same discount: Jewellers deduct making charges completely on buyback and may apply a 1%–3% purity melt deduction if you sell outside the original brand.
+How to Check Official Reference Rates and Verify Purity
+Check the morning (12:00 PM) and evening (5:00 PM) 999 purity reference rates published by IBJA or MCX near-month gold futures before visiting a showroom.
+On any physical purchase, ask for an itemised tax invoice separating net gold weight (excluding stones), purity (916 or 999), making charge per gram or percentage, and 3% GST.
+Confirm the 6-character BIS HUID code on every piece inside the BIS Care mobile app to verify jeweller registration and exact caratage.
+Tax Changes and Edge Cases for Indian Buyers
+Under Finance (No. 2) Act, 2024 and Tax Year 2026-27 rules, holding periods for long-term capital gains were simplified: listed Gold ETFs qualify for 12.5% LTCG (without indexation) after 12 months, while physical gold and unlisted gold mutual funds qualify for 12.5% LTCG after 24 months. Primary subscribers holding Sovereign Gold Bonds to their 8-year RBI maturity remain exempt from capital gains tax under Section 70 of the Income-tax Act, 2025 (Section 47(viic) of the 1961 Act), whereas secondary-market SGB buyers are taxed on gains at redemption.
+Cash and NRI limits: Under income tax cash-transaction rules, cash purchases above ₹2,00,000 in a single day are prohibited and attract a 100% penalty; always pay by UPI, NEFT, or card. NRIs cannot subscribe to primary SGB issues and face TDS on physical or ETF capital gains.
+Frequently Asked Questions
+Why do gold rates vary slightly across Mumbai, Delhi, and Chennai? Base import parity is identical nationwide, but local bullion association margins, state-level logistics, hedging costs, and jeweller-specific premiums create minor city-to-city differences of ₹100 to ₹500 per 10 grams.
+Is 3% GST charged on making charges too? Yes. Under GST rules, 3% GST applies to the combined value of the gold weight plus the jeweller's making charges—not just the raw metal value.
+What is the IBJA 999 gold rate used for? The India Bullion and Jewellers Association (IBJA) publishes morning and evening 999 purity reference rates based on bullion dealer quotes. The Reserve Bank of India uses the 3-day simple average IBJA 999 rate to price Sovereign Gold Bond redemptions.
+Official Sources & Regulatory References
+Reserve Bank of India (RBI) — Sovereign Gold Bond IBJA 999 Pricing & Gold Import Circulars.
+Securities and Exchange Board of India (SEBI) — Gold ETF Valuation & Spot Pricing Guidelines.
+Income Tax Department of India — Capital Gains Tax Rules on Physical Gold, ETFs, and SGBs.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Four Price Drivers Behind Daily Indian Gold Rates
+Worked Rupee Buildup: From USD Spot to 10g Retail Quote
+Comparing Buying Formats: Jewellery vs Coins vs ETFs vs SGB
+Common Mistakes When Checking Gold Quotes
+How to Check Official Reference Rates and Verify Purity
+Tax Changes and Edge Cases for Indian Buyers
+Frequently Asked Questions
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

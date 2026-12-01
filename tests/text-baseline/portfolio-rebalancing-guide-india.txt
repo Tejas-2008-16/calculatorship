@@ -1,0 +1,91 @@
+Portfolio Rebalancing Guide India: Tax & Timing Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Mutual Funds and SIP
+← Back to articles
+Mutual Funds and SIP Portfolio Rebalancing Guide India: Tax & Timing
+Portfolio rebalancing in India 2026-27: calendar vs 5% threshold rules, worked Rs 10 lakh 70:30 example, and how to rebalance without paying STCG.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 9 min read
+Portfolio rebalancing means resetting your equity, debt, and gold weights back to your target allocation — typically once a year or whenever an asset drifts by 5% or more . In India, the smartest way to rebalance is redirecting fresh SIPs into the underweight asset first, then using the Rs 1.25 lakh annual equity LTCG exemption before selling.
+Why Portfolios Drift Over Time
+Equity, debt, and gold never grow at the same pace. During a strong bull market, equity rallies and quietly takes over a larger share of your net worth, exposing you to far more downside risk than you originally planned. Conversely, during a market crash, equity shrinks and leaves you under-invested right when stocks are cheap. Rebalancing enforces a disciplined buy-low, sell-high habit without relying on market forecasts.
+Worked Example: Rs 10 Lakh Portfolio (70:30 Split)
+Suppose you start with Rs 1,000,000 split 70% Equity (Rs 700,000) and 30% Debt (Rs 300,000). Over one year, equity rises 25% while debt earns 7%:
+Shifting Rs 37,800 from equity to debt restores your 70:30 risk profile. After 1 year: Equity = Rs 875,000, Debt = Rs 321,000, Total = Rs 1,196,000 .
+Drifted allocation: Equity has climbed to 73.16% (target: 70%).
+Rebalance action: Target 70% equity is Rs 837,200, so you shift Rs 37,800 from equity into debt to restore the 70:30 split.
+Project how your rebalanced corpus compounds over 10–20 years with our Compound Interest Calculator .
+How to Rebalance Without Triggering High Taxes
+Tax-Smart Rebalancing Process in India
+Check your current Equity : Debt : Gold split once a year (or when drift exceeds 5%)
+First, redirect new monthly SIPs into the underweight asset class (zero tax impact)
+If SIP redirection is not enough, redeem equity units held >12 months (uses Rs 1.25L LTCG exemption)
+Avoid frequent monthly rebalancing — it triggers exit loads and 20% STCG tax
+Redirecting fresh SIPs is the most tax-efficient way to rebalance a growing portfolio. Every sell order in India is a taxable event. Equity mutual funds sold within 12 months face 20% STCG tax plus a 1% exit load; debt funds are taxed at your slab rate. To minimise tax drag:
+Use fresh cash flows first: If your portfolio is still small relative to your monthly SIP, simply pause equity SIPs for 2–3 months and route that money into debt or gold.
+Harvest the Rs 1.25 lakh LTCG exemption: Redeem only equity units held more than 12 months, keeping total annual gains within the Rs 1.25 lakh tax-free limit.
+Consider Hybrid Funds: Aggressive Hybrid or Balanced Advantage Funds rebalance internally between equity and debt with zero tax impact on you.
+Check your exact capital gains tax rules in our mutual fund taxation guide .
+Calendar vs 5% Threshold Rebalancing
+There are two popular ways to trigger a rebalance: calendar rebalancing (checking once a year on a fixed date, such as your birthday or April 1) and threshold rebalancing (acting only when an asset class drifts more than 5% from its target weight). For example, if your target equity weight is 70%, you only rebalance if equity climbs above 75% or falls below 65%. Combining both — checking once a year and acting only if drift exceeds 5% — prevents unnecessary trading and keeps capital gains tax low.
+As you approach major financial goals (such as retirement or a child's college fees within 3 years), shift from a static 70:30 split to a glide path, gradually moving 10% per year from equity into short-duration debt or liquid funds so a sudden market crash cannot derail your goal.
+Rebalancing Inside Tax-Advantaged Accounts First
+If you hold EPF, PPF, or NPS alongside equity mutual funds, rebalance inside the tax-sheltered buckets first. EPF and PPF returns are tax-free; shifting allocation there costs you nothing in taxes. For NPS Tier-I, you can switch between Equity (E), Corporate Bonds (C), and Government Securities (G) funds without triggering capital gains — a significant advantage over taxable accounts. Only after exhausting the tax-free headroom should you sell and rebuy in your taxable mutual fund or direct-equity portfolio. This sequencing alone can improve after-tax portfolio returns by 0.3–0.8% annually over a 20-year horizon, compounding meaningfully at retirement.
+A simple rule of thumb: review your allocation every January and after any market move of more than 15% in either direction. Set a calendar reminder so the check never slips past a full year. Document each rebalancing decision — amount shifted, reason, and date — so you can review whether your chosen threshold served you well over time.
+Official Sources & References
+SEBI Official Portal — Asset allocation norms for hybrid and multi-asset mutual funds.
+Income Tax e-Filing Portal — LTCG Rs 1.25 lakh exemption and STCG 20% rates for Tax Year 2026-27.
+AMFI Investor Portal — Mutual fund exit load and redemption settlement timelines.
+Note: Rebalancing frequency should match your risk tolerance and tax bracket; avoid over-trading in short-term units. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Portfolio Rebalancing Guide India: Tax & Timing" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Why Portfolios Drift Over Time
+Worked Example: Rs 10 Lakh Portfolio (70:30 Split)
+How to Rebalance Without Triggering High Taxes
+Calendar vs 5% Threshold Rebalancing
+Rebalancing Inside Tax-Advantaged Accounts First
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

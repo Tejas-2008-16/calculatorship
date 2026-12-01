@@ -1,0 +1,83 @@
+Freelancer Tax Guide India: 44ADA, GST & ITR-4 Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Freelancer Tax Guide India: 44ADA, GST & ITR-4
+Freelancer tax guide India 2026-27: Section 44ADA 50% presumptive tax up to Rs 75 lakh, GST Rs 20 lakh threshold, advance tax, and ITR-4 filing.
+By Tejas Waghmare · Updated 2026-11-30 · 4 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+Indian freelancers earning up to Rs 75 lakh per year (with 95%+ digital receipts) can use Section 44ADA to declare just 50% of their gross receipts as taxable income, paying zero tax up to Rs 24 lakh gross receipts under the New Tax Regime. Above Rs 20 lakh turnover, GST registration becomes mandatory, though export of services is zero-rated with an LUT.
+Section 44ADA: Presumptive Taxation Explained
+Section 44ADA (Section 58 of the 2025 Act; Section 44ADA of the 1961 Act) covers specified professionals including software engineers, technical consultants, designers, architects, doctors, lawyers, and accountants. You simply treat 50% of your gross receipts as profit and 50% as deemed business expenses — no need to maintain a balance sheet, profit-and-loss statement, or submit expense bills.
+Section 44ADA lets eligible professionals declare 50% of gross receipts as taxable income without maintaining detailed books. For example, if you earn Rs 1,800,000 in freelance fees and your actual expenses are only Rs 200,000, regular books would tax you on Rs 1,600,000 (Rs 124,800 tax under the New Regime). Under Section 44ADA, your taxable income is Rs 900,000 , which attracts Rs 0 tax under the New Tax Regime for Tax Year 2026-27 thanks to the Section 87A rebate. Calculate your exact slab tax using our Income Tax Calculator .
+Step-by-Step Compliance Checklist
+Freelancer Tax Compliance Checklist in India
+Check if gross receipts < = Rs 75 lakh (95%+ digital) → Eligible for Section 44ADA
+Pay 100% of Advance Tax by 15 March if using Section 44ADA (and tax > Rs 10,000)
+Register for GST if annual turnover crosses Rs 20 lakh (Rs 10 lakh in special states)
+Verify TDS (10% under Section 194J) in Form 26AS and AIS before filing
+File ITR-4 (for 44ADA) or ITR-3 (for regular books) by 31 July
+Export of services (to foreign clients) is zero-rated under GST if you file an LUT. GST Rules for Freelancers & Foreign Clients
+If your aggregate annual turnover crosses Rs 20 lakh (Rs 10 lakh in special category states), you must register for GST and charge 18% GST to Indian clients. If you work with overseas clients (US, UK, Europe), your work qualifies as an export of services . By filing a free Letter of Undertaking (LUT) on the GST portal each financial year, you can invoice foreign clients at 0% GST and claim refunds on GST paid on your laptop or software subscriptions.
+Advance Tax and Choosing ITR-4 vs ITR-3
+If your net tax liability (after TDS) exceeds Rs 10,000 in a financial year, you must pay Advance Tax. Freelancers under Section 44ADA enjoy a major relaxation: instead of four quarterly instalments, you can pay 100% of your Advance Tax in a single instalment by 15 March . Note that freelancers with business/professional income can switch back from the New Regime to the Old Regime only once in a lifetime — so compare both regimes carefully before filing. For a deeper look at quarterly deadlines, see our Advance Tax guide .
+Handling Client TDS and Foreign Remittances
+Indian corporate clients deduct 10% TDS under Section 194J on professional fees exceeding Rs 30,000 in a financial year. Always reconcile these deductions in Form 26AS and your Annual Information Statement (AIS) before filing your ITR, so you claim full credit for tax already paid. If your total tax liability under Section 44ADA turns out to be zero (for instance, because your 50% presumptive profit is below Rs 12 lakh), you will receive the deducted TDS back as a tax refund.
+For foreign clients paying in USD, EUR, or GBP, route payments through a bank or RBI-authorised payment aggregator that issues a Foreign Inward Remittance Advice (FIRA) or e-BRC. Keep these certificates safely to prove zero-rated export of services under GST. Also note that you cannot claim Section 44ADA if your actual net profit is lower than 50% and you want to declare the lower profit — doing so triggers a mandatory tax audit under Section 44AB if your total income exceeds the basic exemption limit. Most solo consultants with low overhead find 50% presumptive taxation far simpler and cheaper than maintaining audited books of account every year, saving both CA fees and compliance time.
+Official Sources & References
+Income Tax e-Filing Portal — Section 44ADA limits, ITR-4/ITR-3 instructions, and Advance Tax rules.
+SEBI Official Portal — Capital gains and investment reporting norms for self-employed professionals.
+Reserve Bank of India (RBI) — FEMA and inward remittance (FIRA/e-BRC) rules for foreign freelance payments.
+Note: Presumptive taxation eligibility depends on your profession code and digital receipt ratio in Tax Year 2026-27. Consult a chartered accountant if you have mixed domestic and export income. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Freelancer Tax Guide India: 44ADA, GST & ITR-4" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+Section 44ADA: Presumptive Taxation Explained
+Step-by-Step Compliance Checklist
+GST Rules for Freelancers & Foreign Clients
+Advance Tax and Choosing ITR-4 vs ITR-3
+Handling Client TDS and Foreign Remittances
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

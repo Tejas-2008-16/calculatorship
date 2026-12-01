@@ -1,0 +1,77 @@
+Corrections Policy & Public Errata Log | Calculatorship Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Personal Finance
+Personal Finance Corrections Policy & Public Log
+Review the Calculatorship corrections and errata policy detailing how formula bugs, statutory rate updates, and reader corrections are logged publicly.
+By Tejas Waghmare · Updated 2026-11-30 · 3 min read
+Public Accountability & Errata
+Maintained by: Tejas Waghmare • Last updated: November 2026 • Open Peer Review
+1. Public Accountability When Numbers Slip
+Calculator bugs waste people's time. Someone checking an aggressive home loan prepayment schedule or estimating tax outflow under the New Tax Regime expects our JavaScript formulas and statutory thresholds to line up with official circulars right down to the final rupee. Calculation or statutory updates require periodic review. Quietly scrubbing a broken formula behind closed doors wrecks trust faster than fixing it openly. Verified fixes go live quickly and land straight inside the dated table below. Material corrections are documented transparently on this page.
+2. Three Correction Tiers
+Reports fall cleanly into three priority buckets:
+Type A, Computational or Statutory Fixes: Anything altering rupee results, compound rounding, tax brackets, or exemption ceilings, whether a reducing-balance EMI flaw, an outdated Section 80C (old Act) / Section 123 (Income-tax Act, 2025) cap, or an off-base Capital Gains rate, goes under priority triage until patched cleanly. Fixes ship inside 24 hours.
+Type B, Factual or Portal Updates: Filing deadlines, updated Income Tax portal screens for AIS or TIS matching, and fresh Finance Ministry small-savings circulars get refreshed swiftly. Updates ship within 48 hours.
+Type C, Typos & Layout Cleanup: Spelling slips, dead buttons, and mobile overflow bugs stay queued for weekly hygiene commits because formulas and rupee amounts remain unaffected.
+3. Sending a Correction Report
+Practising accountants, engineers, and careful savers spot edge cases fast. Catch a number off by a rupee? Include four quick items:
+Message Tejas Waghmare via direct email or drop a note on the Contact Page .
+Include the exact page slug.
+Copy the broken table figure, sentence, or test inputs showing mismatched math.
+Link the official circular or gazette.
+4. Verified Updates & Errata Log
+Every recorded statutory check, merged guide, and formula verification sits chronologically below:
+Date Affected Page Type Details & Correction Made Official Source
+Nov 2026 /mutual-fund-taxation-india-complete-guide Type A Merged duplicate tax guides and verified Equity LTCG exemption threshold (₹1.25 lakh, 12.5% tax rate) alongside STCG (20%) under Finance Act updates. CBDT / Finance Act 2024 Gazette
+Nov 2026 /ctc-vs-in-hand-salary-explained Type B Folded salary-slip examples into the main guide and verified the ₹75,000 New Regime standard deduction for salaried earners. Income Tax Act Section 16(ia)
+Oct 2026 /ppf-calculator Type B Checked Q3 FY 2026-27 small savings circular confirming PPF continues compounding annually at 7.1%. Dept of Economic Affairs Gazette
+Oct 2026 /emi-calculator Type A Unified EMI and prepayment calculators after testing daily-reducing vs monthly-reducing interest schedules. RBI Master Direction on Loans
+Sep 2026 /how-to-file-itr-1-online-salaried-guide Type B Refreshed walkthrough steps matching the updated AIS and TIS feedback screen inside the CBDT e-filing portal. CBDT e-Filing Portal Guides
+5. Git History & Static Builds
+Plain static files power this site. Every rate edit, bug patch, and guide rewrite sits inside Git commit logs permanently.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+1. Public Accountability When Numbers Slip
+2. Three Correction Tiers
+3. Sending a Correction Report
+4. Verified Updates & Errata Log
+5. Git History & Static Builds
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

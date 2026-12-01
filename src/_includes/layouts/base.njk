@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  {% include "BaseHead.njk" %}
+</head>
+<body>
+  {% include "Header.njk" %}
+  {{ content | safe }}
+  {% include "Footer.njk" %}
+  {% include "ConsentBanner.njk" %}
+  <script src="/site.js" defer></script>
+  {% if extraScripts %}{{ extraScripts | safe }}{% endif %}
+</body>
+</html>

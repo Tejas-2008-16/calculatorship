@@ -1,0 +1,118 @@
+Simple Interest Calculator India: SI Formula & Loan Math Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Calculators
+Simple Interest Calculator
+Simple Interest Calculator India
+Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: Treasury Bill Yield Guidelines & Money Market Operations ). Last verified: 2026-11-30.
+Written by Tejas Waghmare Published: February 2026 Last reviewed: 23 November 2026 Loan Mathematics: Formula SI = (P×R×T)/100 & Flat vs Reducing APR
+Educational loan calculation tool only. Not personal financial or credit advice. Commercial and retail bank loans in India typically follow reducing-balance EMI schedules governed by RBI Master Directions. Read our full disclaimer .
+The Simple Interest Calculator computes total interest and repayment values using the standard linear formula SI = (P × R × T) / 100, where interest applies exclusively to the original principal. Over a 10-year term on ₹1,00,000 at 10% annual interest, simple interest yields exactly ₹1,00,000 (total ₹2,00,000), whereas compound interest yields ₹1,59,374 (total ₹2,59,374) — an extra ₹59,374 generated purely from compounding.
+Configure Loan & Principal Parameters
+Principal Amount (₹)
+Annual Interest Rate (% per annum)
+Tenure (Years)
+Simulation Results
+Principal Amount ₹1,00,000
+Total Simple Interest ₹24,000
+Total Repayment / Maturity ₹1,24,000
+Linear interest progression with uniform annual interest accrual.
+Year-by-Year Simple Interest Accumulation Schedule
+Year Base Principal Interest Added This Year Total Accrued Interest Total Amount Outstanding
+The Exact Simple Interest Mathematical Formula
+Simple interest is calculated using the classical arithmetic formulation:
+SI = (P * R * T) / 100
+Where:
+SI: Total Simple Interest generated.
+P: Principal sum borrowed or deposited.
+R: Annual interest rate percentage.
+T: Time duration in years (for example, 6 months = 0.5 years; 73 days = 73/365 = 0.2 years).
+Total Maturity / Repayment (A): P + SI.
+2 Worked Mathematical Examples in Rupees
+Example 1: Short-Term Bridge Loan (2 Years)
+A business borrower takes a short-term promissory note loan of ₹2,00,000 at 10.5% per annum simple interest for 2 years.
+P = ₹2,00,000, R = 10.5, T = 2
+SI = (₹2,00,000 * 10.5 * 2) / 100 = ₹42,000
+Annual interest = ₹21,000 per year (constant)
+Total repayment upon maturity = ₹2,00,000 + ₹42,000 = ₹2,42,000
+Example 2: 182-Day Government Treasury Bill (RBI T-Bill)
+An institutional investor purchases 182-day T-Bills for a face value of ₹10,00,000 issued at a discount equivalent to an annual simple yield of 6.80% .
+P = ₹10,00,000, R = 6.80, T = 182 / 365 = 0.4986 years
+SI = (₹10,00,000 * 6.80 * 0.4986) / 100 = ₹33,907
+Discount issue price = ₹10,00,000 - ₹33,907 = ₹9,66,093
+On redemption day, the government credits the full ₹10,00,000 face value.
+Flat Interest vs Reducing Balance Rate Comparison
+Quoted Flat Simple Rate Equivalent Reducing Balance EMI Rate (3 Yrs) Equivalent Reducing Balance EMI Rate (5 Yrs) True Cost Difference
+6.0% Flat ~11.1% Reducing ~11.0% Reducing Almost double the apparent interest burden
+8.0% Flat ~14.6% Reducing ~14.3% Reducing Principal stays unreduced in the flat math
+10.0% Flat ~18.0% Reducing ~17.5% Reducing Typical of high-cost consumer durable loans
+Source: Reserve Bank of India Fair Practices Code for NBFCs and Banks. (Rates verified November 2026.)
+3 Common Mistakes in Simple Interest Calculations
+1. Assuming Bank FDs Use Simple Interest
+In India, commercial banks compound Fixed Deposit interest on a quarterly basis. Even regular savings accounts calculate interest on daily closing balances and credit it quarterly. Banks almost never apply simple interest for bank term deposits longer than 90 days.
+2. Confusing Monthly Flat Rates with Reducing Balance Rates
+Vehicle dealerships often quote 'flat interest rates' (for example, 7% flat per annum). Because flat rates calculate interest on the full original principal for the entire loan life without crediting monthly repayments, the true interest rate is nearly 13% reducing balance.
+3. Miscalculating Days for T-Bills or Commercial Paper
+For 91-day, 182-day, or 364-day Treasury Bills, simple interest requires an exact day-count convention (Actual/365). Rounding to flat 30 days per month creates noticeable pricing discrepancies on institutional sums.
+Frequently Asked Questions (FAQs)
+When is simple interest used instead of compound interest?
+Lenders typically apply simple interest to short-duration instruments (under one year) such as Treasury Bills, short-term promissory notes between private parties, and penal interest on delayed statutory payments.
+Why is compound interest better than simple interest for investors?
+Compound interest produces accelerating wealth growth because your interest begins earning its own interest. Over 10 years at 8%, ₹1 Lakh grows to ₹1.8 Lakh under simple interest, but reaches ~₹2.16 Lakh under compound interest.
+How is simple interest taxed in India?
+Simple interest received from loans or notes is classified under 'Income from Other Sources' and taxed at your marginal income tax slab rate for the financial year in which it is received or accrued.
+Authoritative Sources & References
+Reserve Bank of India (RBI): Treasury Bill Yield Guidelines & Money Market Operations
+Reserve Bank of India (RBI): Fair Practices Code on Loan Interest Computation
+Related Financial Calculators & Guides
+Compound Interest Calculator Loan EMI Calculator Fixed Deposit (FD) Calculator
+T
+Tejas Waghmare
+Founder & Creator, Calculatorship
+Tejas Waghmare is an independent student and web developer in India who built this Simple Interest calculator so savers and borrowers can quickly check non-compounding interest on short-term loans, promissory notes, and payout deposits directly in the browser. He is not a SEBI-registered investment adviser or Chartered Accountant. Read author bio
+General educational information only. Verify lender terms and consult a qualified professional before acting.
+How to Read Your Result
+Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.
+Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested. Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Official Sources & Regulatory References
+RBI Master Directions on Fair Practices Code for Lenders (APR Disclosures): Reserve Bank of India ( rbi.org.in ). Accessed: 23 November 2026.
+Short-Term Agricultural Credit & Kisan Credit Card Guidelines: National Bank for Agriculture and Rural Development (NABARD) ( nabard.org ). Accessed: 23 November 2026.
+Analytics load only with consent. Read our Cookie Policy & Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

@@ -1,0 +1,86 @@
+Advance Tax Calculator India: Due Dates & Sec 424/425 Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to calculator Home
+Calculators
+Advance Tax Calculator
+Advance Tax Calculator India (Tax Year 2026-27)
+If your estimated net tax liability after TDS/TCS is ₹10,000 or more , you must pay Advance Tax in four instalments: 15% (15 Jun), 45% (15 Sep), 75% (15 Dec), and 100% (15 Mar) to avoid interest under Section 424 (old Section 234B) and Section 425 (old Section 234C).
+By Tejas Waghmare · Last verified: 2026-11-30
+Educational information, not personalised advice. Verify with the official source linked below.
+Key numbers (Last verified: 2026-11-30): Threshold: ₹10,000 net tax · Interest for <90% paid by 31 Mar: Section 424 (old Section 234B) (1%/mo) · Deferment interest: Section 425 (old Section 234C) (1%/mo) · Source: Income Tax Department (incometax.gov.in) .
+Estimated Total Tax Liability (₹)
+TDS / TCS Already Deducted (₹)
+Paid by 15 June (Q1)
+Paid in Q2 (16 Jun–15 Sep)
+Paid in Q3 (16 Sep–15 Dec)
+Paid in Q4 (16 Dec–15 Mar)
+Net Advance Tax Payable
+₹1,00,000
+Print / PDF
+Advance Tax Applicability Applicable (Net tax ≥ ₹10,000)
+Estimated Sec 425 (old 234C) Deferment Interest ₹0
+Sec 424 (old 234B) 90% Threshold Check Met (≥ 90% paid)
+Statutory Advance Tax Instalment Schedule Due Date Cumulative % Target Cumulative Incremental Due
+15 June 15% ₹15,000 ₹15,000
+15 September 45% ₹45,000 ₹30,000
+15 December 75% ₹75,000 ₹30,000
+15 March 100% ₹1,00,000 ₹25,000
+Formula & Worked Example
+Net Advance Tax = Estimated Total Tax − TDS/TCS . Under Section 425 of the Income-tax Act, 2025 (old Section 234C) , shortfall interest is 1% per month × 3 months on Q1 (if paid < 12% due to safe-harbour buffer, calculated on 15% shortfall), Q2 (if paid < 36%, calculated on 45% shortfall), Q3 (shortfall below 75% × 3 months), and 1% × 1 month on Q4 shortfall below 100%.
+Worked Example: Suppose estimated total tax for Tax Year 2026-27 is ₹1,20,000 and ₹20,000 TDS is deducted. Net Advance Tax is ₹1,00,000 . Paying ₹15,000 by 15 Jun, ₹30,000 by 15 Sep, ₹30,000 by 15 Dec, and ₹25,000 by 15 Mar results in ₹0 Section 425 (old 234C) and ₹0 Section 424 (old 234B) interest.
+How to Read Your Result
+If your net tax is below ₹10,000, Advance Tax is not required. If you miss a quarterly instalment, check the estimated Section 425 (old Section 234C) line and top up the next instalment before 15 March to keep total paid above 90% and avoid Section 424 (old Section 234B) interest from 1 April.
+Related Calculators & Guides
+Income Tax Calculator (Tax Year 2026-27)
+Advance Tax Complete Rules Guide
+Freelancer & Sec 44ADA Tax Guide
+How to File ITR-1 Online
+Sources
+Income Tax Department (incometax.gov.in) — Advance Tax & Sections 424/425
+Takeaway: Salaried taxpayers up to ₹12.75 Lakh pay ₹0 tax under New Regime; at ₹15L tax is ₹97,500 and at ₹25L it is ₹3,19,800. Updates and corrections: Last reviewed: 2026-11-30. Spot an error? Report it on our Contact page .
+Frequently Asked Questions
+How accurate is this Advance Tax Calculator India (Tax Year 2026-27)?
+This calculator uses standard Indian financial formulas and the latest FY 2026-27 rules. Results are estimates for educational planning; verify exact figures with your bank, AMC, or tax advisor.
+Do I need to sign up or share personal data to use it?
+No. All calculations run directly in your browser with no sign-up, login, or data collection.
+When were the rates and rules last checked?
+All rates, tax slabs, and assumptions on Calculatorship are reviewed against official Income Tax, RBI, SEBI, and India Post circulars as of 30 Nov 2026.
+Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our Cookie Policy and Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

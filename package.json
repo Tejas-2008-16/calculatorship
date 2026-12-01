@@ -1,0 +1,28 @@
+{
+  "name": "calculatorship",
+  "version": "1.0.0",
+  "description": "",
+  "main": "calculators.js",
+  "scripts": {
+    "dev": "npx @11ty/eleventy --serve",
+    "build": "npx @11ty/eleventy",
+    "check": "npm run build && npm run test:calc && node tests/check-parity.js",
+    "test:calc": "node tests/calc-regression.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tejas-2008-16/calculatorship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tejas-2008-16/calculatorship/issues"
+  },
+  "homepage": "https://github.com/Tejas-2008-16/calculatorship#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "playwright": "^1.65.1"
+  }
+}

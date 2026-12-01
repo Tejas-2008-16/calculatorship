@@ -1,0 +1,108 @@
+Systematic Transfer Plan (STP) India: Mechanics & Tax Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to article content Home
+Guides
+Systematic Transfer Plan (STP): Moving Lumpsum Money Into Equity Safely
+Systematic Transfer Plan (STP): Moving Lumpsum Money Into Equity Safely
+Systematic Transfer Plan (STP) guide India: deploy lumpsums from liquid funds into equity funds systematically, with Section 50AA and FIFO tax math.
+By Tejas Waghmare · Last verified: 2026-11-30
+Educational information, not personalised advice. Verify rates and rules with the official source linked below.
+Takeaway: Parking lump sum in a Liquid Fund for STP earns ~6–6.5% p.a. while staggering equity entry across 6–12 months. In this guide
+What is a Systematic Transfer Plan (STP)?
+Core Differences: STP vs SIP vs SWP
+Fixed vs Capital Appreciation vs Flexi STP
+12-Month Worked STP Schedule (₹12 Lakh Lumpsum Allocation)
+Tax Treatment of STP Redemptions in FY 2026-27
+Practical Rules for Selecting STP Tenure
+Frequently Asked Questions
+Key Takeaways: What You Need to Know First
+A Systematic Transfer Plan (STP) moves a fixed amount from a source fund (typically a liquid or debt fund) to a target fund (typically an equity fund) on a regular schedule, combining the safety of debt returns on idle cash with the rupee cost averaging benefits of gradual equity entry.
+During the STP holding period in a liquid fund, your undeployed capital earns approximately 6.5% to 7.5% annually, which beats the 3% to 3.5% offered by typical savings bank accounts where most investors park cash.
+Every STP transfer is a taxable event: each withdrawal from the source liquid/debt fund is treated as a redemption, and any capital gains are taxed at your personal income slab rate (Section 50AA, effective April 2023).
+The optimal STP deployment window is 6 months for lump sums of ₹2 to ₹5 Lakh, and 12 to 18 months for ₹10 to ₹50 Lakh. Longer windows reduce timing risk, but accumulate more slab-rate tax on debt fund gains.
+STP is available within the same AMC only; you cannot STP from an HDFC liquid fund to a Mirae equity fund. Choose your AMC based on which offers the best combination of liquid and equity fund options.
+You've received a ₹8 Lakh performance bonus. The Nifty 50 is at a 52-week high. Every financial pundit on television says "markets are overvalued." Your instinct is to park the money in a savings account and wait for a correction. That hesitation is natural, but leaving cash idle creates severe opportunity cost. A Systematic Transfer Plan resolves this exact dilemma. Your ₹8 Lakh goes into a liquid fund immediately, earning around 7% annualized returns while moving steadily into equity each month.
+How an STP Works: Step-by-Step
+Invest the lump sum into a liquid or ultra-short-duration fund within the same AMC as your target equity fund. Example: HDFC Liquid Fund Direct Growth.
+Register an STP instruction specifying: source fund (HDFC Liquid), target fund (HDFC Flexi Cap Direct Growth), transfer amount (such as ₹50,000/month), and frequency (monthly).
+Each month , the AMC automatically redeems ₹50,000 from your liquid fund and purchases equivalent units in your equity fund at that day's NAV.
+Repeat until the liquid fund balance is depleted or you cancel the STP instruction.
+STP vs. Lumpsum vs. Regular SIP: A ₹6 Lakh Deployment Comparison
+Strategy Idle Cash Return Equity Entry If Market Falls 20% Immediately If Market Rises 20% Immediately
+Lumpsum immediately None Day 1, full corpus Portfolio down ₹1,20,000 immediately Full ₹1,20,000 gain
+Savings account + wait 3.5% (₹21,000/year) Indefinitely delayed (behavioural trap) Missed opportunity cost Missed full 20% gain while waiting
+STP: Liquid Fund → Equity (12 months) 7% on uninvested balance (₹35,000) Gradual, ₹50,000/month Later months buy at crash prices Partial gain; later months more expensive
+The Tax Reality: Every STP Transfer Is Taxable
+This is the critical limitation most STP guides gloss over. Under Section 50AA (effective April 2023), all debt and liquid fund capital gains are taxed at your income slab rate regardless of holding period. If you park ₹6 Lakh in a liquid fund for 6 months earning 7% (₹21,000 in interest/gains), those ₹21,000 are added to your gross income and taxed at 30% if you sit in the 30% tax bracket, costing ₹6,300 in taxes.
+For investors in the 20% or 30% slab, this slab-rate taxation on liquid fund gains partially erodes the STP advantage compared to a direct lumpsum into equity. Run the numbers specific to your bracket before automatically choosing STP over a direct lumpsum investment.
+Setting Up an STP: Platform Guide
+Groww: After investing in the source fund, go to "My Investments" → select source fund → "Transfer" → select target fund and frequency.
+Zerodha Coin: Source and target must be same AMC. Navigate to source fund → "Manage" → "STP" → configure target and amount.
+Direct AMC Portals (such as HDFC AMC, ICICI Pru): Available under "Transactions" → "New STP." Most detailed options for intra-AMC transfers.
+Frequently Asked Questions About STP
+What is the difference between an STP, a SIP, and a SWP? + A SIP debits money from your savings bank account to purchase mutual fund units periodically. An STP automatically moves money between two mutual fund schemes within the same fund house (typically from a liquid fund to an equity fund). A SWP redeems units periodically to credit monthly cash back to your bank account.
+Is every monthly STP transfer subject to capital gains tax in India? + Yes. Under Indian tax law, every STP installment is legally treated as a redemption from the source fund and a fresh purchase in the target fund. For debt/liquid source funds, gains are taxed at your income slab rates under Section 50AA. For equity source funds, STCG is taxed at 20% and LTCG at 12.5%.
+Can I set up an STP between two different mutual fund companies (AMCs)? + No. An automated STP can only be executed between schemes managed by the same Asset Management Company (AMC). To move money between two different AMCs, you must set up an SWP from the first fund into your bank account and a parallel SIP into the second fund.
+What is a Flexi STP compared to a Fixed STP? + A Fixed STP transfers a constant rupee amount on a set date each month. A Flexi STP (or Variable STP) dynamically adjusts the transfer amount based on market valuations: transferring higher amounts when equity NAVs are depressed and lower amounts when markets are trading at elevated valuation multiples.
+The Bottom Line on STP
+An STP is the financially correct choice for large lumpsum deployments (₹5 Lakh+) from an investor who cannot tolerate the psychological impact of a large immediate market drawdown. It is not the optimal mathematical strategy in every market cycle: an immediate lumpsum into equity outperforms during extended bull runs. But for risk-conscious investors with large windfalls, the combination of liquid fund returns on uninvested capital plus gradual equity entry via rupee cost averaging makes STP the most defensible strategy across varied market conditions.
+Sources & References
+All figures and regulatory details in this article are sourced from official Indian government and regulatory bodies. Links open in a new tab.
+SEBI - STP Regulations for Mutual Funds GOV SEBI regulatory framework for Systematic Transfer Plans between mutual fund schemes
+AMFI - STP Product Guidelines AMFI AMFI investor education on STP deployment to reduce lumpsum deployment risk
+CBDT - Tax Treatment of STP Transfers GOV CBDT guidance: each STP transfer from liquid/debt to equity fund is a redemption (capital gains applicable)
+Last reviewed: September 2026. Content is updated when regulatory changes occur.
+T
+Tejas Waghmare
+Student Developer & Creator of Calculatorship
+Tejas Waghmare is an independent student and web developer who builds free financial calculators for Indian earners. He writes these guides to explain mutual fund operational mechanisms and tax rules with clear code-verified math. Read my full story
+Explore Related Guides
+SIP & Mutual Funds Hub
+Tax Planning Hub
+FD & Fixed Income Hub
+Gold & SGB Hub
+Loans & EMI Hub
+Salary & Budgeting Hub
+Financial Calculators
+Run transparent rupee maths on SIP, FD, PPF, loan EMIs, and taxes.
+Browse All Calculators
+Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our Cookie Policy and Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

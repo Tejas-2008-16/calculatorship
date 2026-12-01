@@ -1,0 +1,425 @@
+---json
+{
+  "layout": "layouts/calculator.njk",
+  "permalink": "/hra-calculator.html",
+  "slug": "hra-calculator",
+  "title": "HRA Calculator India: Section 10(13A) Tax Exemption Tool",
+  "description": "Free HRA exemption calculator India under Section 10(13A) and Rule 2A across metro (50%) and non-metro (40%) cities with worked rupee examples.",
+  "canonical": "https://www.calculatorship.in/hra-calculator",
+  "ogType": "website",
+  "ogImage": "https://www.calculatorship.in/assets/og/hra-calculator.svg",
+  "robots": "index, follow",
+  "jsonLd": "",
+  "extraHead": ""
+}
+---
+{% raw %}
+<!-- HEADER -->
+
+<!-- /HEADER -->
+
+<section class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/calculators">Calculators</a></li>
+<li aria-current="page">HRA Calculator</li>
+</ol>
+</nav>
+</section>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>HRA Exemption Calculator (Section 10(13A))</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 10(13A) and Rule 2A Statutory Provisions</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<p class="article-byline">
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
+<span>Published: February 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Tax Law: Section 10(13A), Rule 2A (Old Tax Regime)</span>
+</p>
+<p class="article-disclaimer-note">
+    Educational tax calculation tool only. Not personal chartered accountancy or tax advice. HRA exemption is available exclusively under the Old Tax Regime and is not deductible under the default New Tax Regime (Section 115BAC). Read our full <a href="/disclaimer">disclaimer</a>.
+  </p>
+<p class="lead">
+    Under Section 10(13A) and Rule 2A of the Income-tax Act, House Rent Allowance (HRA) exemption equals the least of three statutory limits: (1) Actual HRA received, (2) Rent paid minus 10% of Basic Salary + DA, or (3) 50% of Basic Salary for metro cities (Delhi, Mumbai, Kolkata, Chennai) or 40% for non-metros. Note that HRA exemption is permissible only under the Old Tax Regime; it is strictly disallowed under Section 115BAC.
+  </p>
+</section>
+<!-- Interactive Calculator Widget -->
+<div class="calc-grid">
+<div class="calc-inputs">
+<h2>Salary &amp; Rent Inputs (Annual)</h2>
+<div>
+<div>
+<label for="hra-basic">Annual Basic Salary + DA (₹)</label>
+<input id="hra-basic" inputmode="numeric" max="10000000" min="100000" step="10000" type="number" value="600000"/>
+</div>
+<input id="hra-basic-slider" max="10000000" min="100000" step="10000" type="range" value="600000"/>
+</div>
+<div>
+<div>
+<label for="hra-received">Annual HRA Received (₹)</label>
+<input id="hra-received" inputmode="numeric" max="5000000" min="20000" step="10000" type="number" value="240000"/>
+</div>
+<input id="hra-received-slider" max="5000000" min="20000" step="10000" type="range" value="240000"/>
+</div>
+<div>
+<div>
+<label for="hra-rent">Total Annual Rent Paid (₹)</label>
+<input id="hra-rent" inputmode="numeric" max="5000000" min="0" step="10000" type="number" value="216000"/>
+</div>
+<input id="hra-rent-slider" max="5000000" min="0" step="10000" type="range" value="216000"/>
+</div>
+<div>
+<label>City Category</label>
+<div>
+<label>
+<input checked="" name="hra-city" type="radio" value="metro"/> <strong>Metro (Delhi, Mumbai, Kolkata, Chennai - 50%)</strong>
+</label>
+<label>
+<input name="hra-city" type="radio" value="non-metro"/> <strong>Non-Metro (40%)</strong>
+</label>
+</div>
+</div>
+</div>
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>HRA Exemption Summary</h3>
+<div>
+<span>Annual HRA Received</span>
+<span id="res-hra-rec">₹2,40,000</span>
+</div>
+<div>
+<span>Tax-Exempt HRA (Rule 2A)</span>
+<span id="res-hra-exempt">₹1,56,000</span>
+</div>
+<div>
+<span>Taxable HRA (Added to Salary)</span>
+<span id="res-hra-taxable">₹84,000</span>
+</div>
+<div>
+<span>Estimated Tax Savings (at 30%)</span>
+<span id="res-hra-savings">₹46,800</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
+      Valid under Old Tax Regime only. Quoting landlord PAN mandatory if rent &gt; ₹1 Lakh.
+    </div>
+</section>
+</div>
+<!-- Deep Dive Guide -->
+<article class="calc-guide-content">
+<h2>How HRA Exemption Works Under Section 10(13A)</h2>
+<p>The Income Tax Department evaluates your tax-exempt House Rent Allowance based on Rule 2A of the Income Tax Rules. The exempt amount is strictly the <strong>lowest</strong> of the following three conditions:</p>
+<ul>
+<li><strong>Condition 1:</strong> Total actual HRA received from your employer during the financial year.</li>
+<li><strong>Condition 2:</strong> Actual rent paid minus 10% of your annual Basic Salary (including Dearness Allowance).</li>
+<li><strong>Condition 3:</strong> 50% of your Basic Salary + DA if you reside in a metro city (Delhi, Mumbai, Kolkata, Chennai), or 40% of Basic Salary + DA for all other Indian cities.</li>
+</ul>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Salaried Professional in Bengaluru (Non-Metro)</h3>
+<p>A software engineer in Bengaluru earns a Basic salary of <strong>₹50,000/month</strong> (₹6,00,000/year), receives <strong>₹20,000/month HRA</strong> (₹2,40,000/year), and pays <strong>₹18,000/month rent</strong> (₹2,16,000/year).</p>
+<ul>
+<li>Calculation 1: Actual HRA received = ₹2,40,000</li>
+<li>Condition 2: Rent Paid (₹2,16,000) - 10% of Basic (₹60,000) = <strong>₹1,56,000</strong></li>
+<li>Condition 3: 40% of Basic (Non-Metro) = ₹2,40,000</li>
+<li>Exemption = Lowest of the three = <strong>₹1,56,000</strong></li>
+<li>Taxable HRA = ₹2,40,000 - ₹1,56,000 = <strong>₹84,000</strong></li>
+</ul>
+</div>
+<div>
+<h3>Example 2: Salaried Professional in Mumbai (Metro)</h3>
+<p>A marketing manager in Mumbai earns Basic <strong>₹80,000/month</strong> (₹9,60,000/year), receives <strong>₹35,000/month HRA</strong> (₹4,20,000/year), and pays <strong>₹32,000/month rent</strong> (₹3,84,000/year).</p>
+<ul>
+<li>Calculation 2: Actual HRA received = ₹4,20,000</li>
+<li>Condition 2: Rent Paid (₹3,84,000) - 10% of Basic (₹96,000) = <strong>₹2,88,000</strong></li>
+<li>Condition 3: 50% of Basic (Metro) = ₹4,80,000</li>
+<li>Exemption = Lowest of the three = <strong>₹2,88,000</strong></li>
+<li>Taxable HRA = ₹4,20,000 - ₹2,88,000 = <strong>₹1,32,000</strong></li>
+</ul>
+</div>
+<h2>Metro vs. Non-Metro Classification &amp; Rent Proof Rules</h2>
+<p>One of the most frequent payroll surprises in India is city classification under <strong>Rule 2A of the Income Tax Rules</strong>. Even though tech hubs like Bengaluru, Hyderabad, Pune, and Gurugram have metro-level rents, the statutory tax rule still caps them at <strong>40% of Basic + DA</strong>.</p>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Rule / Requirement</th>
+<th scope="col">Statutory Threshold</th>
+<th scope="col">Practical Impact for Salaried Employees</th>
+</tr>
+<tbody>
+<tr>
+<td><strong>50% Metro Cap Cities</strong></td>
+<td>Mumbai, Delhi, Kolkata, Chennai</td>
+<td>Higher ceiling on HRA exemption (50% of Basic + DA)</td>
+</tr>
+<tr>
+<td><strong>40% Non-Metro Cities</strong></td>
+<td>All other cities (Bengaluru, Pune, Hyderabad, etc.)</td>
+<td>Exemption capped at 40% of Basic + DA</td>
+</tr>
+<tr>
+<td><strong>Landlord PAN Requirement</strong></td>
+<td>Annual rent exceeds ₹1,00,000 (₹8,333/month)</td>
+<td>Mandatory to submit landlord's PAN to HR to avoid higher TDS</td>
+</tr>
+<tr>
+<td><strong>TDS on High Rent (Sec 194-IB)</strong></td>
+<td>Monthly rent exceeds ₹50,000</td>
+<td>Tenant must deduct 2% TDS via Form 26QC at year-end or tenancy exit</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+</div>
+<p>Remember that <strong>HRA tax exemption</strong> applies strictly under the <strong>Old Tax Regime</strong>. Always compare your net tax under Old vs. New Regime before locking in rent proofs.</p>
+<h2>3 Common Mistakes When Claiming HRA Exemption</h2>
+<div>
+<div>
+<h3>1. Claiming Under the New Tax Regime</h3>
+<p>HRA exemption works only under the Old Tax Regime. In the New Regime, it disappears completely. Your employer's entire HRA payout becomes taxable as regular salary.</p>
+</div>
+<div>
+<h3>2. Missing Landlord PAN for Rent &gt; ₹1 Lakh</h3>
+<p>Paying over ₹1 Lakh annual rent? You must submit your landlord's PAN. It is mandatory on Form 12BB. If you skip it, payroll will deduct full TDS.</p>
+</div>
+<div>
+<h3>3. Cash Rent to Parents Without Bank Trail</h3>
+<p>Paying rent to your parents? Use bank transfers like NEFT or UPI. Your parents must also report the rental income on their ITR. The tax department cross-checks AIS data.</p>
+</div>
+</div>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>Can I claim both HRA and home loan deductions?</h3>
+<p>Yes. If your own house is in a different city due to your employment, or is under construction, you can simultaneously claim HRA exemption under Section 10(13A) and home loan interest deduction under Section 24(b) in the Old Tax Regime.</p>
+</div>
+<div>
+<h3>Can I pay rent to my spouse and claim HRA?</h3>
+<p>No. The Income Tax Appellate Tribunal (ITAT) has repeatedly disallowed HRA claims for rent paid to spouses because husband and wife live together in a matrimonial home, negating a genuine landlord-tenant commercial relationship.</p>
+</div>
+<div>
+<h3>What if my employer does not provide HRA in my CTC?</h3>
+<p>If you pay rent but do not receive any HRA allowance from your employer, you can claim a deduction under Section 80GG, subject to a statutory cap of ₹5,000 per month (₹60,000 per year) under the Old Tax Regime.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Income Tax Department of India: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 10(13A) and Rule 2A Statutory Provisions</a></li>
+<li>Income Tax Rules, 1962: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Form 12BB Investment Declaration Rules</a></li>
+</ul>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/hra-calculator">HRA Calculation Guide</a>
+<a href="/hra-exemption-rent-paid-to-parents-india">Rent Paid to Parents Guide</a>
+<a href="/old-vs-new-tax-regime">Old vs New Tax Regime</a>
+</div>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.</p>
+<p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
+</div>
+</article>
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
+<svg aria-label="New Tax Regime Effective Tax (Tax Year 2026-27, Salaried)" role="img" style="width:100%; height:auto; display:block;" viewBox="0 0 600 208">
+<title>New Tax Regime Effective Tax (Tax Year 2026-27, Salaried)</title><desc>Comparison of income tax payable under New Regime after ₹75,000 standard deduction and Section 87A rebate.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">₹12.75L Gross</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="8" x="170" y="20"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">₹0</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">₹15.00L Gross</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="104" x="170" y="62"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">₹97,500</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">₹20.00L Gross</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
+<rect fill="var(--chart-2)" height="20" rx="4" width="207" x="170" y="104"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹1,95,000</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="160">₹25.00L Gross</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
+<rect fill="var(--chart-2)" height="20" rx="4" width="340" x="170" y="146"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹3,19,800</text>
+</svg><figcaption>Takeaway: Salaried taxpayers up to ₹12.75 Lakh pay ₹0 tax under New Regime; at ₹15L tax is ₹97,500 and at ₹25L it is ₹3,19,800.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+</main>
+<section class="merged-section">
+<h2>1. The Exact Section 10(13A) Formula</h2>
+<p>HRA exemption is computed under Section 10(13A) read with Rule 2A of the Income Tax Rules. For any given period, your exemption is the <strong>lowest</strong> of these three amounts:</p>
+<figure class="table-wrapper">
+<figure class="table-wrapper">
+<table class="comparison-table">
+<th ead="" scope="col">
+<tr>
+<th scope="col">Limb</th>
+<th scope="col">Calculation</th>
+<th scope="col">What It Represents</th>
+</tr>
+<tbody>
+<tr>
+<td><strong>(a) Actual HRA</strong></td>
+<td>HRA actually received from employer</td>
+<td>Upper ceiling: you can never exempt more than you were paid</td>
+</tr>
+<tr>
+<td><strong>(b) Rent minus 10%</strong></td>
+<td>Rent paid − (10% × Basic + DA)</td>
+<td>Only rent above the 10% threshold counts: the first slice is assumed affordable and gets no relief</td>
+</tr>
+<tr>
+<td><strong>(c) City limit</strong></td>
+<td>50% (metro) or 40% (non-metro) × (Basic + DA)</td>
+<td>A hard ceiling regardless of how much rent you actually pay</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+</figure>
+<p>"Salary" for this formula means Basic Salary plus Dearness Allowance, but only the DA component that counts toward retirement benefits: it excludes every other allowance, bonus, and perquisite you might see on your CTC breakup. Most private-sector employees without a formal DA structure simply use Basic Salary. Whenever your salary changes during the year (an increment, a transfer, or a rent change), the exemption is computed period by period and then added up, not on the annual average.</p>
+</section>
+<section class="merged-section">
+<h2>2. Statutory Eligibility Criteria: 4 Essential Checkpoints</h2>
+<p>To substantiate a valid deduction under Section 80GG during assessment, the taxpayer must satisfy all four of the following legal conditions simultaneously:</p>
+<div>
+<figure class="table-wrapper">
+<table class="calc-table">
+<th ead="" scope="col">
+<tr>
+<th scope="col">Condition</th>
+<th scope="col">Statutory Requirement</th>
+<th scope="col">Verification Protocol</th>
+</tr>
+<tbody>
+<tr>
+<td>1. Taxpayer Category</td>
+<td>Applicable only to Individual taxpayers (both Resident and Non-Resident). Companies, LLPs, and Partnership Firms cannot claim.</td>
+<td>PAN entity status code must be "P" (Individual).</td>
+</tr>
+<tr>
+<td>2. No HRA Received</td>
+<td>The individual must not have received any HRA from any employer at any point during the entire financial year.</td>
+<td>Form 16 Part B / Salary slip check for allowance code Section 10(13A).</td>
+</tr>
+<tr>
+<td>3. No Local Property</td>
+<td>No residential house owned by the individual, spouse, minor child, or HUF at the place where the individual resides, works, or carries on business.</td>
+<td>Self-declaration in Form 10BA and municipal registry check.</td>
+</tr>
+<tr>
+<td>4. No Self-Occupied Claim Elsewhere</td>
+<td>If the assessee owns residential property at any other location, no concession/deduction under Section 24(b) (self-occupied status) must be claimed for it.</td>
+<td>Schedule HP (Income from House Property) in ITR.</td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+</div>
+</section>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
+<ul>
+<li><strong>Section 10(13A) &amp; Rule 2A (HRA Exemption Formula):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Section 115BAC New Tax Regime Disallowance of HRA:</strong> Central Board of Direct Taxes (CBDT), Ministry of Finance (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Mandatory Landlord PAN Threshold Guidelines:</strong> Income Tax Department Circulars (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+</ul>
+</section>
+
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<section class="cs-cookie-inner">
+<p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
+<p class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</p>
+</section>
+</aside>
+<script>
+  (function() {
+    const basicInput = document.getElementById('hra-basic');
+    const basicSlider = document.getElementById('hra-basic-slider');
+    const recInput = document.getElementById('hra-received');
+    const recSlider = document.getElementById('hra-received-slider');
+    const rentInput = document.getElementById('hra-rent');
+    const rentSlider = document.getElementById('hra-rent-slider');
+    const cityRadios = document.querySelectorAll('input[name="hra-city"]');
+
+    const resRec = document.getElementById('res-hra-rec');
+    const resExempt = document.getElementById('res-hra-exempt');
+    const resTaxable = document.getElementById('res-hra-taxable');
+    const resSavings = document.getElementById('res-hra-savings');
+
+    function fmtINR(n) {
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calculate() {
+      const basic = parseFloat(basicInput.value) || 0;
+      const hra = parseFloat(recInput.value) || 0;
+      const rent = parseFloat(rentInput.value) || 0;
+
+      let isMetro = true;
+      cityRadios.forEach(r => { if (r.checked && r.value === 'non-metro') isMetro = false; });
+
+      if (basic <= 0 || hra <= 0) return;
+
+      const cond1 = hra;
+      const cond2 = Math.max(0, rent - 0.10 * basic);
+      const cond3 = isMetro ? (0.50 * basic) : (0.40 * basic);
+
+      const exempt = Math.min(cond1, cond2, cond3);
+      const taxable = Math.max(0, hra - exempt);
+      const savings = exempt * 0.30; // approx 30% slab savings
+
+      resRec.textContent = fmtINR(hra);
+      resExempt.textContent = fmtINR(exempt);
+      resTaxable.textContent = fmtINR(taxable);
+      resSavings.textContent = fmtINR(savings);
+    }
+
+    function sync(input, slider) {
+      input.addEventListener('input', () => { slider.value = input.value; calculate(); });
+      slider.addEventListener('input', () => { input.value = slider.value; calculate(); });
+    }
+
+    sync(basicInput, basicSlider);
+    sync(recInput, recSlider);
+    sync(rentInput, rentSlider);
+    cityRadios.forEach(r => r.addEventListener('change', calculate));
+
+    calculate();
+  })();
+</script>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+{% endraw %}

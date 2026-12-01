@@ -1,0 +1,97 @@
+Section 80CCD(2) Corporate NPS: Save Tax in New Regime Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving Section 80CCD(2) Corporate NPS: Save Tax in New Regime
+How Section 80CCD(2) corporate NPS lets salaried employees deduct up to 14% of Basic + DA in the New Tax Regime, eligibility rules, and tax savings.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Last reviewed: 2026-11-30 · 7 min read
+Under Section 80CCD(2) (corresponding to Section 124 of the Income-tax Act, 2025), salaried employees can deduct employer contributions to their National Pension System (NPS) Tier-I account up to 14% of Basic Salary plus Dearness Allowance (DA) under the New Tax Regime, and 10% under the Old Tax Regime . It is available in both regimes and sits outside the ₹1.5 lakh Section 80C cap.
+How Corporate NPS Works
+Unlike regular NPS contributions that you make from your post-tax bank balance, Corporate NPS is routed directly by your employer from your Cost to Company (CTC) before tax is deducted. Your HR or payroll team restructures a portion of your flexible allowance or special allowance into an employer NPS contribution.
+Because this money goes straight into your PRAN (Permanent Retirement Account Number) Tier-I account, it is excluded from your taxable salary—reducing your monthly TDS immediately. Your employer does not deduct tax on this component at all, provided it stays within the 14% or 10% statutory cap.
+Deduction Limits: New vs Old Regime
+Employee Category New Tax Regime Cap Old Tax Regime Cap
+Private-Sector Employees 14% of (Basic + DA) 10% of (Basic + DA)
+Central / State Govt Employees 14% of (Basic + DA) 14% of (Basic + DA)
+Combined Employer Cap (EPF + NPS + Superannuation) ₹7,50,000 per year ₹7,50,000 per year
+Worked Tax-Saving Examples
+Suppose your Basic + DA is ₹9,00,000 per year (typical on an ₹18 lakh CTC). Under the New Tax Regime, your employer can contribute up to 14%—or ₹1,26,000 —into your NPS Tier-I account:
+Tax savings include 4% Health & Education Cess. Employer NPS is above the ₹1.5L 80C limit. At the 20% tax slab (plus 4% cess = 20.8%): A ₹1,26,000 deduction saves ₹26,208 in income tax every year.
+At the 30% tax slab (plus 4% cess = 31.2%): A ₹1,26,000 deduction saves ₹39,312 in income tax every year.
+Higher salary example (Basic + DA = ₹12,00,000): 14% equals ₹1,68,000 , saving ₹52,416 in annual tax at the 30% slab.
+You can test how this deduction lowers your final tax bill using our Income Tax Calculator , or check the latest slab rates in our Income Tax Slabs 2026-27 guide .
+Lock-In, Withdrawal, and Annuity Rules
+Before routing part of your salary into Corporate NPS, weigh the lock-in against the tax break. Your money remains invested until you turn 60.
+Retirement at age 60: You may take out 60% of the final balance as tax-free cash, while 40% must purchase a pension plan (annuity) whose payouts are taxed at your slab rate.
+Early partial access: After completing 3 years in the scheme, subscribers may withdraw up to 25% of their own contributions for listed events such as medical emergencies, children's education, or buying a home.
+Exiting before 60: Leaving the system early restricts your lump-sum payout to 20%, forcing 80% into an annuity.
+Section 80CCD(1B) vs Section 80CCD(2)
+Many salaried taxpayers confuse these two subsections. Section 80CCD(1B) is a voluntary ₹50,000 deduction for personal NPS contributions—it is available only in the Old Tax Regime . Section 80CCD(2), by contrast, covers employer contributions up to 14% of Basic + DA and works in both the New and Old Tax Regimes. If you file under the default New Regime, only 80CCD(2) lowers your taxable income.
+Choosing Your NPS Asset Allocation
+Once your employer credits money into your PRAN, you decide how it is invested across four asset classes: Equity (E, up to 75%), Corporate Bonds (C), Government Securities (G), and Alternative Assets (A, up to 5%). Younger employees with a 15-to-25-year horizon often pick Active Choice with 75% in Equity, or Auto Choice (Aggressive Lifecycle Fund), which automatically shifts money toward safer bonds as you approach retirement.
+How to Activate Corporate NPS
+Check if your employer is registered with a Point of Presence (PoP) under the Corporate NPS model. Most large IT, banking, and manufacturing firms already support it.
+Open an NPS Tier-I account (or link your existing PRAN) through your HR portal.
+Choose your percentage (anywhere from 1% to 14% of Basic + DA) during your annual flexible benefit declaration window. Note that your monthly in-hand salary will drop by the chosen amount, though your net tax outgo also falls.
+Verify that the employer contribution appears under Section 80CCD(2) in your Form 16 Part B at year-end.
+If you are comparing Old Regime deductions alongside NPS, review our Section 80C deductions guide .
+Official Sources & References
+Income Tax Department of India — e-Filing Portal — Section 80CCD(2) deduction rules and ₹7.5 lakh employer contribution cap.
+Reserve Bank of India (RBI) — Banking and pension payment settlement framework.
+Securities and Exchange Board of India (SEBI) — Capital market oversight for regulated investment funds.
+Note: Corporate NPS rules and tax slabs are subject to Finance Act updates; confirm your payroll structure with HR before opting in. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "Section 80CCD(2) Corporate NPS: Save Tax in New Regime" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+How Corporate NPS Works
+Deduction Limits: New vs Old Regime
+Worked Tax-Saving Examples
+Lock-In, Withdrawal, and Annuity Rules
+Section 80CCD(1B) vs Section 80CCD(2)
+Choosing Your NPS Asset Allocation
+How to Activate Corporate NPS
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

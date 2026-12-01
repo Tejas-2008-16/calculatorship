@@ -1,0 +1,105 @@
+Cumulative FD Calculator India: Maturity & Monthly Interest Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Skip to Cumulative FD calculator Home
+FD & Fixed Income
+Cumulative FD Calculator
+FD & Banking Maths Standard RBI Quarterly Compounding • FY 2026-27 Sec 194A
+Cumulative FD Calculator India: Maturity, Monthly Interest & Payouts
+Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: Master Direction on Interest Rate on Deposits ). Last verified: 2026-11-30.
+Built by Tejas Waghmare Last reviewed: 26 November 2026 Also see our Standard FD Calculator
+Educational banking math calculator only. Actual bank rates, premature withdrawal penalties, and day-count rounding vary; verify with your bank before opening deposits. See disclaimer .
+Direct Answer — Interest on a ₹4 Lakh FD: At a typical 7.00% p.a. rate, a ₹4,00,000 Fixed Deposit generates ₹2,320/month in non-cumulative monthly interest (₹7,000/quarter), or compounds cumulatively to ₹5,65,911 over 5 years (₹1,65,911 total interest). At 7.50%, monthly payout rises to ₹2,485/month and 5-year cumulative maturity reaches ₹5,79,979.
+SIP Calculator Step-Up SIP Lumpsum Goal Planner SGB Calculator Cumulative FD FD Calculator PPF EPF Tax FY 26-27 Loan EMI 50/30/20 Budget All 31 Tools
+Configure Fixed Deposit Details
+Deposit Amount (₹) ₹
+Annual Interest Rate (% p.a.) %
+Senior Citizen (+0.50% typical rate bonus & ₹1,00,000 TDS ceiling) Years
+Months
+Days
+Payout Mode
+Cumulative (Reinvested) Monthly Interest Payout Quarterly Interest Payout Compounding Frequency
+Quarterly (Indian Bank Standard) Annual Half-Yearly Monthly
+Tax Slab Rate (Optional Post-Tax Estimate)
+0% (Zero Tax Slab) 5% Slab 10% Slab 20% Slab 30% Slab (+4% Cess)
+FD Maturity & Payout Breakdown
+Principal Deposited ₹4,00,000
+Total Gross Interest Earned ₹1,65,911
+Maturity Amount Received ₹5,65,911
+Effective Annualized Yield (APY) 7.19% p.a.
+Equiv. Monthly / Quarterly Payout ₹2,320/mo • ₹7,000/qtr
+Post-Tax Interest Est. & Sec 194A TDS --
+Assumptions: Standard Indian bank quarterly compounding on cumulative deposits; discounted monthly payout equivalent (1 + r/400)^(1/3) − 1 . Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS threshold: ₹50,000 general / ₹1,00,000 senior citizen.
+Show cumulative compounding & monthly interest formulas Cumulative Maturity A = P × (1 + r / (100 × k))^(k × T) where default k = 4 (quarterly) and T = Years + Months/12 + Days/365 .
+Discounted Monthly Payout = P × ((1 + r / 400)^(1/3) − 1) (adjusting monthly advance payout against quarterly compounding).
+Pre-Computed Cumulative FD Maturity Table (Quarterly Compounding)
+Verified exact cumulative maturity values across popular deposit amounts (`₹50,000` to `₹1 Crore`) at 6.50%, 7.00%, and 7.50% p.a. compounded quarterly across 1, 3, and 5 years:
+Deposit (P) At 6.50% p.a. At 7.00% p.a. At 7.50% p.a.
+1 Yr 3 Yrs 5 Yrs 1 Yr 3 Yrs 5 Yrs 1 Yr 3 Yrs 5 Yrs
+₹50,000 ₹53,330 ₹60,670 ₹69,021 ₹53,593 ₹61,572 ₹70,739 ₹53,857 ₹62,486 ₹72,497
+₹1,00,000 ₹1,06,660 ₹1,21,341 ₹1,38,042 ₹1,07,186 ₹1,23,144 ₹1,41,478 ₹1,07,714 ₹1,24,972 ₹1,44,995
+₹2,00,000 ₹2,13,320 ₹2,42,682 ₹2,76,084 ₹2,14,372 ₹2,46,288 ₹2,82,956 ₹2,15,427 ₹2,49,943 ₹2,89,990
+₹3,00,000 ₹3,19,980 ₹3,64,022 ₹4,14,126 ₹3,21,558 ₹3,69,432 ₹4,24,433 ₹3,23,141 ₹3,74,915 ₹4,34,984
+₹4,00,000 ₹4,26,641 ₹4,85,363 ₹5,52,168 ₹4,28,744 ₹4,92,576 ₹5,65,911 ₹4,30,854 ₹4,99,887 ₹5,79,979
+₹5,00,000 ₹5,33,301 ₹6,06,704 ₹6,90,210 ₹5,35,930 ₹6,15,720 ₹7,07,389 ₹5,38,568 ₹6,24,858 ₹7,24,974
+₹10,00,000 ₹10,66,602 ₹12,13,408 ₹13,80,420 ₹10,71,859 ₹12,31,439 ₹14,14,778 ₹10,77,136 ₹12,49,716 ₹14,49,948
+₹25,00,000 ₹26,66,504 ₹30,33,519 ₹34,51,049 ₹26,79,648 ₹30,78,598 ₹35,36,945 ₹26,92,840 ₹31,24,291 ₹36,24,870
+₹1,00,00,000 ₹1,06,66,016 ₹1,21,34,076 ₹1,38,04,198 ₹1,07,18,590 ₹1,23,14,393 ₹1,41,47,782 ₹1,07,71,359 ₹1,24,97,164 ₹1,44,99,480
+Cumulative vs Non-Cumulative FD, Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS & Form 15G/15H
+Scheduled commercial banks in India calculate term deposit interest using quarterly compounding as standard practice. Over multi-year deposits, choosing Cumulative reinvestment earns compound interest on accrued quarterly interest—pushing effective annualized yield on a 7.00% quoted rate to 7.19% APY . On a ₹4,00,000 cumulative FD at 7.00% over 5 years, you receive ₹5,65,911 at maturity versus ₹5,40,000 total cash collected (principal plus ₹1,40,000 flat quarterly interest) under quarterly payouts.
+FY 2026-27 Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) TDS & Form 15G/15H Rules
+Updated TDS Ceilings (Effective April 1, 2025): Banks deduct 10% TDS under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) (mapped to Section 393 of Income-tax Act, 2025) only if total FD/RD interest credited across all branches of one bank exceeds ₹50,000 for general citizens or ₹1,00,000 for senior citizens aged 60+ in a financial year.
+Preventing Unnecessary Deductions: If total taxable income stays below taxable thresholds (e.g., within FY 2026-27 New Regime zero-tax limits), submit Form 15G (under age 60) or Form 15H (age 60+) at the start of every financial year.
+DICGC Safety Ceiling: Remember that DICGC deposit insurance covers up to ₹5,00,000 per depositor per bank (covering principal plus accrued cumulative interest combined). Large cumulative deposits benefit from splitting across banks via our FD Laddering Strategy Guide .
+Also compare Standard Fixed Deposit Calculator , FD vs Debt & Arbitrage Mutual Funds , SCSS vs Senior Citizen FD , and the full FD & Fixed Income Hub .
+Frequently Asked Questions
+How much is the monthly interest on a ₹4 lakh FD in India? Using standard Indian bank quarterly-discounted monthly payouts, a ₹4,00,000 Fixed Deposit earns approximately ₹2,155/month at 6.50% p.a., ₹2,320/month at 7.00% p.a., and ₹2,485/month at 7.50% p.a. (or slightly more on simple r/12 calculation). In cumulative mode at 7.00% over 5 years, ₹4,00,000 grows to ₹5,65,911.
+What is the difference between a Cumulative FD and a Non-Cumulative FD? In a Cumulative FD, quarterly interest is reinvested into the deposit and compounds until maturity—maximizing wealth for savers who do not need monthly income. Non-Cumulative FDs pay interest monthly, quarterly, or half-yearly to your savings account while returning only principal at maturity.
+What is the Bank FD TDS threshold under Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) in FY 2026-27? Under revised Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) (and Section 393 of Income-tax Act 2025, effective April 1, 2025), banks deduct 10% TDS (20% without PAN) when aggregate deposit interest at a single bank exceeds ₹50,000 in a financial year for general individuals, or ₹1,00,000 for senior citizens aged 60 and above. Eligible savers below taxable income can submit Form 15G or 15H.
+Are cumulative Fixed Deposits insured by the RBI? Bank deposits in scheduled commercial banks are insured by the Deposit Insurance and Credit Guarantee Corporation (DICGC)—a wholly owned RBI subsidiary—for up to ₹5,00,000 per depositor per bank covering both principal and accrued cumulative interest.
+Official Sources & Regulatory References
+Reserve Bank of India (RBI): Master Direction on Interest Rate on Deposits (Verified: 26 November 2026).
+Income Tax Department: Section 194A (old Act) / Section 393(1) (Income-tax Act, 2025) / Section 393 Revised ₹50k & ₹1L Bank Interest TDS Ceilings (Verified: 26 November 2026).
+DICGC: ₹5 Lakh Bank Deposit Insurance Guide (Verified: 26 November 2026).
+How to Read Your Result
+Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.
+Rates valid until 31 Dec 2026; check the official source for updates.
+Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%). Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ).
+Analytics load only with consent. Read our Cookie Policy & Privacy Policy .
+Decline Accept
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

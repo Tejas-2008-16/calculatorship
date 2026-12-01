@@ -1,0 +1,384 @@
+---json
+{
+  "layout": "layouts/calculator.njk",
+  "permalink": "/in-hand-salary-calculator.html",
+  "slug": "in-hand-salary-calculator",
+  "title": "In-Hand Salary Calculator India: CTC to Monthly Take-Home",
+  "description": "Free in-hand salary calculator India to convert annual CTC to monthly take-home pay. Compare EPF, Professional Tax, and TDS under FY 2026-27 tax regimes.",
+  "canonical": "https://www.calculatorship.in/in-hand-salary-calculator",
+  "ogType": "website",
+  "ogImage": "https://www.calculatorship.in/assets/og/in-hand-salary-calculator.svg",
+  "robots": "index, follow",
+  "jsonLd": "",
+  "extraHead": ""
+}
+---
+{% raw %}
+<!-- HEADER -->
+
+<!-- /HEADER -->
+
+<section class="breadcrumb-bar">
+<nav aria-label="Breadcrumbs" class="breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li><a href="/calculators">Calculators</a></li>
+<li aria-current="page">In-Hand Salary Calculator</li>
+</ol>
+</nav>
+</section>
+<main class="page-wrap" id="main-article">
+<noscript><p class="noscript-note">This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below.</p></noscript>
+<section class="calc-hero calc-hero--compact">
+<h1>In-Hand Salary Calculator (CTC to Take-Home Pay)</h1>
+<div class="key-numbers-box"><p><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 115BAC New Tax Regime Rates &amp; Standard Deduction</a>). <strong>Last verified:</strong> 2026-11-30.</p></div>
+<p class="article-byline">
+<span>Written by <a href="/about">Tejas Waghmare</a></span>
+<span>Published: February 2026</span>
+<span>Last reviewed: 23 November 2026</span>
+<span>Payroll Rules: Section 192 TDS, EPFO 12%, Gratuity Act 1972</span>
+</p>
+<p class="article-disclaimer-note">
+    Educational payroll calculation tool only. Not personal chartered accountancy or tax advice. Actual in-hand salary varies based on individual employer CTC structure, state professional tax, and tax declarations. Read our full <a href="/disclaimer">disclaimer</a>.
+  </p>
+<p class="lead">
+    Your monthly in-hand take-home salary is computed by deducting employer-side costs (Employer EPF 12% and Gratuity provision ~4.81% of Basic) from your annual CTC to find Gross Pay, and then subtracting Employee EPF (12%), Professional Tax (₹200/month), and Income Tax TDS under Section 192. For an annual CTC of ₹12 Lakhs under the New Tax Regime, net monthly take-home pay is approximately ₹83,367.
+  </p>
+</section>
+<!-- Interactive Calculator Widget -->
+<div class="calc-grid">
+<div class="calc-inputs">
+<h2>Salary &amp; Tax Inputs</h2>
+<div>
+<div>
+<label for="sal-ctc">Annual CTC (₹)</label>
+<input id="sal-ctc" inputmode="numeric" max="10000000" min="200000" step="50000" type="number" value="1200000"/>
+</div>
+<input id="sal-ctc-slider" max="10000000" min="200000" step="50000" type="range" value="1200000"/>
+</div>
+<div>
+<div>
+<label for="sal-bonus">Annual Variable / Bonus (₹)</label>
+<input id="sal-bonus" inputmode="numeric" max="3000000" min="0" step="10000" type="number" value="100000"/>
+</div>
+<input id="sal-bonus-slider" max="3000000" min="0" step="10000" type="range" value="100000"/>
+</div>
+<div>
+<label>Tax Regime</label>
+<div>
+<label>
+<input checked="" name="sal-regime" type="radio" value="new"/> <strong>New Regime (₹75k Std Ded)</strong>
+</label>
+<label>
+<input name="sal-regime" type="radio" value="old"/> <strong>Old Regime</strong>
+</label>
+</div>
+</div>
+</div>
+<section aria-live="polite" class="calc-results">
+<div>
+<h3>Monthly Take-Home</h3>
+<div>
+<span>Net Monthly In-Hand</span>
+<span class="result-val highlight" id="res-sal-monthly">₹80,904</span>
+</div>
+<div>
+<span>Annual Gross Salary</span>
+<span id="res-sal-gross">₹10,26,046</span>
+</div>
+<div>
+<span>Total EPF (Employee + Employer)</span>
+<span id="res-sal-epf">₹1,05,600</span>
+</div>
+<div>
+<span>Professional Tax (Annual)</span>
+<span id="res-sal-pt">₹2,400</span>
+</div>
+<div>
+<span>Estimated Income Tax TDS (Annual)</span>
+<span id="res-sal-tax">₹0</span>
+</div>
+</div>
+<div class="callout-box callout-box--success">
+      Assumes basic salary is 40% of CTC. Annual bonus excluded from regular monthly pay.
+    </div>
+</section>
+</div>
+<!-- Deep Dive Guide -->
+<article class="calc-guide-content">
+<h2>Why ₹12 LPA CTC Never Equals ₹1,00,000 In-Hand Every Month</h2>
+<p>Cash in hand matters most. Never assume gross equals take-home. Read offer letters carefully. While negotiating annual performance increments with human resources personnel, focusing exclusively on gross headline additions without modeling the resultant marginal tax bracket impact frequently leads employees to overestimate their upcoming monthly bank credit. When evaluating competing employment offers across Indian tech and corporate sectors, translating annual headline compensation packages into realistic net monthly bank transfers prevents uncomfortable budgeting surprises once statutory provident fund deductions and income tax withholdings take effect. Most job offers in corporate India quote an attractive Cost to Company (CTC) figure. However, what arrives in your bank account at the end of each month is substantially lower because CTC includes several mandatory institutional costs:</p>
+<ul>
+<li><strong>Employer Provident Fund Contribution (12% of Basic):</strong> Included in your annual CTC package, but diverted straight into your EPFO passbook.</li>
+<li><strong>Gratuity Provisions (4.81% of Basic):</strong> Companies include gratuity accrual in CTC, though you only receive it upon resigning after 5 years of continuous service.</li>
+<li><strong>Annual Variable Bonus / Performance Pay:</strong> Stated as part of your CTC but paid only once a year, conditional on company and personal KPIs.</li>
+<li><strong>Statutory Employee Deductions:</strong> Your own 12% employee PF contribution, Professional Tax (~₹200/month), and monthly TDS based on your chosen income tax regime.</li>
+</ul>
+<h2>2 Worked Mathematical Examples in Rupees</h2>
+<div>
+<h3>Example 1: Entry Level Engineer (₹6,00,000 CTC)</h3>
+<ul>
+<li>Basic Salary (40% of CTC) = ₹2,40,000/year (₹20,000/month).</li>
+<li>Employer PF (12%) = ₹28,800; Gratuity accrual = ₹11,540.</li>
+<li>Gross Pay = ₹5,59,660.</li>
+<li>Deductions: Employee PF = ₹28,800/yr; Professional Tax = ₹2,400/yr.</li>
+<li>Taxable Income = ₹5,59,660 - ₹75,000 (Std Ded) = ₹4,84,660. Under Section 87A rebate, Income Tax is ₹0.</li>
+<li><strong>Net Monthly In-Hand:</strong> ~₹44,000/month.</li>
+</ul>
+</div>
+<div>
+<h3>Example 2: Mid-Level Analyst (₹15,00,000 CTC with ₹1 Lakh Bonus)</h3>
+<ul>
+<li>Fixed CTC = ₹14,00,000. Basic Salary (40%) = ₹5,60,000/year (₹46,667/month).</li>
+<li>Employer PF = ₹67,200; Gratuity = ₹26,936.</li>
+<li>Gross Fixed Salary = ₹13,05,864.</li>
+<li>Employee PF = ₹67,200/yr; Professional Tax = ₹2,400/yr.</li>
+<li>Income Tax (New Regime after ₹75k Standard Deduction) = ~₹97,500/year (~₹8,125/month).</li>
+<li><strong>Net Monthly In-Hand:</strong> ~₹94,900/month (plus the ₹1 Lakh annual bonus post-tax).</li>
+</ul>
+</div>
+<h2>Illustrative CTC to Monthly In-Hand Salary Comparison (FY 2026-27 New Regime)</h2>
+<p>Assuming Basic Salary at 40% of CTC, the illustrative comparison table below shows statutory-cap EPF (₹1,800/month each side), whereas the interactive calculator above models full 12% of Basic EPF contributions, ₹200/month Professional Tax, and the ₹75,000 Standard Deduction under the <strong>New Tax Regime</strong>, here is how typical Indian salary packages translate into monthly bank credit:</p>
+<div>
+<figure class="table-wrapper">
+<table>
+<th ead="" scope="col">
+<tr>
+<th scope="col">Annual Fixed CTC</th>
+<th scope="col">Taxable Income (Post ₹75k Std Ded)</th>
+<th scope="col">Annual Income Tax (New Regime)</th>
+<th scope="col">Approx. Monthly In-Hand</th>
+</tr>
+<tbody>
+<tr>
+<td><strong>₹8,00,000</strong></td>
+<td>₹7,03,400</td>
+<td>₹0 (Sec 87A Rebate)</td>
+<td><strong>~₹62,800</strong></td>
+</tr>
+<tr>
+<td><strong>₹12,00,000</strong></td>
+<td>₹11,03,400</td>
+<td>₹0 (Sec 87A Rebate)</td>
+<td><strong>~₹96,200</strong></td>
+</tr>
+<tr>
+<td><strong>₹18,00,000</strong></td>
+<td>₹17,03,400</td>
+<td>~₹1,46,300 (incl. 4% Cess)</td>
+<td><strong>~₹1,33,900</strong></td>
+</tr>
+</tbody>
+</th></table>
+</figure>
+</div>
+<p><em>Illustrative figures only.</em> Actual take-home pay shifts if your employer deducts 12% of full Basic toward EPF, includes a performance variable bonus, or offers Corporate NPS under Section 80CCD(2).</p>
+<h2>3 Common Mistakes When Evaluating Salary Offers</h2>
+<p>Variable pay is never guaranteed. Because state-level professional tax levies and municipal rules vary significantly between employment hubs like Maharashtra, Karnataka, and Telangana, your final monthly take-home pay can fluctuate even on identical basic compensation agreements.</p>
+<div>
+<div>
+<h3>1. Confusing CTC with Gross Monthly Pay</h3>
+<p>Dividing annual CTC by 12 gives an inflated figure because employer contributions and non-cash group health insurance premiums are subtracted before payroll generation.</p>
+</div>
+<div>
+<h3>2. Overlooking New vs Old Regime Standard Deduction</h3>
+<p>Under recent Finance Acts, salaried earners in the New Tax Regime enjoy a ₹75,000 Standard Deduction, compared to ₹50,000 in the Old Regime.</p>
+</div>
+<div>
+<h3>3. Forgetting Professional Tax (PT)</h3>
+<p>Most states (Maharashtra, Karnataka, West Bengal, Tamil Nadu) deduct up to ₹2,400 to ₹2,500 annually as Professional Tax, reducing monthly cash credit by ₹200 to ₹300.</p>
+</div>
+</div>
+<h2>Frequently Asked Questions (FAQs)</h2>
+<div>
+<div>
+<h3>What is the difference between CTC, Gross Salary, and Net Salary?</h3>
+<p>CTC is total employer cost (including employer PF and gratuity). Gross Salary is total earnings before personal deductions. Net Salary (in-hand) is the final cash credited to your bank account after employee PF, tax TDS, and professional tax.</p>
+</div>
+<div>
+<h3>Why is Basic Salary kept at 40% to 50% of CTC?</h3>
+<p>Employers keep Basic salary at 40% to 50% to optimize statutory liabilities (EPF and Gratuity) while providing flexibility for allowances like HRA, LTA, and Special Allowance.</p>
+</div>
+<div>
+<h3>Is Professional Tax deductible from income tax?</h3>
+<p>Under Section 16(iii) of the Old Tax Regime, Professional Tax paid is deductible from your gross salary. In the New Tax Regime, no separate deduction is available for PT beyond the standard deduction.</p>
+</div>
+</div>
+<h2>Authoritative Sources &amp; References</h2>
+<ul>
+<li>Income Tax Department of India: <a href="https://www.incometax.gov.in" rel="noopener noreferrer" target="_blank">Section 115BAC New Tax Regime Rates &amp; Standard Deduction</a></li>
+<li>Employees' Provident Fund Organisation (EPFO): <a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">Statutory Wage Deductions</a></li>
+</ul>
+<h2>Related Financial Calculators &amp; Guides</h2>
+<div>
+<a href="/salary-hike-calculator">Salary Hike Calculator</a>
+<a href="/ctc-vs-in-hand-salary-explained">CTC vs In-Hand Salary Detailed Guide</a>
+<a href="/income-tax-calculator">Income Tax Calculator FY 26-27</a>
+<a href="/old-vs-new-tax-regime">Old vs New Tax Regime Comparison</a>
+</div>
+<div class="author-bio-card">
+<div class="author-bio-header">
+<div class="author-avatar">T</div>
+<div>
+<h3 class="author-name">Tejas Waghmare</h3>
+<p class="author-title">Founder &amp; Creator, Calculatorship</p>
+</div>
+</div>
+<p class="author-desc">Tejas Waghmare is an independent student and web developer in India who builds free personal finance calculators and educational guides. He is not a SEBI-registered investment adviser or Chartered Accountant. Every formula is checked against official Indian statutory notifications.</p>
+<p class="author-disclaimer"><em>General educational information only. Verify current limits with official portals and consult a qualified professional before acting.</em></p>
+</div>
+</article>
+<section class="info-section-card"><h2>How to Read Your Result</h2><p>Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money.</p></section>
+<figure class="editorial-chart">
+<svg aria-label="50/30/20 Monthly Split on ₹75,000 In-Hand Salary" role="img" style="width:100%; height:auto; display:block;" viewBox="0 0 600 166">
+<title>50/30/20 Monthly Split on ₹75,000 In-Hand Salary</title><desc>Allocation of ₹75,000 monthly take-home pay into Needs (₹37,500), Wants (₹22,500), and Savings (₹15,000).</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Needs (50%)</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="20"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">₹37,500</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">Wants (30%)</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
+<rect fill="var(--chart-2)" height="20" rx="4" width="204" x="170" y="62"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">₹22,500</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">Savings / SIP (20%)</text>
+<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
+<rect fill="var(--chart-1)" height="20" rx="4" width="136" x="170" y="104"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹15,000</text>
+</svg><figcaption>Takeaway: On ₹75,000/month take-home pay, 50/30/20 allocates ₹37,500 to essentials, ₹22,500 to lifestyle, and ₹15,000 to SIPs/savings.</figcaption></figure>
+<section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
+<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+</main>
+<section class="official-sources">
+<h2>Official Sources &amp; Regulatory References</h2>
+<ul>
+<li><strong>Income Tax TDS on Salary (Section 192 &amp; Section 115BAC):</strong> Income Tax Department of India (<a href="https://incometaxindia.gov.in" rel="noopener noreferrer" target="_blank">incometaxindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>EPF Statutory Contribution Rules:</strong> Employees' Provident Fund Organisation (<a href="https://www.epfindia.gov.in" rel="noopener noreferrer" target="_blank">epfindia.gov.in</a>). Accessed: 23 November 2026.</li>
+<li><strong>Payment of Gratuity Act, 1972:</strong> Ministry of Labour and Employment, Govt of India (<a href="https://labour.gov.in" rel="noopener noreferrer" target="_blank">labour.gov.in</a>). Accessed: 23 November 2026.</li>
+</ul>
+</section>
+
+<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
+<section class="cs-cookie-inner">
+<p class="cs-cookie-desc">Analytics load only with consent. Read our <a href="/cookies">Cookie Policy</a> &amp; <a href="/privacy">Privacy Policy</a>.</p>
+<p class="cs-cookie-actions">
+<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
+<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
+</p>
+</section>
+</aside>
+<script>
+  (function() {
+    const ctcInput = document.getElementById('sal-ctc');
+    const ctcSlider = document.getElementById('sal-ctc-slider');
+    const bonusInput = document.getElementById('sal-bonus');
+    const bonusSlider = document.getElementById('sal-bonus-slider');
+    const regimeRadios = document.querySelectorAll('input[name="sal-regime"]');
+
+    const resMonthly = document.getElementById('res-sal-monthly');
+    const resGross = document.getElementById('res-sal-gross');
+    const resEpf = document.getElementById('res-sal-epf');
+    const resPt = document.getElementById('res-sal-pt');
+    const resTax = document.getElementById('res-sal-tax');
+
+    function fmtINR(n) {
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calculate() {
+      const ctc = Math.min(20000000, Math.max(100000, parseFloat(ctcInput.value) || 100000));
+      const bonus = Math.min(ctc * 0.5, Math.max(0, parseFloat(bonusInput.value) || 0));
+      let isNew = true;
+      regimeRadios.forEach(r => { if (r.checked && r.value === 'old') isNew = false; });
+
+      if (ctc <= 0) return;
+
+      const fixedCtc = Math.max(0, ctc - bonus);
+      // Basic typically 40% of fixed CTC
+      const basicAnnual = fixedCtc * 0.40;
+      const employerPf = basicAnnual * 0.12;
+      const gratuityAccrual = (15 * (basicAnnual / 12) * 1) / 26; // approx 1 yr accrual
+
+      const grossAnnual = fixedCtc - employerPf - gratuityAccrual;
+      const employeePf = basicAnnual * 0.12;
+      const totalPf = employerPf + employeePf;
+      const pt = 2400; // standard PT
+
+      // Tax calculation (simplified New vs Old)
+      let taxableIncome = 0;
+      let tax = 0;
+
+      if (isNew) {
+        taxableIncome = Math.max(0, grossAnnual - 75000); // 75k std ded
+        // FY 2026-27 New Tax Regime slabs (Section 115BAC / Budget 2025-26)
+        if (taxableIncome <= 400000) tax = 0;
+        else if (taxableIncome <= 800000) tax = (taxableIncome - 400000) * 0.05;
+        else if (taxableIncome <= 1200000) tax = 20000 + (taxableIncome - 800000) * 0.10;
+        else if (taxableIncome <= 1600000) tax = 60000 + (taxableIncome - 1200000) * 0.15;
+        else if (taxableIncome <= 2000000) tax = 120000 + (taxableIncome - 1600000) * 0.20;
+        else if (taxableIncome <= 2400000) tax = 200000 + (taxableIncome - 2000000) * 0.25;
+        else tax = 300000 + (taxableIncome - 2400000) * 0.30;
+
+        // Section 87A rebate (taxable <= 12 Lakh pays 0) + marginal relief
+        if (taxableIncome <= 1200000) {
+          tax = 0;
+        } else if (tax > (taxableIncome - 1200000)) {
+          tax = taxableIncome - 1200000;
+        }
+      } else {
+        taxableIncome = Math.max(0, grossAnnual - 50000 - employeePf - pt); // basic old regime
+        if (taxableIncome <= 250000) tax = 0;
+        else if (taxableIncome <= 500000) tax = (taxableIncome - 250000) * 0.05;
+        else if (taxableIncome <= 1000000) tax = 12500 + (taxableIncome - 500000) * 0.20;
+        else tax = 112500 + (taxableIncome - 1000000) * 0.30;
+
+        if (taxableIncome <= 500000) tax = 0;
+      }
+
+      tax *= 1.04; // 4% cess
+
+      const netAnnual = grossAnnual - employeePf - pt - tax;
+      const netMonthly = netAnnual / 12;
+
+      resMonthly.textContent = fmtINR(netMonthly);
+      resGross.textContent = fmtINR(grossAnnual);
+      resEpf.textContent = fmtINR(totalPf);
+      resPt.textContent = fmtINR(pt);
+      resTax.textContent = fmtINR(tax);
+    }
+
+    function sync(input, slider) {
+      input.addEventListener('input', () => { slider.value = input.value; calculate(); });
+      slider.addEventListener('input', () => { input.value = slider.value; calculate(); });
+    }
+
+    sync(ctcInput, ctcSlider);
+    sync(bonusInput, bonusSlider);
+    regimeRadios.forEach(r => r.addEventListener('change', calculate));
+
+    calculate();
+  })();
+</script>
+<!--FOOTER-->
+<!-- FOOTER -->
+
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+{% endraw %}

@@ -1,0 +1,94 @@
+How to File ITR-1 Online: Salaried Guide 2026 Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Tax Saving
+← Back to articles
+Tax Saving How to File ITR-1 Online: Salaried Guide 2026
+How to file ITR-1 (Sahaj) online for salaried employees in India: eligibility, Form 16 vs AIS check, pre-filled data, and Aadhaar OTP e-verification.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 6 min read
+ITR-1 (Sahaj) is the simplest income tax return form for resident salaried individuals earning up to Rs 50 lakh per year from salary, one house property, bank interest, and Section 112A equity LTCG up to Rs 1.25 lakh. Log in to incometax.gov.in, verify your pre-filled Form 16 and AIS numbers, submit, and e-Verify via Aadhaar OTP within 30 days.
+ITR-1 Eligibility Checklist
+Before you start, confirm you actually qualify for ITR-1. You cannot use ITR-1 if you are a Non-Resident (NRI), own more than one house property, have business/freelance income, hold foreign assets/stocks, or have short-term capital gains from shares or mutual funds (use ITR-2 or ITR-3 instead).
+Step-by-Step Online Filing Process
+Step-by-Step: Filing ITR-1 Online on incometax.gov.in
+Download Form 16 from your employer + check AIS and Form 26AS on the e-Filing portal
+Log in to incometax.gov.in with PAN/Aadhaar → e-File → Income Tax Returns → File ITR
+Select Assessment Year (2027-28 for Tax Year 2026-27), Online mode, and ITR-1 (Sahaj)
+Verify pre-filled Salary, Standard Deduction (Rs 75K New / Rs 50K Old), and Bank Interest
+Confirm TDS credits match Form 26AS, pay any balance self-assessment tax, or claim refund
+Submit and e-Verify within 30 days using Aadhaar OTP, NetBanking, or Demat EVC
+Your return is not valid until you complete e-Verification within 30 days of submission. Worked Example: Salaried Taxpayer with FD Interest
+Suppose you earned Rs 1,150,000 in gross salary and Rs 25,000 in savings/FD interest (total gross income: Rs 1,175,000), and your bank/employer deducted Rs 15,000 in TDS:
+If Rs 15,000 TDS was deducted on FD interest or salary, you receive a full Rs 15,000 refund. Under the New Tax Regime for Tax Year 2026-27, subtracting the Rs 75,000 standard deduction brings your net taxable income to Rs 1,100,000 . Because this is below Rs 12 lakh, your tax payable is Rs 0 under Section 87A, and you receive a full Rs 15,000 refund into your pre-validated bank account. Double-check your tax numbers before filing with our Income Tax Calculator .
+Common ITR-1 Filing Mistakes to Avoid
+Ignoring AIS discrepancies: Always match your Form 16 against your Annual Information Statement (AIS) and Form 26AS. If you had a second bank account with FD interest, add it under Income from Other Sources.
+Unvalidated bank account: Refunds fail if your bank account is not pre-validated and EVC-enabled on the e-Filing portal.
+Forgetting e-Verification: Submitting the form is only half the job — you must e-Verify within 30 days via Aadhaar OTP or NetBanking, otherwise the return becomes invalid.
+If you are unsure which tax regime saves more before clicking submit, read our Old vs New Tax Regime comparison .
+Documents to Keep Ready Before Filing ITR-1
+Having your paperwork ready makes the 15-minute filing process smooth. Keep these five items open before you log in to the e-Filing portal:
+Form 16 (Part A and Part B): Issued by your employer by mid-June, showing gross salary, allowances, and TDS deducted.
+Form 26AS and AIS/TIS: Downloaded from the Income Tax portal to verify all TDS credits, bank interest, and dividend payouts.
+Bank interest certificates: Savings account interest (eligible for up to Rs 10,000 deduction under Section 80TTA in the Old Regime) and fixed deposit interest.
+Investment proofs (Old Regime only): Section 80C receipts (PPF, ELSS, LIC), Section 80D health insurance premium receipts, and home loan interest certificate.
+Pre-validated bank account details: Account number and IFSC where you want any tax refund credited.
+What Happens After You Submit ITR-1
+After submitting, the Income Tax Department processes your return and either issues a refund or sends a demand notice. Most e-verified returns filed before the July 31 deadline are processed within 15–45 days; returns filed with errors or mismatches against AIS take longer. You can track your refund status on the e-filing portal under My Account → Refund/Demand Status . If a demand notice arrives under Section 143(1), check whether it stems from a data-entry error on your part or a TDS mismatch — both are common and usually resolvable by filing a rectification request online. Keep your ITR-V acknowledgement and all supporting documents for at least 6 years, as the limitation period for income tax reassessment extends up to 10 years in cases involving undisclosed foreign assets.
+Official Sources & References
+Income Tax e-Filing Portal — Official ITR-1 (Sahaj) utility, AIS/TIS downloads, and Aadhaar OTP e-Verification.
+Reserve Bank of India (RBI) — Bank account pre-validation and direct tax refund clearing guidelines.
+SEBI Official Portal — Section 112A equity LTCG reporting norms for retail investors.
+Note: Always cross-check Form 16 Part A/B against your AIS before submitting your return for Tax Year 2026-27; retain all TDS certificates for at least 6 years. Read our full disclaimer .
+Frequently Asked Questions
+Are the rules in "How to File ITR-1 Online: Salaried Guide 2026" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+ITR-1 Eligibility Checklist
+Step-by-Step Online Filing Process
+Worked Example: Salaried Taxpayer with FD Interest
+Common ITR-1 Filing Mistakes to Avoid
+Documents to Keep Ready Before Filing ITR-1
+What Happens After You Submit ITR-1
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

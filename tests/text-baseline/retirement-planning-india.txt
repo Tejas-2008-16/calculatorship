@@ -1,0 +1,94 @@
+Retirement Planning India: Corpus & SIP Guide Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Retirement and Planning
+← Back to articles
+Retirement and Planning Retirement Planning India: Corpus & SIP Guide
+Retirement planning in India 2026: how to calculate your inflation-adjusted corpus using the 25x-30x rule, EPF vs NPS vs SIP, and worked examples.
+By Tejas Waghmare · Updated 2026-11-30 · 5 min read
+Educational disclaimer: This guide is for educational purposes only and is not personalised investment, tax, or legal advice.
+By Tejas Waghmare · Updated 2026-11-30 · 8 min read
+To retire comfortably in India, aim for a corpus of 25 to 30 times your inflation-adjusted annual expenses at retirement. If you spend Rs 60,000 per month today and plan to retire in 25 years, 6% annual inflation turns that into Rs 257,512 per month — requiring a corpus of Rs 7.73 crore to Rs 9.27 crore .
+The 4-Step Retirement Framework
+Most people guess a round number like Rs 1 crore or Rs 2 crore without checking what their living costs will look like 20–30 years from now. Follow this structured process instead:
+4-Step Retirement Planning Framework for India
+Calculate your inflation-adjusted annual expense at retirement age
+Multiply by 25 (for 25-30 year retirement) or 30 (for early retirement)
+Subtract guaranteed pensions (EPF/EPS/NPS annuity) to find the gap
+Divide the remaining corpus target into a monthly SIP across equity + debt
+Review your corpus target every 3 years to adjust for lifestyle changes and actual inflation. Worked Example: Age 35 Planning for Age 60
+Suppose your current monthly household expenses are Rs 60,000 (Rs 720,000/year), excluding EMIs that will end before retirement. Assuming 6% average annual inflation over 25 years:
+Future monthly expense at age 60: Rs 257,512/month (Rs 3,090,144/year).
+25x Corpus (4% withdrawal rate): Rs 77,253,600 (Rs 7.73 crore). Requires a monthly SIP of Rs 40,710 at 12% p.a.
+30x Corpus (3.3% withdrawal rate): Rs 92,704,320 (Rs 9.27 crore). Requires a monthly SIP of Rs 48,853 at 12% p.a.
+Rs 60,000/month today becomes Rs 257,512/month in 25 years at 6% inflation. Model your own SIP and step-up rate using our Compound Interest Calculator . Even a 10% annual step-up in your SIP cuts the starting monthly amount nearly in half.
+Where to Build Your Retirement Corpus
+Instrument Role in Portfolio Taxation & Lock-in
+EPF / VPF Core debt anchor (~8.25% p.a.) EEE up to Rs 2.5L/yr employee contribution
+NPS (Tier 1) Low-cost equity + debt mix 60% lump sum tax-free at 60; 40% annuity
+Equity Mutual Funds Primary inflation-beating growth 12.5% LTCG above Rs 1.25L/yr; no lock-in
+PPF Safe tax-free debt buffer 15-year lock-in; EEE status
+A balanced approach for a 35-year-old is letting EPF handle the debt allocation (30%–40% of retirement savings) while directing 60%–70% into diversified equity index or flexi-cap funds. As you cross age 50, gradually shift 2–3 years of expenses into liquid or short-duration debt funds to protect against a market crash right before retirement. See our SWP guide for structuring monthly income after age 60.
+Common Retirement Planning Mistakes
+Underestimating medical inflation: Healthcare costs in India rise faster than general CPI (often 10%–12% annually). Maintain a separate Rs 10–15 lakh family floater health policy plus a super top-up before retiring.
+Withdrawing EPF on job switches: Cashing out EPF in your 30s destroys decades of tax-free compounding. Always transfer your UAN balance instead.
+Keeping 100% in FDs after retirement: FD interest is taxed at slab rates and loses purchasing power to inflation. Use a mix of SCSS, debt funds, and equity SWP so your post-tax income keeps pace with rising living costs over a 25-to-30-year retirement.
+Ignoring spouse longevity: Plan your corpus for the longer-living spouse, typically up to age 85 or 90, rather than stopping projections at age 75.
+How a 10% Annual Step-Up Cuts Your Starting SIP
+Starting at Rs 40,710 per month in your mid-30s can feel steep if you are also paying rent or a home loan EMI. A practical alternative is a step-up SIP , where you increase your monthly investment by 10% every year as your salary grows. Because each annual increment compounds for the remaining years, a 10% step-up starting around Rs 20,000 per month can reach a similar Rs 7.7 crore target over 25 years at 12% p.a. — making the goal achievable without squeezing your current budget.
+Equally important is protecting your retirement corpus from sequence-of-returns risk in the final five years before you stop working. If an equity market downturn hits just as you turn 58, withdrawing from depressed equity units locks in losses permanently. Gradually moving 24 to 36 months of living expenses into liquid funds, short-duration debt funds, or Senior Citizens Savings Scheme (SCSS) accounts between ages 55 and 60 gives your equity portfolio time to recover from market cycles.
+Official Sources & References
+Reserve Bank of India (RBI) — CPI inflation data and household savings statistics.
+SEBI Official Portal — Capital market regulations, mutual fund risk disclosures, and retirement scheme guidelines.
+Income Tax Department of India — EPF, NPS, and capital gains tax rules for Tax Year 2026-27.
+Editorial note: Illustrative corpus figures assume constant 6% inflation and 12% nominal equity returns for Tax Year 2026-27 planning; real-world returns fluctuate. See our disclaimer for full terms.
+Frequently Asked Questions
+Are the rules in "Retirement Planning India: Corpus & SIP Guide" applicable for FY 2026-27?
+Yes. All tax slabs, limits, and interest rates in this guide are checked against official Indian government, RBI, SEBI, and Income Tax Department notifications as of 30 Nov 2026.
+Where can I verify these numbers?
+You can cross-check all figures using the official primary sources listed at the bottom of this guide, or test your own numbers with our free calculators.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+In this guide
+The 4-Step Retirement Framework
+Worked Example: Age 35 Planning for Age 60
+Where to Build Your Retirement Corpus
+Common Retirement Planning Mistakes
+How a 10% Annual Step-Up Cuts Your Starting SIP
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept

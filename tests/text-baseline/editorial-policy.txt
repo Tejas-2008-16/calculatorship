@@ -1,0 +1,83 @@
+Editorial Policy & Calculation Standards | Calculatorship Menu Calculators
+Blog
+About
+Contact
+Search Try SIP calculator
+Search calculators and guides
+Home
+Blog
+Personal Finance
+Personal Finance Editorial & Verification Policy
+Read the Calculatorship editorial policy detailing how Indian tax slabs, RBI/SEBI rules, and financial calculator formulas are verified and updated.
+By Tejas Waghmare · Updated 2026-11-30 · 3 min read
+Editorial Integrity & Transparency
+Lead Editor: Tejas Waghmare • Last verified: November 2026 • Applicable FY: 2026-27 (AY 2027-28)
+1. Educational Purpose & Independence
+Calculatorship stays strictly an educational personal finance project for Indian salaried workers, students, and retail investors trying to decode compounding math, home loan interest schedules, income tax comparisons, and post office savings returns without wading through sales pitches. Zero paid articles get published. Sponsored bank reviews, loan referral payouts, and mutual fund commission links stay off this domain completely.
+2. Primary Source Hierarchy
+Indian finance blogs recycle stale ceilings daily. Rules get checked three ways before going live:
+Tier 1: Official Statutory & Regulator Portals (Mandatory)
+Primary notifications anchor every cutoff: the Income Tax e-Filing portal for tax slabs, Reserve Bank of India circulars for repo and lending rules, SEBI guidelines for mutual fund categories, India Post official schemes for small-savings notifications, and the NPS Trust website for pension exits.
+Tier 2: Institutional Market Infrastructure Feeds
+AMFI fund disclosures, NSE and BSE index specs, and EPFO annual interest bulletins fill in operational details alongside statutory gazettes.
+Tier 3: News Headlines & Blogs (Rejected as Proof)
+Secondary news commentary is never treated as the final authority for statutory limits. Even when major headlines break a tax rule change, the raw CBDT circular or Finance Act section gets inspected first before any number shifts.
+3. Calculator Formula Checks & Edge Testing
+Scripts face messy edge cases before launch:
+Boundary Checks: Formulas test extreme cases from ₹0 principal and ₹1,50,000 PPF caps or ₹2,50,000 EPF tax-free ceilings up to 50-year compounding spans and fractional interest rates.
+Reconciling Official Tax & Loan Tables: Reducing-balance EMI output matches standard banking amortization math, while income tax models are compared line by line against CBDT calculator results under Old and New Regimes across salaries of ₹7 lakh, ₹10 lakh, ₹15 lakh, ₹25 lakh, and surcharge slabs past ₹50 lakh.
+Browser-Only Speed: Execution stays completely local. Light vanilla scripts keep mobile browsers snappy without database calls.
+4. Authorship & Plain Language Style
+Accountability starts with open names:
+Author Attribution: Calculators and articles are written and maintained by Tejas Waghmare ( Author Profile ).
+Regulatory Cross-Verification: Specialized statutory topics such as corporate gratuity formulas, Section 54F reinvestment windows, and NRI taxation limits note the exact governing section and verified Fiscal Year visibly on the page.
+Conversational Tone: Straight English beats jargon. Lock-in penalties, hidden tax traps, and scenarios where a product disappoints get highlighted upfront.
+5. Update Calendar & Public Fixes
+Department of Economic Affairs reviews trigger scheduled audits across these three events: Three triggers force immediate page audits:
+Quarterly Rate Audits: April, July, October, and January bring fresh checks on Finance Ministry circulars for PPF, SCSS, SSY, NSC, and KVP yields.
+Union Budget Overhauls: Right after Parliament passes each Finance Bill, tax slabs, standard deductions, Section 87A rebates, and capital gains exemptions get rebuilt across guides and calculators.
+Logged Fixes: Verified bugs land promptly inside the Corrections Log , and readers report issues directly by emailing Tejas .
+6. Ad Placement Independence
+Google AdSense slots stay cleanly isolated from formulas and prose. Advertisers hold zero say over outputs.
+Illustrations and photographs on this site are AI-generated or licensed from free stock libraries; they are for illustration only.
+Tejas Waghmare — Student and personal-finance writer at Calculatorship. About the author & methodology .
+Illustrations and photographs on this site are AI-generated or licensed from free stock libraries; they are for illustration only.
+In this guide
+1. Educational Purpose & Independence
+3. Calculator Formula Checks & Edge Testing
+4. Authorship & Plain Language Style
+5. Update Calendar & Public Fixes
+6. Ad Placement Independence
+Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.
+Contact tejascopywrites@gmail.com
+Calculators
+SIP Calculator
+Lumpsum Calculator
+Home Loan EMI
+FD Calculator
+Income Tax Calculator
+PPF Calculator
+NPS Calculator
+In-Hand Salary
+Blog Categories
+Mutual Funds and SIP
+Tax Saving
+Loans and EMI
+Fixed Income
+Retirement
+Budgeting and Salary
+Company
+About
+Contact
+Editorial Policy
+Corrections
+Legal
+Disclaimer
+Privacy Policy
+Terms
+Cookie Policy
+Sitemap
+Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+© 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30
+We use cookies for analytics and ads. Manage your preference: Decline Accept
+We use cookies for analytics and ads. Manage your preference: Decline Accept
