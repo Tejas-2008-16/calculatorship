@@ -63,6 +63,7 @@
 <link rel="stylesheet" href="/style.css">
 
 
+<link rel="stylesheet" href="/assets/css/v3-editorial.css">
 </head>
 <body>
 <!-- HEADER -->
@@ -101,7 +102,29 @@
 <div class="container section">
   <h1>SIP Calculator</h1>
   <p>Estimate the future value of your monthly Systematic Investment Plan (SIP) in mutual funds.</p>
-  <div class="calc-panel">
+  <div class="v3-calc-workspace">
+  <aside class="v3-calc-sidebar" aria-label="Calculator navigation">
+    <div class="v3-calc-sidebar-title">Investment</div>
+    <ul class="v3-calc-nav">
+      <li><a href="/sip" aria-current="page">SIP Calculator</a></li>
+      <li><a href="/step-up">Step-Up SIP</a></li>
+      <li><a href="/lumpsum">Lumpsum</a></li>
+      <li><a href="/cagr-calculator">CAGR</a></li>
+      <li><a href="/swp-calculator">SWP</a></li>
+    </ul>
+    <div class="v3-calc-sidebar-title">Tax &amp; Salary</div>
+    <ul class="v3-calc-nav">
+      <li><a href="/income-tax-calculator">Income Tax</a></li>
+      <li><a href="/hra-calculator">HRA</a></li>
+    </ul>
+    <div class="v3-calc-sidebar-title">Loans &amp; Savings</div>
+    <ul class="v3-calc-nav">
+      <li><a href="/emi-calculator">Loan EMI</a></li>
+      <li><a href="/ppf-calculator">PPF</a></li>
+      <li><a href="/epf-calculator">EPF</a></li>
+      <li><a href="/fd-calculator">FD</a></li>
+    </ul>
+  </aside>
     <div class="calc-inputs">
       <div class="field"><label for="sip-monthly">Monthly Investment (₹)</label><input type="number" id="sip-monthly" value="10000" min="100" step="500"></div>
       <div class="field"><label for="sip-rate">Expected Annual Return (%)</label><input type="number" id="sip-rate" value="12" min="1" max="30" step="0.5"></div>
