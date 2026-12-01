@@ -1,0 +1,325 @@
+/* Calculatorship V3 — Swiss Editorial Grid × Modern Financial Technology Platform */
+.v3-shell {
+  width: 100%;
+  max-width: 1400px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 2.5vw, 32px);
+}
+
+/* Asymmetric 12-Column Editorial Hero */
+.v3-hero {
+  padding-block: 40px 48px;
+  border-bottom: 2px solid var(--text-primary, #0F172A);
+  background: var(--bg-card, #FFFFFF);
+}
+
+.v3-hero-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.v3-hero-editorial {
+  grid-column: span 7;
+}
+
+.v3-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--emerald-dark, #006B47);
+  margin-bottom: 12px;
+}
+
+.v3-hero-editorial h1 {
+  font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -0.028em;
+  color: var(--text-primary, #0F172A);
+  margin-bottom: 16px;
+}
+
+.v3-hero-lead {
+  font-size: 1.12rem;
+  line-height: 1.65;
+  color: var(--text-secondary, #2B3A4E);
+  max-width: 58ch;
+  margin-bottom: 24px;
+}
+
+.v3-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.v3-facts-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-soft, #DFE6E2);
+  font-size: 0.88rem;
+  color: var(--text-muted, #526275);
+}
+
+.v3-facts-strip strong {
+  display: block;
+  color: var(--text-primary, #0F172A);
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.v3-hero-workbench {
+  grid-column: span 5;
+  background: var(--bg-elevated, #F8FAF9);
+  border: 1px solid var(--border-soft, #DFE6E2);
+  border-top: 4px solid var(--emerald-dark, #006B47);
+  border-radius: var(--radius-md, 10px);
+  padding: 20px;
+}
+
+/* Row-Based Financial Tools Directory */
+.v3-section {
+  padding-block: 48px;
+  border-bottom: 1px solid var(--border-soft, #DFE6E2);
+}
+
+.v3-section-alt {
+  background: var(--bg-card, #FFFFFF);
+}
+
+.v3-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--text-primary, #0F172A);
+}
+
+.v3-section-head h2 {
+  font-size: 1.55rem;
+  color: var(--text-primary, #0F172A);
+  margin: 0;
+}
+
+.v3-tools-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 40px;
+}
+
+.v3-tool-group-title {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--emerald-dark, #006B47);
+  margin-bottom: 12px;
+}
+
+.v3-tool-rows {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--border-soft, #DFE6E2);
+}
+
+.v3-tool-rows li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--border-soft, #DFE6E2);
+  text-decoration: none;
+  color: var(--text-primary, #0F172A);
+  transition: background-color 0.15s ease;
+}
+
+.v3-tool-rows li a:hover {
+  background: var(--emerald-soft, #ECF6F1);
+}
+
+.v3-tool-name {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.v3-tool-desc {
+  font-size: 0.86rem;
+  color: var(--text-muted, #526275);
+  text-align: right;
+}
+
+/* Editorial Guides Split (Featured + Compact Rows) */
+.v3-editorial-split {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.v3-featured-story {
+  background: var(--bg-elevated, #F8FAF9);
+  border-left: 4px solid var(--emerald-dark, #006B47);
+  padding: 28px;
+}
+
+.v3-featured-story h3 {
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin: 10px 0 12px;
+}
+
+.v3-featured-story h3 a {
+  color: var(--text-primary, #0F172A);
+  text-decoration: none;
+}
+
+.v3-featured-story h3 a:hover {
+  color: var(--emerald-dark, #006B47);
+  text-decoration: underline;
+}
+
+.v3-article-rows {
+  border-top: 1px solid var(--border-soft, #DFE6E2);
+}
+
+.v3-article-row {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) 110px;
+  gap: 12px 20px;
+  align-items: baseline;
+  padding: 16px 8px;
+  border-bottom: 1px solid var(--border-soft, #DFE6E2);
+  transition: background-color 0.15s ease;
+}
+
+.v3-article-row:hover {
+  background: var(--bg-elevated, #F8FAF9);
+}
+
+.v3-row-cat {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--emerald-dark, #006B47);
+}
+
+.v3-row-main h3 {
+  font-size: 1.05rem;
+  margin: 0 0 4px;
+}
+
+.v3-row-main h3 a {
+  color: var(--text-primary, #0F172A);
+  text-decoration: none;
+}
+
+.v3-row-main h3 a:hover {
+  color: var(--emerald-dark, #006B47);
+  text-decoration: underline;
+}
+
+.v3-row-main p {
+  font-size: 0.9rem;
+  color: var(--text-muted, #526275);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.v3-row-date {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.78rem;
+  color: var(--text-muted, #526275);
+  text-align: right;
+}
+
+/* Trust & Methodology Band */
+.v3-trust-grid {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 40px;
+}
+
+.v3-trust-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.v3-trust-item {
+  border-top: 2px solid var(--emerald-dark, #006B47);
+  padding-top: 12px;
+}
+
+.v3-trust-item h3 {
+  font-size: 1rem;
+  margin: 0 0 6px;
+}
+
+.v3-trust-item p {
+  font-size: 0.9rem;
+  color: var(--text-secondary, #2B3A4E);
+  margin: 0;
+}
+
+/* Blog V3 Magazine Layout */
+.v3-blog-header {
+  padding-block: 36px 28px;
+  border-bottom: 2px solid var(--text-primary, #0F172A);
+  background: var(--bg-card, #FFFFFF);
+}
+
+.v3-blog-header h1 {
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  margin: 8px 0 10px;
+}
+
+.v3-blog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--border-soft, #DFE6E2);
+}
+
+.v3-blog-list {
+  background: var(--bg-card, #FFFFFF);
+  border-top: 1px solid var(--border-soft, #DFE6E2);
+}
+
+@media (max-width: 1024px) {
+  .v3-hero-editorial { grid-column: span 12; }
+  .v3-hero-workbench { grid-column: span 12; }
+  .v3-tools-layout { grid-template-columns: 1fr; }
+  .v3-editorial-split { grid-template-columns: 1fr; }
+  .v3-trust-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .v3-facts-strip { grid-template-columns: 1fr; }
+  .v3-trust-points { grid-template-columns: 1fr; }
+  .v3-article-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .v3-row-date { text-align: left; }
+  .v3-tool-rows li a {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .v3-tool-desc { text-align: left; }
+}

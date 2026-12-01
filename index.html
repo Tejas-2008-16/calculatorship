@@ -65,6 +65,7 @@
 
   <!-- STRUCTURED DATA: Article and BreadcrumbList for search engines -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Calculatorship", "url": "https://www.calculatorship.in/", "description": "Free Indian personal finance calculators and practical guides."}</script>
+<link rel="stylesheet" href="/assets/css/v3-editorial.css">
 </head>
 <body>
 <!-- HEADER -->
@@ -99,199 +100,157 @@
 </header>
 <!-- /HEADER -->
 <main id="main-article">
-<section class="band band-white">
-<div class="container hero-grid">
-<div class="hero-copy">
-<h1>Clear numbers for Indian money decisions</h1>
-<p class="hero-lead">Calculate SIP returns, loan EMIs, fixed deposits and income tax in seconds. No sign-up, no clutter.</p>
-<ul class="trust-list">
-<li><span aria-hidden="true" class="trust-dot"></span>Numbers checked against official Income Tax, RBI, SEBI &amp; India Post rules</li>
-<li><span aria-hidden="true" class="trust-dot"></span>Free, instant calculations — works without sign-up</li>
-<li><span aria-hidden="true" class="trust-dot"></span>Updated 2026-11-30 for FY 2026-27</li>
-</ul>
-<a class="btn btn-secondary" href="/calculators">Browse all calculators</a>
-</div>
-<div class="calc-widget" id="home-calc-widget">
-<div aria-label="Quick calculators" class="calc-tabs" role="tablist">
-<button aria-selected="true" class="calc-tab" data-tab="sip" role="tab" type="button">SIP</button>
-<button aria-selected="false" class="calc-tab" data-tab="lumpsum" role="tab" type="button">Lumpsum</button>
-<button aria-selected="false" class="calc-tab" data-tab="emi" role="tab" type="button">Home Loan EMI</button>
-<button aria-selected="false" class="calc-tab" data-tab="fd" role="tab" type="button">FD</button>
-<button aria-selected="false" class="calc-tab" data-tab="tax" role="tab" type="button">Income Tax</button>
-</div>
-<div class="calc-body">
-<div class="calc-inputs" id="hc-inputs">
-<div class="field">
-<div class="field-head"><label for="hc-a">Monthly investment (₹)</label><span id="hc-a-val">10,000</span></div>
-<input class="input" id="hc-a" max="500000" min="500" step="500" type="number" value="10000"/>
-<input aria-label="Monthly investment slider" id="hc-a-range" max="100000" min="500" step="500" type="range" value="10000"/>
-</div>
-<div class="field">
-<div class="field-head"><label for="hc-b">Expected return (% p.a.)</label><span id="hc-b-val">12%</span></div>
-<input class="input" id="hc-b" max="30" min="1" step="0.5" type="number" value="12"/>
-<input aria-label="Return rate slider" id="hc-b-range" max="30" min="1" step="0.5" type="range" value="12"/>
-</div>
-<div class="field">
-<div class="field-head"><label for="hc-c">Time period (years)</label><span id="hc-c-val">10 yrs</span></div>
-<input class="input" id="hc-c" max="40" min="1" step="1" type="number" value="10"/>
-<input aria-label="Time period slider" id="hc-c-range" max="40" min="1" step="1" type="range" value="10"/>
-</div>
-</div>
-<div class="calc-result-box">
-<div class="calc-result-label" id="hc-res-label">Estimated corpus</div>
-<div class="calc-result-value" id="hc-res-value">₹23,23,391</div>
-<div aria-hidden="true" class="calc-bar">
-<div class="calc-bar-inv" id="hc-bar-inv" style="width:52%"></div>
-<div class="calc-bar-ret" id="hc-bar-ret" style="width:48%"></div>
-</div>
-<div class="calc-breakdown">
-<div><span id="hc-k1-label">Invested</span><strong id="hc-k1-val">₹12,00,000</strong></div>
-<div><span id="hc-k2-label">Est. returns</span><strong id="hc-k2-val">₹11,23,391</strong></div>
-</div>
-<p style="margin:14px 0 0"><a class="btn btn-primary btn-sm" href="/sip" id="hc-full-link">Open full calculator</a></p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="band band-soft">
-<div class="container">
-<div class="section-head">
-<h2>All calculators</h2>
-<a href="/calculators">View all 24 calculators →</a>
-</div>
-<div class="cat-group">
-<h3>Invest</h3>
-<ul class="calc-list">
-<li><a href="/sip"><strong>SIP Calculator</strong><span>Monthly mutual fund corpus &amp; wealth</span></a></li>
-<li><a href="/step-up"><strong>Step-Up SIP Calculator</strong><span>Annual top-up SIP projection</span></a></li>
-<li><a href="/lumpsum"><strong>Lumpsum Calculator</strong><span>One-time mutual fund growth</span></a></li>
-<li><a href="/cagr-calculator"><strong>CAGR Calculator</strong><span>Compound annual growth rate</span></a></li>
-<li><a href="/swp-calculator"><strong>SWP Calculator</strong><span>Monthly withdrawal from corpus</span></a></li>
-<li><a href="/goal"><strong>Goal SIP Calculator</strong><span>Monthly SIP needed for a target</span></a></li>
-</ul>
-</div>
-<div class="cat-group">
-<h3>Tax &amp; Salary</h3>
-<ul class="calc-list">
-<li><a href="/income-tax-calculator"><strong>Income Tax Calculator</strong><span>Old vs New Regime (FY 2026-27)</span></a></li>
-<li><a href="/in-hand-salary-calculator"><strong>In-Hand Salary Calculator</strong><span>CTC to monthly take-home pay</span></a></li>
-<li><a href="/hra-calculator"><strong>HRA Calculator</strong><span>House Rent Allowance exemption</span></a></li>
-<li><a href="/advance-tax-calculator"><strong>Advance Tax Calculator</strong><span>Quarterly tax instalment schedule</span></a></li>
-<li><a href="/gratuity-calculator"><strong>Gratuity Calculator</strong><span>4.81% / 15-day formula estimate</span></a></li>
-<li><a href="/gst-calculator"><strong>GST Calculator</strong><span>Inclusive &amp; exclusive GST split</span></a></li>
-</ul>
-</div>
-<div class="cat-group">
-<h3>Loans &amp; Savings Schemes</h3>
-<ul class="calc-list">
-<li><a href="/emi-calculator"><strong>Home Loan EMI Calculator</strong><span>Monthly EMI &amp; interest schedule</span></a></li>
-<li><a href="/fd-calculator"><strong>FD Calculator</strong><span>Quarterly compounded fixed deposit</span></a></li>
-<li><a href="/ppf-calculator"><strong>PPF Calculator</strong><span>15-year tax-free PPF maturity</span></a></li>
-<li><a href="/epf-calculator"><strong>EPF Calculator</strong><span>Employee + employer PF corpus</span></a></li>
-<li><a href="/nps-calculator"><strong>NPS Calculator</strong><span>Retirement corpus &amp; 40% annuity</span></a></li>
-<li><a href="/ssy-calculator"><strong>SSY Calculator</strong><span>Sukanya Samriddhi Yojana maturity</span></a></li>
-</ul>
-</div>
-</div>
-</section>
-<section class="band band-white">
-<div class="container">
-<div class="section-head">
-<h2>Latest articles</h2>
-<a href="/blog">Read all guides →</a>
-</div>
-<div class="grid-3">
-        <article class="article-card">
-          <div class="article-card-thumb">
-            
-          </div>
-          <div class="article-card-body">
-            <span class="card-meta">Budgeting and Salary</span>
-            <h3><a href="/50000-salary-how-much-save-invest-spend">50,000 Salary Budget: How Much to Save, Invest & Spend</a></h3>
-            <p>Practical ₹50,000 monthly salary plan for India: split needs, wants, and savings, build an emergency buffer first, and grow ₹10,000/month via SIPs.</p>
-            <span class="article-card-date">Updated 30 Nov 2026</span>
-          </div>
-        </article>
-        <article class="article-card">
-          <div class="article-card-thumb">
-            
-          </div>
-          <div class="article-card-body">
-            <span class="card-meta">Tax Saving</span>
-            <h3><a href="/80c-deductions-guide">Section 80C (Section 123) Deductions Guide India</a></h3>
-            <p>Check eligible Section 123 (old 80C) investments up to ₹1.5 Lakh, lock-in periods, Old vs New Tax Regime breakeven math, and employer proof steps.</p>
-            <span class="article-card-date">Updated 30 Nov 2026</span>
-          </div>
-        </article>
-        <article class="article-card">
-          <div class="article-card-thumb">
-            
-          </div>
-          <div class="article-card-body">
-            <span class="card-meta">Budgeting and Salary</span>
-            <h3><a href="/8th-pay-commission-salary-calculator-fitment-factor">8th Pay Commission Salary & Fitment Factor Guide</a></h3>
-            <p>How the 8th Pay Commission fitment factor works in India: illustrative basic pay scenarios for Level 1 and Level 7, DA reset, and HRA impact.</p>
-            <span class="article-card-date">Updated 30 Nov 2026</span>
-          </div>
-        </article>
-        <article class="article-card">
-          <div class="article-card-thumb">
-            
-          </div>
-          <div class="article-card-body">
-            <span class="card-meta">Tax Saving</span>
-            <h3><a href="/advance-tax-india-guide">Advance Tax India FY 2026-27: Due Dates, Calculation & Section 234B/C Interest</a></h3>
-            <p>Advance tax guide for India FY 2026-27: Rs 10,000 threshold, quarterly due dates, senior citizen exemption, and Section 234B/234C interest explained.</p>
-            <span class="article-card-date">Updated 30 Nov 2026</span>
-          </div>
-        </article>
-        <article class="article-card">
-          <div class="article-card-thumb">
-            
-          </div>
-          <div class="article-card-body">
-            <span class="card-meta">Mutual Funds and SIP</span>
-            <h3><a href="/best-date-for-sip-in-india">Best Date for SIP in India: Does It Actually Matter?</a></h3>
-            <p>Find the best date for your monthly mutual fund SIP in India: why salary-aligned dates beat market timing, how to avoid NACH bounce fees, and XIRR math.</p>
-            <span class="article-card-date">Updated 30 Nov 2026</span>
-          </div>
-        </article>
-        <article class="article-card">
-          <div class="article-card-thumb">
-            
-          </div>
-          <div class="article-card-body">
-            <span class="card-meta">Mutual Funds and SIP</span>
-            <h3><a href="/cagr-vs-xirr-vs-absolute-return-guide-india">CAGR vs XIRR vs Absolute Return: Mutual Funds</a></h3>
-            <p>CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today.</p>
-            <span class="article-card-date">Updated 30 Nov 2026</span>
-          </div>
-        </article>
+<section class="v3-hero">
+  <div class="v3-shell v3-hero-grid">
+    <div class="v3-hero-editorial">
+      <span class="v3-eyebrow">INDEPENDENT INDIAN PERSONAL FINANCE</span>
+      <h1>Clear numbers for Indian money decisions</h1>
+      <p class="v3-hero-lead">Calculate SIP returns, loan EMIs, fixed deposits and income tax in seconds. Verified against official RBI, SEBI, Income Tax and India Post rules.</p>
+      <div class="v3-hero-actions">
+        <a class="btn btn-primary" href="/calculators">Explore all calculators</a>
+        <a class="btn btn-secondary" href="/blog">Read financial guides</a>
       </div>
-</div>
+      <div class="v3-facts-strip">
+        <div><strong>Primary Sources</strong>Checked against Income Tax, RBI, SEBI &amp; India Post</div>
+        <div><strong>Zero Sign-Up</strong>Free, instant calculations with no account wall</div>
+        <div><strong>FY 2026-27</strong>Updated 2026-11-30 for current Indian tax rules</div>
+      </div>
+    </div>
+    <div class="v3-hero-workbench" id="home-calc-widget">
+      <div aria-label="Quick calculators" class="calc-tabs" role="tablist">
+        <button aria-selected="true" class="calc-tab" data-tab="sip" role="tab" type="button">SIP</button>
+        <button aria-selected="false" class="calc-tab" data-tab="lumpsum" role="tab" type="button">Lumpsum</button>
+        <button aria-selected="false" class="calc-tab" data-tab="emi" role="tab" type="button">EMI</button>
+        <button aria-selected="false" class="calc-tab" data-tab="fd" role="tab" type="button">FD</button>
+        <button aria-selected="false" class="calc-tab" data-tab="tax" role="tab" type="button">Tax</button>
+      </div>
+      <div class="calc-inputs" id="hc-inputs" style="margin-top:16px">
+        <div class="field">
+          <div class="field-head"><label for="hc-a">Monthly investment (₹)</label><span id="hc-a-val">10,000</span></div>
+          <input class="input" id="hc-a" max="500000" min="500" step="500" type="number" value="10000"/>
+          <input aria-label="Monthly investment slider" id="hc-a-range" max="100000" min="500" step="500" type="range" value="10000"/>
+        </div>
+        <div class="field">
+          <div class="field-head"><label for="hc-b">Expected return (% p.a.)</label><span id="hc-b-val">12%</span></div>
+          <input class="input" id="hc-b" max="30" min="1" step="0.5" type="number" value="12"/>
+          <input aria-label="Return rate slider" id="hc-b-range" max="30" min="1" step="0.5" type="range" value="12"/>
+        </div>
+        <div class="field">
+          <div class="field-head"><label for="hc-c">Time period (years)</label><span id="hc-c-val">10 yrs</span></div>
+          <input class="input" id="hc-c" max="40" min="1" step="1" type="number" value="10"/>
+          <input aria-label="Time period slider" id="hc-c-range" max="40" min="1" step="1" type="range" value="10"/>
+        </div>
+      </div>
+      <div class="calc-result-box" style="margin-top:16px">
+        <div class="calc-result-label" id="hc-res-label">Estimated corpus</div>
+        <div class="calc-result-value" id="hc-res-value">₹23,23,391</div>
+        <div aria-hidden="true" class="calc-bar">
+          <div class="calc-bar-inv" id="hc-bar-inv" style="width:52%"></div>
+          <div class="calc-bar-ret" id="hc-bar-ret" style="width:48%"></div>
+        </div>
+        <div class="calc-breakdown">
+          <div><span id="hc-k1-label">Invested</span><strong id="hc-k1-val">₹12,00,000</strong></div>
+          <div><span id="hc-k2-label">Est. returns</span><strong id="hc-k2-val">₹11,23,391</strong></div>
+        </div>
+        <p style="margin:14px 0 0"><a class="btn btn-primary btn-sm" href="/sip" id="hc-full-link">Open full calculator</a></p>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="band band-soft">
-<div class="container">
-<div class="section-head">
-<h2>How we check our numbers</h2>
-<a href="/about">About Calculatorship →</a>
-</div>
-<div class="grid-3">
-<div class="card">
-<div class="card-title">Primary official sources</div>
-<p class="card-desc">Every tax slab, PPF/SSY rate and SEBI/RBI rule is verified against Income Tax India, RBI, SEBI and India Post circulars.</p>
-</div>
-<div class="card">
-<div class="card-title">Code-verified examples</div>
-<p class="card-desc">All worked examples and tables in our guides are computed with scripts, never estimated by hand.</p>
-</div>
-<div class="card">
-<div class="card-title">Clear assumptions &amp; dates</div>
-<p class="card-desc">Every page shows its last-reviewed date and states the exact Financial Year and formula used.</p>
-</div>
-</div>
-</div>
+
+<section class="v3-section">
+  <div class="v3-shell">
+    <div class="v3-section-head">
+      <h2>Financial Tools Directory</h2>
+      <a href="/calculators">View all 24 calculators →</a>
+    </div>
+    <div class="v3-tools-layout">
+      <div>
+        <div class="v3-tool-group-title">Investment &amp; Wealth</div>
+        <ul class="v3-tool-rows">
+          <li><a href="/sip"><span class="v3-tool-name">SIP Calculator</span><span class="v3-tool-desc">Monthly mutual fund corpus</span></a></li>
+          <li><a href="/step-up"><span class="v3-tool-name">Step-Up SIP</span><span class="v3-tool-desc">Annual top-up projection</span></a></li>
+          <li><a href="/lumpsum"><span class="v3-tool-name">Lumpsum Calculator</span><span class="v3-tool-desc">One-time investment growth</span></a></li>
+          <li><a href="/cagr-calculator"><span class="v3-tool-name">CAGR Calculator</span><span class="v3-tool-desc">Annualized return rate</span></a></li>
+          <li><a href="/swp-calculator"><span class="v3-tool-name">SWP Calculator</span><span class="v3-tool-desc">Systematic withdrawal plan</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="v3-tool-group-title">Tax, Salary &amp; Retirement</div>
+        <ul class="v3-tool-rows">
+          <li><a href="/income-tax-calculator"><span class="v3-tool-name">Income Tax Calculator</span><span class="v3-tool-desc">Old vs New Regime (FY 2026-27)</span></a></li>
+          <li><a href="/hra-calculator"><span class="v3-tool-name">HRA Calculator</span><span class="v3-tool-desc">House rent exemption</span></a></li>
+          <li><a href="/ppf-calculator"><span class="v3-tool-name">PPF Calculator</span><span class="v3-tool-desc">15-year tax-free corpus</span></a></li>
+          <li><a href="/epf-calculator"><span class="v3-tool-name">EPF Calculator</span><span class="v3-tool-desc">Provident fund projection</span></a></li>
+          <li><a href="/emi-calculator"><span class="v3-tool-name">Loan EMI Calculator</span><span class="v3-tool-desc">Monthly EMI &amp; interest</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v3-section v3-section-alt">
+  <div class="v3-shell">
+    <div class="v3-section-head">
+      <h2>Editorial Guides &amp; Explainers</h2>
+      <a href="/blog">All guides →</a>
+    </div>
+    <div class="v3-editorial-split">
+      <article class="v3-featured-story">
+        <span class="v3-eyebrow">FEATURED GUIDE · MUTUAL FUNDS</span>
+        <h3><a href="/how-to-use-sip-calculator-complete-guide">How to Use a SIP Calculator: Formula, Worked Examples &amp; Common Mistakes</a></h3>
+        <p>Understand the beginning-of-period annuity formula, why tenure matters more than chasing returns, and how to model realistic Indian equity expectations.</p>
+        <p style="margin-top:14px"><a href="/how-to-use-sip-calculator-complete-guide">Read full guide →</a></p>
+      </article>
+      <div class="v3-article-rows">
+        <div class="v3-article-row">
+          <span class="v3-row-cat">Tax Saving</span>
+          <div class="v3-row-main">
+            <h3><a href="/80c-deductions-guide">Section 80C (Section 123) Deductions Guide India</a></h3>
+            <p>Eligible investments up to ₹1.5 Lakh, lock-in periods, and Old vs New Regime breakeven math.</p>
+          </div>
+          <span class="v3-row-date">30 Nov 2026</span>
+        </div>
+        <div class="v3-article-row">
+          <span class="v3-row-cat">Budgeting</span>
+          <div class="v3-row-main">
+            <h3><a href="/50000-salary-how-much-save-invest-spend">50,000 Salary Budget: How Much to Save, Invest &amp; Spend</a></h3>
+            <p>Practical ₹50,000 monthly salary plan: split needs, wants, emergency buffer, and ₹10,000/month SIPs.</p>
+          </div>
+          <span class="v3-row-date">30 Nov 2026</span>
+        </div>
+        <div class="v3-article-row">
+          <span class="v3-row-cat">Retirement</span>
+          <div class="v3-row-main">
+            <h3><a href="/epf-withdrawal-rules-25-percent-minimum-balance">EPF Withdrawal Rules &amp; 25% Minimum Balance</a></h3>
+            <p>How EPFO calculates interest at 8.25% p.a. and when partial withdrawals are permitted.</p>
+          </div>
+          <span class="v3-row-date">30 Nov 2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v3-section">
+  <div class="v3-shell v3-trust-grid">
+    <div>
+      <span class="v3-eyebrow">METHODOLOGY &amp; TRUST</span>
+      <h2>Independent financial education, built for clarity</h2>
+      <p style="color:var(--text-secondary)">Calculatorship is maintained by Tejas Waghmare as an educational resource for Indian savers and salaried professionals.</p>
+      <p style="margin-top:14px"><a href="/about">About Calculatorship</a> · <a href="/editorial-policy">Editorial Policy</a></p>
+    </div>
+    <div class="v3-trust-points">
+      <div class="v3-trust-item">
+        <h3>Primary-Source Rules</h3>
+        <p>Tax slabs, small savings rates, and EPF/NPS rules are checked against Income Tax Dept, RBI, SEBI, EPFO, and India Post.</p>
+      </div>
+      <div class="v3-trust-item">
+        <h3>Transparent Math</h3>
+        <p>Every calculator documents its formula, compounding convention, and assumptions. Projections are educational estimates, not guarantees.</p>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
 <!--FOOTER-->
