@@ -1,15 +1,7 @@
 (function () {
   'use strict';
 
-  // 1. Mobile navigation toggle
-  var toggle = document.getElementById('nav-toggle');
-  var navWrap = document.getElementById('nav-wrap');
-  if (toggle && navWrap) {
-    toggle.addEventListener('click', function () {
-      var open = navWrap.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  }
+  // 1. Mobile navigation toggle is handled by /assets/js/site.js (initNav)
 
   // 2. Header Search Panel
   var searchBtn = document.getElementById('search-toggle');
