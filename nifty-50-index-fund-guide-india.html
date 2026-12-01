@@ -1,449 +1,356 @@
 <!DOCTYPE html>
-
-<html lang="en-IN">
+<html lang="en">
 <head>
-<meta content="ca-pub-7598871729388798" name="google-adsense-account"/>
-<script crossorigin="anonymous" data-category="ads" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" type="text/plain"></script>
-<meta content="wI-yq01MPBD-S1JZtupXa2CAdSvWceD5Kv0FvPJFDM8" name="google-site-verification"/>
-<meta content="index, follow, max-image-preview:large" name="robots"/>
-<!-- Google Analytics 4 (GA4) -->
-<script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
-<script data-category="analytics" data-src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP" type="text/plain"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-0C93Q0VBQP');
-</script>
-<script>
+  <!-- SEO: title, description, canonical, robots -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nifty 50 Index Fund Guide for Indian Investors</title>
+  <meta name="description" content="Learn how Nifty 50 index funds work in India: Direct vs Regular expense ratio math, tracking error checks, FY 2026-27 LTCG tax rules, and ETF comparison.">
+  <link rel="canonical" href="https://www.calculatorship.in/nifty-50-index-fund-guide-india">
+  <meta name="robots" content="index, follow">
+
+  <!-- SOCIAL: Open Graph and Twitter cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Nifty 50 Index Fund Guide for Indian Investors">
+  <meta property="og:description" content="Learn how Nifty 50 index funds work in India: Direct vs Regular expense ratio math, tracking error checks, FY 2026-27 LTCG tax rules, and ETF comparison.">
+  <meta property="og:url" content="https://www.calculatorship.in/nifty-50-index-fund-guide-india">
+  <meta property="og:image" content="https://www.calculatorship.in/images/nifty-50-index-fund-guide-india.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nifty 50 Index Fund Guide for Indian Investors">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nifty 50 Index Fund Guide for Indian Investors">
+  <meta name="twitter:description" content="Learn how Nifty 50 index funds work in India: Direct vs Regular expense ratio math, tracking error checks, FY 2026-27 LTCG tax rules, and ETF comparison.">
+  <meta name="twitter:image" content="https://www.calculatorship.in/images/nifty-50-index-fund-guide-india.webp">
+
+  <!-- GOOGLE SEARCH CONSOLE: site ownership verification -->
+  <meta name="google-site-verification" content="calculatorship-gsc">
+
+  <!-- GOOGLE CONSENT MODE v2: default denied for EEA/UK/CH, updated by the cookie banner -->
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      regions: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+    });
+  </script>
+
+  <!-- GOOGLE ANALYTICS 4: traffic measurement (ID: G-0C93Q0VBQP) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP"></script>
+  <script>
     gtag('js', new Date());
     gtag('config', 'G-0C93Q0VBQP');
   </script>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Nifty 50 Index Fund India: TER, Tracking Error &amp; Tax</title>
-<meta content="Complete guide to Nifty 50 index funds in India: TRI vs PRI returns, expense ratio vs tracking difference, ETF comparison, and LTCG tax rules." name="description"/>
-<link href="https://www.calculatorship.in/nifty-50-index-fund-guide-india" rel="canonical"/>
-<meta content="Tejas Waghmare, Calculatorship" name="author"/>
-<meta content="en_IN" property="og:locale"/>
-<meta content="en_IN" name="language"/>
-<meta content="Nifty 50 Index Fund India: TER, Tracking Error &amp; Tax" property="og:title"/>
-<meta content="Complete guide to Nifty 50 index funds in India: TRI vs PRI returns, expense ratio vs tracking difference, ETF comparison, and LTCG tax rules." property="og:description"/>
-<meta content="https://www.calculatorship.in/nifty-50-index-fund-guide-india" property="og:url"/>
-<meta content="article" property="og:type"/>
-<meta content="Calculatorship" property="og:site_name"/>
-<meta content="https://www.calculatorship.in/og/nifty-50-index-fund-guide-india.jpg" property="og:image"/>
-<meta content="Nifty 50 Index Fund India: TER, Tracking Error &amp; Tax" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Nifty 50 Index Fund India: TER, Tracking Error &amp; Tax" name="twitter:title"/>
-<meta content="Complete guide to Nifty 50 index funds in India: TRI vs PRI returns, expense ratio vs tracking difference, ETF comparison, and LTCG tax rules." name="twitter:description"/>
-<meta content="https://www.calculatorship.in/og/nifty-50-index-fund-guide-india.jpg" name="twitter:image"/>
-<meta content="#FBF8F3" name="theme-color"/>
-<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="/favicon.ico" rel="icon" type="image/x-icon"/>
-<link href="/favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/css/tokens.css" rel="stylesheet"/>
-<link href="/css/editorial.css" media="print" onload="this.media='all'" rel="stylesheet"/><noscript><link href="/css/editorial.css" rel="stylesheet"/></noscript>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "Nifty 50 Index Fund Guide India: Mechanics, Costs & Long-Term SIP Math",
-      "description": "Beginner guide to Nifty 50 Index Funds in India: TRI benchmark math, TER vs tracking difference, SIP compounding tables, and FY 2026-27 tax rules.",
-      "url": "https://www.calculatorship.in/nifty-50-index-fund-guide-india",
-      "mainEntityOfPage": "https://www.calculatorship.in/nifty-50-index-fund-guide-india",
-      "datePublished": "2026-09-02",
-      "dateModified": "2026-11-29",
-      "author": {
-        "@type": "Person",
-        "name": "Tejas Waghmare",
-        "url": "https://www.calculatorship.in/author"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Calculatorship",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.calculatorship.in/icon-512.png"
-        }
-      },
-      "image": "https://www.calculatorship.in/og/nifty-50-index-fund-guide-india.jpg",
-      "inLanguage": "en-IN",
-      "isAccessibleForFree": true,
-      "citation": [
-        "https://www.amfiindia.com/mutual-fund",
-        "https://www.sebi.gov.in/"
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.calculatorship.in/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guides",
-          "item": "https://www.calculatorship.in/blog"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Nifty 50 Index Fund Guide India: Mechanics, Costs &amp; Long-Term SIP Math",
-          "item": "https://www.calculatorship.in/nifty-50-index-fund-guide-india"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do I choose a Nifty 50 Index Fund Direct-Growth plan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Since all Nifty 50 index funds hold the same 50 stocks in the same ratios, check AMFI and AMC monthly factsheets for the lowest combined Direct TER and 1-year tracking difference, along with clean AUM liquidity so daily cash flows create minimal drag."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a Demat account for a Nifty 50 Index Fund?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Unlike a Nifty 50 ETF (which trades live on NSE/BSE and requires a Demat + trading account), a Nifty 50 Index Mutual Fund works with standard SoA folios on MFCentral, AMC sites, or Direct platforms without brokerage or Demat AMC fees."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are Nifty 50 Index Fund gains taxed in FY 2026-27?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Because Nifty 50 index funds hold ≥65% domestic equities, units held over 12 months qualify for 12.5% LTCG (with ₹1.25 Lakh total annual equity exemption), while redemptions within 12 months attract 20% STCG."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I buy Nifty 50 Index Fund or Sensex 30 Index Fund?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Both track India's top mega-cap stocks and show near-identical long-term correlation. Nifty 50 offers slightly broader coverage across 50 NSE leaders compared with 30 stocks on the BSE Sensex."
-          }
-        }
-      ]
-    }
-  ]
-}</script>
-<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><link href="/site.webmanifest" rel="manifest"/></head>
+
+  <!-- GOOGLE ADSENSE: account meta tag and ad library (publisher ca-pub-7598871729388798) -->
+  <meta name="google-adsense-account" content="ca-pub-7598871729388798">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+
+  <!-- STYLES and FAVICONS -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+
+
+</head>
 <body>
-<span class="reading-progress-bar" id="reading-progress"></span>
-<a class="skip-link" href="#main-article">Skip to article content</a>
+<!-- HEADER -->
 <header class="site-header">
-<div class="header-inner">
-<a aria-label="Calculatorship Homepage" class="brand" href="/">
-<svg aria-hidden="true" fill="none" height="28" viewbox="0 0 28 28" width="28">
-<rect fill="var(--accent)" height="28" rx="6" width="28"></rect>
-<path d="M8 19V13M14 19V9M20 19V15" stroke="var(--accent-fg)" stroke-linecap="round" stroke-width="2.2"></path>
+  <div class="container header-inner">
+    <a class="brand-link" href="/" aria-label="Calculatorship Home">
+      <img src="/logo.svg" alt="Calculatorship" width="176" height="32">
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap">Menu</button>
+    <nav class="nav-wrap" id="nav-wrap" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="/calculators">Calculators</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <button class="search-btn" id="search-toggle" type="button" aria-label="Search site">Search</button>
+        <a class="btn btn-primary btn-sm" href="/sip">Try SIP calculator</a>
+      </div>
+    </nav>
+  </div>
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="container">
+      <div class="search-input-row">
+        <label class="sr-only" for="site-search-input">Search calculators and guides</label>
+        <input class="input" id="site-search-input" type="search" placeholder="Search calculators or guides (e.g. SIP, 80C, EMI, PPF)...">
+      </div>
+      <div class="search-results" id="site-search-results"></div>
+    </div>
+  </div>
+</header>
+<!-- /HEADER -->
+<main id="main-article">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li>Mutual Funds and SIP</li>
+      </ol>
+    </nav>
+    <div class="article-wrap">
+      <article class="article-main">
+        <div class="article-top-bar"><a class="btn btn-secondary btn-sm" href="/blog">&larr; Back to articles</a></div>
+<span class="article-cat">Mutual Funds and SIP</span>
+        <h1>Nifty 50 Index Fund Guide for Indian Investors</h1>
+        <p class="article-summary">Learn how Nifty 50 index funds work in India: Direct vs Regular expense ratio math, tracking error checks, FY 2026-27 LTCG tax rules, and ETF comparison.</p>
+        <div class="byline">By Tejas Waghmare &middot; Updated 2026-11-30 &middot; 8 min read</div>
+        <figure class="article-hero"><img src="/images/nifty-50-index-fund-guide-india.webp" alt="Benchmark equity index chart and investment notebook" width="1600" height="900" fetchpriority="high"></figure>
+<div class="notice"><strong>Educational disclaimer:</strong> This guide is for educational purposes only and is not personalised investment, tax, or legal advice.</div>
+        <article>
+<p>A Nifty 50 Index Fund is an open-ended equity mutual fund that holds the 50 largest listed companies on the National Stock Exchange in exact index weights. Because it copies the benchmark rather than paying analysts to pick stocks, Direct plans charge roughly 0.15% to 0.25% a year and accept SIPs from ₹100 or ₹500 without needing a Demat account. You can test your own monthly SIP horizon using our <a href="/">SIP Calculator</a>.</p>
+
+<section>
+<h2 id="sec-1">How a Nifty 50 Index Fund Tracks the Benchmark</h2>
+<p>Every Nifty 50 Index Fund replicates the Nifty 50 Total Return Index (TRI), which includes both share price changes and dividends reinvested. NSE Indices reviews constituent weights semi-annually in March and September based on free-float market capitalisation, so underperforming stocks are replaced automatically without fund-manager bias.</p>
+<p>Under SEBI's mutual fund categorisation rules, an index scheme must invest at least 95% of its total assets in securities of the underlying index. Cash drag is kept minimal—just enough to handle daily investor redemptions—and dividends received from the 50 companies are deployed back into the index basket.</p>
+</section>
+<section>
+<h2 id="sec-2">Worked Rupee Math: What Expense Ratio Costs Over 20 Years</h2>
+<p>Assume a gross equity market return of 12.0% p.a. on a ₹10,000 monthly SIP. A Direct Nifty 50 Index Fund charging 0.20% Total Expense Ratio (TER) nets 11.80% p.a., a Regular Index Fund at 0.65% TER nets 11.35% p.a., and a typical Regular active large-cap fund at 1.85% TER nets 10.15% p.a. (assuming identical gross portfolio returns before fees). Compare your own Direct vs Regular gap in our <a href="/direct-vs-regular-mutual-funds">Direct vs Regular Mutual Funds</a> guide.</p>
+<div>
+<table>
+<caption>₹10,000/month SIP value at 12.0% gross return across three TER tiers</caption>
+<thead>
+<tr>
+<th>Horizon</th>
+<th>Total Invested</th>
+<th>Direct Index (0.20% TER)</th>
+<th>Regular Index (0.65% TER)</th>
+<th>Active Large-Cap Reg (1.85% TER)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>5 Years</td><td>₹6,00,000</td><td>₹8,20,324</td><td>₹8,10,221</td><td>₹7,84,024</td></tr>
+<tr><td>10 Years</td><td>₹12,00,000</td><td>₹22,95,920</td><td>₹22,35,525</td><td>₹20,83,616</td></tr>
+<tr><td>15 Years</td><td>₹18,00,000</td><td>₹49,50,217</td><td>₹47,42,855</td><td>₹42,37,809</td></tr>
+<tr><td>20 Years</td><td>₹24,00,000</td><td>₹97,24,759</td><td>₹91,53,633</td><td>₹78,08,580</td></tr>
+</tbody>
+</table>
+</div>
+<figure>
+<svg aria-label="₹10,000/Month Direct Nifty 50 SIP Growth (11.80% Net CAGR)" role="img" viewBox="0 0 600 220">
+<title>₹10,000/Month Direct Nifty 50 SIP Growth (11.80% Net CAGR)</title>
+<desc>Takeaway: On ₹24.00 Lakh invested over 20 years, a 0.20% TER Direct Nifty 50 index fund compounds to ₹97.25 Lakh before tax.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="8" y="22">₹10,000/Month Direct Nifty 50 SIP Growth (11.80% Net CAGR)</text>
+<line stroke="var(--border-medium)" stroke-width="1" x1="54" x2="576" y1="184" y2="184"></line>
+<line stroke="var(--border-soft)" stroke-dasharray="3 3" stroke-width="1" x1="54" x2="576" y1="40" y2="40"></line>
+<polyline fill="none" points="54.0,171.9 228.0,150.0 402.0,110.7 576.0,40.0" stroke="#0F2F57" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></polyline>
+<circle cx="54.0" cy="171.9" fill="var(--chart-1)" r="4.5"></circle>
+<text fill="var(--text-secondary)" font-family="var(--font-sans)" font-size="11" text-anchor="middle" x="54.0" y="208">Year 5</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="11" font-weight="700" text-anchor="start" x="54.0" y="161.9">₹8.20L</text>
+<circle cx="228.0" cy="150.0" fill="var(--chart-1)" r="4.5"></circle>
+<text fill="var(--text-secondary)" font-family="var(--font-sans)" font-size="11" text-anchor="middle" x="228.0" y="208">Year 10</text>
+<circle cx="402.0" cy="110.7" fill="var(--chart-1)" r="4.5"></circle>
+<text fill="var(--text-secondary)" font-family="var(--font-sans)" font-size="11" text-anchor="middle" x="402.0" y="208">Year 15</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="11" font-weight="700" text-anchor="middle" x="402.0" y="100.7">₹49.50L</text>
+<circle cx="576.0" cy="40.0" fill="var(--chart-1)" r="4.5"></circle>
+<text fill="var(--text-secondary)" font-family="var(--font-sans)" font-size="11" text-anchor="middle" x="576.0" y="208">Year 20</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="11" font-weight="700" text-anchor="end" x="576.0" y="34.0">₹97.25L</text>
 </svg>
-<span class="brand-wordmark">Calculatorship</span>
-</a>
-<nav aria-label="Primary Navigation" class="main-nav" id="site-menu">
-<a href="/calculators">Calculators</a>
-<a href="/guides/tax-planning">Tax</a>
-<a href="/guides/sip-and-mutual-funds">SIP &amp; MF</a>
-<a href="/blog">Guides</a>
-<a href="/about">About</a>
-</nav>
-<div class="header-actions">
-<button aria-label="Search calculators and guides" class="header-search-btn" id="cs-open-search" title="Search (/)" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-<span>Search</span>
-</button>
-<button aria-pressed="false" class="theme-toggle-btn" id="cs-theme-toggle" title="Toggle dark mode" type="button">Dark</button>
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="button">Menu</button>
+<figcaption>Takeaway: On ₹24.00 Lakh invested over 20 years, a 0.20% TER Direct Nifty 50 index fund compounds to ₹97.25 Lakh before tax.</figcaption>
+</figure>
+<figure>
+<svg aria-label="20-Year Corpus on ₹10,000/Month SIP (12.0% Gross Return Before TER)" role="img" viewBox="0 0 600 182">
+<title>20-Year Corpus on ₹10,000/Month SIP (12.0% Gross Return Before TER)</title>
+<desc>Takeaway: Paying 1.85% TER in a Regular active fund instead of 0.20% in a Direct Nifty 50 index fund costs ₹19.16 Lakh over 20 years.</desc>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="13" font-weight="700" x="8" y="22">20-Year Corpus on ₹10,000/Month SIP (12.0% Gross Return Before TER)</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="52">Direct Index (0.20% TER)</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="38"></rect>
+<rect fill="var(--chart-1)" height="18" rx="4" width="240" x="215" y="38"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="52">₹97.25L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="94">Regular Index (0.65% TER)</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="80"></rect>
+<rect fill="var(--chart-3)" height="18" rx="4" width="225" x="215" y="80"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="94">₹91.54L</text>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="600" x="8" y="136">Active Large-Cap Reg (1.85%)</text>
+<rect fill="var(--chart-track)" height="18" opacity="0.45" rx="4" width="240" x="215" y="122"></rect>
+<rect fill="var(--chart-2)" height="18" rx="4" width="192" x="215" y="122"></rect>
+<text fill="#1A2433" font-family="var(--font-sans)" font-size="12" font-weight="700" x="465" y="136">₹78.09L</text>
+</svg>
+<figcaption>Takeaway: Paying 1.85% TER in a Regular active fund instead of 0.20% in a Direct Nifty 50 index fund costs ₹19.16 Lakh over 20 years.</figcaption>
+</figure>
+</section>
+<section>
+<h2 id="sec-3">Nifty 50 Index Fund vs Nifty 50 ETF vs Active Large-Cap</h2>
+<div>
+<table>
+<caption>Practical differences for Indian retail investors</caption>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Nifty 50 Index Fund</th>
+<th>Nifty 50 ETF</th>
+<th>Active Large-Cap Fund</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Demat account needed</td><td>No (SoA mode free)</td><td>Yes (AMC + DP charges apply)</td><td>No (SoA mode free)</td></tr>
+<tr><td>SIP automation</td><td>Native NACH / UPI mandate</td><td>Manual or broker stock SIP</td><td>Native NACH / UPI mandate</td></tr>
+<tr><td>Typical Direct TER</td><td>0.15% – 0.25%</td><td>0.04% – 0.10%</td><td>0.60% – 1.10%</td></tr>
+<tr><td>Execution price</td><td>End-of-day NAV (zero spread)</td><td>Live market price (bid-ask spread)</td><td>End-of-day NAV</td></tr>
+</tbody>
+</table>
 </div>
-</div>
-</header>
-<section class="breadcrumb-bar">
-<nav aria-label="Breadcrumbs" class="breadcrumb">
+<p><strong>Decision rule:</strong> Choose a <strong>Direct Nifty 50 Index Fund</strong> if you invest monthly via SIP, do not want Demat maintenance fees, and prefer exact end-of-day NAV execution without worrying about exchange liquidity. Choose a <strong>Nifty 50 ETF</strong> only if you already hold an active Demat account, invest lump sums via limit orders during market hours, and pick a high-volume ETF with tight bid-ask spreads. Choose an <strong>Active Large-Cap Fund</strong> only if you accept manager risk and higher fees in pursuit of benchmark outperformance.</p>
+</section>
+<section>
+<h2 id="sec-4">Common Mistakes That Quietly Cost Lakhs</h2>
+<ul>
+<li><strong>Picking the lowest NAV fund:</strong> Buying a newly launched Nifty 50 fund at ₹10 NAV instead of an established fund at ₹200 NAV does not make it cheaper. Both track the exact same 50 stocks; percentage growth and tracking difference decide your return.</li>
+<li><strong>Ignoring tracking difference:</strong> Two Direct Nifty 50 funds can charge the same 0.20% TER yet deliver different net returns because of cash drag or rebalancing execution. On a ₹5,00,000 lump sum over 10 years, a 0.55% annual lag (11.75% net vs 11.20% net) reduces final wealth from ₹15,18,607 to ₹14,45,499—a ₹73,108 loss.</li>
+<li><strong>Buying Regular plans by mistake:</strong> Selecting a Regular plan (0.65% TER) instead of a Direct plan (0.20% TER) on a ₹10,000 monthly SIP reduces your 20-year corpus by ₹5,71,126 without adding any stock-selection benefit.</li>
+<li><strong>Stopping SIPs in a 15%–20% fall:</strong> Pausing equity SIPs during market corrections stops unit accumulation at lower prices. Read <a href="/what-happens-if-you-miss-sip-payment">what happens if you miss a SIP payment</a> before altering your mandate.</li>
+</ul>
+</section>
+<section>
+<h2 id="sec-5">Step-by-Step: Starting a Direct Nifty 50 SIP via MFCentral</h2>
 <ol>
-<li><a href="/">Home</a></li>
-<li><a href="/blog">Guides</a></li>
-<li aria-current="page">Nifty 50 Index Fund Guide India: Mechanics, Costs &amp; Long-Term SIP Math</li>
+<li>Complete or verify CKYC status once using your PAN and Aadhaar on <a href="https://www.amfiindia.com/" rel="noopener noreferrer" target="_blank">AMFI</a>-linked KYC registration portals or MFCentral (powered jointly by CAMS and KFintech).</li>
+<li>Log in to MFCentral or your chosen AMC portal and select the <strong>Direct Plan – Growth</strong> option of a Nifty 50 Index Fund with low tracking error and at least ₹500 crore AUM.</li>
+<li>Authorise an e-NACH or UPI Autopay mandate with your bank account so monthly instalments debit automatically without manual intervention.</li>
+<li>Download your Consolidated Account Statement (CAS) quarterly to verify units allotted and check <a href="/how-to-read-mutual-fund-statement-india">how to read your mutual fund statement</a>.</li>
 </ol>
-</nav>
 </section>
-<main class="page-wrap" id="main-article">
-<header class="article-header">
-<div class="article-meta">
-<span class="meta-cat">Index &amp; Mutual Funds</span>
-<span>Updated for Tax Year 2026-27</span>
-</div>
-<h1>Nifty 50 Index Fund Guide India: Mechanics, Costs &amp; Long-Term SIP Math</h1>
-<div class="key-numbers-box" style="background:var(--bg-band); border:1px solid var(--border-soft); border-radius:8px; padding:1rem 1.25rem; margin:1rem 0 1.5rem;"><p style="margin:0; font-size:0.92rem;"><strong>Key numbers &amp; verification:</strong> All statutory limits and rates on this page are checked against official primary portals (Source: <a href="https://www.amfiindia.com/mutual-fund" rel="noopener noreferrer" target="_blank">AMFI Mandatory Daily Tracking Error &amp; Total Expense Ratio Disclosures</a>). <strong>Last verified:</strong> 2026-11-30.</p></div><figure class="guide-hero-figure" style="margin:1.25rem 0 1.5rem;"><picture><source sizes="(max-width: 768px) 100vw, 760px" srcset="/images/nifty-50-index-fund-guide-india-hero-480.webp 480w, /images/nifty-50-index-fund-guide-india-hero-768.webp 768w, /images/nifty-50-index-fund-guide-india-hero-1200.webp 1200w" type="image/webp"/><img alt="Flat editorial geometric illustration for Nifty 50 Index Fund India: TER, Tracking Error &amp; Tax" fetchpriority="high" height="675" src="/images/nifty-50-index-fund-guide-india-hero-1200.webp" style="width:100%; height:auto; border-radius:var(--radius-lg); border:1px solid var(--border-soft); display:block;" width="1200"/></picture></figure>
-<p class="article-byline">
-<span>Written by <a href="/author">Tejas Waghmare</a></span>
-<span>Published: 02 September 2026</span>
-<span>Last reviewed: 26 November 2026</span>
-</p>
-<p class="article-disclaimer-note">
-  Educational guide only, not personalized investment or tax advice. Rules and rates can change; verify official sources and see our <a href="/disclaimer">disclaimer</a>.
-</p>
-<p class="lead">A Nifty 50 Index Fund gives low-cost passive ownership of India's 50 largest listed companies in a single scheme without requiring a Demat account. Because portfolios are identical across AMCs, evaluate Direct-Growth options mainly on Total Expense Ratio (TER), 1-year tracking difference, and AMFI liquidity.</p>
-</header>
-<div class="article-page">
-<article class="article-main" id="main-article">
-<div class="toc-box">
-<h2>In this guide</h2>
-<ol style="margin:0; padding-left:22px; line-height:1.85;">
-<li><a href="#what-is-nifty50">How Nifty 50 TRI Tracking Works</a></li>
-<li><a href="#cost-and-tracking">What Separates Index Funds: TER &amp; Tracking Error</a></li>
-<li><a href="#sip-math">Verified ₹10,000/Mo SIP Compounding Table</a></li>
-<li><a href="#risks-limitations">Risks &amp; Sector Concentration Limits</a></li>
-<li><a href="#faq">Frequently Asked Questions</a></li>
-<li><a href="#sources">Official Sources &amp; References</a></li>
-</ol>
-</div>
-<section id="what-is-nifty50">
-<h2>1. How a Nifty 50 Index Fund Works (TRI Benchmark Tracking)</h2>
-<p>A Nifty 50 Index Fund is a passive open-ended equity scheme regulated by SEBI that replicates the exact stock weights of the NSE Nifty 50 Total Return Index (TRI)—the 50 largest, most liquid listed companies across major sectors on the National Stock Exchange by free-float market capitalization. Every rupee invested buys proportional exposure to all 50 index constituents without subjective active stock picking.</p>
-<p>Benchmark performance is measured against <strong>Nifty 50 TRI (Total Return Index)</strong> rather than the headline Price Index, because TRI automatically reinvests all corporate dividends alongside share price gains—matching how Growth-option index mutual funds compound.</p>
-</section>
-<section id="cost-and-tracking">
-<h2>2. What Actually Separates Index Funds: TER &amp; Tracking Difference</h2>
-<p>Since every Nifty 50 Index Fund buys the identical 50 companies in identical proportions, portfolio returns differ primarily due to two operational costs (verify current figures on each AMC's monthly factsheet and AMFI TER disclosures before investing):</p>
+<section>
+<h2 id="sec-6">Taxation in Tax Year 2026-27 and Edge Cases</h2>
+<p>Because Nifty 50 Index Funds hold over 65% in domestic listed equities, they qualify as equity-oriented funds under the Income-tax Act, 2025 (and Section 111A / Section 112A of the 1961 Act):</p>
 <ul>
-<li><strong>Total Expense Ratio (TER):</strong> Direct-Growth Nifty 50 index funds typically charge around 0.15%–0.25% p.a., compared with ~0.50%–1.10%+ for Regular plans or active large-cap funds.</li>
-<li><strong>Tracking Difference &amp; Tracking Error:</strong> Measures how closely the fund's actual NAV return matches Nifty 50 TRI over 1-year and 3-year windows after expenses, cash drag from daily redemptions, and rebalancing transaction costs.</li>
+<li><strong>Short-Term Capital Gains (STCG, held ≤ 12 months):</strong> Taxed at <strong>20%</strong> plus 4% Health &amp; Education Cess.</li>
+<li><strong>Long-Term Capital Gains (LTCG, held &gt; 12 months):</strong> Gains up to ₹1,25,000 in a financial year are exempt; gains above ₹1,25,000 are taxed at <strong>12.5%</strong> plus 4% cess. On our 20-year Direct SIP example (₹97,24,759 corpus minus ₹24,00,000 invested = ₹73,24,759 gain), taxable LTCG after the ₹1,25,000 exemption is ₹71,99,759, resulting in ₹9,35,969 tax (including 4% cess) and ₹87,88,790 post-tax wealth. Check full rules in our <a href="/mutual-fund-taxation-india-complete-guide">mutual fund taxation guide</a>.</li>
+<li><strong>What changed after Finance (No. 2) Act, 2024 &amp; Tax Year 2026-27:</strong> Equity STCG rose from 15% to 20%, equity LTCG rose from 10% to 12.5%, and the annual LTCG exemption increased from ₹1,00,000 to ₹1,25,000.</li>
+<li><strong>NRIs, joint holders &amp; senior citizens:</strong> NRIs investing via NRE or NRO accounts face TDS deduction at source on redemptions at applicable STCG/LTCG rates. Joint holders should register mode of operation ("Either or Survivor") and add nominees in SoA records.</li>
 </ul>
 </section>
-<section id="sip-math">
-<h2>3. Compounding Math: ₹10,000/Month Index Fund SIP Scenarios (Verified)</h2>
-<p><em>Illustrative mathematical projections using monthly compounding (equity market returns fluctuate year-to-year and are not guaranteed):</em> Assuming an illustrative 12.0% annualized return across Direct Nifty 50 compounding, compare horizon length on ₹10,000/month:</p>
-<figure class="table-wrapper"><table>
-<th ead="" scope="col"><tr><th scope="col">SIP Tenure</th><th scope="col">Total Invested</th><th scope="col">Projected Corpus (@ 12.0% p.a.)</th><th scope="col">Net Profit Multiple</th></tr>
-<tbody>
-<tr><td>10 Years (120 months)</td><td>₹12,00,000</td><td>₹23,23,391</td><td>1.94× invested</td></tr>
-<tr><td>15 Years (180 months)</td><td>₹18,00,000</td><td>₹50,45,760</td><td>2.80× invested</td></tr>
-<tr><td>20 Years (240 months)</td><td>₹24,00,000</td><td>₹99,91,479</td><td>4.16× invested</td></tr>
-<tr><td>25 Years (300 months)</td><td>₹30,00,000</td><td>₹1,89,76,351</td><td>6.33× invested</td></tr>
-</tbody>
-</th></table></figure>
-<p>Run custom SIP amounts, step-up rates, and lower/higher return stress tests on our <a href="/">SIP Calculator</a>, or compare index funds against ETFs in our <a href="/nifty-50-index-fund-guide-india">Index Funds vs Nifty 50 ETFs</a> breakdown.</p>
+<section>
+<h2 id="sec-7">Frequently Asked Questions</h2>
+<details><summary>Is a Nifty 50 Index Fund better than an active large-cap mutual fund?</summary><p>For most long-term investors, yes. Under SEBI's large-cap mandate, active large-cap funds must keep 80% of assets in the top 100 stocks, making it hard to beat the Nifty 50 consistently after deducting a 1.50% to 2.00% Regular plan expense ratio.</p></details>
+<details><summary>Do I need a Demat account to buy a Nifty 50 Index Fund?</summary><p>No. Open-ended Nifty 50 Index Funds can be bought in Statement of Account (SoA) form directly on AMC websites or MFCentral without any Demat account or annual maintenance charges. Only Nifty 50 ETFs require a Demat and trading account.</p></details>
+<details><summary>How are Nifty 50 Index Fund gains taxed in Tax Year 2026-27?</summary><p>Equity index funds holding at least 65% in domestic equities attract 20% STCG (plus 4% cess) if sold within 12 months, and 12.5% LTCG (plus 4% cess) on gains above ₹1,25,000 per financial year if held over 12 months.</p></details>
 </section>
-<section id="risks-limitations">
-<h2>4. Key Limitations of Nifty 50 Index Funds</h2>
+<section>
+<h2 id="sec-8">Official Sources &amp; Regulatory References</h2>
 <ul>
-<li><strong>Full downside participation:</strong> Because SEBI mandates passive replication with near-zero cash holding, index funds fall in lockstep with market crashes—holding cash buffers belongs in Liquid or Debt funds, not index funds.</li>
-<li><strong>Top-heavy sector concentration:</strong> Free-float market capitalization concentrates weight in India's largest conglomerates and Financial Services / IT leaders, giving minimal direct weight to mid-cap and emerging small-cap sectors.</li>
-</ul>
-</section>
-<section class="merged-section" style="margin-top:1.75rem;">
-<h2>Expense Ratio Math: ₹14 Lakh on a 20-Year SIP</h2>
-<div style="overflow-x:auto; margin: 1.5rem 0;">
-<figure class="table-wrapper">
-<table style="width: 100%; border-collapse: collapse; border: 1px solid var(--border-color); font-size: 0.95rem;">
-<th ead="" scope="col">
-<tr style="background: var(--bg-surface); text-align: left;">
-<th scope="col" style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Fund Type</th>
-<th scope="col" style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Typical TER (Direct)</th>
-<th scope="col" style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">Net Return at 12% Gross Market</th>
-<th scope="col" style="padding: 12px 16px; border-bottom: 2px solid var(--border-color);">20-Year Corpus (₹10,000/mo)</th>
-</tr>
-<tbody>
-<tr>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Nifty 50 Index Fund (Direct)</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); color: var(--accent); font-weight: 600;">0.10% to 0.20%</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">11.85%</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); font-weight: 700; color: var(--accent);">₹98,60,000</td>
-</tr>
-<tr style="background: var(--bg-surface);">
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Large-Cap Active Fund (Direct)</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); color: #dc2626;">0.80% to 1.20%</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">11.00%</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">₹86,46,000</td>
-</tr>
-<tr>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">Large-Cap Active Fund (Regular)</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); color: #b91c1c; font-weight: 600;">1.70% to 2.20%</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color);">10.00%</td>
-<td style="padding: 10px 16px; border-bottom: 1px solid var(--border-color); color: #b91c1c;">₹75,60,000</td>
-</tr>
-</tbody>
-</th></table>
-</figure>
-</div>
-<p>The Nifty 50 Index Fund investor has <strong>₹14.14 Lakh more</strong> after 20 years compared to the Direct large-cap active investor, purely from the lower expense ratio ,  and this assumes the active fund manager matches the market exactly (which 84% do not, according to SPIVA).</p>
-</section>
-<section class="merged-section" style="margin-top:1.75rem;">
-<h2>Platform Guide: Zerodha, Groww, PayTM Money &amp; AMCs</h2>
-<p>Which platform should you use based on your choice?</p>
-<div style="overflow-x:auto; margin: 24px 0;">
-<figure class="table-wrapper">
-<table style="width:100%; border-collapse: collapse; text-align: left; font-size: 0.92rem;">
-<th ead="" scope="col">
-<tr style="border-bottom: 2px solid var(--border-soft); background: var(--surface-hover);">
-<th scope="col" style="padding: 12px; color: var(--emerald-bright);">Platform</th>
-<th scope="col" style="padding: 12px;">Best Used For</th>
-<th scope="col" style="padding: 12px;">Storage Format</th>
-<th scope="col" style="padding: 12px;">SIP Automation</th>
-</tr>
-<tbody>
-<tr style="border-bottom: 1px solid var(--border-soft);">
-<td style="padding: 12px; font-weight: 600;">Groww / PayTM Money</td>
-<td style="padding: 12px;">Index Mutual Funds</td>
-<td style="padding: 12px;">Statement of Account (SoA)</td>
-<td style="padding: 12px;">100% Automated via Bank Mandate</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--border-soft);">
-<td style="padding: 12px; font-weight: 600;">Zerodha Coin / Upstox</td>
-<td style="padding: 12px;">ETFs &amp; Stock Investing</td>
-<td style="padding: 12px;">Demat Format</td>
-<td style="padding: 12px;">Manual or Stock-SIP order schedule</td>
-</tr>
-<tr style="border-bottom: 1px solid var(--border-soft);">
-<td style="padding: 12px; font-weight: 600;">Direct AMC Apps (UTI, ICICI, SBI)</td>
-<td style="padding: 12px;">Direct Index Funds</td>
-<td style="padding: 12px;">Statement of Account (SoA)</td>
-<td style="padding: 12px;">Direct Bank NACH Mandate</td>
-</tr>
-</tbody>
-</th></table>
-</figure>
-</div>
-<p>Read our full comparison on <a href="/nifty-50-index-fund-guide-india">Active vs Passive Mutual Funds</a> to explore how index strategy returns compare against traditional actively managed funds.</p>
-</section>
-<section class="faq-section" id="faq" style="margin-top:32px;">
-<h2>Frequently Asked Questions</h2>
-<div class="faq-accordion" style="display:flex; flex-direction:column; gap:12px; margin-top:16px;">
-<details class="faq-item" style="background:var(--surface); border:1px solid var(--border-light); border-radius:8px; padding:14px 18px;">
-<summary style="font-weight:600; cursor:pointer; color:var(--text-primary);">How do I choose a Nifty 50 Index Fund Direct-Growth plan?</summary>
-<p style="margin-top:10px; color:var(--text-secondary); line-height:1.65;">Since all Nifty 50 index funds hold the same 50 stocks in the same ratios, check AMFI and AMC monthly factsheets for the lowest combined Direct TER and 1-year tracking difference, along with clean AUM liquidity so daily cash flows create minimal drag.</p>
-</details>
-<details class="faq-item" style="background:var(--surface); border:1px solid var(--border-light); border-radius:8px; padding:14px 18px;">
-<summary style="font-weight:600; cursor:pointer; color:var(--text-primary);">Do I need a Demat account for a Nifty 50 Index Fund?</summary>
-<p style="margin-top:10px; color:var(--text-secondary); line-height:1.65;">No. Unlike a Nifty 50 ETF (which trades live on NSE/BSE and requires a Demat + trading account), a Nifty 50 Index Mutual Fund works with standard SoA folios on MFCentral, AMC sites, or Direct platforms without brokerage or Demat AMC fees.</p>
-</details>
-<details class="faq-item" style="background:var(--surface); border:1px solid var(--border-light); border-radius:8px; padding:14px 18px;">
-<summary style="font-weight:600; cursor:pointer; color:var(--text-primary);">How are Nifty 50 Index Fund gains taxed in FY 2026-27?</summary>
-<p style="margin-top:10px; color:var(--text-secondary); line-height:1.65;">Because Nifty 50 index funds hold ≥65% domestic equities, units held over 12 months qualify for 12.5% LTCG (with ₹1.25 Lakh total annual equity exemption), while redemptions within 12 months attract 20% STCG.</p>
-</details>
-<details class="faq-item" style="background:var(--surface); border:1px solid var(--border-light); border-radius:8px; padding:14px 18px;">
-<summary style="font-weight:600; cursor:pointer; color:var(--text-primary);">Should I buy Nifty 50 Index Fund or Sensex 30 Index Fund?</summary>
-<p style="margin-top:10px; color:var(--text-secondary); line-height:1.65;">Both track India's top mega-cap stocks and show near-identical long-term correlation. Nifty 50 offers slightly broader coverage across 50 NSE leaders compared with 30 stocks on the BSE Sensex.</p>
-</details>
-</div>
-</section>
-<section class="official-sources" id="sources" style="margin:2.2rem 0; padding:1.5rem; background:var(--bg-subtle); border:1px solid var(--border-soft); border-radius:8px;">
-<h2 style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-top:0;">Official Sources &amp; Regulatory References</h2>
-<ul style="margin:0; padding-left:1.25rem; color:var(--text-secondary); line-height:1.8;">
-<li><strong>NSE Indices Limited:</strong> <a href="https://www.niftyindices.com/indices/equity/broad-based-indices/NIFTY-50" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">Official Nifty 50 Index Methodology, Sector Weights &amp; TRI Factsheet</a> (Verified: 26 November 2026).</li>
-<li><strong>AMFI:</strong> <a href="https://www.amfiindia.com/mutual-fund" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">AMFI Mandatory Daily Tracking Error &amp; Total Expense Ratio Disclosures</a> (Verified: 26 November 2026).</li>
-<li><strong>SEBI:</strong> <a href="https://www.sebi.gov.in/" rel="noopener noreferrer" style="color:var(--emerald-dark); text-decoration:underline;" target="_blank">SEBI Passive Mutual Fund Categorisation &amp; Tracking Difference Circulars</a> (Verified: 26 November 2026).</li>
+<li><a href="https://www.sebi.gov.in/" rel="noopener noreferrer" target="_blank">Securities and Exchange Board of India (SEBI)</a> — Mutual Fund Categorisation Circulars &amp; TER Regulations.</li>
+<li><a href="https://www.amfiindia.com/" rel="noopener noreferrer" target="_blank">Association of Mutual Funds in India (AMFI)</a> — Index Fund Investor Guide &amp; Tracking Error Disclosures.</li>
+<li><a href="https://www.incometax.gov.in/" rel="noopener noreferrer" target="_blank">Income Tax Department of India</a> — Equity Capital Gains Tax Rates (STCG 20% / LTCG 12.5%).</li>
 </ul>
 </section>
 </article>
-<aside aria-label="Related Guides" class="article-sidebar">
-<section class="sidebar-card">
-<h3>Explore Related Guides</h3>
-<ul class="sidebar-links">
-<li><a href="/how-to-start-your-first-sip-step-by-step">How to Start Your First SIP</a></li>
-<li><a href="/direct-vs-regular-mutual-funds">Direct vs Regular Mutual Funds</a></li>
-<li><a href="/fd-vs-mutual-funds-india">FD vs Mutual Funds in India</a></li>
-<li><a href="/mutual-fund-categories-guide">SEBI Mutual Fund Categories Guide</a></li>
-<li><a href="/sgb-calculator">Sovereign Gold Bond (SGB) Guide</a></li>
-<li><a href="/what-happens-if-you-miss-sip-payment">What Happens If You Miss a SIP?</a></li>
-</ul>
-</section>
-<section class="sidebar-card" style="background:var(--emerald-soft); border-color:var(--emerald-border);">
-<h3 style="color:var(--emerald-dark); border-color:var(--emerald-border);">Financial Calculators</h3>
-<p style="font-size:0.92rem; color:var(--text-secondary); margin-bottom:14px;">Run transparent rupee maths on <a href="/">SIP</a>, <a href="/lumpsum">Lumpsum</a>, FD, PPF, and taxes.</p>
-<a class="btn btn-primary" href="/calculators" style="width:100%; text-align:center; box-sizing:border-box;">Browse All Calculators</a>
-</section>
+        <div class="author-box">
+          <strong>Tejas Waghmare</strong> &mdash; Student and personal-finance writer at Calculatorship. <a href="/about">About the author &amp; methodology</a>.
+        </div>
+      </article>
+      <aside class="article-toc" aria-label="Table of contents">
+  <h2>In this guide</h2>
+  <ul><li><a href="#sec-1">How a Nifty 50 Index Fund Tracks the Benchmark</a></li>
+<li><a href="#sec-2">Worked Rupee Math: What Expense Ratio Costs Over 20 Years</a></li>
+<li><a href="#sec-3">Nifty 50 Index Fund vs Nifty 50 ETF vs Active Large-Cap</a></li>
+<li><a href="#sec-4">Common Mistakes That Quietly Cost Lakhs</a></li>
+<li><a href="#sec-5">Step-by-Step: Starting a Direct Nifty 50 SIP via MFCentral</a></li>
+<li><a href="#sec-6">Taxation in Tax Year 2026-27 and Edge Cases</a></li>
+<li><a href="#sec-7">Frequently Asked Questions</a></li></ul>
 </aside>
-</div>
-<figure class="editorial-chart" style="margin:1.75rem 0; padding:1rem; background:var(--bg-band); border:1px solid var(--border-soft); border-radius:var(--radius-lg);">
-<svg aria-label="SIP Compounding Growth at ₹10,000/month (12% p.a.)" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 600 208">
-<title>SIP Compounding Growth at ₹10,000/month (12% p.a.)</title><desc>Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20.</desc>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="34">Year 5</text>
-<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="20"></rect>
-<rect fill="var(--chart-1)" height="20" rx="4" width="28" x="170" y="20"></rect>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="34">₹8.25L</text>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="76">Year 10</text>
-<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="62"></rect>
-<rect fill="var(--chart-1)" height="20" rx="4" width="79" x="170" y="62"></rect>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="76">₹23.23L</text>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="118">Year 15</text>
-<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="104"></rect>
-<rect fill="var(--chart-1)" height="20" rx="4" width="172" x="170" y="104"></rect>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="118">₹50.46L</text>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600" x="8" y="160">Year 20</text>
-<rect fill="var(--chart-track)" height="20" opacity="0.45" rx="4" width="340" x="170" y="146"></rect>
-<rect fill="var(--chart-1)" height="20" rx="4" width="340" x="170" y="146"></rect>
-<text fill="var(--text-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700" x="520" y="160">₹99.91L</text>
-</svg><figcaption style="margin-top:8px; font-size:0.875rem; color:var(--text-secondary);">Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
-<section class="updates-corrections" style="margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--border-soft); font-size:0.9rem; color:var(--text-muted);"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
-<aside aria-hidden="true" class="ad-slot-reserved"></aside>
+    </div>
+  </div>
 </main>
+<!--FOOTER-->
+<!-- FOOTER -->
 <footer class="site-footer">
-<div class="footer-inner">
-<div class="footer-links">
-<section class="footer-col">
-<h3>Calculators</h3>
-<ul>
-<li><a href="/">SIP Calculator</a></li>
-<li><a href="/step-up">Step-Up SIP</a></li>
-<li><a href="/ppf-calculator">PPF Calculator</a></li>
-<li><a href="/income-tax-calculator">Income Tax FY 26-27</a></li>
-<li><a href="/emi-calculator">Home Loan EMI</a></li>
-<li><a href="/calculators">All Calculators</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Topic Hubs</h3>
-<ul>
-<li><a href="/guides/sip-and-mutual-funds">SIP &amp; Mutual Funds</a></li>
-<li><a href="/guides/tax-planning">Tax Planning</a></li>
-<li><a href="/guides/fd-and-fixed-income">FD &amp; Fixed Income</a></li>
-<li><a href="/guides/gold-and-sgb">Gold &amp; SGB</a></li>
-<li><a href="/guides/loans-and-emi">Loans &amp; EMI</a></li>
-<li><a href="/guides/budgeting-and-salary">Salary &amp; Budgeting</a></li>
-</ul>
-</section>
-<section class="footer-col">
-<h3>Transparency</h3>
-<ul>
-<li><a href="/about">About</a></li>
-<li><a href="/author">Author</a></li>
-<li><a href="/editorial-policy">Editorial Policy</a></li>
-<li><a href="/corrections">Corrections</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/privacy">Privacy</a></li>
-<li><a href="/terms">Terms</a></li>
-<li><a href="/disclaimer">Disclaimer</a></li>
-<li><a href="/sitemap">Sitemap</a></li>
-</ul>
-</section>
-</div>
-<p class="footer-copy">© 2026 Calculatorship · Educational information, not personalised advice · <a href="/disclaimer">Disclaimer</a></p>
-</div>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/logo-white.svg" alt="Calculatorship" width="176" height="32">
+        <p>Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.</p>
+      </div>
+      <div>
+        <p><strong>Contact</strong><br><a href="mailto:tejascopywrites@gmail.com">tejascopywrites@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/sip">SIP Calculator</a></li>
+          <li><a href="/lumpsum">Lumpsum Calculator</a></li>
+          <li><a href="/emi-calculator">Home Loan EMI</a></li>
+          <li><a href="/fd-calculator">FD Calculator</a></li>
+          <li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+          <li><a href="/ppf-calculator">PPF Calculator</a></li>
+          <li><a href="/nps-calculator">NPS Calculator</a></li>
+          <li><a href="/in-hand-salary-calculator">In-Hand Salary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Blog Categories</h3>
+        <ul>
+          <li><a href="/blog#mutual-funds">Mutual Funds and SIP</a></li>
+          <li><a href="/blog#tax-saving">Tax Saving</a></li>
+          <li><a href="/blog#loans-emi">Loans and EMI</a></li>
+          <li><a href="/blog#fixed-income">Fixed Income</a></li>
+          <li><a href="/blog#retirement">Retirement</a></li>
+          <li><a href="/blog#budgeting">Budgeting and Salary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/editorial-policy">Editorial Policy</a></li>
+          <li><a href="/corrections">Corrections</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms</a></li>
+          <li><a href="/cookies">Cookie Policy</a></li>
+          <li><a href="/sitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-disclaimer">
+      Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Calculatorship. All rights reserved.</span>
+      <span>Last updated: 2026-11-30</span>
+    </div>
+  </div>
 </footer>
-<button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
-<script defer="" src="/theme.js?v=8.0"></script>
-<aside aria-label="Cookie Consent" class="cs-cookie-sheet" id="cs-cookie-banner" role="region">
-<section class="cs-cookie-inner">
-<p class="cs-cookie-desc">Calculatorship runs client-side calculations. Analytics and ad measurement run only with your consent. Read our <a href="/cookies">Cookie Policy</a> and <a href="/privacy">Privacy Policy</a>.</p>
-<p class="cs-cookie-actions">
-<button class="cs-cookie-btn cs-cookie-decline" id="cs-decline-cookies" type="button">Decline</button>
-<button class="cs-cookie-btn cs-cookie-accept" id="cs-accept-cookies" type="button">Accept</button>
-</p>
-</section>
-</aside>
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
 </body>
 </html>

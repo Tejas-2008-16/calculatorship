@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- SEO: title, description, canonical, robots -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIP Calculator India — Mutual Fund Return Estimator</title>
+  <meta name="description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
+  <link rel="canonical" href="https://www.calculatorship.in/sip">
+  <meta name="robots" content="index, follow">
+
+  <!-- SOCIAL: Open Graph and Twitter cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SIP Calculator India — Mutual Fund Return Estimator">
+  <meta property="og:description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
+  <meta property="og:url" content="https://www.calculatorship.in/sip">
+  <meta property="og:image" content="https://www.calculatorship.in/images/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SIP Calculator India — Mutual Fund Return Estimator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SIP Calculator India — Mutual Fund Return Estimator">
+  <meta name="twitter:description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
+  <meta name="twitter:image" content="https://www.calculatorship.in/images/og-default.jpg">
+
+  <!-- GOOGLE SEARCH CONSOLE: site ownership verification -->
+  <meta name="google-site-verification" content="calculatorship-gsc">
+
+  <!-- GOOGLE CONSENT MODE v2: default denied for EEA/UK/CH, updated by the cookie banner -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      regions: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+    });
+  </script>
+
+  <!-- GOOGLE ANALYTICS 4: traffic measurement (ID: G-0C93Q0VBQP) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-0C93Q0VBQP');
+  </script>
+
+  <!-- GOOGLE ADSENSE: account meta tag and ad library (publisher ca-pub-7598871729388798) -->
+  <meta name="google-adsense-account" content="ca-pub-7598871729388798">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+
+  <!-- STYLES and FAVICONS -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+
+
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="/" aria-label="Calculatorship Home">
+      <img src="/logo.svg" alt="Calculatorship" width="176" height="32">
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap">Menu</button>
+    <nav class="nav-wrap" id="nav-wrap" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="/calculators">Calculators</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <button class="search-btn" id="search-toggle" type="button" aria-label="Search site">Search</button>
+        <a class="btn btn-primary btn-sm" href="/sip">Try SIP calculator</a>
+      </div>
+    </nav>
+  </div>
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="container">
+      <div class="search-input-row">
+        <label class="sr-only" for="site-search-input">Search calculators and guides</label>
+        <input class="input" id="site-search-input" type="search" placeholder="Search calculators or guides (e.g. SIP, 80C, EMI, PPF)...">
+      </div>
+      <div class="search-results" id="site-search-results"></div>
+    </div>
+  </div>
+</header>
+<!-- /HEADER -->
+<main id="main-article">
+
+<div class="container section">
+  <h1>SIP Calculator</h1>
+  <p>Estimate the future value of your monthly Systematic Investment Plan (SIP) in mutual funds.</p>
+  <div class="calc-panel">
+    <div class="calc-inputs">
+      <div class="field"><label for="sip-monthly">Monthly Investment (₹)</label><input type="number" id="sip-monthly" value="10000" min="100" step="500"></div>
+      <div class="field"><label for="sip-rate">Expected Annual Return (%)</label><input type="number" id="sip-rate" value="12" min="1" max="30" step="0.5"></div>
+      <div class="field"><label for="sip-years">Time Period (Years)</label><input type="number" id="sip-years" value="10" min="1" max="40" step="1"></div>
+    </div>
+    <div class="calc-results">
+      <div><div class="result-primary-label">Estimated Total Value</div><div class="result-primary-value" id="sip-total">₹23,23,391</div></div>
+      <div class="result-row"><span>Total Invested</span><strong id="sip-invested">₹12,00,000</strong></div>
+      <div class="result-row"><span>Estimated Returns</span><strong id="sip-gains">₹11,23,391</strong></div>
+      <svg id="sip-chart" viewBox="0 0 400 70" width="400" height="70" aria-label="Invested vs Returns chart"></svg>
+    </div>
+  </div>
+  <h2>Year-by-Year Breakdown</h2>
+  <div class="table-wrap">
+    <table><thead><tr><th>Year</th><th>Invested</th><th>Est. Returns</th><th>Total Value</th></tr></thead><tbody id="sip-table-body"></tbody></table>
+  </div>
+  <h2>How it works</h2>
+  <p>SIP returns are calculated using the standard future value of an annuity-due formula: <code>FV = P &times; [((1 + r)^n - 1) / r] &times; (1 + r)</code>, where <code>P</code> is the monthly instalment, <code>r</code> is the monthly rate of return (annual rate / 12 / 100), and <code>n</code> is the total number of months.</p>
+</div>
+<section class="faq-section" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3>How accurate is this SIP Calculator?</h3>
+    <p>This calculator uses standard Indian financial formulas and the latest FY 2026-27 rules. Results are estimates for educational planning; verify exact figures with your bank, AMC, or tax advisor.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Do I need to sign up or share personal data to use it?</h3>
+    <p>No. All calculations run directly in your browser with no sign-up, login, or data collection.</p>
+  </div>
+  <div class="faq-item">
+    <h3>When were the rates and rules last checked?</h3>
+    <p>All rates, tax slabs, and assumptions on Calculatorship are reviewed against official Income Tax, RBI, SEBI, and India Post circulars as of 30 Nov 2026.</p>
+  </div>
+</section>
+</main>
+<!--FOOTER-->
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/logo-white.svg" alt="Calculatorship" width="176" height="32">
+        <p>Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules.</p>
+      </div>
+      <div>
+        <p><strong>Contact</strong><br><a href="mailto:tejascopywrites@gmail.com">tejascopywrites@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/sip">SIP Calculator</a></li>
+          <li><a href="/lumpsum">Lumpsum Calculator</a></li>
+          <li><a href="/emi-calculator">Home Loan EMI</a></li>
+          <li><a href="/fd-calculator">FD Calculator</a></li>
+          <li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+          <li><a href="/ppf-calculator">PPF Calculator</a></li>
+          <li><a href="/nps-calculator">NPS Calculator</a></li>
+          <li><a href="/in-hand-salary-calculator">In-Hand Salary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Blog Categories</h3>
+        <ul>
+          <li><a href="/blog#mutual-funds">Mutual Funds and SIP</a></li>
+          <li><a href="/blog#tax-saving">Tax Saving</a></li>
+          <li><a href="/blog#loans-emi">Loans and EMI</a></li>
+          <li><a href="/blog#fixed-income">Fixed Income</a></li>
+          <li><a href="/blog#retirement">Retirement</a></li>
+          <li><a href="/blog#budgeting">Budgeting and Salary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/editorial-policy">Editorial Policy</a></li>
+          <li><a href="/corrections">Corrections</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms</a></li>
+          <li><a href="/cookies">Cookie Policy</a></li>
+          <li><a href="/sitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-disclaimer">
+      Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide.
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Calculatorship. All rights reserved.</span>
+      <span>Last updated: 2026-11-30</span>
+    </div>
+  </div>
+</footer>
+<!-- /FOOTER -->
+
+<!-- COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!-- /COOKIE BANNER -->
+<div class="consent-banner" id="consent-banner" hidden>
+  <span>We use cookies for analytics and ads. Manage your preference:</span>
+  <div class="consent-actions">
+    <button class="btn btn-secondary btn-sm" id="consent-decline" type="button">Decline</button>
+    <button class="btn btn-primary btn-sm" id="consent-accept" type="button">Accept</button>
+  </div>
+</div>
+<!--/FOOTER-->
+<script src="/calculators.js" defer></script>
+</body>
+</html>

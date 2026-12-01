@@ -1,0 +1,7 @@
+_workspace/
+.agents/
+AGENTS.md
+GEMINI.md
+skills/
+.git/
+node_modules/
