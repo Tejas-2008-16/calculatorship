@@ -388,4 +388,15 @@ img {
   .cs-grid--2 { grid-template-columns: repeat(2, 1fr); }
   .cs-grid--3 { grid-template-columns: repeat(3, 1fr); }
   .cs-footer__grid { grid-template-columns: repeat(3, 1fr); }
+  .cs-calc-layout { display: grid; grid-template-columns: 1fr 1fr; gap: var(--cs-space-6); align-items: start; }
+  .cs-calc-results { position: sticky; top: 80px; }
+  .cs-article-layout { display: grid; grid-template-columns: minmax(0, 70ch) 260px; gap: var(--cs-space-6); align-items: start; justify-content: center; }
+  .cs-toc { position: sticky; top: 80px; }
 }
+
+/* Template Layout Helpers */
+.cs-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cs-prose { max-width: 70ch; margin-inline: auto; }
+.cs-prose h1, .cs-prose h2, .cs-prose h3 { line-height: 1.25; margin-top: var(--cs-space-6); }
+.cs-prose p, .cs-prose li { color: var(--cs-text); }
+
