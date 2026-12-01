@@ -61,7 +61,10 @@
   }
 
   // 3. Google Consent Mode v2 Banner
-  var banner = document.getElementById('consent-banner');
+  document.querySelectorAll('#cookie-banner').forEach(function (el) { el.remove(); });
+  var allBanners = document.querySelectorAll('#consent-banner');
+  for (var bi = 1; bi < allBanners.length; bi++) { allBanners[bi].remove(); }
+  var banner = allBanners[0] || null;
   var acceptBtn = document.getElementById('consent-accept');
   var declineBtn = document.getElementById('consent-decline');
   var storedConsent = null;

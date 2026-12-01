@@ -771,3 +771,65 @@
   font-weight: 600;
   padding: 8px 10px;
 }
+
+
+/* Phase 5.1: Breadcrumb Reset, Global FAQ Cards & Single Consent Enforcement */
+.breadcrumb ol,
+nav[aria-label="Breadcrumb"] ol {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 16px 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 6px !important;
+  font-size: 0.86rem !important;
+  color: var(--text-muted, #526275) !important;
+}
+
+.breadcrumb li,
+nav[aria-label="Breadcrumb"] li {
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.breadcrumb li + li::before,
+nav[aria-label="Breadcrumb"] li + li::before {
+  content: "/" !important;
+  margin-right: 6px !important;
+  color: #94A3B8 !important;
+}
+
+/* Global FAQ Component */
+.faq-section,
+.faq-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  margin-top: 24px !important;
+}
+
+.faq-item {
+  background: #FFFFFF !important;
+  border: 1px solid #DFE6E2 !important;
+  border-radius: 8px !important;
+  padding: 16px 20px !important;
+}
+
+.faq-item summary,
+.faq-item h3,
+.faq-q {
+  font-size: 1.02rem !important;
+  font-weight: 700 !important;
+  color: #0F172A !important;
+  cursor: pointer;
+  margin: 0 0 8px 0 !important;
+}
+
+.faq-item p,
+.faq-a {
+  font-size: 0.95rem !important;
+  line-height: 1.65 !important;
+  color: #2B3A4E !important;
+  margin: 0 !important;
+}
