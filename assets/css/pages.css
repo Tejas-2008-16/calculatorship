@@ -243,3 +243,80 @@
   border-color: var(--emerald-dark, #006B47) !important;
   color: #FFFFFF !important;
 }
+
+
+/* V3 Swiss Editorial Magazine Blog Layout — Row-Based Typography-First Index */
+.blog-grid,
+.articles-grid,
+.cards-grid,
+.grid-3:has(.article-card) {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  border-top: 2px solid var(--text-primary, #0F172A);
+  background: var(--bg-card, #FFFFFF);
+}
+
+.article-card {
+  border: none !important;
+  border-bottom: 1px solid var(--border-soft, #DFE6E2) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 24px 20px !important;
+  background: transparent !important;
+  transition: background-color 0.15s ease;
+}
+
+.article-card:hover {
+  transform: none !important;
+  background: var(--bg-elevated, #F8FAF9) !important;
+}
+
+.article-card-body {
+  display: grid !important;
+  grid-template-columns: 180px minmax(0, 1fr) 130px;
+  gap: 16px 24px;
+  align-items: baseline;
+}
+
+.article-card .card-meta {
+  margin-bottom: 0 !important;
+  justify-self: start;
+}
+
+.article-card-date {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.8rem;
+  color: var(--text-muted, #526275);
+}
+
+.article-card h2,
+.article-card h3 {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0 0 6px 0 !important;
+  font-size: 1.2rem !important;
+}
+
+.article-card p {
+  grid-column: 2;
+  margin: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .article-card-body {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .article-card h2,
+  .article-card h3,
+  .article-card p,
+  .article-card-date {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: start;
+  }
+}
