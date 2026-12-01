@@ -1084,3 +1084,40 @@ body {
   .v3-guides-grid { grid-template-columns: repeat(3, 1fr); }
   .v3-guide-card--featured { grid-column: span 2; }
 }
+
+/* ==========================================================================
+   Phase 3: Calculator Workbench & Article Reading Experience
+   ========================================================================== */
+.calc-workbench, .calculator-grid, .calc-grid {
+  display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start;
+}
+@media (min-width: 900px) {
+  .calc-workbench, .calculator-grid, .calc-grid { grid-template-columns: 1.1fr 0.9fr; }
+  .calc-results-sticky, .calc-output, .result-card { position: sticky; top: 84px; }
+}
+input[type="number"], input[type="text"], select {
+  font-size: 1rem; min-height: 44px; padding: 8px 12px;
+}
+button, .btn, .preset-chip { min-height: 44px; }
+.v3-calc-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.v3-calc-actions button {
+  background: var(--bg-band); border: 1px solid var(--border-soft); color: var(--text-primary);
+  padding: 8px 12px; border-radius: var(--radius-sm); cursor: pointer; font-size: 0.875rem; font-weight: 500;
+}
+.v3-calc-actions button:hover { background: var(--bg-subtle); }
+
+/* Article Reading Experience */
+.read-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 250;
+  background: var(--brand-accent); transition: width 0.1s linear;
+}
+.article-content, .article-body, article main {
+  max-width: var(--measure, 68ch);
+}
+.article-cover-svg {
+  width: 100%; height: auto; border-radius: var(--radius-md);
+  border: 1px solid var(--border-soft); margin: 16px 0 24px; display: block;
+}
+@media print {
+  .site-header, .site-footer, .v3-calc-actions, .read-progress { display: none !important; }
+}

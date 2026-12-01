@@ -271,3 +271,72 @@
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
   }
 })();
+
+/* === Phase 3: Calculator URL/localStorage/Actions & Article Progress === */
+(function () {
+  // Reading progress bar on articles
+  if (document.querySelector('article')) {
+    var bar = document.createElement('div');
+    bar.className = 'read-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+    window.addEventListener('scroll', function () {
+      var h = document.documentElement;
+      var pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }, { passive: true });
+  }
+
+  // Shareable URLs + localStorage persistence for calculator inputs
+  var inputs = Array.from(document.querySelectorAll('main input[id], main select[id]')).filter(function (el) {
+    return el.type !== 'hidden' && el.type !== 'search';
+  });
+  if (inputs.length > 0) {
+    var pageKey = 'cs_calc_' + location.pathname;
+    var params = new URLSearchParams(location.search);
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem(pageKey) || '{}'); } catch (e) {}
+
+    inputs.forEach(function (el) {
+      if (el.type === 'number') el.setAttribute('inputmode', 'decimal');
+      var qVal = params.get(el.id);
+      if (qVal !== null) {
+        el.value = qVal;
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+        el.dispatchEvent(new Event('change', { bubbles: true }));
+      } else if (saved[el.id] !== undefined) {
+        el.value = saved[el.id];
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+        el.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      el.addEventListener('change', function () {
+        try {
+          var cur = JSON.parse(localStorage.getItem(pageKey) || '{}');
+          cur[el.id] = el.value;
+          localStorage.setItem(pageKey, JSON.stringify(cur));
+        } catch (e) {}
+      });
+    });
+
+    // Add Copy Link / Print toolbar to first calculator result card if not present
+    var resCard = document.querySelector('.result-card, .calc-output, .v3-sip-bench');
+    if (resCard && !resCard.querySelector('.v3-calc-actions')) {
+      var barEl = document.createElement('div');
+      barEl.className = 'v3-calc-actions';
+      barEl.innerHTML = '<button type="button" data-action="copy-link">Copy Share Link</button><button type="button" data-action="print">Print</button>';
+      barEl.addEventListener('click', function (e) {
+        var act = e.target && e.target.getAttribute('data-action');
+        if (act === 'print') window.print();
+        if (act === 'copy-link') {
+          var p = new URLSearchParams();
+          inputs.forEach(function (el) { p.set(el.id, el.value); });
+          var url = location.origin + location.pathname + '?' + p.toString();
+          if (navigator.clipboard) navigator.clipboard.writeText(url);
+          e.target.textContent = 'Copied!';
+          setTimeout(function () { e.target.textContent = 'Copy Share Link'; }, 1500);
+        }
+      });
+      resCard.appendChild(barEl);
+    }
+  }
+})();
