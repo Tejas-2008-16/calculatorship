@@ -163,3 +163,304 @@
     if (btn) btn.click();
   }
 })();
+
+
+// Phase 9: Complete 20-Calculator Homepage Platform
+(function () {
+  var widget = document.getElementById('home-calc-widget');
+  if (!widget) return;
+  var tabsEl = widget.querySelector('.calc-tabs');
+  var aIn = document.getElementById('hc-a');
+  var aRange = document.getElementById('hc-a-range');
+  var aVal = document.getElementById('hc-a-val');
+  var bIn = document.getElementById('hc-b');
+  var bRange = document.getElementById('hc-b-range');
+  var bVal = document.getElementById('hc-b-val');
+  var cIn = document.getElementById('hc-c');
+  var cRange = document.getElementById('hc-c-range');
+  var cVal = document.getElementById('hc-c-val');
+  var resLabel = document.getElementById('hc-res-label');
+  var resVal = document.getElementById('hc-res-value');
+  var k1Label = document.getElementById('hc-k1-label');
+  var k1Val = document.getElementById('hc-k1-val');
+  var k2Label = document.getElementById('hc-k2-label');
+  var k2Val = document.getElementById('hc-k2-val');
+  var barInv = document.getElementById('hc-bar-inv');
+  var barRet = document.getElementById('hc-bar-ret');
+  var seoBox = document.getElementById('hc-seo-box');
+
+  function fmtINR(n) {
+    return '₹' + Math.round(n).toLocaleString('en-IN');
+  }
+
+  var EXTRA_CALCS = {
+    stepup: {
+      name: 'Step-Up SIP',
+      a: ['Initial Monthly SIP (₹)', 10000, 500, 100000, 500],
+      b: ['Expected Return (% p.a.)', 12, 1, 30, 0.5],
+      c: ['Time Period (Years)', 15, 1, 40, 1],
+      seo: '<h3>Step-Up SIP Calculator</h3><p>Models a 10% annual top-up on your monthly SIP. Ideal for salaried investors whose income grows yearly. Formula: compounds each year\'s stepped-up monthly SIP at r/12.</p>',
+      calc: function (p, r, y) {
+        var mr = r / 1200, tot = 0, inv = 0, cur = p;
+        for (var yr = 0; yr < y; yr++) {
+          for (var m = 0; m < 12; m++) { tot = (tot + cur) * (1 + mr); inv += cur; }
+          cur = cur * 1.10;
+        }
+        return ['Projected Corpus (10% Step-Up)', tot, 'Total Invested', inv, 'Est. Returns', tot - inv];
+      }
+    },
+    ppf: {
+      name: 'PPF',
+      a: ['Yearly Deposit (₹)', 150000, 500, 150000, 500],
+      b: ['PPF Interest Rate (% p.a.)', 7.1, 5, 10, 0.1],
+      c: ['Tenure (Years)', 15, 15, 30, 5],
+      seo: '<h3>PPF Maturity Calculator</h3><p>Calculates tax-free Public Provident Fund maturity at 7.1% p.a. compounded annually under EEE tax status (max ₹1.5 Lakh/year).</p>',
+      calc: function (p, r, y) {
+        var tot = 0, rate = r / 100;
+        for (var i = 0; i < y; i++) tot = (tot + p) * (1 + rate);
+        var inv = p * y;
+        return ['PPF Maturity Value', tot, 'Total Deposited', inv, 'Tax-Free Interest', tot - inv];
+      }
+    },
+    epf: {
+      name: 'EPF',
+      a: ['Monthly Basic + DA (₹)', 40000, 5000, 200000, 1000],
+      b: ['EPF Interest Rate (% p.a.)', 8.25, 6, 10, 0.05],
+      c: ['Service Years', 20, 1, 40, 1],
+      seo: '<h3>EPF Calculator</h3><p>Computes Employee Provident Fund corpus using 12% employee + 3.67% employer EPF contribution at 8.25% p.a. notified by EPFO.</p>',
+      calc: function (sal, r, y) {
+        var mDep = sal * 0.1567, mr = r / 1200, n = y * 12;
+        var tot = mDep * (((Math.pow(1 + mr, n) - 1) / mr) * (1 + mr));
+        var inv = mDep * n;
+        return ['EPF Retirement Corpus', tot, 'Total Contribution', inv, 'Interest Earned', tot - inv];
+      }
+    },
+    swp: {
+      name: 'SWP',
+      a: ['Initial Corpus (₹)', 2500000, 100000, 10000000, 50000],
+      b: ['Expected Return (% p.a.)', 8, 4, 15, 0.5],
+      c: ['Withdrawal Years', 15, 1, 30, 1],
+      seo: '<h3>SWP Calculator</h3><p>Estimates remaining mutual fund balance when withdrawing 0.5% of initial corpus monthly for regular retirement income.</p>',
+      calc: function (corp, r, y) {
+        var w = corp * 0.005, mr = r / 1200, bal = corp;
+        for (var m = 0; m < y * 12; m++) bal = Math.max(0, (bal - w) * (1 + mr));
+        return ['Final Remaining Balance', bal, 'Monthly Withdrawal', w, 'Total Withdrawn', w * y * 12];
+      }
+    },
+    cagr: {
+      name: 'CAGR',
+      a: ['Initial Investment (₹)', 100000, 1000, 5000000, 5000],
+      b: ['Final Value (₹)', 250000, 1000, 10000000, 5000],
+      c: ['Duration (Years)', 5, 1, 30, 1],
+      seo: '<h3>CAGR Calculator</h3><p>Computes Compound Annual Growth Rate using (Final / Initial)^(1/n) - 1 to compare investments across different tenures.</p>',
+      calc: function (init, fin, y) {
+        var cagr = (Math.pow(fin / Math.max(1, init), 1 / y) - 1) * 100;
+        return ['CAGR (% p.a.)', cagr, 'Initial Value', init, 'Absolute Gain', fin - init, true];
+      }
+    },
+    ci: {
+      name: 'Compound Interest',
+      a: ['Principal (₹)', 100000, 1000, 5000000, 5000],
+      b: ['Interest Rate (% p.a.)', 8, 1, 25, 0.5],
+      c: ['Time Period (Years)', 5, 1, 30, 1],
+      seo: '<h3>Compound Interest Calculator</h3><p>Calculates A = P(1 + r)^n with annual compounding to show principal vs. interest growth.</p>',
+      calc: function (p, r, y) {
+        var tot = p * Math.pow(1 + r / 100, y);
+        return ['Total Maturity Amount', tot, 'Principal', p, 'Compound Interest', tot - p];
+      }
+    },
+    si: {
+      name: 'Simple Interest',
+      a: ['Principal (₹)', 100000, 1000, 5000000, 5000],
+      b: ['Interest Rate (% p.a.)', 8, 1, 25, 0.5],
+      c: ['Time Period (Years)', 5, 1, 30, 1],
+      seo: '<h3>Simple Interest Calculator</h3><p>Calculates SI = (P × R × T) / 100 for short-term loans and flat-rate deposits.</p>',
+      calc: function (p, r, y) {
+        var si = (p * r * y) / 100;
+        return ['Total Amount', p + si, 'Principal', p, 'Simple Interest', si];
+      }
+    },
+    hra: {
+      name: 'HRA',
+      a: ['Monthly Basic Salary (₹)', 50000, 5000, 300000, 1000],
+      b: ['Monthly Rent Paid (₹)', 20000, 2000, 150000, 1000],
+      c: ['Metro City (1=Yes, 0=No)', 1, 0, 1, 1],
+      seo: '<h3>HRA Exemption Calculator</h3><p>Computes annual House Rent Allowance tax exemption under Old Tax Regime (50% metro / 40% non-metro vs rent minus 10% basic).</p>',
+      calc: function (basic, rent, metro) {
+        var annB = basic * 12, annR = rent * 12;
+        var cap = annB * (metro >= 1 ? 0.5 : 0.4);
+        var ex = Math.max(0, Math.min(cap, annR - 0.1 * annB));
+        return ['Annual HRA Exemption', ex, 'Annual Basic', annB, 'Annual Rent Paid', annR];
+      }
+    },
+    gratuity: {
+      name: 'Gratuity',
+      a: ['Last Drawn Basic+DA (₹)', 60000, 5000, 300000, 1000],
+      b: ['Days Factor (15)', 15, 15, 15, 1],
+      c: ['Years of Service', 10, 5, 40, 1],
+      seo: '<h3>Gratuity Calculator</h3><p>Calculates statutory gratuity under the Payment of Gratuity Act: (15 × Last Drawn Salary × Years) / 26.</p>',
+      calc: function (sal, d, y) {
+        var g = (15 * sal * y) / 26;
+        return ['Estimated Gratuity', g, 'Monthly Salary', sal, 'Service Years', y];
+      }
+    },
+    gst: {
+      name: 'GST',
+      a: ['Net Amount (₹)', 10000, 100, 1000000, 500],
+      b: ['GST Slab (%)', 18, 5, 28, 1],
+      c: ['Quantity', 1, 1, 100, 1],
+      seo: '<h3>GST Calculator India</h3><p>Calculates Goods & Services Tax (5%, 12%, 18%, 28%) and total invoice value.</p>',
+      calc: function (amt, rate, qty) {
+        var base = amt * qty, tax = base * (rate / 100);
+        return ['Total Invoice Value', base + tax, 'Net Amount', base, 'GST Amount', tax];
+      }
+    },
+    nps: {
+      name: 'NPS',
+      a: ['Monthly NPS Contribution (₹)', 10000, 500, 100000, 500],
+      b: ['Expected Return (% p.a.)', 10, 5, 15, 0.5],
+      c: ['Years to Age 60', 25, 1, 40, 1],
+      seo: '<h3>NPS Calculator</h3><p>Projects National Pension System Tier-1 corpus with 60% tax-free lump sum and 40% annuity allocation at age 60.</p>',
+      calc: function (p, r, y) {
+        var mr = r / 1200, n = y * 12;
+        var tot = p * (((Math.pow(1 + mr, n) - 1) / mr) * (1 + mr));
+        return ['Total NPS Corpus', tot, '60% Tax-Free Lump Sum', tot * 0.6, '40% Annuity Corpus', tot * 0.4];
+      }
+    },
+    inflation: {
+      name: 'Inflation',
+      a: ['Current Cost (₹)', 100000, 1000, 5000000, 5000],
+      b: ['Inflation Rate (% p.a.)', 6, 1, 15, 0.5],
+      c: ['Years Ahead', 10, 1, 40, 1],
+      seo: '<h3>Inflation Calculator India</h3><p>Estimates future cost of goals using Future Cost = Present Cost × (1 + inflation)^years.</p>',
+      calc: function (p, r, y) {
+        var fut = p * Math.pow(1 + r / 100, y);
+        return ['Future Cost', fut, 'Today\'s Cost', p, 'Inflation Impact', fut - p];
+      }
+    },
+    goal: {
+      name: 'Goal Planner',
+      a: ['Target Corpus (₹)', 5000000, 100000, 50000000, 100000],
+      b: ['Expected Return (% p.a.)', 12, 5, 20, 0.5],
+      c: ['Time Horizon (Years)', 10, 1, 35, 1],
+      seo: '<h3>Financial Goal SIP Planner</h3><p>Calculates the monthly SIP required to reach your target rupee goal.</p>',
+      calc: function (target, r, y) {
+        var mr = r / 1200, n = y * 12;
+        var sip = target / (((Math.pow(1 + mr, n) - 1) / mr) * (1 + mr));
+        return ['Required Monthly SIP', sip, 'Target Corpus', target, 'Total SIP Invested', sip * n];
+      }
+    },
+    ssy: {
+      name: 'SSY',
+      a: ['Yearly SSY Deposit (₹)', 100000, 250, 150000, 500],
+      b: ['SSY Interest Rate (% p.a.)', 8.2, 6, 10, 0.1],
+      c: ['Maturity (21 Years)', 21, 21, 21, 1],
+      seo: '<h3>Sukanya Samriddhi Yojana (SSY) Calculator</h3><p>Calculates 21-year SSY maturity (15 years of deposits + 6 years compounding) at 8.2% p.a.</p>',
+      calc: function (p, r, y) {
+        var tot = 0, rate = r / 100;
+        for (var i = 0; i < 21; i++) tot = (tot + (i < 15 ? p : 0)) * (1 + rate);
+        var inv = p * 15;
+        return ['SSY Maturity (21 Yrs)', tot, 'Total Deposited (15 Yrs)', inv, 'Tax-Free Interest', tot - inv];
+      }
+    },
+    scss: {
+      name: 'SCSS',
+      a: ['SCSS Deposit (₹)', 1500000, 1000, 3000000, 10000],
+      b: ['SCSS Interest Rate (% p.a.)', 8.2, 6, 10, 0.1],
+      c: ['Tenure (Years)', 5, 5, 8, 1],
+      seo: '<h3>Senior Citizens Savings Scheme (SCSS) Calculator</h3><p>Calculates quarterly and total interest payout on SCSS deposits up to ₹30 Lakh at 8.2% p.a.</p>',
+      calc: function (p, r, y) {
+        var q = (p * (r / 100)) / 4;
+        var totInt = q * 4 * y;
+        return ['Quarterly Interest Payout', q, 'Principal Deposit', p, 'Total Interest (' + y + ' Yrs)', totInt];
+      }
+    }
+  };
+
+  if (tabsEl) {
+    Object.keys(EXTRA_CALCS).forEach(function (key) {
+      if (!tabsEl.querySelector('[data-tab="' + key + '"]')) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'calc-tab';
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', 'false');
+        btn.setAttribute('data-tab', key);
+        btn.textContent = EXTRA_CALCS[key].name;
+        tabsEl.appendChild(btn);
+      }
+    });
+  }
+
+  var activeExtra = null;
+
+  function renderExtra() {
+    if (!activeExtra || !EXTRA_CALCS[activeExtra]) return;
+    var cfg = EXTRA_CALCS[activeExtra];
+    var a = parseFloat(aIn.value) || 0;
+    var b = parseFloat(bIn.value) || 0;
+    var c = parseFloat(cIn.value) || 1;
+    if (aVal) aVal.textContent = a.toLocaleString('en-IN');
+    if (bVal) bVal.textContent = b.toLocaleString('en-IN');
+    if (cVal) cVal.textContent = c.toLocaleString('en-IN');
+    var out = cfg.calc(a, b, c);
+    if (resLabel) resLabel.textContent = out[0];
+    if (resVal) resVal.textContent = out[6] ? out[1].toFixed(2) + '%' : fmtINR(out[1]);
+    if (k1Label) k1Label.textContent = out[2];
+    if (k1Val) k1Val.textContent = fmtINR(out[3]);
+    if (k2Label) k2Label.textContent = out[4];
+    if (k2Val) k2Val.textContent = fmtINR(out[5]);
+    if (barInv && barRet) {
+      var tot = Math.max(1, Math.abs(out[3]) + Math.abs(out[5]));
+      barInv.style.width = Math.round((Math.abs(out[3]) / tot) * 100) + '%';
+      barRet.style.width = Math.round((Math.abs(out[5]) / tot) * 100) + '%';
+    }
+  }
+
+  function activateExtra(key) {
+    var cfg = EXTRA_CALCS[key];
+    activeExtra = key;
+    var labels = widget.querySelectorAll('.field label');
+    var setups = [
+      [aIn, aRange, cfg.a, labels[0]],
+      [bIn, bRange, cfg.b, labels[1]],
+      [cIn, cRange, cfg.c, labels[2]]
+    ];
+    setups.forEach(function (s) {
+      if (s[3]) s[3].textContent = s[2][0];
+      if (s[0]) { s[0].min = s[2][2]; s[0].max = s[2][3]; s[0].step = s[2][4]; s[0].value = s[2][1]; }
+      if (s[1]) { s[1].min = s[2][2]; s[1].max = s[2][3]; s[1].step = s[2][4]; s[1].value = s[2][1]; }
+    });
+    if (seoBox) seoBox.innerHTML = cfg.seo;
+    renderExtra();
+  }
+
+  widget.addEventListener('click', function (e) {
+    var btn = e.target.closest('.calc-tab');
+    if (!btn) return;
+    var tab = btn.getAttribute('data-tab');
+    if (EXTRA_CALCS[tab]) {
+      widget.querySelectorAll('.calc-tab').forEach(function (t) {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      activateExtra(tab);
+    } else {
+      activeExtra = null;
+      if (seoBox) seoBox.innerHTML = '<h3>' + btn.textContent + ' Calculator</h3><p>Interactive Indian personal finance calculator with live compounding and tax rules.</p>';
+    }
+    try { history.replaceState(null, '', '?calc=' + tab + '#home-calc-widget'); } catch (err) {}
+  });
+
+  [aIn, aRange, bIn, bRange, cIn, cRange].forEach(function (el) {
+    if (el) el.addEventListener('input', function () { if (activeExtra) renderExtra(); });
+  });
+
+  var initCalc = new URLSearchParams(window.location.search).get('calc');
+  if (initCalc && EXTRA_CALCS[initCalc]) {
+    var targetBtn = widget.querySelector('.calc-tab[data-tab="' + initCalc + '"]');
+    if (targetBtn) targetBtn.click();
+  }
+})();
