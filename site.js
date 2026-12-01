@@ -65,6 +65,13 @@
   var allBanners = document.querySelectorAll('#consent-banner');
   for (var bi = 1; bi < allBanners.length; bi++) { allBanners[bi].remove(); }
   var banner = allBanners[0] || null;
+  if (!banner) {
+    banner = document.createElement('div');
+    banner.id = 'consent-banner';
+    banner.className = 'consent-banner';
+    banner.hidden = true;
+    document.body.appendChild(banner);
+  }
   var acceptBtn = document.getElementById('consent-accept');
   var declineBtn = document.getElementById('consent-decline');
   var storedConsent = null;
