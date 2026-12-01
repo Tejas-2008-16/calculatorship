@@ -586,3 +586,79 @@
   color: #FFFFFF !important;
   border: 1px solid #006B47 !important;
 }
+
+
+/* Phase 3: V3 Editorial Article Reading Experience */
+.article-layout,
+.article-page {
+  max-width: 1380px !important;
+  margin-inline: auto !important;
+  padding-inline: clamp(16px, 2.5vw, 32px) !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 860px) 300px !important;
+  gap: 40px !important;
+  align-items: start !important;
+}
+
+.article-main {
+  background: var(--bg-card, #FFFFFF) !important;
+  border: 1px solid var(--border-soft, #DFE6E2) !important;
+  border-radius: var(--radius-md, 10px) !important;
+  padding: 36px 40px !important;
+  box-shadow: var(--shadow-sm, 0 1px 2px rgba(15, 23, 42, 0.04)) !important;
+  max-width: 860px !important;
+}
+
+.article-main h1 {
+  font-size: clamp(1.9rem, 3vw, 2.5rem) !important;
+  line-height: 1.18 !important;
+  letter-spacing: -0.024em !important;
+  color: var(--text-primary, #0F172A) !important;
+  margin-bottom: 14px !important;
+}
+
+.article-main h2 {
+  font-size: 1.48rem !important;
+  line-height: 1.28 !important;
+  color: var(--text-primary, #0F172A) !important;
+  margin: 34px 0 14px !important;
+  padding-bottom: 8px !important;
+  border-bottom: 1px solid var(--border-soft, #DFE6E2) !important;
+}
+
+.article-main h3 {
+  font-size: 1.16rem !important;
+  color: var(--text-primary, #0F172A) !important;
+  margin: 24px 0 10px !important;
+}
+
+.article-main p,
+.article-main li {
+  font-size: 1.03rem !important;
+  line-height: 1.78 !important;
+  color: var(--text-secondary, #2B3A4E) !important;
+}
+
+.article-sidebar,
+.toc-aside {
+  position: sticky !important;
+  top: 88px !important;
+}
+
+@media (max-width: 1024px) {
+  .article-layout,
+  .article-page {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  .article-sidebar,
+  .toc-aside {
+    position: static !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .article-main {
+    padding: 22px 16px !important;
+  }
+}
