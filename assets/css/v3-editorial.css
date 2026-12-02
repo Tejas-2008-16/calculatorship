@@ -952,3 +952,58 @@ nav[aria-label="Breadcrumb"] li + li::before {
   border-radius: var(--radius-md, 10px);
   padding: 28px;
 }
+
+
+/* Phase 2 & 3: Right-Aligned Header Nav & Single-Line Horizontally Scrollable Pill Strip */
+.site-header .nav-wrap {
+  margin-left: auto !important;
+}
+
+.site-header .header-actions {
+  margin-left: 16px !important;
+}
+
+#home-calc-widget {
+  display: block !important;
+}
+
+#home-calc-widget .calc-tabs {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  gap: 8px !important;
+  max-height: none !important;
+  border-right: none !important;
+  border-bottom: 1px solid #DFE6E2 !important;
+  padding: 6px 0 14px 0 !important;
+  margin-bottom: 20px !important;
+}
+
+#home-calc-widget .calc-tab {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  white-space: nowrap !important;
+  padding: 7px 14px !important;
+  border-radius: 9999px !important;
+  border: 1px solid #D8E0DC !important;
+  background: #FFFFFF !important;
+  color: #2B3A4E !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+}
+
+#home-calc-widget .calc-tab:hover {
+  background: #EFF4F1 !important;
+  border-color: #BBDCCB !important;
+  color: #0F172A !important;
+}
+
+#home-calc-widget .calc-tab.active,
+#home-calc-widget .calc-tab[aria-selected="true"] {
+  background: #006B47 !important;
+  border-color: #006B47 !important;
+  color: #FFFFFF !important;
+}
