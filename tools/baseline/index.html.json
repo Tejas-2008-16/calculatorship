@@ -1,0 +1,313 @@
+{
+  "canonical": [
+    "https://www.calculatorship.in/"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Clear numbers for Indian money decisions"
+    },
+    {
+      "tag": "h2",
+      "text": "All calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Invest"
+    },
+    {
+      "tag": "h3",
+      "text": "Tax & Salary"
+    },
+    {
+      "tag": "h3",
+      "text": "Loans & Savings Schemes"
+    },
+    {
+      "tag": "h2",
+      "text": "Latest articles"
+    },
+    {
+      "tag": "h3",
+      "text": "50,000 Salary Budget: How Much to Save, Invest & Spend"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 80C (Section 123) Deductions Guide India"
+    },
+    {
+      "tag": "h3",
+      "text": "8th Pay Commission Salary & Fitment Factor Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Advance Tax India FY 2026-27: Due Dates, Calculation & Section 234B/C Interest"
+    },
+    {
+      "tag": "h3",
+      "text": "Best Date for SIP in India: Does It Actually Matter?"
+    },
+    {
+      "tag": "h3",
+      "text": "CAGR vs XIRR vs Absolute Return: Mutual Funds"
+    },
+    {
+      "tag": "h2",
+      "text": "How we check our numbers"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Blog Categories"
+    },
+    {
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "https://www.calculatorship.in/",
+    "/favicon.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/site.webmanifest",
+    "/style.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/contact",
+    "/sip",
+    "/calculators",
+    "/sip",
+    "/calculators",
+    "/sip",
+    "/step-up",
+    "/lumpsum",
+    "/cagr-calculator",
+    "/swp-calculator",
+    "/goal",
+    "/income-tax-calculator",
+    "/in-hand-salary-calculator",
+    "/hra-calculator",
+    "/advance-tax-calculator",
+    "/gratuity-calculator",
+    "/gst-calculator",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/ppf-calculator",
+    "/epf-calculator",
+    "/nps-calculator",
+    "/ssy-calculator",
+    "/blog",
+    "/50000-salary-how-much-save-invest-spend",
+    "/80c-deductions-guide",
+    "/8th-pay-commission-salary-calculator-fitment-factor",
+    "/advance-tax-india-guide",
+    "/best-date-for-sip-in-india",
+    "/cagr-vs-xirr-vs-absolute-return-guide-india",
+    "/about",
+    "mailto:tejascopywrites@gmail.com",
+    "/sip",
+    "/lumpsum",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/income-tax-calculator",
+    "/ppf-calculator",
+    "/nps-calculator",
+    "/in-hand-salary-calculator",
+    "/blog#mutual-funds",
+    "/blog#tax-saving",
+    "/blog#loans-emi",
+    "/blog#fixed-income",
+    "/blog#retirement",
+    "/blog#budgeting",
+    "/about",
+    "/contact",
+    "/editorial-policy",
+    "/corrections",
+    "/disclaimer",
+    "/privacy",
+    "/terms",
+    "/cookies",
+    "/sitemap"
+  ],
+  "ids": [
+    "nav-toggle",
+    "nav-wrap",
+    "search-toggle",
+    "search-panel",
+    "site-search-input",
+    "site-search-results",
+    "main-article",
+    "home-calc-widget",
+    "hc-inputs",
+    "hc-a-val",
+    "hc-a",
+    "hc-a-range",
+    "hc-b-val",
+    "hc-b",
+    "hc-b-range",
+    "hc-c-val",
+    "hc-c",
+    "hc-c-range",
+    "hc-res-label",
+    "hc-res-value",
+    "hc-bar-inv",
+    "hc-bar-ret",
+    "hc-k1-label",
+    "hc-k1-val",
+    "hc-k2-label",
+    "hc-k2-val",
+    "hc-full-link",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept"
+  ],
+  "img_alts": [
+    {
+      "alt": "Calculatorship",
+      "src": "/logo.svg"
+    },
+    {
+      "alt": "Budgeting worksheet and calculator on wooden desk",
+      "src": "/images/50000-salary-how-much-save-invest-spend-card.webp"
+    },
+    {
+      "alt": "Tax saving documents and calculator on office table",
+      "src": "/images/80c-deductions-guide-card.webp"
+    },
+    {
+      "alt": "Pay commission gazette folder and calculator",
+      "src": "/images/8th-pay-commission-salary-calculator-fitment-factor-card.webp"
+    },
+    {
+      "alt": "Advance tax payment schedule calendar and documents",
+      "src": "/images/advance-tax-india-guide-card.webp"
+    },
+    {
+      "alt": "Financial analysis chart on laptop screen on home desk",
+      "src": "/images/best-date-for-sip-in-india-card.webp"
+    },
+    {
+      "alt": "Return calculation notebook and financial notes",
+      "src": "/images/cagr-vs-xirr-vs-absolute-return-guide-india-card.webp"
+    },
+    {
+      "alt": "Calculatorship",
+      "src": "/logo-white.svg"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "description": "Free Indian personal finance calculators and practical guides.",
+      "name": "Calculatorship",
+      "url": "https://www.calculatorship.in/"
+    }
+  ],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "Free, accurate Indian personal finance calculators for SIP, Lumpsum, Home Loan EMI, FD, Income Tax, PPF and NPS, plus plain-English guides.",
+      "name": "description"
+    },
+    {
+      "content": "index, follow",
+      "name": "robots"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "Calculatorship — Indian Personal Finance Calculators & Guides",
+      "property": "og:title"
+    },
+    {
+      "content": "Free, accurate Indian personal finance calculators for SIP, Lumpsum, Home Loan EMI, FD, Income Tax, PPF and NPS, plus plain-English guides.",
+      "property": "og:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/",
+      "property": "og:url"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "property": "og:image"
+    },
+    {
+      "content": "1200",
+      "property": "og:image:width"
+    },
+    {
+      "content": "630",
+      "property": "og:image:height"
+    },
+    {
+      "content": "Calculatorship — Indian Personal Finance Calculators & Guides",
+      "property": "og:image:alt"
+    },
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "content": "Calculatorship — Indian Personal Finance Calculators & Guides",
+      "name": "twitter:title"
+    },
+    {
+      "content": "Free, accurate Indian personal finance calculators for SIP, Lumpsum, Home Loan EMI, FD, Income Tax, PPF and NPS, plus plain-English guides.",
+      "name": "twitter:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "name": "twitter:image"
+    },
+    {
+      "content": "calculatorship-gsc",
+      "name": "google-site-verification"
+    },
+    {
+      "content": "ca-pub-7598871729388798",
+      "name": "google-adsense-account"
+    }
+  ],
+  "robots": [
+    "index, follow"
+  ],
+  "srcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798",
+    "/logo.svg",
+    "/images/50000-salary-how-much-save-invest-spend-card.webp",
+    "/images/80c-deductions-guide-card.webp",
+    "/images/8th-pay-commission-salary-calculator-fitment-factor-card.webp",
+    "/images/advance-tax-india-guide-card.webp",
+    "/images/best-date-for-sip-in-india-card.webp",
+    "/images/cagr-vs-xirr-vs-absolute-return-guide-india-card.webp",
+    "/logo-white.svg",
+    "/calculators.js",
+    "/site.js"
+  ],
+  "title": "Calculatorship — Indian Personal Finance Calculators & Guides",
+  "visible_text": "Calculatorship — Indian Personal Finance Calculators & Guides Menu Calculators Blog About Contact Search Try SIP calculator Search calculators and guides Clear numbers for Indian money decisions Calculate SIP returns, loan EMIs, fixed deposits and income tax in seconds. No sign-up, no clutter. Numbers checked against official Income Tax, RBI, SEBI & India Post rules Free, instant calculations — works without sign-up Updated 2026-11-30 for FY 2026-27 Browse all calculators SIP Lumpsum Home Loan EMI FD Income Tax Monthly investment (₹) 10,000 Expected return (% p.a.) 12% Time period (years) 10 yrs Estimated corpus ₹23,23,391 Invested ₹12,00,000 Est. returns ₹11,23,391 Open full calculator All calculators View all 24 calculators → Invest SIP Calculator Monthly mutual fund corpus & wealth Step-Up SIP Calculator Annual top-up SIP projection Lumpsum Calculator One-time mutual fund growth CAGR Calculator Compound annual growth rate SWP Calculator Monthly withdrawal from corpus Goal SIP Calculator Monthly SIP needed for a target Tax & Salary Income Tax Calculator Old vs New Regime (FY 2026-27) In-Hand Salary Calculator CTC to monthly take-home pay HRA Calculator House Rent Allowance exemption Advance Tax Calculator Quarterly tax instalment schedule Gratuity Calculator 4.81% / 15-day formula estimate GST Calculator Inclusive & exclusive GST split Loans & Savings Schemes Home Loan EMI Calculator Monthly EMI & interest schedule FD Calculator Quarterly compounded fixed deposit PPF Calculator 15-year tax-free PPF maturity EPF Calculator Employee + employer PF corpus NPS Calculator Retirement corpus & 40% annuity SSY Calculator Sukanya Samriddhi Yojana maturity Latest articles Read all guides → Budgeting and Salary 50,000 Salary Budget: How Much to Save, Invest & Spend Practical ₹50,000 monthly salary plan for India: split needs, wants, and savings, build an emergency buffer first, and grow ₹10,000/month via SIPs. Updated 30 Nov 2026 Tax Saving Section 80C (Section 123) Deductions Guide India Check eligible Section 123 (old 80C) investments up to ₹1.5 Lakh, lock-in periods, Old vs New Tax Regime breakeven math, and employer proof steps. Updated 30 Nov 2026 Budgeting and Salary 8th Pay Commission Salary & Fitment Factor Guide How the 8th Pay Commission fitment factor works in India: illustrative basic pay scenarios for Level 1 and Level 7, DA reset, and HRA impact. Updated 30 Nov 2026 Tax Saving Advance Tax India FY 2026-27: Due Dates, Calculation & Section 234B/C Interest Advance tax guide for India FY 2026-27: Rs 10,000 threshold, quarterly due dates, senior citizen exemption, and Section 234B/234C interest explained. Updated 30 Nov 2026 Mutual Funds and SIP Best Date for SIP in India: Does It Actually Matter? Find the best date for your monthly mutual fund SIP in India: why salary-aligned dates beat market timing, how to avoid NACH bounce fees, and XIRR math. Updated 30 Nov 2026 Mutual Funds and SIP CAGR vs XIRR vs Absolute Return: Mutual Funds CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today. Updated 30 Nov 2026 How we check our numbers About Calculatorship → Primary official sources Every tax slab, PPF/SSY rate and SEBI/RBI rule is verified against Income Tax India, RBI, SEBI and India Post circulars. Code-verified examples All worked examples and tables in our guides are computed with scripts, never estimated by hand. Clear assumptions & dates Every page shows its last-reviewed date and states the exact Financial Year and formula used. Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules. Contact tejascopywrites@gmail.com Calculators SIP Calculator Lumpsum Calculator Home Loan EMI FD Calculator Income Tax Calculator PPF Calculator NPS Calculator In-Hand Salary Blog Categories Mutual Funds and SIP Tax Saving Loans and EMI Fixed Income Retirement Budgeting and Salary Company About Contact Editorial Policy Corrections Legal Disclaimer Privacy Policy Terms Cookie Policy Sitemap Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide. © 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30 We use cookies for analytics and ads. Manage your preference: Decline Accept We use cookies for analytics and ads. Manage your preference: Decline Accept"
+}

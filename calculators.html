@@ -14,14 +14,14 @@
   <meta property="og:title" content="All Financial Calculators — Calculatorship">
   <meta property="og:description" content="Browse all free Indian personal finance calculators: SIP, EMI, Income Tax, PPF, FD, EPF, NPS, and more.">
   <meta property="og:url" content="https://www.calculatorship.in/calculators">
-  <meta property="og:image" content="https://www.calculatorship.in/images/og-default.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://calculatorship.in/og-image.webp">
+  <meta property="og:image:width" content="764">
+  <meta property="og:image:height" content="401">
   <meta property="og:image:alt" content="All Financial Calculators — Calculatorship">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="All Financial Calculators — Calculatorship">
   <meta name="twitter:description" content="Browse all free Indian personal finance calculators: SIP, EMI, Income Tax, PPF, FD, EPF, NPS, and more.">
-  <meta name="twitter:image" content="https://www.calculatorship.in/images/og-default.jpg">
+  <meta name="twitter:image" content="https://calculatorship.in/og-image.webp">
 
   <!-- GOOGLE SEARCH CONSOLE: site ownership verification -->
   <meta name="google-site-verification" content="calculatorship-gsc">
@@ -55,6 +55,11 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
   <link rel="stylesheet" href="/style.css">
 
 
@@ -69,14 +74,13 @@
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap">Menu</button>
     <nav class="nav-wrap" id="nav-wrap" aria-label="Primary navigation">
       <ul class="nav-links">
-        <li><a href="/calculators">Calculators</a></li>
         <li><a href="/blog">Blog</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul>
       <div class="header-actions">
         <button class="search-btn" id="search-toggle" type="button" aria-label="Search site">Search</button>
-        <a class="btn btn-primary btn-sm" href="/sip">Try SIP calculator</a>
+        <a class="btn btn-primary btn-sm" href="/?calc=sip#home-calc-widget">Try SIP calculator</a>
       </div>
     </nav>
   </div>
@@ -98,16 +102,16 @@
   <p>Simple, accurate tools for Indian personal finance and taxation.</p>
   <h2>Mutual Funds &amp; Wealth</h2>
   <div class="grid-3">
-    <div class="card"><h3><a href="/sip">SIP Calculator</a></h3><p>Monthly SIP wealth projection.</p></div>
+    <div class="card"><h3><a href="/?calc=sip#home-calc-widget">SIP Calculator</a></h3><p>Monthly SIP wealth projection.</p></div>
     <div class="card"><h3><a href="/step-up">Step-Up SIP Calculator</a></h3><p>SIP with annual top-ups.</p></div>
-    <div class="card"><h3><a href="/lumpsum">Lumpsum Calculator</a></h3><p>One-time investment growth.</p></div>
+    <div class="card"><h3><a href="/?calc=lumpsum#home-calc-widget">Lumpsum Calculator</a></h3><p>One-time investment growth.</p></div>
     <div class="card"><h3><a href="/swp-calculator">SWP Calculator</a></h3><p>Systematic withdrawal plan.</p></div>
     <div class="card"><h3><a href="/cagr-calculator">CAGR Calculator</a></h3><p>Annualised return rate.</p></div>
     <div class="card"><h3><a href="/goal">Goal Planner</a></h3><p>Monthly SIP needed for a target.</p></div>
   </div>
   <h2>Tax &amp; Salary</h2>
   <div class="grid-3">
-    <div class="card"><h3><a href="/income-tax-calculator">Income Tax Calculator</a></h3><p>Old vs New Regime FY 2026-27.</p></div>
+    <div class="card"><h3><a href="/?calc=tax#home-calc-widget">Income Tax Calculator</a></h3><p>Old vs New Regime FY 2026-27.</p></div>
     <div class="card"><h3><a href="/hra-calculator">HRA Calculator</a></h3><p>House Rent Allowance exemption.</p></div>
     <div class="card"><h3><a href="/advance-tax-calculator">Advance Tax Calculator</a></h3><p>Quarterly tax instalments.</p></div>
     <div class="card"><h3><a href="/in-hand-salary-calculator">In-Hand Salary Calculator</a></h3><p>CTC to monthly take-home.</p></div>
@@ -116,9 +120,9 @@
   </div>
   <h2>Fixed Income, Loans &amp; Retirement</h2>
   <div class="grid-3">
-    <div class="card"><h3><a href="/emi-calculator">EMI Calculator</a></h3><p>Home, car &amp; personal loan EMI.</p></div>
+    <div class="card"><h3><a href="/?calc=emi#home-calc-widget">EMI Calculator</a></h3><p>Home, car &amp; personal loan EMI.</p></div>
     <div class="card"><h3><a href="/ppf-calculator">PPF Calculator</a></h3><p>15-year PPF maturity.</p></div>
-    <div class="card"><h3><a href="/fd-calculator">FD Calculator</a></h3><p>Fixed deposit maturity.</p></div>
+    <div class="card"><h3><a href="/?calc=fd#home-calc-widget">FD Calculator</a></h3><p>Fixed deposit maturity.</p></div>
     <div class="card"><h3><a href="/epf-calculator">EPF Calculator</a></h3><p>Employee Provident Fund corpus.</p></div>
     <div class="card"><h3><a href="/nps-calculator">NPS Calculator</a></h3><p>National Pension System corpus.</p></div>
     <div class="card"><h3><a href="/ssy-calculator">SSY Calculator</a></h3><p>Sukanya Samriddhi Yojana.</p></div>
@@ -142,11 +146,11 @@
       <div>
         <h3>Calculators</h3>
         <ul>
-          <li><a href="/sip">SIP Calculator</a></li>
-          <li><a href="/lumpsum">Lumpsum Calculator</a></li>
-          <li><a href="/emi-calculator">Home Loan EMI</a></li>
-          <li><a href="/fd-calculator">FD Calculator</a></li>
-          <li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+          <li><a href="/?calc=sip#home-calc-widget">SIP Calculator</a></li>
+          <li><a href="/?calc=lumpsum#home-calc-widget">Lumpsum Calculator</a></li>
+          <li><a href="/?calc=emi#home-calc-widget">Home Loan EMI</a></li>
+          <li><a href="/?calc=fd#home-calc-widget">FD Calculator</a></li>
+          <li><a href="/?calc=tax#home-calc-widget">Income Tax Calculator</a></li>
           <li><a href="/ppf-calculator">PPF Calculator</a></li>
           <li><a href="/nps-calculator">NPS Calculator</a></li>
           <li><a href="/in-hand-salary-calculator">In-Hand Salary</a></li>
@@ -212,5 +216,7 @@
 </div>
 <!--/FOOTER-->
 
+  <script defer src="/site.js"></script>
+  <script type="module" src="/assets/js/site.js" defer></script>
 </body>
 </html>

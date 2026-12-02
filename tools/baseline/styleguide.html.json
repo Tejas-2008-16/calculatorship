@@ -1,0 +1,96 @@
+{
+  "canonical": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Calculatorship Design System"
+    },
+    {
+      "tag": "h2",
+      "text": "Buttons"
+    },
+    {
+      "tag": "h3",
+      "text": "Input + Slider (₹)"
+    },
+    {
+      "tag": "h3",
+      "text": "Input + Slider (%)"
+    },
+    {
+      "tag": "h2",
+      "text": "Tabs & ResultCard"
+    },
+    {
+      "tag": "h3",
+      "text": "SIP Calculator"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 80C Deductions Guide"
+    },
+    {
+      "tag": "h2",
+      "text": "Accordion (FAQ)"
+    },
+    {
+      "tag": "h2",
+      "text": "AdSlot"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "/fonts/inter-latin.woff2",
+    "/styles/tokens.css",
+    "/styles/components.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/",
+    "/sip",
+    "/80c-deductions-guide",
+    "/about",
+    "/editorial-policy",
+    "/privacy",
+    "/disclaimer"
+  ],
+  "ids": [
+    "cs-mobile-drawer",
+    "sg-sip",
+    "sg-rate",
+    "tab-1",
+    "tab-2",
+    "faq-1"
+  ],
+  "img_alts": [],
+  "json_ld": [],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "light",
+      "name": "color-scheme"
+    },
+    {
+      "content": "noindex, nofollow",
+      "name": "robots"
+    }
+  ],
+  "robots": [
+    "noindex, nofollow"
+  ],
+  "srcs": [
+    "/scripts/components.js"
+  ],
+  "title": "Design System Styleguide — Calculatorship",
+  "visible_text": "Design System Styleguide — Calculatorship Calculatorship Calculators Guides About Menu Close Calculators Guides About Home / Styleguide Calculatorship Design System Light-only UI tokens and accessible components. Resize to 320px or 1280px to inspect. Buttons Primary Secondary Ghost Disabled Input + Slider (₹) Monthly SIP ₹ Input + Slider (%) Expected Return % Tabs & ResultCard Summary Schedule Estimated Corpus ₹23,23,391 Year-by-year breakdown table goes here. CalculatorCard SIP Calculator Calculate mutual fund SIP returns with step-up options. ArticleCard Section 80C Deductions Guide Verified limits and eligible investments for FY 2025-26. Accordion (FAQ) Is Calculatorship free to use? + Yes. All calculators and personal finance guides are free with no sign-up required. AdSlot Advertisement Calculatorship Indian personal finance calculators & guides. About Editorial Policy Privacy Disclaimer"
+}

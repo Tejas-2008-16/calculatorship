@@ -1,0 +1,157 @@
+Path,Type,Classification,Notes
+.agents,dir,Used,Project directory or supporting asset
+.gitignore,file,Used,Project directory or supporting asset
+.vercelignore,file,Used,Project directory or supporting asset
+404.html,file,Required,Published HTML page
+50000-salary-how-much-save-invest-spend.html,file,Required,Published HTML page
+80c-deductions-guide.html,file,Required,Published HTML page
+8th-pay-commission-salary-calculator-fitment-factor.html,file,Required,Published HTML page
+AGENTS.md,file,Used,Project directory or supporting asset
+GEMINI.md,file,Used,Project directory or supporting asset
+_workspace,dir,Temporary,Working scratch directory
+about.html,file,Required,Published HTML page
+ads.txt,file,Required,Core site asset or config
+advance-tax-calculator.html,file,Required,Published HTML page
+advance-tax-india-guide.html,file,Required,Published HTML page
+apple-touch-icon.png,file,Used,Project directory or supporting asset
+assets,dir,Used,Project directory or supporting asset
+best-date-for-sip-in-india.html,file,Required,Published HTML page
+blog.html,file,Required,Published HTML page
+budget-planner.html,file,Required,Published HTML page
+c41c09e2f8a44b199d7a3c5e81f2d6b4.txt,file,Used,Project directory or supporting asset
+cagr-calculator.html,file,Required,Published HTML page
+cagr-vs-xirr-vs-absolute-return-guide-india.html,file,Required,Published HTML page
+calculators.html,file,Required,Published HTML page
+calculators.js,file,Required,Core site asset or config
+car-loan-emi-calculator-guide-india.html,file,Required,Published HTML page
+compound-interest-calculator.html,file,Required,Published HTML page
+contact.html,file,Required,Published HTML page
+cookies.html,file,Required,Published HTML page
+corrections.html,file,Required,Published HTML page
+credit-score-guide-india.html,file,Required,Published HTML page
+crypto-vda-tax-india.html,file,Required,Published HTML page
+ctc-vs-in-hand-salary-explained.html,file,Required,Published HTML page
+cumulative-fd-calculator.html,file,Required,Published HTML page
+debug.log,file,Temporary,Untracked local log
+direct-vs-regular-mutual-funds.html,file,Required,Published HTML page
+disclaimer.html,file,Required,Published HTML page
+dividend-income-tax-india-guide.html,file,Required,Published HTML page
+docs,dir,Used,Project directory or supporting asset
+editorial-policy.html,file,Required,Published HTML page
+elss-tax-saving.html,file,Required,Published HTML page
+emergency-fund-guide-india.html,file,Required,Published HTML page
+emi-calculator.html,file,Required,Published HTML page
+epf-calculator.html,file,Required,Published HTML page
+epf-withdrawal-rules-25-percent-minimum-balance.html,file,Required,Published HTML page
+favicon.ico,file,Used,Project directory or supporting asset
+favicon.svg,file,Required,Core site asset or config
+fd-calculator.html,file,Required,Published HTML page
+fd-vs-mutual-funds-india.html,file,Required,Published HTML page
+fonts,dir,Used,Project directory or supporting asset
+form-26as-vs-ais-vs-tis-guide.html,file,Required,Published HTML page
+freelancer-tax-guide-india.html,file,Required,Published HTML page
+gift-tax-rules-india-section-56-guide.html,file,Required,Published HTML page
+goal.html,file,Required,Published HTML page
+gold-vs-mutual-funds.html,file,Required,Published HTML page
+gratuity-calculator.html,file,Required,Published HTML page
+gst-calculator.html,file,Required,Published HTML page
+health-insurance-80d-tax-deduction-guide.html,file,Required,Published HTML page
+how-gold-price-is-decided-in-india-guide.html,file,Required,Published HTML page
+how-to-apply-ipo-india-upi-asba-guide.html,file,Required,Published HTML page
+how-to-build-1-crore-corpus-30000-salary-india.html,file,Required,Published HTML page
+how-to-file-itr-1-online-salaried-guide.html,file,Required,Published HTML page
+how-to-read-mutual-fund-statement-india.html,file,Required,Published HTML page
+how-to-redeem-mutual-funds-india.html,file,Required,Published HTML page
+how-to-start-your-first-sip-step-by-step.html,file,Required,Published HTML page
+how-to-use-sip-calculator-complete-guide.html,file,Required,Published HTML page
+hra-calculator.html,file,Required,Published HTML page
+hra-exemption-rent-paid-to-parents-india.html,file,Required,Published HTML page
+icon-192.png,file,Used,Project directory or supporting asset
+icon-512.png,file,Used,Project directory or supporting asset
+images,dir,Used,Project directory or supporting asset
+in-hand-salary-calculator.html,file,Required,Published HTML page
+income-tax-act-2025-old-vs-new-section-mapping-guide.html,file,Required,Published HTML page
+income-tax-calculator.html,file,Required,Published HTML page
+income-tax-slabs-india-2026.html,file,Required,Published HTML page
+index.html,file,Required,Published HTML page
+inflation-calculator.html,file,Required,Published HTML page
+itr-u-updated-return-section-139-8a-guide.html,file,Required,Published HTML page
+kisan-vikas-patra-kvp-guide.html,file,Required,Published HTML page
+leave-encashment-tax-exemption-guide.html,file,Required,Published HTML page
+life-insurance-tax-deduction-india-guide.html,file,Required,Published HTML page
+llms-full.txt,file,Used,Project directory or supporting asset
+llms.txt,file,Used,Project directory or supporting asset
+logo-dark.svg,file,Used,Project directory or supporting asset
+logo-mark.svg,file,Used,Project directory or supporting asset
+logo-white.svg,file,Required,Core site asset or config
+logo.svg,file,Required,Core site asset or config
+lumpsum.html,file,Required,Published HTML page
+muhurat-trading-2026-diwali-guide-india.html,file,Required,Published HTML page
+mutual-fund-categories-guide.html,file,Required,Published HTML page
+mutual-fund-nomination-guide-india.html,file,Required,Published HTML page
+mutual-fund-taxation-india-complete-guide.html,file,Required,Published HTML page
+national-savings-certificate-nsc-guide.html,file,Required,Published HTML page
+nifty-50-index-fund-guide-india.html,file,Required,Published HTML page
+nps-calculator.html,file,Required,Published HTML page
+nps-vs-mutual-funds.html,file,Required,Published HTML page
+og-image.jpg,file,Required,Core site asset or config
+old-vs-new-tax-regime.html,file,Required,Published HTML page
+pmjjby-pmsby-jan-suraksha-scheme-guide.html,file,Required,Published HTML page
+portfolio-rebalancing-guide-india.html,file,Required,Published HTML page
+post-office-monthly-income-scheme-pomis-guide.html,file,Required,Published HTML page
+post-office-time-deposit-potd-guide.html,file,Required,Published HTML page
+ppf-calculator.html,file,Required,Published HTML page
+privacy.html,file,Required,Published HTML page
+rbi-floating-rate-savings-bonds-guide.html,file,Required,Published HTML page
+rbi-retail-direct-scheme-guide.html,file,Required,Published HTML page
+recurring-deposit-rd-calculator-guide-india.html,file,Required,Published HTML page
+reits-and-invits-in-india-guide.html,file,Required,Published HTML page
+repo-rate-hike-home-loan-emi-impact-india.html,file,Required,Published HTML page
+reports,dir,Used,Project directory or supporting asset
+retirement-planning-india.html,file,Required,Published HTML page
+robots.txt,file,Required,Core site asset or config
+rule-of-72-114-144.html,file,Required,Published HTML page
+salary-hike-calculator.html,file,Required,Published HTML page
+scripts,dir,Used,Project directory or supporting asset
+scss-calculator.html,file,Required,Published HTML page
+scss-vs-fixed-deposit.html,file,Required,Published HTML page
+search-index.json,file,Used,Project directory or supporting asset
+section-54ec-capital-gains-bonds-guide.html,file,Required,Published HTML page
+section-54f-capital-gains-tax-exemption-guide.html,file,Required,Published HTML page
+section-80ccd2-corporate-nps-guide.html,file,Required,Published HTML page
+section-80g-donations-tax-deduction-guide.html,file,Required,Published HTML page
+section-80gg-rent-deduction-without-hra-guide.html,file,Required,Published HTML page
+sgb-calculator.html,file,Required,Published HTML page
+silver-etf-vs-gold-etf-india-tax-guide.html,file,Required,Published HTML page
+simple-interest-calculator.html,file,Required,Published HTML page
+sip-pause-vs-stop-mutual-fund.html,file,Required,Published HTML page
+sip-vs-lumpsum.html,file,Required,Published HTML page
+sip.html,file,Required,Published HTML page
+site.js,file,Required,Core site asset or config
+site.webmanifest,file,Required,Core site asset or config
+sitemap.html,file,Required,Published HTML page
+sitemap.xml,file,Required,Core site asset or config
+skills,dir,Used,Project directory or supporting asset
+sovereign-gold-bond-sgb-guide-india.html,file,Required,Published HTML page
+ssy-calculator.html,file,Required,Published HTML page
+step-up.html,file,Required,Published HTML page
+stock-average-calculator-guide-india.html,file,Required,Published HTML page
+style.css,file,Required,Core site asset or config
+styleguide.html,file,Required,Published HTML page
+styles,dir,Used,Project directory or supporting asset
+sukanya-samriddhi-yojana-ssy-guide.html,file,Required,Published HTML page
+swp-calculator.html,file,Required,Published HTML page
+swp-systematic-withdrawal-plan-guide.html,file,Required,Published HTML page
+systematic-transfer-plan-stp-guide.html,file,Required,Published HTML page
+tcs-on-lrs-overseas-remittance-guide.html,file,Required,Published HTML page
+term-insurance-vs-endowment-plans.html,file,Required,Published HTML page
+terms.html,file,Required,Published HTML page
+tools,dir,Used,Project directory or supporting asset
+treasury-bills-india-guide.html,file,Required,Published HTML page
+ulips-vs-mutual-funds-india.html,file,Required,Published HTML page
+unified-pension-scheme-ups-guide.html,file,Required,Published HTML page
+us-stocks-india-tax-schedule-fa-guide.html,file,Required,Published HTML page
+vercel.json,file,Required,Core site asset or config
+what-happens-if-you-miss-sip-payment.html,file,Required,Published HTML page
+what-is-flexi-cap-fund-india-beginners.html,file,Required,Published HTML page
+what-is-nav-in-mutual-funds.html,file,Required,Published HTML page

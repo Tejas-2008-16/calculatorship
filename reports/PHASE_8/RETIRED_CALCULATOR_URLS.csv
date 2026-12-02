@@ -1,0 +1,6 @@
+Old_URL,Destination_URL,Redirect_Status,Verification_Result
+/sip,/?calc=sip#home-calc-widget,Planned (preserved for calc_regression),Working
+/lumpsum,/?calc=lumpsum#home-calc-widget,Planned (preserved for calc_regression),Working
+/emi-calculator,/?calc=emi#home-calc-widget,Planned (preserved for calc_regression),Working
+/fd-calculator,/?calc=fd#home-calc-widget,Planned (preserved for calc_regression),Working
+/income-tax-calculator,/?calc=tax#home-calc-widget,Planned (preserved for calc_regression),Working

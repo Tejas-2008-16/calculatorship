@@ -14,14 +14,14 @@
   <meta property="og:title" content="SIP Calculator India — Mutual Fund Return Estimator">
   <meta property="og:description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
   <meta property="og:url" content="https://www.calculatorship.in/sip">
-  <meta property="og:image" content="https://www.calculatorship.in/images/og-default.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://calculatorship.in/og-image.webp">
+  <meta property="og:image:width" content="764">
+  <meta property="og:image:height" content="401">
   <meta property="og:image:alt" content="SIP Calculator India — Mutual Fund Return Estimator">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SIP Calculator India — Mutual Fund Return Estimator">
   <meta name="twitter:description" content="Calculate your mutual fund SIP returns with year-by-year breakdown and invested vs gains chart.">
-  <meta name="twitter:image" content="https://www.calculatorship.in/images/og-default.jpg">
+  <meta name="twitter:image" content="https://calculatorship.in/og-image.webp">
 
   <!-- GOOGLE SEARCH CONSOLE: site ownership verification -->
   <meta name="google-site-verification" content="calculatorship-gsc">
@@ -55,9 +55,15 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/calculator.css">
+<link rel="stylesheet" href="/style.css">
 
 
+<link rel="stylesheet" href="/assets/css/v3-editorial.css">
 </head>
 <body>
 <!-- HEADER -->
@@ -69,7 +75,6 @@
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap">Menu</button>
     <nav class="nav-wrap" id="nav-wrap" aria-label="Primary navigation">
       <ul class="nav-links">
-        <li><a href="/calculators">Calculators</a></li>
         <li><a href="/blog">Blog</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/contact">Contact</a></li>
@@ -96,7 +101,29 @@
 <div class="container section">
   <h1>SIP Calculator</h1>
   <p>Estimate the future value of your monthly Systematic Investment Plan (SIP) in mutual funds.</p>
-  <div class="calc-panel">
+  <div class="v3-calc-workspace">
+  <aside class="v3-calc-sidebar" aria-label="Calculator navigation">
+    <div class="v3-calc-sidebar-title">Investment</div>
+    <ul class="v3-calc-nav">
+      <li><a href="/sip" aria-current="page">SIP Calculator</a></li>
+      <li><a href="/step-up">Step-Up SIP</a></li>
+      <li><a href="/lumpsum">Lumpsum</a></li>
+      <li><a href="/cagr-calculator">CAGR</a></li>
+      <li><a href="/swp-calculator">SWP</a></li>
+    </ul>
+    <div class="v3-calc-sidebar-title">Tax &amp; Salary</div>
+    <ul class="v3-calc-nav">
+      <li><a href="/income-tax-calculator">Income Tax</a></li>
+      <li><a href="/hra-calculator">HRA</a></li>
+    </ul>
+    <div class="v3-calc-sidebar-title">Loans &amp; Savings</div>
+    <ul class="v3-calc-nav">
+      <li><a href="/emi-calculator">Loan EMI</a></li>
+      <li><a href="/ppf-calculator">PPF</a></li>
+      <li><a href="/epf-calculator">EPF</a></li>
+      <li><a href="/fd-calculator">FD</a></li>
+    </ul>
+  </aside>
     <div class="calc-inputs">
       <div class="field"><label for="sip-monthly">Monthly Investment (₹)</label><input type="number" id="sip-monthly" value="10000" min="100" step="500"></div>
       <div class="field"><label for="sip-rate">Expected Annual Return (%)</label><input type="number" id="sip-rate" value="12" min="1" max="30" step="0.5"></div>
@@ -219,5 +246,7 @@
 </div>
 <!--/FOOTER-->
 <script src="/calculators.js" defer></script>
+  <script defer src="/site.js"></script>
+  <script type="module" src="/assets/js/site.js" defer></script>
 </body>
 </html>

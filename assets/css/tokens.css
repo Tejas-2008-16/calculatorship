@@ -1,0 +1,133 @@
+/* Design tokens: light-only palette, spacing, fluid type, radii, shadows, z-index */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/fonts/inter-latin-var.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Segoe UI");
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/jetbrains-mono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/jetbrains-mono-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Breakpoints (mobile-first):
+ * sm: 480px
+ * md: 768px
+ * lg: 1024px
+ * xl: 1280px
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Colours — Original Calculatorship Green & White Palette */
+  --bg: #F6F8F6;
+  --bg-page: #F6F8F6;
+  --surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --surface-muted: #F8FAF9;
+  --bg-elevated: #F8FAF9;
+  --bg-hover: #EFF4F1;
+  --border: #DFE6E2;
+  --border-soft: #DFE6E2;
+  --border-color: #D8E0DC;
+  --border-medium: #C4D0C9;
+  --ink: #0F172A;
+  --text-primary: #0F172A;
+  --ink-soft: #2B3A4E;
+  --text-secondary: #2B3A4E;
+  --ink-faint: #526275;
+  --text-muted: #526275;
+  --green: #009B72;
+  --emerald: #009B72;
+  --green-strong: #006B47;
+  --emerald-dark: #006B47;
+  --color-primary: #006B47;
+  --brand: #006B47;
+  --mint: #009B72;
+  --mint-tint: #ECF6F1;
+  --emerald-soft: #ECF6F1;
+  --emerald-border: #BBDCCB;
+  --notice-bg: #FFFBEB;
+  --notice-border: #F59E0B;
+  --notice-ink: #92400E;
+  --cat-blue: #1D4ED8;
+  --cat-green: #006B47;
+  --cat-sky: #0284C7;
+  --cat-amber: #D97706;
+  --night: #0B1120;
+  --night-soft: #0F172A;
+  --night-line: #1E293B;
+  --night-ink: #94A3B8;
+  --link-on-night: #00E6A8;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-card: 0 4px 12px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-pop: 0 12px 28px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.03);
+
+  /* Typography */
+  --font-sans: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.06rem + 0.35vw, 1.25rem);
+  --text-h4: clamp(1.125rem, 1.02rem + 0.5vw, 1.375rem);
+  --text-h3: clamp(1.25rem, 1.12rem + 0.7vw, 1.625rem);
+  --text-h2: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
+  --text-h1: clamp(2.25rem, 1.65rem + 2.5vw, 3.75rem);
+
+  /* Spacing Scale (4px steps) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-dropdown: 40;
+  --z-modal: 60;
+  --z-toast: 80;
+
+  /* Motion */
+  --ease-ui: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}

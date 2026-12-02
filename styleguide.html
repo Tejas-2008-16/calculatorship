@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Design System Styleguide — Calculatorship</title>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <meta property="og:image" content="https://calculatorship.in/og-image.webp">
+  <meta property="og:image:width" content="764">
+  <meta property="og:image:height" content="401">
+  <meta property="og:image:alt" content="Calculatorship — Free Indian Personal Finance Calculators & Guides">
+  <meta name="twitter:image" content="https://calculatorship.in/og-image.webp">
+</head>
+<body>
+  <header class="cs-header">
+    <div class="cs-container cs-header__inner">
+      <a href="/" class="cs-brand">Calculatorship</a>
+      <nav class="cs-nav" aria-label="Primary">
+        <a href="/calculators">Calculators</a>
+        <a href="/blog">Guides</a>
+        <a href="/about">About</a>
+      </nav>
+      <button type="button" class="cs-btn cs-btn--secondary cs-menu-btn" data-cs-drawer-open aria-expanded="false" aria-controls="cs-mobile-drawer">Menu</button>
+    </div>
+  </header>
+
+  <div id="cs-mobile-drawer" class="cs-drawer" data-cs-drawer hidden role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="cs-drawer__panel">
+      <button type="button" class="cs-btn cs-btn--secondary" data-cs-drawer-close>Close</button>
+      <a href="/calculators">Calculators</a>
+      <a href="/blog">Guides</a>
+      <a href="/about">About</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="cs-section">
+      <div class="cs-container">
+        <nav class="cs-breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Styleguide</li>
+          </ol>
+        </nav>
+        <h1>Calculatorship Design System</h1>
+        <p class="cs-card__desc">Light-only UI tokens and accessible components. Resize to 320px or 1280px to inspect.</p>
+      </div>
+    </section>
+
+    <section class="cs-section cs-section--surface">
+      <div class="cs-container">
+        <h2>Buttons</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <button type="button" class="cs-btn cs-btn--primary">Primary</button>
+          <button type="button" class="cs-btn cs-btn--secondary">Secondary</button>
+          <button type="button" class="cs-btn cs-btn--ghost">Ghost</button>
+          <button type="button" class="cs-btn cs-btn--primary" disabled>Disabled</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="cs-container cs-grid cs-grid--2">
+        <div class="cs-card">
+          <h3>Input + Slider (₹)</h3>
+          <div class="cs-field" data-cs-combo>
+            <div class="cs-field__header">
+              <label class="cs-field__label" for="sg-sip">Monthly SIP</label>
+              <div class="cs-input-wrap">
+                <span class="cs-input-affix">₹</span>
+                <input id="sg-sip" class="cs-input" type="number" min="500" max="100000" step="500" value="10000">
+              </div>
+            </div>
+            <input class="cs-slider" type="range" min="500" max="100000" step="500" value="10000" aria-label="Monthly SIP slider">
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <h3>Input + Slider (%)</h3>
+          <div class="cs-field" data-cs-combo>
+            <div class="cs-field__header">
+              <label class="cs-field__label" for="sg-rate">Expected Return</label>
+              <div class="cs-input-wrap">
+                <input id="sg-rate" class="cs-input" type="number" min="1" max="30" step="0.5" value="12">
+                <span class="cs-input-affix">%</span>
+              </div>
+            </div>
+            <input class="cs-slider" type="range" min="1" max="30" step="0.5" value="12" aria-label="Expected Return slider">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section cs-section--surface">
+      <div class="cs-container">
+        <h2>Tabs &amp; ResultCard</h2>
+        <div data-cs-tabs>
+          <div class="cs-tabs__list" role="tablist">
+            <button type="button" class="cs-tab" role="tab" aria-selected="true" aria-controls="tab-1">Summary</button>
+            <button type="button" class="cs-tab" role="tab" aria-selected="false" aria-controls="tab-2">Schedule</button>
+          </div>
+          <div id="tab-1" class="cs-tab-panel" role="tabpanel" style="padding-top:16px;">
+            <div class="cs-result-card">
+              <span class="cs-card__eyebrow">Estimated Corpus</span>
+              <p class="cs-result-card__value">₹23,23,391</p>
+            </div>
+          </div>
+          <div id="tab-2" class="cs-tab-panel" role="tabpanel" hidden style="padding-top:16px;">
+            <p class="cs-card__desc">Year-by-year breakdown table goes here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="cs-container cs-grid cs-grid--2">
+        <a href="/sip" class="cs-card cs-card--interactive">
+          <span class="cs-card__eyebrow">CalculatorCard</span>
+          <h3 class="cs-card__title">SIP Calculator</h3>
+          <p class="cs-card__desc">Calculate mutual fund SIP returns with step-up options.</p>
+        </a>
+        <a href="/80c-deductions-guide" class="cs-card cs-card--interactive">
+          <span class="cs-card__eyebrow">ArticleCard</span>
+          <h3 class="cs-card__title">Section 80C Deductions Guide</h3>
+          <p class="cs-card__desc">Verified limits and eligible investments for FY 2025-26.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="cs-section cs-section--surface">
+      <div class="cs-container cs-grid cs-grid--2">
+        <div>
+          <h2>Accordion (FAQ)</h2>
+          <div class="cs-accordion">
+            <button type="button" class="cs-accordion__trigger" data-cs-accordion-trigger aria-expanded="false" aria-controls="faq-1">
+              <span>Is Calculatorship free to use?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="faq-1" class="cs-accordion__panel" hidden>
+              Yes. All calculators and personal finance guides are free with no sign-up required.
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2>AdSlot</h2>
+          <div class="cs-ad-slot" role="region" aria-label="Advertisement">
+            <span class="cs-ad-slot__label">Advertisement</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="cs-container cs-footer__grid">
+      <div><strong>Calculatorship</strong><p>Indian personal finance calculators &amp; guides.</p></div>
+      <div><a href="/about">About</a><br><a href="/editorial-policy">Editorial Policy</a></div>
+      <div><a href="/privacy">Privacy</a><br><a href="/disclaimer">Disclaimer</a></div>
+    </div>
+  </footer>
+
+  <script src="/scripts/components.js" defer></script>
+  <script defer src="/site.js"></script>
+  <script type="module" src="/assets/js/site.js" defer></script>
+</body>
+</html>

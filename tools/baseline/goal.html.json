@@ -1,0 +1,325 @@
+{
+  "canonical": [
+    "https://www.calculatorship.in/goal"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Goal-Based SIP Planner"
+    },
+    {
+      "tag": "h2",
+      "text": "Enter Your Figures"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculated Breakdown"
+    },
+    {
+      "tag": "h3",
+      "text": "Year-by-Year Milestone Accumulation Schedule"
+    },
+    {
+      "tag": "h2",
+      "text": "What is Goal-Based Investing?: A Complete Guide for Indian Investors"
+    },
+    {
+      "tag": "h2",
+      "text": "Using This Goal Planner Calculator: Step-by-Step Walkthrough"
+    },
+    {
+      "tag": "h2",
+      "text": "Math Behind the Calculator: Formula Explained"
+    },
+    {
+      "tag": "h3",
+      "text": "Step-by-Step Worked Mathematical Example in Indian Rupees"
+    },
+    {
+      "tag": "h2",
+      "text": "Real-World Indian Scenarios & Case Studies"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 1: an investor: Flat Down Payment in 7 Years (Age 27)"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 2: a salaried employee: Child Overseas Education Fund in 12 Years (Age 34)"
+    },
+    {
+      "tag": "h3",
+      "text": "Case Study 3: an earner: Achieving FIRE at Age 50 (Age 38)"
+    },
+    {
+      "tag": "h2",
+      "text": "Key Things to Know: Regulations, Taxes & Rules for Indian Investors"
+    },
+    {
+      "tag": "h2",
+      "text": "Common Mistakes Indian Investors Make with Goal Planning"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Sources and Regulatory References"
+    },
+    {
+      "tag": "h2",
+      "text": "Related Calculators & Educational Guides"
+    },
+    {
+      "tag": "h3",
+      "text": "Child Education Planning Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "FIRE Movement in India Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Step-Up SIP Calculator"
+    },
+    {
+      "tag": "h3",
+      "text": "Retirement Planning India Guide"
+    },
+    {
+      "tag": "h2",
+      "text": "How to Read Your Result"
+    },
+    {
+      "tag": "h2",
+      "text": "The Compounding Cost of Higher Education in India"
+    },
+    {
+      "tag": "h2",
+      "text": "The Realistic Wedding Budget Framework (The 85:15 Rule)"
+    },
+    {
+      "tag": "h2",
+      "text": "Official Sources & Regulatory References"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Blog Categories"
+    },
+    {
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "https://www.calculatorship.in/goal",
+    "/favicon.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/site.webmanifest",
+    "/style.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/contact",
+    "/sip",
+    "#calculator-card",
+    "/",
+    "/",
+    "https://www.amfiindia.com/mutual-fund",
+    "/about",
+    "/disclaimer",
+    "/",
+    "/step-up",
+    "/lumpsum",
+    "/goal",
+    "/sgb-calculator",
+    "/cumulative-fd-calculator",
+    "/fd-calculator",
+    "/ppf-calculator",
+    "/epf-calculator",
+    "/income-tax-calculator",
+    "/emi-calculator",
+    "/budget-planner",
+    "/calculators",
+    "https://www.amfiindia.com/mutual-fund",
+    "https://incometaxindia.gov.in",
+    "https://www.sebi.gov.in",
+    "/goal",
+    "/retirement-planning-india",
+    "/step-up",
+    "/retirement-planning-india",
+    "/contact",
+    "/corrections",
+    "https://www.amfiindia.com",
+    "https://www.sebi.gov.in",
+    "https://www.rbi.org.in",
+    "/cookies",
+    "/privacy",
+    "mailto:tejascopywrites@gmail.com",
+    "/sip",
+    "/lumpsum",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/income-tax-calculator",
+    "/ppf-calculator",
+    "/nps-calculator",
+    "/in-hand-salary-calculator",
+    "/blog#mutual-funds",
+    "/blog#tax-saving",
+    "/blog#loans-emi",
+    "/blog#fixed-income",
+    "/blog#retirement",
+    "/blog#budgeting",
+    "/about",
+    "/contact",
+    "/editorial-policy",
+    "/corrections",
+    "/disclaimer",
+    "/privacy",
+    "/terms",
+    "/cookies",
+    "/sitemap"
+  ],
+  "ids": [
+    "nav-toggle",
+    "nav-wrap",
+    "search-toggle",
+    "search-panel",
+    "site-search-input",
+    "site-search-results",
+    "reading-progress",
+    "main-article",
+    "calculator-card",
+    "target-amount-num",
+    "target-amount",
+    "expected-return-num",
+    "expected-return",
+    "time-period-num",
+    "time-period",
+    "res-monthly-sip",
+    "res-invested",
+    "res-returns",
+    "res-total",
+    "donut-segment",
+    "donut-leg-gain",
+    "donut-leg-inv",
+    "schedule-tbody",
+    "back-to-top",
+    "cs-cookie-banner",
+    "cs-decline-cookies",
+    "cs-accept-cookies",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept"
+  ],
+  "img_alts": [
+    {
+      "alt": "Calculatorship",
+      "src": "/logo.svg"
+    },
+    {
+      "alt": "Calculatorship",
+      "src": "/logo-white.svg"
+    }
+  ],
+  "json_ld": [],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "Free financial goal calculator India to find the exact monthly SIP needed for retirement, education, or a home, with inflation-adjusted math.",
+      "name": "description"
+    },
+    {
+      "content": "index, follow",
+      "name": "robots"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "Financial Goal Calculator India: SIP for Target Corpus",
+      "property": "og:title"
+    },
+    {
+      "content": "Free financial goal calculator India to find the exact monthly SIP needed for retirement, education, or a home, with inflation-adjusted math.",
+      "property": "og:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/goal",
+      "property": "og:url"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "property": "og:image"
+    },
+    {
+      "content": "1200",
+      "property": "og:image:width"
+    },
+    {
+      "content": "630",
+      "property": "og:image:height"
+    },
+    {
+      "content": "Financial Goal Calculator India: SIP for Target Corpus",
+      "property": "og:image:alt"
+    },
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "content": "Financial Goal Calculator India: SIP for Target Corpus",
+      "name": "twitter:title"
+    },
+    {
+      "content": "Free financial goal calculator India to find the exact monthly SIP needed for retirement, education, or a home, with inflation-adjusted math.",
+      "name": "twitter:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "name": "twitter:image"
+    },
+    {
+      "content": "calculatorship-gsc",
+      "name": "google-site-verification"
+    },
+    {
+      "content": "ca-pub-7598871729388798",
+      "name": "google-adsense-account"
+    }
+  ],
+  "robots": [
+    "index, follow"
+  ],
+  "srcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798",
+    "/logo.svg",
+    "/logo-white.svg"
+  ],
+  "title": "Financial Goal Calculator India: SIP for Target CorpusSIP Compounding Growth at ₹10,000/month (12% p.a.)",
+  "visible_text": "Financial Goal Calculator India: SIP for Target Corpus Menu Calculators Blog About Contact Search Try SIP calculator Search calculators and guides Skip to calculator Home Calculators Goal-Based SIP Planner This interactive calculator requires JavaScript to recompute custom inputs. Default worked results and formulas are shown below. Goal-Based SIP Planner Key numbers & verification: All statutory limits and rates on this page are checked against official primary portals (Source: AMFI Mutual Fund & SIP Overview ). Last verified: 2026-11-30. Written by Tejas Waghmare Published: February 2026 Last reviewed: 23 November 2026 Wealth Planning: Reverse SIP Annuity Due & Inflation Math Educational investment calculation tool only. Not personal financial or portfolio management advice. Projections assume constant compounding rates; real equity returns fluctuate with market cycles. Read our full disclaimer . The Goal-Based SIP Planner calculates the exact monthly investment required today to achieve a specific target corpus in the future using the reverse annuity due formula. To accumulate ₹1 Crore in 15 years at an expected 12% CAGR, you need a monthly SIP of ₹19,819, resulting in a total out-of-pocket investment of ₹35.67 Lakh and wealth gains of ₹64.33 Lakh. If adjusting for 6% annual inflation on an expense costing ₹1 Crore today, the required monthly SIP increases to ₹47,495 for a future corpus of ₹2.40 Crore. Calculate the exact monthly investment needed to reach your dream target wealth milestone within your chosen timeline. SIP Calculator Step-Up SIP Lumpsum Goal Planner SGB Calculator Cumulative FD FD Calculator PPF EPF Tax FY 26-27 Loan EMI 50/30/20 Budget All 31 Tools Enter Your Figures Target Corpus Goal ₹ Expected Annual Return (CAGR) % Time to Achieve Goal Yrs Calculated Breakdown Required Monthly SIP ₹19,819 Total Capital Invested ₹35,67,385 Estimated Compounded Gain ₹64,32,615 Target Maturity Value ₹1,00,00,000 Growth: 64% Capital: 36% Mathematical simulation for financial planning purposes. Tax rules and interest yields subject to government and market regulatory amendments. Year-by-Year Milestone Accumulation Schedule Detailed annual accumulation breakdown illustrating portfolio progression towards your ultimate target corpus. Year Opening Capital Annual SIP Deposit Compounded Gain Closing Balance What is Goal-Based Investing?: A Complete Guide for Indian Investors Goal-based investing is a structured, outcome-oriented approach to personal finance where every rupee invested is assigned to a specific, quantifiable life milestone. Rather than investing ad-hoc sums into random financial products and hoping for the best, goal planning reverses the equation: you identify the target sum required, establish the target timeline, factor in inflation, and back-calculate the exact monthly SIP contribution necessary to achieve that milestone with high greater confidence. In India's fast-growing economic environment in 2026, goal-based planning has become essential. With lifestyle inflation, surging higher education fees (inflating at 10% to 12% per year in private universities and overseas institutions), and rising healthcare costs, traditional fixed deposits alone cannot protect purchasing power. also, the growing FIRE (Financial Independence, Retire Early) movement in India has inspired thousands of young professionals to target retirement in their 40s or 50s, requiring mathematically disciplined corpus targets. A classic benchmark used in Indian wealth planning is the 30x Rule for retirement, which suggests accumulating a corpus equal to at least 30 times your estimated annual living expenses at the time of retirement. By segmenting your life goals into distinct buckets - Short-Term (<3 years, like an emergency buffer or car down payment), Medium-Term (3 to 7 years, like a house down payment), and Long-Term (7 to 25+ years, like children's higher education and retirement) - you can match each goal with the optimal asset allocation between equity, debt, and liquid instruments. Our Goal Planner Calculator eliminates the guesswork, helping you determine whether an aspirational goal of ₹50 Lakh, ₹1 Crore, or ₹5 Crore is achievable on your current salary, and precisely how much you must invest every month starting today. Using This Goal Planner Calculator: Step-by-Step Walkthrough Our goal planner solves for the required monthly investment (PMT) using standard reverse annuity mathematics. Follow these steps to map your goal: Step 1: Set Your Target Corpus Goal (₹): Enter the total future corpus you want to accumulate (e.g., ₹25,00,000 for a child's graduation, ₹50,00,000 for a flat down payment, or ₹2,00,00,000 for retirement). Adjust the slider or type the figure directly. Phase 2: Choose Your Expected Annualized Return (CAGR %): Enter the projected long-term return for the portfolio assigned to this goal. When investing in long-term equity mutual funds (10+ years), 11% to 13% CAGR is standard. Regarding medium-term hybrid goals (5-7 years), use 9% to 10%; for conservative debt goals (3-5 years), use 7% to 8%. Stage 3: Define Your Timeline (Years): Specify the exact number of years remaining until you need to liquidate the funds for the goal. Phase 4: Inspect the Required Monthly SIP: The calculator instantly displays the exact monthly SIP contribution you must automate today. Our summary also highlights the split between your cumulative capital deposits and the wealth created purely by compounding. Stage 5: Review the Milestone Progress Table: Check the yearly accumulation table to track expected balances at Year 3, Year 5, Year 10, etc., giving you clear checkpoints to evaluate your real-world portfolio performance over time. Math Behind the Calculator: Formula Explained To back-calculate the required monthly SIP from a future target goal, the calculator uses the inverted formula for the Future Value of an Annuity Due : Required Monthly SIP (P) = Target FV / [ ( ( (1 + i) n - 1 ) / i ) × (1 + i) ] Where the mathematical variables represent: Target FV (Future Value): The desired milestone corpus amount in Indian Rupees (₹). P: The calculated monthly installment deposit needed. i (Periodic Monthly Rate): Annual expected return (r) divided by 12 and 100: i = r / (12 × 100) . n (Total Months): Duration in years multiplied by 12: n = years × 12 . Step-by-Step Worked Mathematical Example in Indian Rupees Suppose you want to accumulate a target corpus of ₹1,00,00,000 (₹1 Crore) in 15 years for retirement, assuming a diversified equity return of 12% CAGR : Target Goal (FV) = ₹1,00,00,000 Annual rate (r) = 12% → Monthly rate (i) = 0.12 / 12 = 0.01 Total months (n) = 15 years × 12 = 180 months Compounding multiplier = (1 + 0.01) 180 = (1.01) 180 ≈ 5.99580197 Annuity factor = (5.99580197 - 1) / 0.01 = 499.580197 Annuity Due factor = 499.580197 × 1.01 = 504.5760 Required Monthly SIP (P) = ₹1,00,00,000 / 504.5760 ≈ ₹19,820 Wealth Summary for ₹1 Crore Goal: Total Capital Out-of-Pocket = 180 months × ₹19,820 = ₹35,67,600 . Wealth Generated by Compounding = ₹1,00,00,000 - ₹35,67,600 = ₹64,32,400 (Compound interest pays for nearly 64.3% of your ₹1 Crore dream!). Real-World Indian Scenarios & Case Studies Examine how goal-based planning provides actionable mathematical clarity for different personal milestones in India: : Names such as an investor, a salaried employee, an earner, a taxpayer, a borrower, a saver, Investor A, Investor B, Taxpayer A, or Borrower A below refer to hypothetical calculation scenarios. Case Study 1: an investor: Flat Down Payment in 7 Years (Age 27) Profile: an investor wants to purchase an apartment in a Tier-1 Indian city and targets a ₹40,00,000 down payment in 7 years to minimize home loan EMI debt. Inputs: Target Goal: ₹40 Lakh | Horizon: 7 Years (84 months) | Expected Return: 11% CAGR (Aggressive Hybrid Fund). Calculated Outcome: an investor needs a monthly SIP of ₹32,234 . His total deposit equals ₹27.08 Lakh, generating ₹12.92 Lakh in compounding returns. Strategic Action: He automates a dedicated SIP into a Large & Mid-Cap fund, ring-fencing the money so it is never spent on vacations. Case Study 2: a salaried employee: Child Overseas Education Fund in 12 Years (Age 34) Profile: a salaried employee calculates that her daughter's university education in 12 years will require an inflation-adjusted target of ₹75,00,000 . Inputs: Target Goal: ₹75 Lakh | Horizon: 12 Years (144 months) | Expected Return: 12.5% CAGR (Flexi-Cap & Global Fund mix). Calculated Outcome: Required monthly SIP = ₹23,415 . Total out-of-pocket investment = ₹33.72 Lakh; compounding contributes ₹41.28 Lakh. Strategic Action: By starting when her daughter is 6 years old, compounding covers over 55% of the total university fees. Case Study 3: an earner: Achieving FIRE at Age 50 (Age 38) Profile: an earner in Gurugram wants to achieve financial freedom in 12 years with a targeted retirement corpus of ₹3,00,00,000 (₹3 Crore) . Inputs: Target Goal: ₹3 Crore | Horizon: 12 Years (144 months) | Expected Return: 12% CAGR. Calculated Outcome: Required monthly SIP = ₹96,876 . Over 12 years, an earner invests ₹1.39 Crore while market gains generate ₹1.61 Crore. Strategic Action: To make the monthly commitment manageable, an earner pairs a starting SIP of ₹65,000 with a 10% annual Step-Up SIP. Key Things to Know: Regulations, Taxes & Rules for Indian Investors Executing a successful goal-based investment strategy requires understanding statutory tax provisions and risk management rules in India: Incorporating Realistic Inflation Rates: General CPI inflation in India hovers around 5% to 6%, but specific sectors experience higher cost expansion. Planning for higher education and medical emergencies requires modeling an annual inflation rate of 9% to 11% when establishing your target corpus. Pre-Maturity De-Risking (The Glide Path): When you are 2 to 3 years away from your goal target date (e.g. Year 12 of a 15-year education goal), you must systematically transfer money from equity funds to low-risk debt funds or bank FDs via a Systematic Transfer Plan (STP). Gradual de-risking prevents a sudden stock market correction right before maturity from reducing your required liquidity. Taxation on Goal Liquidation (FY 2026-27): Equity Mutual Fund LTCG: Gains on equity units held >12 months are taxed at 12.5% on aggregate amounts exceeding ₹1.25 Lakh per financial year without indexation. Debt Mutual Funds: Gains from specified debt funds are taxed at your applicable personal income tax slab rate. Goal Segregation via Folios: Avoid pooling all your savings into a single mutual fund scheme. Maintain separate mutual fund folios or distinct schemes for each goal (e.g., Folio A for Child Education, Folio B for House Down Payment, Folio C for Retirement). Such psychological boundaries prevent premature redemptions. Common Mistakes Indian Investors Make with Goal Planning Avoid these common tactical and psychological missteps: Planning with Present-Day Costs Instead of Future Inflated Costs: Assuming that a ₹20 Lakh wedding or ₹25 Lakh college fee today will cost the same in 15 years leads to severe corpus shortfalls. Account for 6%–8% annual cost escalation when planning decade-long goals. Investing Short-Term Goals (<3 Years) in High-Beta Equity Funds: Investing money needed next year for a house registration into small-cap equity funds is reckless. Equity markets require a minimum 5 to 7-year horizon; short-term goals belong in Liquid Funds or FDs. Relying Exclusively on Traditional Endowment Insurance Policies: Traditional endowment and money-back life insurance policies historically generate internal rates of return (IRR) of only 4.5% to 5.5%, failing to beat long-term inflation. Pure term insurance combined with mutual fund SIPs is far more efficient. Failing to Periodically Review and Re-balance: A financial plan is not a static document. Review your portfolio once a year to ensure your funds are beating their benchmark indices and to rebalance asset allocation. Treating an Emergency Fund as Part of Goal Portfolios: Your 6-month liquid emergency fund must exist independently. Raiding your goal-planning folios for routine emergency expenses disrupts compounding. Frequently Asked Questions What is goal-based financial planning? Goal-based financial planning is an practical step-by-step approach where you map specific monetary targets (such as buying a home in 7 years, funding higher education in 12 years, or retiring at age 55) to dedicated investment portfolios. Instead of randomly investing whatever surplus remains, you reverse-engineer the exact monthly SIP contribution and asset allocation required today to achieve each milestone on time. How much monthly SIP is required to accumulate ₹1 Crore in 15 years in India? Assuming a realistic 12% CAGR from diversified Indian equity mutual funds, an investor needs a monthly SIP of approximately ₹19,820 for 15 years to accumulate ₹1.00 Crore. Over the 15-year period, your total out-of-pocket capital invested will be approximately ₹35.68 Lakh, while compound interest generates the remaining ₹64.32 Lakh. How should I adjust my financial goal targets for inflation in India? In India, consumer price inflation historically averages between 5% and 7% annually, while specialized expenses like college higher education and private healthcare inflate at 10% to 12% per year. To calculate an inflation-adjusted future target, use the formula: Future Cost = Current Cost * (1 + inflation_rate)^years. For example, a college degree costing ₹25 Lakh today will require approximately ₹59.8 Lakh in 15 years at an 6% general inflation rate. What is the 30x rule for retirement planning in India? India's 30x rule adapts the safe withdrawal rate framework. The framework states that to achieve financial independence, your target retirement corpus should equal at least 30 times your estimated annual living expenses at the time of retirement. Such a sizing supports an initial annual withdrawal rate of approximately 3.3% to 4%, providing high probability that the corpus will endure a 30-year post-retirement lifespan without depletion. When should I shift money from equity to debt mutual funds as my goal nears? To protect accumulated gains from sudden market corrections, follow a de-risking glide path: begin systematically transferring capital from volatile equity funds into low-risk debt mutual funds, banking Fixed Deposits, or liquid funds roughly 2 to 3 years before your target milestone date. Ways goal planning prevents emotional panic selling? When investments are tied to a concrete time-bound goal with a 10 to 15-year horizon, intermediate 10% to 20% stock market fluctuations become irrelevant noise. Knowing that your child's college fund is still a decade away allows you to view market corrections as unit-buying opportunities rather than threats. Sources and Regulatory References All formulas, tax rates, and regulatory mandates on this page are cross-referenced with official statutory publications: Association of Mutual Funds in India (AMFI): AMFI Mutual Fund & SIP Overview (official industry portal for mutual fund and SIP information). Income Tax Department of India: Income Tax Department: Capital Gains Taxation (Section 112A & 111A) (verified 12.5% LTCG above ₹1.25 Lakh threshold and 20% STCG). Securities and Exchange Board of India (SEBI): SEBI Investor Education on Asset Allocation (verified risk profiling, horizon alignment, and de-risking glide paths). The figures here were last checked in October 2026. Check the official source for the current value. Related Calculators & Educational Guides Explore companion calculators to optimize your milestone execution: Child Education Planning Guide Calculate the future cost of domestic engineering and overseas management degrees with 10% education inflation modeling. FIRE Movement in India Guide Learn Lean-FIRE, Fat-FIRE, and Coast-FIRE strategies tailored to Indian cost-of-living metrics and healthcare costs. Step-Up SIP Calculator Learn how starting with a lower initial SIP and adding annual increments achieves ambitious targets without straining your budget. Retirement Planning India Guide Integrate EPF, PPF, NPS, and equity mutual funds into a single, cohesive post-retirement wealth guide. How to Read Your Result Compare the total principal/investment against the projected interest or gain row, then check the year-by-year schedule to see how compounding or amortisation shifts in later years. Adjust the rate and tenure inputs conservatively to test downside scenarios before committing money. SIP Compounding Growth at ₹10,000/month (12% p.a.) Bar chart showing ₹10,000 monthly SIP growing from ₹8.25L in Year 5 to ₹99.91L in Year 20. Year 5 ₹8.25L Year 10 ₹23.23L Year 15 ₹50.46L Year 20 ₹99.91L Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested. Updates and corrections: Last reviewed: 2026-11-30. Found a rate change or calculation error? Report it on our Contact page (logged under our Corrections Policy ). The Compounding Cost of Higher Education in India Consider the projected future costs of standard 4-year degree programs assuming 10% annual educational inflation: Degree / Course Cost Today (2026) Cost in 8 Years (Age 10) Cost in 14 Years (Age 4) Private Engineering (BITS / Top Tier) ₹25,00,000 ₹53,58,000 ₹94,93,000 Premier MBA (IIM / XLRI) ₹28,00,000 ₹60,00,000 ₹1,06,30,000 Private Medical (MBBS) ₹60,00,000 ₹1,28,60,000 ₹2,27,80,000 Undergrad Abroad (US / UK / Canada) ₹1,20,00,000 ₹2,57,20,000 ₹4,55,70,000 These numbers are sobering. An engineering degree that costs ₹25 Lakh today will cross ₹94 Lakh by the time a toddler enters college. If you save in a fixed deposit delivering 6.5% interest before tax (around 4.5% after tax in higher brackets), your purchasing power gets cut in half. The Realistic Wedding Budget Framework (The 85:15 Rule) The cardinal error in wedding planning is assigning 100% of your available funds to planned line items. In Indian weddings, unexpected guests, last-minute logistics, overtime vendor surcharges, and guest hospitality always overrun preliminary estimates by 15% to 25%. Expense Category Recommended Share ₹20 Lakh Budget Example Strategic Savings Lever Venue & Catering 40% ₹8,00,000 Trim guest list by 50 people = ₹1.5L saved instantly Jewellery & Gold 20% ₹4,00,000 Focus on low-making-charge pieces / repurpose heirloom gold Clothing & Styling 10% ₹2,00,000 Rent heavy designer sherwanis/lehengas worn once Photography & Decor 10% ₹2,00,000 Opt for seasonal local floral setups over imported props Logistics & Gifts 5% ₹1,00,000 Digitize invitations; standardize gift packaging Contingency Buffer 15% ₹3,00,000 Locked in high-yield liquid fund; unspent funds fund honeymoon/savings Official Sources & Regulatory References SIP Calculation Methodology & Wealth Compounding Guidelines: Association of Mutual Funds in India ( amfiindia.com ). Accessed: 23 November 2026. Mutual Fund Categorization & Performance Standards: Securities and Exchange Board of India ( sebi.gov.in ). Accessed: 23 November 2026. Historical Inflation Averages & Target Bands: Reserve Bank of India ( rbi.org.in ). Accessed: 23 November 2026. Interactive Goal Planner Script Analytics load only with consent. Read our Cookie Policy & Privacy Policy . Decline Accept Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules. Contact tejascopywrites@gmail.com Calculators SIP Calculator Lumpsum Calculator Home Loan EMI FD Calculator Income Tax Calculator PPF Calculator NPS Calculator In-Hand Salary Blog Categories Mutual Funds and SIP Tax Saving Loans and EMI Fixed Income Retirement Budgeting and Salary Company About Contact Editorial Policy Corrections Legal Disclaimer Privacy Policy Terms Cookie Policy Sitemap Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide. © 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30 We use cookies for analytics and ads. Manage your preference: Decline Accept We use cookies for analytics and ads. Manage your preference: Decline Accept"
+}

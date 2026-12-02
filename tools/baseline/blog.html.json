@@ -1,0 +1,826 @@
+{
+  "canonical": [
+    "https://www.calculatorship.in/blog"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Blog & Guides"
+    },
+    {
+      "tag": "h3",
+      "text": "50,000 Salary Budget: How Much to Save, Invest & Spend"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 80C (Section 123) Deductions Guide India"
+    },
+    {
+      "tag": "h3",
+      "text": "8th Pay Commission Salary & Fitment Factor Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Advance Tax India FY 2026-27: Due Dates, Calculation & Section 234B/C Interest"
+    },
+    {
+      "tag": "h3",
+      "text": "Best Date for SIP in India: Does It Actually Matter?"
+    },
+    {
+      "tag": "h3",
+      "text": "CAGR vs XIRR vs Absolute Return: Mutual Funds"
+    },
+    {
+      "tag": "h3",
+      "text": "Car Loan EMI Calculator Guide India: Tenure Math, Down Payment & Hidden Charges"
+    },
+    {
+      "tag": "h3",
+      "text": "Credit Score India: CIBIL Ranges, Factors & How to Improve"
+    },
+    {
+      "tag": "h3",
+      "text": "Crypto & VDA Tax India: 30% Tax, 1% TDS & Schedule VDA"
+    },
+    {
+      "tag": "h3",
+      "text": "CTC vs In-Hand Salary Explained: India 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "Direct vs Regular Mutual Funds: Expense Ratio & Returns"
+    },
+    {
+      "tag": "h3",
+      "text": "Dividend Income Tax in India: Slabs, TDS & ITR Rules"
+    },
+    {
+      "tag": "h3",
+      "text": "ELSS Tax Saving Mutual Funds: 80C & Lock-In 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "Emergency Fund Guide India: How Much & Where to Park"
+    },
+    {
+      "tag": "h3",
+      "text": "EPF Withdrawal Rules: 25% Minimum Balance, Form 31 & TDS"
+    },
+    {
+      "tag": "h3",
+      "text": "FD vs Mutual Funds in India: Which Builds More Wealth?"
+    },
+    {
+      "tag": "h3",
+      "text": "Freelancer Tax Guide India: 44ADA, GST & ITR-4"
+    },
+    {
+      "tag": "h3",
+      "text": "Gift Tax Rules India: Section 56(2)(x) Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Gold vs Mutual Funds: Returns, Tax & Risk India"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 80D Health Insurance Tax Deduction Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "How Gold Price Is Decided in India"
+    },
+    {
+      "tag": "h3",
+      "text": "How to Apply for an IPO in India: UPI & ASBA Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "How to Build a ₹1 Crore Corpus on a ₹30,000 Monthly Salary"
+    },
+    {
+      "tag": "h3",
+      "text": "How to File ITR-1 Online: Salaried Guide 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "How to Read Your Mutual Fund Statement (CAS) in India"
+    },
+    {
+      "tag": "h3",
+      "text": "How to Redeem Mutual Funds in India: Steps, Tax and Settlement"
+    },
+    {
+      "tag": "h3",
+      "text": "How to Start Your First SIP in India: Step-by-Step"
+    },
+    {
+      "tag": "h3",
+      "text": "How to Use a SIP Calculator: Complete Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "HRA Exemption on Rent Paid to Parents: Rules & Math"
+    },
+    {
+      "tag": "h3",
+      "text": "Income Tax Slabs India 2026-27: New vs Old Regime"
+    },
+    {
+      "tag": "h3",
+      "text": "Kisan Vikas Patra (KVP) Guide 2026: Doubles in 115 Months, Tax and Premature Exit"
+    },
+    {
+      "tag": "h3",
+      "text": "Life Insurance Tax Deduction India: 80C & 10(10D)"
+    },
+    {
+      "tag": "h3",
+      "text": "Mutual Fund Categories in India: SEBI Classification Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Mutual Fund Nomination Guide India: SEBI Rules & Online"
+    },
+    {
+      "tag": "h3",
+      "text": "Mutual Fund Taxation in India: STCG, LTCG & Debt Rules"
+    },
+    {
+      "tag": "h3",
+      "text": "National Savings Certificate (NSC): 2026 Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Nifty 50 Index Fund Guide for Indian Investors"
+    },
+    {
+      "tag": "h3",
+      "text": "NPS vs Mutual Funds India: Tax, Returns & Lock-In"
+    },
+    {
+      "tag": "h3",
+      "text": "Old vs New Tax Regime: Which Saves More in 2026?"
+    },
+    {
+      "tag": "h3",
+      "text": "Portfolio Rebalancing Guide India: Tax & Timing"
+    },
+    {
+      "tag": "h3",
+      "text": "Post Office Monthly Income Scheme (POMIS) Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Post Office Time Deposit (POTD): Rates, Tax & 5-Yr 80C"
+    },
+    {
+      "tag": "h3",
+      "text": "RBI Floating Rate Savings Bond Guide: 8.05% Rate, 7-Year Lock-In and Tax"
+    },
+    {
+      "tag": "h3",
+      "text": "RBI Retail Direct Scheme Guide: Buy G-Secs & T-Bills"
+    },
+    {
+      "tag": "h3",
+      "text": "Recurring Deposit (RD) Calculator & Guide India"
+    },
+    {
+      "tag": "h3",
+      "text": "Repo Rate Hike: Impact on Home Loan EMI India"
+    },
+    {
+      "tag": "h3",
+      "text": "Retirement Planning India: Corpus & SIP Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "Rule of 72, 114 & 144: How Fast Your Money Doubles, Triples, or Quadruples"
+    },
+    {
+      "tag": "h3",
+      "text": "SCSS vs Fixed Deposit: Which Pays More for Seniors?"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 54EC Capital Gains Bonds Guide: 5.25% Rate, ₹50 Lakh Limit & 5-Year Lock-In"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 54F Capital Gains Exemption Guide India"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 80CCD(2) Corporate NPS: Save Tax in New Regime"
+    },
+    {
+      "tag": "h3",
+      "text": "Section 80G Donation Tax Deduction Guide: 4 Categories, 10% Cap & Form 10BE"
+    },
+    {
+      "tag": "h3",
+      "text": "SIP Pause vs SIP Stop: Corpus Impact & How to Choose"
+    },
+    {
+      "tag": "h3",
+      "text": "Sovereign Gold Bond (SGB) Guide for Indian Investors"
+    },
+    {
+      "tag": "h3",
+      "text": "Stock Averaging Guide India: Formula & When to Use It"
+    },
+    {
+      "tag": "h3",
+      "text": "Sukanya Samriddhi Yojana (SSY) Guide: 8.2% Rate & Tax"
+    },
+    {
+      "tag": "h3",
+      "text": "SWP (Systematic Withdrawal Plan) Guide: Monthly Income, 15-Year Math & Tax Rules"
+    },
+    {
+      "tag": "h3",
+      "text": "Term Insurance vs Endowment Plans: Which Is Better?"
+    },
+    {
+      "tag": "h3",
+      "text": "Treasury Bills India Guide: T-Bill Yield, Discount Pricing, Tax & How to Buy"
+    },
+    {
+      "tag": "h3",
+      "text": "ULIPs vs Mutual Funds India: Returns, Tax & Lock-In"
+    },
+    {
+      "tag": "h3",
+      "text": "Unified Pension Scheme (UPS) Guide: Rules, Pension & NPS"
+    },
+    {
+      "tag": "h3",
+      "text": "US Stocks India Tax: Schedule FA, FSI & DTAA Guide"
+    },
+    {
+      "tag": "h3",
+      "text": "What Happens If You Miss a SIP Payment in India?"
+    },
+    {
+      "tag": "h3",
+      "text": "What Is a Flexi Cap Mutual Fund in India?"
+    },
+    {
+      "tag": "h3",
+      "text": "Calculators"
+    },
+    {
+      "tag": "h3",
+      "text": "Blog Categories"
+    },
+    {
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "hreflang": [],
+  "hrefs": [
+    "https://www.calculatorship.in/blog",
+    "/favicon.svg",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/site.webmanifest",
+    "/style.css",
+    "/",
+    "/calculators",
+    "/blog",
+    "/about",
+    "/contact",
+    "/sip",
+    "/50000-salary-how-much-save-invest-spend",
+    "/80c-deductions-guide",
+    "/8th-pay-commission-salary-calculator-fitment-factor",
+    "/advance-tax-india-guide",
+    "/best-date-for-sip-in-india",
+    "/cagr-vs-xirr-vs-absolute-return-guide-india",
+    "/car-loan-emi-calculator-guide-india",
+    "/credit-score-guide-india",
+    "/crypto-vda-tax-india",
+    "/ctc-vs-in-hand-salary-explained",
+    "/direct-vs-regular-mutual-funds",
+    "/dividend-income-tax-india-guide",
+    "/elss-tax-saving",
+    "/emergency-fund-guide-india",
+    "/epf-withdrawal-rules-25-percent-minimum-balance",
+    "/fd-vs-mutual-funds-india",
+    "/freelancer-tax-guide-india",
+    "/gift-tax-rules-india-section-56-guide",
+    "/gold-vs-mutual-funds",
+    "/health-insurance-80d-tax-deduction-guide",
+    "/how-gold-price-is-decided-in-india-guide",
+    "/how-to-apply-ipo-india-upi-asba-guide",
+    "/how-to-build-1-crore-corpus-30000-salary-india",
+    "/how-to-file-itr-1-online-salaried-guide",
+    "/how-to-read-mutual-fund-statement-india",
+    "/how-to-redeem-mutual-funds-india",
+    "/how-to-start-your-first-sip-step-by-step",
+    "/how-to-use-sip-calculator-complete-guide",
+    "/hra-exemption-rent-paid-to-parents-india",
+    "/income-tax-slabs-india-2026",
+    "/kisan-vikas-patra-kvp-guide",
+    "/life-insurance-tax-deduction-india-guide",
+    "/mutual-fund-categories-guide",
+    "/mutual-fund-nomination-guide-india",
+    "/mutual-fund-taxation-india-complete-guide",
+    "/national-savings-certificate-nsc-guide",
+    "/nifty-50-index-fund-guide-india",
+    "/nps-vs-mutual-funds",
+    "/old-vs-new-tax-regime",
+    "/portfolio-rebalancing-guide-india",
+    "/post-office-monthly-income-scheme-pomis-guide",
+    "/post-office-time-deposit-potd-guide",
+    "/rbi-floating-rate-savings-bonds-guide",
+    "/rbi-retail-direct-scheme-guide",
+    "/recurring-deposit-rd-calculator-guide-india",
+    "/repo-rate-hike-home-loan-emi-impact-india",
+    "/retirement-planning-india",
+    "/rule-of-72-114-144",
+    "/scss-vs-fixed-deposit",
+    "/section-54ec-capital-gains-bonds-guide",
+    "/section-54f-capital-gains-tax-exemption-guide",
+    "/section-80ccd2-corporate-nps-guide",
+    "/section-80g-donations-tax-deduction-guide",
+    "/sip-pause-vs-stop-mutual-fund",
+    "/sovereign-gold-bond-sgb-guide-india",
+    "/stock-average-calculator-guide-india",
+    "/sukanya-samriddhi-yojana-ssy-guide",
+    "/swp-systematic-withdrawal-plan-guide",
+    "/term-insurance-vs-endowment-plans",
+    "/treasury-bills-india-guide",
+    "/ulips-vs-mutual-funds-india",
+    "/unified-pension-scheme-ups-guide",
+    "/us-stocks-india-tax-schedule-fa-guide",
+    "/what-happens-if-you-miss-sip-payment",
+    "/what-is-flexi-cap-fund-india-beginners",
+    "mailto:tejascopywrites@gmail.com",
+    "/sip",
+    "/lumpsum",
+    "/emi-calculator",
+    "/fd-calculator",
+    "/income-tax-calculator",
+    "/ppf-calculator",
+    "/nps-calculator",
+    "/in-hand-salary-calculator",
+    "/blog#mutual-funds",
+    "/blog#tax-saving",
+    "/blog#loans-emi",
+    "/blog#fixed-income",
+    "/blog#retirement",
+    "/blog#budgeting",
+    "/about",
+    "/contact",
+    "/editorial-policy",
+    "/corrections",
+    "/disclaimer",
+    "/privacy",
+    "/terms",
+    "/cookies",
+    "/sitemap"
+  ],
+  "ids": [
+    "nav-toggle",
+    "nav-wrap",
+    "search-toggle",
+    "search-panel",
+    "site-search-input",
+    "site-search-results",
+    "main-article",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept",
+    "consent-banner",
+    "consent-decline",
+    "consent-accept"
+  ],
+  "img_alts": [
+    {
+      "alt": "Calculatorship",
+      "src": "/logo.svg"
+    },
+    {
+      "alt": "Budgeting worksheet and calculator on wooden desk",
+      "src": "/images/50000-salary-how-much-save-invest-spend-card.webp"
+    },
+    {
+      "alt": "Tax saving documents and calculator on office table",
+      "src": "/images/80c-deductions-guide-card.webp"
+    },
+    {
+      "alt": "Pay commission gazette folder and calculator",
+      "src": "/images/8th-pay-commission-salary-calculator-fitment-factor-card.webp"
+    },
+    {
+      "alt": "Advance tax payment schedule calendar and documents",
+      "src": "/images/advance-tax-india-guide-card.webp"
+    },
+    {
+      "alt": "Financial analysis chart on laptop screen on home desk",
+      "src": "/images/best-date-for-sip-in-india-card.webp"
+    },
+    {
+      "alt": "Return calculation notebook and financial notes",
+      "src": "/images/cagr-vs-xirr-vs-absolute-return-guide-india-card.webp"
+    },
+    {
+      "alt": "Car key fob and auto loan paperwork on wooden table",
+      "src": "/images/car-loan-emi-calculator-guide-india-card.webp"
+    },
+    {
+      "alt": "Credit card and leather wallet on clean wooden surface",
+      "src": "/images/credit-score-guide-india-card.webp"
+    },
+    {
+      "alt": "Cryptocurrency tax worksheet and digital financial charts",
+      "src": "/images/crypto-vda-tax-india-card.webp"
+    },
+    {
+      "alt": "Salary slip CTC breakdown worksheet on office table",
+      "src": "/images/ctc-vs-in-hand-salary-explained-card.webp"
+    },
+    {
+      "alt": "Comparison ledger sheets for mutual fund investment options",
+      "src": "/images/direct-vs-regular-mutual-funds-card.webp"
+    },
+    {
+      "alt": "Dividend income statement and tax computation forms",
+      "src": "/images/dividend-income-tax-india-guide-card.webp"
+    },
+    {
+      "alt": "ELSS tax saving investment file on study desk",
+      "src": "/images/elss-tax-saving-card.webp"
+    },
+    {
+      "alt": "Emergency liquid savings jar and financial reserve notes",
+      "src": "/images/emergency-fund-guide-india-card.webp"
+    },
+    {
+      "alt": "EPF passbook records and retirement withdrawal guidelines",
+      "src": "/images/epf-withdrawal-rules-25-percent-minimum-balance-card.webp"
+    },
+    {
+      "alt": "Comparative investment documents for bank FD versus mutual funds",
+      "src": "/images/fd-vs-mutual-funds-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Freelancer Tax Guide India: 44ADA, GST & ITR-4",
+      "src": "/images/freelancer-tax-guide-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Gift Tax Rules India: Section 56(2)(x) Guide",
+      "src": "/images/gift-tax-rules-india-section-56-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Gold vs Mutual Funds: Returns, Tax & Risk India",
+      "src": "/images/gold-vs-mutual-funds-card.webp"
+    },
+    {
+      "alt": "Health insurance premium tax deduction paperwork",
+      "src": "/images/health-insurance-80d-tax-deduction-guide-card.webp"
+    },
+    {
+      "alt": "Gold price market formation coins and purity certificate",
+      "src": "/images/how-gold-price-is-decided-in-india-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for How to Apply for an IPO in India: UPI & ASBA Guide",
+      "src": "/images/how-to-apply-ipo-india-upi-asba-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for How to Build a ₹1 Crore Corpus on a ₹30,000 Monthly Salary",
+      "src": "/images/how-to-build-1-crore-corpus-30000-salary-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for How to File ITR-1 Online: Salaried Guide 2026",
+      "src": "/images/how-to-file-itr-1-online-salaried-guide-card.webp"
+    },
+    {
+      "alt": "Consolidated mutual fund account statement analysis",
+      "src": "/images/how-to-read-mutual-fund-statement-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for How to Redeem Mutual Funds in India: Steps, Tax and Settlement",
+      "src": "/images/how-to-redeem-mutual-funds-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for How to Start Your First SIP in India: Step-by-Step",
+      "src": "/images/how-to-start-your-first-sip-step-by-step-card.webp"
+    },
+    {
+      "alt": "SIP compounding calculation tool interface on tablet",
+      "src": "/images/how-to-use-sip-calculator-complete-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for HRA Exemption on Rent Paid to Parents: Rules & Math",
+      "src": "/images/hra-exemption-rent-paid-to-parents-india-card.webp"
+    },
+    {
+      "alt": "Income tax slab rate charts and computation forms",
+      "src": "/images/income-tax-slabs-india-2026-card.webp"
+    },
+    {
+      "alt": "Kisan Vikas Patra small savings scheme certificate",
+      "src": "/images/kisan-vikas-patra-kvp-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Life Insurance Tax Deduction India: 80C & 10(10D)",
+      "src": "/images/life-insurance-tax-deduction-india-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Mutual Fund Categories in India: SEBI Classification Guide",
+      "src": "/images/mutual-fund-categories-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Mutual Fund Nomination Guide India: SEBI Rules & Online",
+      "src": "/images/mutual-fund-nomination-guide-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Mutual Fund Taxation in India: STCG, LTCG & Debt Rules",
+      "src": "/images/mutual-fund-taxation-india-complete-guide-card.webp"
+    },
+    {
+      "alt": "NSC postal savings bond certificate on wooden table",
+      "src": "/images/national-savings-certificate-nsc-guide-card.webp"
+    },
+    {
+      "alt": "Benchmark equity index chart and investment notebook",
+      "src": "/images/nifty-50-index-fund-guide-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for NPS vs Mutual Funds India: Tax, Returns & Lock-In",
+      "src": "/images/nps-vs-mutual-funds-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Old vs New Tax Regime: Which Saves More in 2026?",
+      "src": "/images/old-vs-new-tax-regime-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Portfolio Rebalancing Guide India: Tax & Timing",
+      "src": "/images/portfolio-rebalancing-guide-india-card.webp"
+    },
+    {
+      "alt": "Post office MIS passbook and monthly payout records",
+      "src": "/images/post-office-monthly-income-scheme-pomis-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Post Office Time Deposit (POTD): Rates, Tax & 5-Yr 80C",
+      "src": "/images/post-office-time-deposit-potd-guide-card.webp"
+    },
+    {
+      "alt": "RBI floating rate savings bond document on desk",
+      "src": "/images/rbi-floating-rate-savings-bonds-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for RBI Retail Direct Scheme Guide: Buy G-Secs & T-Bills",
+      "src": "/images/rbi-retail-direct-scheme-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Recurring Deposit (RD) Calculator & Guide India",
+      "src": "/images/recurring-deposit-rd-calculator-guide-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Repo Rate Hike: Impact on Home Loan EMI India",
+      "src": "/images/repo-rate-hike-home-loan-emi-impact-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Retirement Planning India: Corpus & SIP Guide",
+      "src": "/images/retirement-planning-india-card.webp"
+    },
+    {
+      "alt": "Hourglass and coin stacks illustrating compounding timeline",
+      "src": "/images/rule-of-72-114-144-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for SCSS vs Fixed Deposit: Which Pays More for Seniors?",
+      "src": "/images/scss-vs-fixed-deposit-card.webp"
+    },
+    {
+      "alt": "Section 54EC capital gains bond application form",
+      "src": "/images/section-54ec-capital-gains-bonds-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Section 54F Capital Gains Exemption Guide India",
+      "src": "/images/section-54f-capital-gains-tax-exemption-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Section 80CCD(2) Corporate NPS: Save Tax in New Regime",
+      "src": "/images/section-80ccd2-corporate-nps-guide-card.webp"
+    },
+    {
+      "alt": "Charitable donation receipt and Form 10BE tax form",
+      "src": "/images/section-80g-donations-tax-deduction-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for SIP Pause vs SIP Stop: Corpus Impact & How to Choose",
+      "src": "/images/sip-pause-vs-stop-mutual-fund-card.webp"
+    },
+    {
+      "alt": "Sovereign Gold Bond certificate and sovereign gold bar",
+      "src": "/images/sovereign-gold-bond-sgb-guide-india-card.webp"
+    },
+    {
+      "alt": "Stock trading ledger sheet with cost averaging notes",
+      "src": "/images/stock-average-calculator-guide-india-card.webp"
+    },
+    {
+      "alt": "SSY girl child postal savings passbook on desk",
+      "src": "/images/sukanya-samriddhi-yojana-ssy-guide-card.webp"
+    },
+    {
+      "alt": "Monthly retirement cash flow SWP ledger on oak desk",
+      "src": "/images/swp-systematic-withdrawal-plan-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Term Insurance vs Endowment Plans: Which Is Better?",
+      "src": "/images/term-insurance-vs-endowment-plans-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Treasury Bills India Guide: T-Bill Yield, Discount Pricing, Tax & How to Buy",
+      "src": "/images/treasury-bills-india-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for ULIPs vs Mutual Funds India: Returns, Tax & Lock-In",
+      "src": "/images/ulips-vs-mutual-funds-india-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for Unified Pension Scheme (UPS) Guide: Rules, Pension & NPS",
+      "src": "/images/unified-pension-scheme-ups-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for US Stocks India Tax: Schedule FA, FSI & DTAA Guide",
+      "src": "/images/us-stocks-india-tax-schedule-fa-guide-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for What Happens If You Miss a SIP Payment in India?",
+      "src": "/images/what-happens-if-you-miss-sip-payment-card.webp"
+    },
+    {
+      "alt": "Financial planning documents for What Is a Flexi Cap Mutual Fund in India?",
+      "src": "/images/what-is-flexi-cap-fund-india-beginners-card.webp"
+    },
+    {
+      "alt": "Calculatorship",
+      "src": "/logo-white.svg"
+    }
+  ],
+  "json_ld": [],
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "content": "width=device-width, initial-scale=1.0",
+      "name": "viewport"
+    },
+    {
+      "content": "Read plain-English Indian personal finance guides on SIP, mutual funds, income tax, loans, PPF, and retirement.",
+      "name": "description"
+    },
+    {
+      "content": "index, follow",
+      "name": "robots"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "Personal Finance Blog & Guides — Calculatorship",
+      "property": "og:title"
+    },
+    {
+      "content": "Read plain-English Indian personal finance guides on SIP, mutual funds, income tax, loans, PPF, and retirement.",
+      "property": "og:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/blog",
+      "property": "og:url"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "property": "og:image"
+    },
+    {
+      "content": "1200",
+      "property": "og:image:width"
+    },
+    {
+      "content": "630",
+      "property": "og:image:height"
+    },
+    {
+      "content": "Personal Finance Blog & Guides — Calculatorship",
+      "property": "og:image:alt"
+    },
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "content": "Personal Finance Blog & Guides — Calculatorship",
+      "name": "twitter:title"
+    },
+    {
+      "content": "Read plain-English Indian personal finance guides on SIP, mutual funds, income tax, loans, PPF, and retirement.",
+      "name": "twitter:description"
+    },
+    {
+      "content": "https://www.calculatorship.in/images/og-default.jpg",
+      "name": "twitter:image"
+    },
+    {
+      "content": "calculatorship-gsc",
+      "name": "google-site-verification"
+    },
+    {
+      "content": "ca-pub-7598871729388798",
+      "name": "google-adsense-account"
+    }
+  ],
+  "robots": [
+    "index, follow"
+  ],
+  "srcs": [
+    "https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798",
+    "/logo.svg",
+    "/images/50000-salary-how-much-save-invest-spend-card.webp",
+    "/images/80c-deductions-guide-card.webp",
+    "/images/8th-pay-commission-salary-calculator-fitment-factor-card.webp",
+    "/images/advance-tax-india-guide-card.webp",
+    "/images/best-date-for-sip-in-india-card.webp",
+    "/images/cagr-vs-xirr-vs-absolute-return-guide-india-card.webp",
+    "/images/car-loan-emi-calculator-guide-india-card.webp",
+    "/images/credit-score-guide-india-card.webp",
+    "/images/crypto-vda-tax-india-card.webp",
+    "/images/ctc-vs-in-hand-salary-explained-card.webp",
+    "/images/direct-vs-regular-mutual-funds-card.webp",
+    "/images/dividend-income-tax-india-guide-card.webp",
+    "/images/elss-tax-saving-card.webp",
+    "/images/emergency-fund-guide-india-card.webp",
+    "/images/epf-withdrawal-rules-25-percent-minimum-balance-card.webp",
+    "/images/fd-vs-mutual-funds-india-card.webp",
+    "/images/freelancer-tax-guide-india-card.webp",
+    "/images/gift-tax-rules-india-section-56-guide-card.webp",
+    "/images/gold-vs-mutual-funds-card.webp",
+    "/images/health-insurance-80d-tax-deduction-guide-card.webp",
+    "/images/how-gold-price-is-decided-in-india-guide-card.webp",
+    "/images/how-to-apply-ipo-india-upi-asba-guide-card.webp",
+    "/images/how-to-build-1-crore-corpus-30000-salary-india-card.webp",
+    "/images/how-to-file-itr-1-online-salaried-guide-card.webp",
+    "/images/how-to-read-mutual-fund-statement-india-card.webp",
+    "/images/how-to-redeem-mutual-funds-india-card.webp",
+    "/images/how-to-start-your-first-sip-step-by-step-card.webp",
+    "/images/how-to-use-sip-calculator-complete-guide-card.webp",
+    "/images/hra-exemption-rent-paid-to-parents-india-card.webp",
+    "/images/income-tax-slabs-india-2026-card.webp",
+    "/images/kisan-vikas-patra-kvp-guide-card.webp",
+    "/images/life-insurance-tax-deduction-india-guide-card.webp",
+    "/images/mutual-fund-categories-guide-card.webp",
+    "/images/mutual-fund-nomination-guide-india-card.webp",
+    "/images/mutual-fund-taxation-india-complete-guide-card.webp",
+    "/images/national-savings-certificate-nsc-guide-card.webp",
+    "/images/nifty-50-index-fund-guide-india-card.webp",
+    "/images/nps-vs-mutual-funds-card.webp",
+    "/images/old-vs-new-tax-regime-card.webp",
+    "/images/portfolio-rebalancing-guide-india-card.webp",
+    "/images/post-office-monthly-income-scheme-pomis-guide-card.webp",
+    "/images/post-office-time-deposit-potd-guide-card.webp",
+    "/images/rbi-floating-rate-savings-bonds-guide-card.webp",
+    "/images/rbi-retail-direct-scheme-guide-card.webp",
+    "/images/recurring-deposit-rd-calculator-guide-india-card.webp",
+    "/images/repo-rate-hike-home-loan-emi-impact-india-card.webp",
+    "/images/retirement-planning-india-card.webp",
+    "/images/rule-of-72-114-144-card.webp",
+    "/images/scss-vs-fixed-deposit-card.webp",
+    "/images/section-54ec-capital-gains-bonds-guide-card.webp",
+    "/images/section-54f-capital-gains-tax-exemption-guide-card.webp",
+    "/images/section-80ccd2-corporate-nps-guide-card.webp",
+    "/images/section-80g-donations-tax-deduction-guide-card.webp",
+    "/images/sip-pause-vs-stop-mutual-fund-card.webp",
+    "/images/sovereign-gold-bond-sgb-guide-india-card.webp",
+    "/images/stock-average-calculator-guide-india-card.webp",
+    "/images/sukanya-samriddhi-yojana-ssy-guide-card.webp",
+    "/images/swp-systematic-withdrawal-plan-guide-card.webp",
+    "/images/term-insurance-vs-endowment-plans-card.webp",
+    "/images/treasury-bills-india-guide-card.webp",
+    "/images/ulips-vs-mutual-funds-india-card.webp",
+    "/images/unified-pension-scheme-ups-guide-card.webp",
+    "/images/us-stocks-india-tax-schedule-fa-guide-card.webp",
+    "/images/what-happens-if-you-miss-sip-payment-card.webp",
+    "/images/what-is-flexi-cap-fund-india-beginners-card.webp",
+    "/logo-white.svg"
+  ],
+  "title": "Personal Finance Blog & Guides — Calculatorship",
+  "visible_text": "Personal Finance Blog & Guides — Calculatorship Menu Calculators Blog About Contact Search Try SIP calculator Search calculators and guides Blog & Guides Plain-English guides to Indian personal finance, mutual funds, and taxation. All Mutual Funds & SIP Tax Saving Loans & EMI Fixed Income Gold Retirement Budgeting & Salary Budgeting and Salary 50,000 Salary Budget: How Much to Save, Invest & Spend Practical ₹50,000 monthly salary plan for India: split needs, wants, and savings, build an emergency buffer first, and grow ₹10,000/month via SIPs. Updated 30 Nov 2026 Tax Saving Section 80C (Section 123) Deductions Guide India Check eligible Section 123 (old 80C) investments up to ₹1.5 Lakh, lock-in periods, Old vs New Tax Regime breakeven math, and employer proof steps. Updated 30 Nov 2026 Budgeting and Salary 8th Pay Commission Salary & Fitment Factor Guide How the 8th Pay Commission fitment factor works in India: illustrative basic pay scenarios for Level 1 and Level 7, DA reset, and HRA impact. Updated 30 Nov 2026 Tax Saving Advance Tax India FY 2026-27: Due Dates, Calculation & Section 234B/C Interest Advance tax guide for India FY 2026-27: Rs 10,000 threshold, quarterly due dates, senior citizen exemption, and Section 234B/234C interest explained. Updated 30 Nov 2026 Mutual Funds and SIP Best Date for SIP in India: Does It Actually Matter? Find the best date for your monthly mutual fund SIP in India: why salary-aligned dates beat market timing, how to avoid NACH bounce fees, and XIRR math. Updated 30 Nov 2026 Mutual Funds and SIP CAGR vs XIRR vs Absolute Return: Mutual Funds CAGR vs XIRR vs Absolute Return in India: formulas, when to use each for SIPs and lump sums, Excel XIRR steps, and worked 5-year examples today. Updated 30 Nov 2026 Loans and EMI Car Loan EMI Calculator Guide India: Tenure Math, Down Payment & Hidden Charges Calculate your car loan EMI in India with exact reducing-balance math. Compare 3, 5, and 7-year tenures on a ₹10 lakh loan at 9.25% and avoid dealer traps. Updated 30 Nov 2026 Mutual Funds and SIP Credit Score India: CIBIL Ranges, Factors & How to Improve Learn what makes up your CIBIL credit score, how each factor affects your rating, and practical steps to improve it fast—with worked examples. Updated 30 Nov 2026 Tax Saving Crypto & VDA Tax India: 30% Tax, 1% TDS & Schedule VDA Complete guide to crypto and VDA tax in India: 30% flat tax, 1% TDS rules, no loss set-off, Schedule VDA in ITR, and worked calculation examples. Updated 30 Nov 2026 Budgeting and Salary CTC vs In-Hand Salary Explained: India 2026 CTC vs in-hand salary in India 2026-27: how EPF, gratuity, and New Regime tax affect your monthly take-home pay with a Rs 12 lakh CTC example. Updated 30 Nov 2026 Mutual Funds and SIP Direct vs Regular Mutual Funds: Expense Ratio & Returns Compare Direct vs Regular mutual funds in India: how a 1% trail commission reduces 20-year SIP wealth, how to check your plan, and how to switch. Updated 30 Nov 2026 Tax Saving Dividend Income Tax in India: Slabs, TDS & ITR Rules Learn how dividends from Indian stocks and mutual funds are taxed in Tax Year 2026-27: slab rates, ₹10,000 TDS limit, 20% interest cap, and Growth vs IDCW. Updated 30 Nov 2026 Tax Saving ELSS Tax Saving Mutual Funds: 80C & Lock-In 2026 ELSS tax saving mutual funds in India 2026-27: Rs 1.5 lakh Section 80C benefit (Old Regime), 3-year SIP lock-in rule, LTCG tax, and PPF/FD comparison. Updated 30 Nov 2026 Budgeting and Salary Emergency Fund Guide India: How Much & Where to Park Calculate your 6-to-12-month emergency fund in India and compare savings accounts, sweep-in FDs, and liquid mutual funds for instant liquidity and safety. Updated 30 Nov 2026 Retirement and Planning EPF Withdrawal Rules: 25% Minimum Balance, Form 31 & TDS Complete guide to EPF withdrawal rules in India: the 25% minimum balance rule, Form 31 vs Form 19, 5-year TDS rules, and online UAN claim steps. Updated 30 Nov 2026 Fixed Income and Small Savings FD vs Mutual Funds in India: Which Builds More Wealth? Compare Fixed Deposits vs Mutual Funds in India: post-tax returns on ₹1 Lakh over 3 and 10 years, DICGC ₹5L safety, liquidity, and a clear decision rule. Updated 30 Nov 2026 Tax Saving Freelancer Tax Guide India: 44ADA, GST & ITR-4 Freelancer tax guide India 2026-27: Section 44ADA 50% presumptive tax up to Rs 75 lakh, GST Rs 20 lakh threshold, advance tax, and ITR-4 filing. Updated 30 Nov 2026 Tax Saving Gift Tax Rules India: Section 56(2)(x) Guide Gift tax rules India 2026-27: when gifts are taxable under Section 56(2)(x), which relatives are exempt, and how to report gifts in your ITR. Updated 30 Nov 2026 Gold Gold vs Mutual Funds: Returns, Tax & Risk India Gold vs mutual funds in India 2026-27: 15-year SIP return comparison, LTCG and STCG tax rules, liquidity, and ideal portfolio allocation today. Updated 30 Nov 2026 Tax Saving Section 80D Health Insurance Tax Deduction Guide Check Section 103 (80D) health insurance deduction limits (₹25k to ₹1L), senior parent rules, ₹5,000 check-up cap, and Old vs New Regime eligibility. Updated 30 Nov 2026 Gold How Gold Price Is Decided in India See how gold rates in India are calculated from international USD spot, rupee exchange rate, 6% customs duty, 3% GST, IBJA 999 quotes, and making charges. Updated 30 Nov 2026 Mutual Funds and SIP How to Apply for an IPO in India: UPI & ASBA Guide Step-by-step guide to applying for an IPO in India using UPI or bank ASBA: T+3 listing timeline, cut-off price, lot math, and common mistakes. Updated 30 Nov 2026 Budgeting and Salary How to Build a ₹1 Crore Corpus on a ₹30,000 Monthly Salary Find out how many months a ₹30,000 salary SIP needs to reach ₹1 Crore at 12% and 15% CAGR, EPF auto-boost, and step-up strategies for Indian earners. Updated 30 Nov 2026 Tax Saving How to File ITR-1 Online: Salaried Guide 2026 How to file ITR-1 (Sahaj) online for salaried employees in India: eligibility, Form 16 vs AIS check, pre-filled data, and Aadhaar OTP e-verification. Updated 30 Nov 2026 Mutual Funds and SIP How to Read Your Mutual Fund Statement (CAS) in India Decode your CAMS, KFintech, or NSDL Consolidated Account Statement (CAS): folio numbers, 0.005% stamp duty math, ARN codes, nominee status, and XIRR. Updated 30 Nov 2026 Mutual Funds and SIP How to Redeem Mutual Funds in India: Steps, Tax and Settlement Redeem mutual funds India: T+2 settlement, exit loads, LTCG vs STCG tax, FIFO unit selection, and when partial vs full redemption works best. Updated 30 Nov 2026 Mutual Funds and SIP How to Start Your First SIP in India: Step-by-Step Learn how to start your first mutual fund SIP in India: complete e-KYC, pick Direct Growth plans, set up an e-mandate, and avoid beginner mistakes. Updated 30 Nov 2026 Mutual Funds and SIP How to Use a SIP Calculator: Complete Guide How to use a SIP calculator in India: inputs explained, worked examples at 10-14% returns over 10-30 years, and common mistakes to avoid today. Updated 30 Nov 2026 Tax Saving HRA Exemption on Rent Paid to Parents: Rules & Math Can you claim HRA by paying rent to your parents in India? Yes, under the Old Tax Regime—learn the 3-limit formula, PAN rules, and worked tax math. Updated 30 Nov 2026 Tax Saving Income Tax Slabs India 2026-27: New vs Old Regime Complete Tax Year 2026-27 income tax slabs in India for New and Old Regimes, including ₹75,000 standard deduction, ₹12L rebate, and worked salary examples. Updated 30 Nov 2026 Mutual Funds and SIP Kisan Vikas Patra (KVP) Guide 2026: Doubles in 115 Months, Tax and Premature Exit Kisan Vikas Patra (KVP) doubles money in 115 months at 7.5% via India Post. Post-tax math vs FD, premature exit after 2.5 years, no Section 80C benefit. Updated 30 Nov 2026 Tax Saving Life Insurance Tax Deduction India: 80C & 10(10D) Life insurance tax deduction in India for 2026-27: Section 80C limits, 10% sum assured rule, Section 10(10D) maturity tax, and regime rules. Updated 30 Nov 2026 Mutual Funds and SIP Mutual Fund Categories in India: SEBI Classification Guide Understand SEBI's mutual fund categories in India—equity, debt, hybrid, solution-oriented, and index funds—with risk levels, taxation, and examples. Updated 30 Nov 2026 Mutual Funds and SIP Mutual Fund Nomination Guide India: SEBI Rules & Online Complete guide to mutual fund nomination in India: SEBI rules, up to 3 nominees, online update via MFCentral, and nominee vs legal heir rights. Updated 30 Nov 2026 Tax Saving Mutual Fund Taxation in India: STCG, LTCG & Debt Rules Check mutual fund tax rules in India for Tax Year 2026-27: 20% STCG, 12.5% LTCG above ₹1.25L, debt fund slab tax, SIP FIFO, and SWP taxation. Updated 30 Nov 2026 Fixed Income and Small Savings National Savings Certificate (NSC): 2026 Guide National Savings Certificate 2026-27: current 7.7% interest rate, maturity amount examples, Section 80C deduction rules, and comparison with FD and SCSS. Updated 30 Nov 2026 Mutual Funds and SIP Nifty 50 Index Fund Guide for Indian Investors Learn how Nifty 50 index funds work in India: Direct vs Regular expense ratio math, tracking error checks, FY 2026-27 LTCG tax rules, and ETF comparison. Updated 30 Nov 2026 Retirement and Planning NPS vs Mutual Funds India: Tax, Returns & Lock-In Compare NPS vs Mutual Funds in India: 25-year corpus math, Section 80CCD(2) vs LTCG tax, 40% annuity lock-in, and which fits your retirement. Updated 30 Nov 2026 Tax Saving Old vs New Tax Regime: Which Saves More in 2026? Old vs New Tax Regime in India for Tax Year 2026-27: slab comparison, breakeven deduction table, and worked examples at Rs 12L, Rs 18L, and Rs 24L. Updated 30 Nov 2026 Mutual Funds and SIP Portfolio Rebalancing Guide India: Tax & Timing Portfolio rebalancing in India 2026-27: calendar vs 5% threshold rules, worked Rs 10 lakh 70:30 example, and how to rebalance without paying STCG. Updated 30 Nov 2026 Fixed Income and Small Savings Post Office Monthly Income Scheme (POMIS) Guide Check POMIS interest rate (7.40% p.a. valid until 31 Dec 2026), ₹9L single / ₹15L joint limits, monthly payout table, premature rules, and tax impact. Updated 30 Nov 2026 Fixed Income and Small Savings Post Office Time Deposit (POTD): Rates, Tax & 5-Yr 80C Complete guide to Post Office Time Deposit (POTD) in India: 1 to 5 year interest rates, quarterly compounding payouts, Section 80C, and premature rules. Updated 30 Nov 2026 Mutual Funds and SIP RBI Floating Rate Savings Bond Guide: 8.05% Rate, 7-Year Lock-In and Tax RBI Floating Rate Savings Bond 2020: 8.05% rate (NSC+0.35%), semi-annual payout, 7-year lock-in, no premature exit for non-seniors, and tax at slab rate. Updated 30 Nov 2026 Mutual Funds and SIP RBI Retail Direct Scheme Guide: Buy G-Secs & T-Bills How to open an RBI Retail Direct Gilt (RDG) account in India, buy Government Securities, T-Bills, and SDLs with zero fees, and understand tax rules. Updated 30 Nov 2026 Fixed Income and Small Savings Recurring Deposit (RD) Calculator & Guide India Calculate RD maturity with quarterly compounding, compare Post Office RD (6.70% valid until 31 Dec 2026) vs bank RDs, and check TDS and tax rules. Updated 30 Nov 2026 Loans and EMI Repo Rate Hike: Impact on Home Loan EMI India How RBI repo rate hikes raise your home loan EMI in India, with a worked Rs 50 lakh example, and three strategies to cut your interest cost. Updated 30 Nov 2026 Retirement and Planning Retirement Planning India: Corpus & SIP Guide Retirement planning in India 2026: how to calculate your inflation-adjusted corpus using the 25x-30x rule, EPF vs NPS vs SIP, and worked examples. Updated 30 Nov 2026 Mutual Funds and SIP Rule of 72, 114 & 144: How Fast Your Money Doubles, Triples, or Quadruples Use the Rule of 72, 114, and 144 to estimate how fast your money doubles, triples, or quadruples in India. See exact math for FD, PPF, and 12% equity. Updated 30 Nov 2026 Fixed Income and Small Savings SCSS vs Fixed Deposit: Which Pays More for Seniors? Compare Senior Citizens Savings Scheme (8.20% p.a. valid until 31 Dec 2026) vs Senior Bank FDs: ₹30L cap, quarterly payout math, Section 80TTB, and tax. Updated 30 Nov 2026 Tax Saving Section 54EC Capital Gains Bonds Guide: 5.25% Rate, ₹50 Lakh Limit & 5-Year Lock-In Save up to ₹50 lakh in long-term capital gains tax on property sales with Section 54EC bonds. Check 5.25% interest, 5-year lock-in, and FD vs MF math. Updated 30 Nov 2026 Tax Saving Section 54F Capital Gains Exemption Guide India Section 54F capital gains tax exemption in India: formula, Rs 10 crore cap, 1-house ownership rule, CGAS timelines, and worked LTCG examples. Updated 30 Nov 2026 Tax Saving Section 80CCD(2) Corporate NPS: Save Tax in New Regime How Section 80CCD(2) corporate NPS lets salaried employees deduct up to 14% of Basic + DA in the New Tax Regime, eligibility rules, and tax savings. Updated 30 Nov 2026 Tax Saving Section 80G Donation Tax Deduction Guide: 4 Categories, 10% Cap & Form 10BE Claim Section 80G donation deductions in India: 4 categories, 10% GTI cap, cash limit, Form 10BE, and exact tax savings computed for 20% and 30% slabs. Updated 30 Nov 2026 Mutual Funds and SIP SIP Pause vs SIP Stop: Corpus Impact & How to Choose Understand SIP pause vs SIP stop: a 3-month pause on ₹10,000 SIP costs ₹53,963 at 12% CAGR, stopping costs ₹8,24,863. Steps on MFCentral, AMC portals. Updated 30 Nov 2026 Gold Sovereign Gold Bond (SGB) Guide for Indian Investors Complete SGB guide for India: 2.50% interest tax, 8-year exemption vs secondary-market 12.5% LTCG from April 2026, premature exit, and Gold ETF comparison. Updated 30 Nov 2026 Mutual Funds and SIP Stock Averaging Guide India: Formula & When to Use It Learn how stock price averaging works in India: the weighted-average formula, when to average down vs stop buying, tax lot rules, and worked examples. Updated 30 Nov 2026 Retirement and Planning Sukanya Samriddhi Yojana (SSY) Guide: 8.2% Rate & Tax Complete Sukanya Samriddhi Yojana (SSY) guide: 8.2% interest rate, 21-year maturity math, EEE tax-free status, eligibility, and withdrawal rules. Updated 30 Nov 2026 Mutual Funds and SIP SWP (Systematic Withdrawal Plan) Guide: Monthly Income, 15-Year Math & Tax Rules Learn how a Systematic Withdrawal Plan (SWP) generates monthly income from mutual funds in India. See 15-year ₹50 lakh math, FIFO tax rules & safe rates. Updated 30 Nov 2026 Mutual Funds and SIP Term Insurance vs Endowment Plans: Which Is Better? Compare term insurance vs endowment plans in India: life cover per rupee, 5.5% endowment IRR vs 12% mutual fund math, surrender charges, and tax rules. Updated 30 Nov 2026 Mutual Funds and SIP Treasury Bills India Guide: T-Bill Yield, Discount Pricing, Tax & How to Buy Treasury Bills (T-bills) in India: 91, 182 and 364-day tenures, discount pricing, 6.9-7.1% auction yields, slab-rate tax, and buying via RBI Retail Direct. Updated 30 Nov 2026 Mutual Funds and SIP ULIPs vs Mutual Funds India: Returns, Tax & Lock-In ULIPs vs Mutual Funds in India 2026-27: 15-year return comparison, 5-year lock-in, Section 10(10D) Rs 2.5 lakh tax rule, and hidden charges. Updated 30 Nov 2026 Retirement and Planning Unified Pension Scheme (UPS) Guide: Rules, Pension & NPS Complete guide to the Unified Pension Scheme (UPS) for central government employees: 50% assured pension formula, 18.5% govt contribution, and UPS vs NPS. Updated 30 Nov 2026 Tax Saving US Stocks India Tax: Schedule FA, FSI & DTAA Guide Tax rules for Indian residents holding US stocks: Schedule FA disclosure, 25% dividend WHT, DTAA credit, LTCG rates, and ITR filing steps explained. Updated 30 Nov 2026 Mutual Funds and SIP What Happens If You Miss a SIP Payment in India? Missing a SIP payment brings zero AMC penalty and zero CIBIL impact, but banks charge ₹295–₹590 NACH fees and 3 misses cancel your SIP mandate. Updated 30 Nov 2026 Mutual Funds and SIP What Is a Flexi Cap Mutual Fund in India? Understand how SEBI Flexi Cap mutual funds work in India: 65% equity rule, Flexi Cap vs Multi Cap, Direct vs Regular SIP math, and Tax Year 2026-27 rules. Updated 30 Nov 2026 Free Indian personal finance calculators and practical guides. Numbers are checked against official Indian tax, RBI, SEBI and India Post rules. Contact tejascopywrites@gmail.com Calculators SIP Calculator Lumpsum Calculator Home Loan EMI FD Calculator Income Tax Calculator PPF Calculator NPS Calculator In-Hand Salary Blog Categories Mutual Funds and SIP Tax Saving Loans and EMI Fixed Income Retirement Budgeting and Salary Company About Contact Editorial Policy Corrections Legal Disclaimer Privacy Policy Terms Cookie Policy Sitemap Calculators and articles are for education and give estimates. They are not investment, tax or legal advice. Check official sources before you decide. © 2026 Calculatorship. All rights reserved. Last updated: 2026-11-30 We use cookies for analytics and ads. Manage your preference: Decline Accept We use cookies for analytics and ads. Manage your preference: Decline Accept"
+}
