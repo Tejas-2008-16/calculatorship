@@ -1205,3 +1205,26 @@ h1, h2, h3 {
   min-width: 0;
   box-sizing: border-box;
 }
+
+
+/* Fix mobile article clipping/overflow seen on 80c-deductions-guide & 50000-salary */
+@media (max-width: 1024px) {
+  .article-layout,
+  .article-page {
+    width: 100% !important;
+    max-width: 100% !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .article-main,
+  .article-main > * {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+  .article-main table {
+    display: block !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+  }
+}
