@@ -1007,3 +1007,14 @@ nav[aria-label="Breadcrumb"] li + li::before {
   border-color: #006B47 !important;
   color: #FFFFFF !important;
 }
+
+
+/* Phase 10: Remove "Try SIP calculator" from header & right-align nav */
+.header-actions .btn-primary[href*="sip"] {
+  display: none !important;
+}
+
+.site-header .nav-wrap {
+  margin-left: auto !important;
+  flex: 0 0 auto !important;
+}

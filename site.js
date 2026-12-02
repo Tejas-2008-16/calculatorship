@@ -456,3 +456,27 @@
     if (targetBtn) targetBtn.click();
   }
 })();
+
+
+// Phase 10: Unique SEO Explanatory Content for Core 5 Calculators (in addition to 15 EXTRA_CALCS)
+(function () {
+  var CORE_SEO = {
+    sip: '<h3>About the SIP Calculator</h3><p>Estimates the future value of monthly Systematic Investment Plan (SIP) contributions in mutual funds using beginning-of-period compounding: <code>FV = P × [((1 + r/12)^n − 1) / (r/12)] × (1 + r/12)</code>. Useful for long-term wealth goals; returns are market-linked estimates, not guaranteed.</p>',
+    lumpsum: '<h3>About the Lumpsum Calculator</h3><p>Calculates the maturity value of a one-time mutual fund or investment deposit using <code>FV = P × (1 + r)^n</code>. Helpful when deploying bonuses or windfalls over 3–15+ year horizons.</p>',
+    emi: '<h3>About the Home Loan EMI Calculator</h3><p>Computes fixed monthly loan repayments using <code>EMI = P × r × (1+r)^n / ((1+r)^n − 1)</code>, splitting total outgo into principal and interest.</p>',
+    fd: '<h3>About the Fixed Deposit (FD) Calculator</h3><p>Estimates bank or post-office Fixed Deposit maturity value with quarterly compounding, showing principal vs. interest earned (interest is taxable per your slab).</p>',
+    tax: '<h3>About the Income Tax Calculator (FY 2026-27)</h3><p>Compares estimated tax liability under the New Tax Regime (default, with ₹75,000 standard deduction and Section 87A rebate) vs. the Old Tax Regime (with Section 80C/80D deductions).</p>'
+  };
+  var widget = document.getElementById('home-calc-widget');
+  var seoBox = document.getElementById('hc-seo-box');
+  if (!widget || !seoBox) return;
+  function syncCoreSeo(tab) {
+    if (CORE_SEO[tab]) seoBox.innerHTML = CORE_SEO[tab];
+  }
+  widget.addEventListener('click', function (e) {
+    var btn = e.target.closest('.calc-tab');
+    if (btn) syncCoreSeo(btn.getAttribute('data-tab'));
+  });
+  var init = new URLSearchParams(window.location.search).get('calc') || 'sip';
+  if (CORE_SEO[init]) syncCoreSeo(init);
+})();
