@@ -1,11 +1,130 @@
 # Final SEO & Integration Audit
 
-| Check | Status | Details |
-|---|---|---|
-| Blog categories | PASS | All 8 `.v3-cat-btn` buttons tested in Playwright; counts match (65 total) |
-| Sitemap | PASS | Valid XML, 116 URLs |
-| AdSense | PASS | `ca-pub-7598871729388798` present |
-| Search Console | PASS | `google-site-verification` meta tag present |
-| Analytics (GA4) | PASS | `G-0C93Q0VBQP` present |
-| `ads.txt` | PASS | `google.com, pub-7598871729388798, DIRECT, f08c47fec0942fa0` |
-| `robots.txt` | PASS | Allows `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-SearchBot`, `PerplexityBot`, `Google-Extended`, `Googlebot`, `Bingbot`, `Applebot`, `Amazonbot` |
+- **Total Public HTML Pages Audited:** 118
+- **AdSense (`ca-pub-7598871729388798`):** 117/118 pages
+- **Google Analytics 4 (`G-0C93Q0VBQP`):** 117/118 pages
+- **Google Search Console (`google-site-verification`):** Present (117 page(s) in root)
+- **`ads.txt`:** `google.com, pub-7598871729388798, DIRECT, f08c47fec0942fa0` (PASS)
+- **`robots.txt`:** Allows `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-SearchBot`, `PerplexityBot`, `Google-Extended`, `Googlebot`, `Bingbot`, `Applebot`, `Amazonbot` (PASS)
+- **`sitemap.xml`:** Valid XML, 116 URLs (PASS)
+
+| Page | AdSense | Analytics | Search Console | Canonical | Indexable |
+|---|---|---|---|---|---|
+| /404.html | PASS | PASS | PASS | PASS | PASS |
+| /50000-salary-how-much-save-invest-spend.html | PASS | PASS | PASS | PASS | PASS |
+| /80c-deductions-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /8th-pay-commission-salary-calculator-fitment-factor.html | PASS | PASS | PASS | PASS | PASS |
+| /about.html | PASS | PASS | PASS | PASS | PASS |
+| /advance-tax-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /advance-tax-india-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /best-date-for-sip-in-india.html | PASS | PASS | PASS | PASS | PASS |
+| /blog.html | PASS | PASS | PASS | PASS | PASS |
+| /budget-planner.html | PASS | PASS | PASS | PASS | PASS |
+| /cagr-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /cagr-vs-xirr-vs-absolute-return-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /calculators.html | PASS | PASS | PASS | PASS | PASS |
+| /car-loan-emi-calculator-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /compound-interest-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /contact.html | PASS | PASS | PASS | PASS | PASS |
+| /cookies.html | PASS | PASS | PASS | PASS | PASS |
+| /corrections.html | PASS | PASS | PASS | PASS | PASS |
+| /credit-score-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /crypto-vda-tax-india.html | PASS | PASS | PASS | PASS | PASS |
+| /ctc-vs-in-hand-salary-explained.html | PASS | PASS | PASS | PASS | PASS |
+| /cumulative-fd-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /direct-vs-regular-mutual-funds.html | PASS | PASS | PASS | PASS | PASS |
+| /disclaimer.html | PASS | PASS | PASS | PASS | PASS |
+| /dividend-income-tax-india-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /editorial-policy.html | PASS | PASS | PASS | PASS | PASS |
+| /elss-tax-saving.html | PASS | PASS | PASS | PASS | PASS |
+| /emergency-fund-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /emi-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /epf-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /epf-withdrawal-rules-25-percent-minimum-balance.html | PASS | PASS | PASS | PASS | PASS |
+| /fd-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /fd-vs-mutual-funds-india.html | PASS | PASS | PASS | PASS | PASS |
+| /form-26as-vs-ais-vs-tis-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /freelancer-tax-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /gift-tax-rules-india-section-56-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /goal.html | PASS | PASS | PASS | PASS | PASS |
+| /gold-vs-mutual-funds.html | PASS | PASS | PASS | PASS | PASS |
+| /gratuity-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /gst-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /health-insurance-80d-tax-deduction-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /how-gold-price-is-decided-in-india-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-apply-ipo-india-upi-asba-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-build-1-crore-corpus-30000-salary-india.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-file-itr-1-online-salaried-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-read-mutual-fund-statement-india.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-redeem-mutual-funds-india.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-start-your-first-sip-step-by-step.html | PASS | PASS | PASS | PASS | PASS |
+| /how-to-use-sip-calculator-complete-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /hra-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /hra-exemption-rent-paid-to-parents-india.html | PASS | PASS | PASS | PASS | PASS |
+| /in-hand-salary-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /income-tax-act-2025-old-vs-new-section-mapping-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /income-tax-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /income-tax-slabs-india-2026.html | PASS | PASS | PASS | PASS | PASS |
+| /index.html | PASS | PASS | PASS | PASS | PASS |
+| /inflation-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /itr-u-updated-return-section-139-8a-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /kisan-vikas-patra-kvp-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /leave-encashment-tax-exemption-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /life-insurance-tax-deduction-india-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /lumpsum.html | PASS | PASS | PASS | PASS | PASS |
+| /muhurat-trading-2026-diwali-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /mutual-fund-categories-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /mutual-fund-nomination-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /mutual-fund-taxation-india-complete-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /national-savings-certificate-nsc-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /nifty-50-index-fund-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /nps-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /nps-vs-mutual-funds.html | PASS | PASS | PASS | PASS | PASS |
+| /old-vs-new-tax-regime.html | PASS | PASS | PASS | PASS | PASS |
+| /pmjjby-pmsby-jan-suraksha-scheme-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /portfolio-rebalancing-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /post-office-monthly-income-scheme-pomis-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /post-office-time-deposit-potd-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /ppf-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /privacy.html | PASS | PASS | PASS | PASS | PASS |
+| /rbi-floating-rate-savings-bonds-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /rbi-retail-direct-scheme-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /recurring-deposit-rd-calculator-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /reits-and-invits-in-india-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /repo-rate-hike-home-loan-emi-impact-india.html | PASS | PASS | PASS | PASS | PASS |
+| /retirement-planning-india.html | PASS | PASS | PASS | PASS | PASS |
+| /rule-of-72-114-144.html | PASS | PASS | PASS | PASS | PASS |
+| /salary-hike-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /scss-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /scss-vs-fixed-deposit.html | PASS | PASS | PASS | PASS | PASS |
+| /section-54ec-capital-gains-bonds-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /section-54f-capital-gains-tax-exemption-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /section-80ccd2-corporate-nps-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /section-80g-donations-tax-deduction-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /section-80gg-rent-deduction-without-hra-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /sgb-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /silver-etf-vs-gold-etf-india-tax-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /simple-interest-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /sip-pause-vs-stop-mutual-fund.html | PASS | PASS | PASS | PASS | PASS |
+| /sip-vs-lumpsum.html | PASS | PASS | PASS | PASS | PASS |
+| /sip.html | PASS | PASS | PASS | PASS | PASS |
+| /sitemap.html | PASS | PASS | PASS | PASS | PASS |
+| /sovereign-gold-bond-sgb-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /ssy-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /step-up.html | PASS | PASS | PASS | PASS | PASS |
+| /stock-average-calculator-guide-india.html | PASS | PASS | PASS | PASS | PASS |
+| /styleguide.html | FAIL | FAIL | SITEWIDE | FAIL | NOINDEX |
+| /sukanya-samriddhi-yojana-ssy-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /swp-calculator.html | PASS | PASS | PASS | PASS | PASS |
+| /swp-systematic-withdrawal-plan-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /systematic-transfer-plan-stp-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /tcs-on-lrs-overseas-remittance-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /term-insurance-vs-endowment-plans.html | PASS | PASS | PASS | PASS | PASS |
+| /terms.html | PASS | PASS | PASS | PASS | PASS |
+| /treasury-bills-india-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /ulips-vs-mutual-funds-india.html | PASS | PASS | PASS | PASS | PASS |
+| /unified-pension-scheme-ups-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /us-stocks-india-tax-schedule-fa-guide.html | PASS | PASS | PASS | PASS | PASS |
+| /what-happens-if-you-miss-sip-payment.html | PASS | PASS | PASS | PASS | PASS |
+| /what-is-flexi-cap-fund-india-beginners.html | PASS | PASS | PASS | PASS | PASS |
+| /what-is-nav-in-mutual-funds.html | PASS | PASS | PASS | PASS | PASS |

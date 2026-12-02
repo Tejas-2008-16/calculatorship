@@ -1129,3 +1129,10 @@ h1, h2, h3 {
     padding: 20px 16px !important;
   }
 }
+
+
+/* Fix: Ensure hidden/filtered blog rows actually hide */
+.v3-blog-list .v3-article-row[hidden],
+.v3-blog-list .v3-article-row.is-hidden {
+  display: none !important;
+}

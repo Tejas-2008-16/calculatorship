@@ -235,7 +235,8 @@
       var catOk = activeCat === 'all' || cat === activeCat.toLowerCase();
       var searchOk = !q || text.indexOf(q) !== -1;
       var show = catOk && searchOk;
-      row.style.display = show ? '' : 'none';
+      row.hidden = !show;
+      row.classList.toggle('is-hidden', !show);
       if (show) visible++;
     });
     if (countEl) countEl.textContent = 'Showing ' + visible + ' article' + (visible === 1 ? '' : 's');
