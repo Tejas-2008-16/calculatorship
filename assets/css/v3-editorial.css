@@ -1136,3 +1136,72 @@ h1, h2, h3 {
 .v3-blog-list .v3-article-row.is-hidden {
   display: none !important;
 }
+
+
+/* Phase 13: Mobile Responsiveness & Zero Page-Level Horizontal Overflow */
+.v3-shell,
+.article-layout,
+.article-page,
+.article-main,
+.article-sidebar,
+.v3-hero-editorial,
+.v3-hero-workbench,
+.v3-blog-list,
+.v3-article-row,
+.faq-item {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.article-main h1,
+.article-main h2,
+.article-main h3,
+.article-main p,
+.article-main li,
+.article-main a,
+.article-main code {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.article-main img,
+.article-main svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.table-wrap,
+.table-wrapper {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 640px) {
+  .article-layout,
+  .article-page {
+    padding-inline: 14px !important;
+  }
+  .article-main {
+    padding: 20px 14px !important;
+  }
+  .article-main h1 {
+    font-size: 1.65rem !important;
+  }
+  .v3-blog-search-wrap {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+.v3-hero,
+.v3-calc-section,
+.v3-section,
+.v3-steps-grid,
+.v3-step-card,
+.v3-cta-band,
+.v3-hero-actions {
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
