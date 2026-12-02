@@ -833,3 +833,87 @@ nav[aria-label="Breadcrumb"] li + li::before {
   color: #2B3A4E !important;
   margin: 0 !important;
 }
+
+
+/* Homepage 20-Calculator Left Sidebar Layout */
+#home-calc-widget {
+  display: grid !important;
+  grid-template-columns: 200px minmax(0, 1fr) !important;
+  gap: 20px !important;
+  align-items: start !important;
+}
+
+#home-calc-widget .calc-tabs {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  max-height: 440px;
+  overflow-y: auto;
+  border-right: 1px solid #DFE6E2;
+  padding-right: 12px;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+#home-calc-widget .calc-tab {
+  width: 100%;
+  text-align: left !important;
+  padding: 8px 12px !important;
+  border-radius: 6px !important;
+  font-size: 0.86rem !important;
+  font-weight: 600 !important;
+  color: #2B3A4E !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#home-calc-widget .calc-tab:hover {
+  background: #EFF4F1 !important;
+  color: #0F172A !important;
+}
+
+#home-calc-widget .calc-tab.active,
+#home-calc-widget .calc-tab[aria-selected="true"] {
+  background: #006B47 !important;
+  color: #FFFFFF !important;
+  border-color: #006B47 !important;
+}
+
+#home-calc-widget .calc-inputs,
+#home-calc-widget .calc-result-box {
+  grid-column: 2;
+  margin-top: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #home-calc-widget {
+    grid-template-columns: 1fr !important;
+  }
+  #home-calc-widget .calc-tabs {
+    grid-column: 1;
+    grid-row: auto;
+    flex-direction: row !important;
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-wrap: nowrap !important;
+    border-right: none;
+    border-bottom: 1px solid #DFE6E2;
+    padding-right: 0;
+    padding-bottom: 10px;
+  }
+  #home-calc-widget .calc-tab {
+    width: auto;
+    flex: 0 0 auto;
+  }
+  #home-calc-widget .calc-inputs,
+  #home-calc-widget .calc-result-box {
+    grid-column: 1;
+  }
+}
