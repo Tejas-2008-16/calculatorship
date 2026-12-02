@@ -1228,3 +1228,22 @@ h1, h2, h3 {
     overflow-x: auto !important;
   }
 }
+
+
+/* V2 Mobile Overflow Fix: eliminate 368px bodyScroll on index.html at 320px/360px */
+@media (max-width: 480px) {
+  .v3-calc-section #home-calc-widget,
+  .calc-breakdown,
+  .v3-hero-actions,
+  .v3-facts-strip {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-x: hidden;
+  }
+  .calc-breakdown {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+  }
+}
