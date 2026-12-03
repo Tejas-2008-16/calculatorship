@@ -374,3 +374,39 @@
     grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr));
   }
 }
+
+
+/* Black Footer Theme */
+.site-footer {
+  background: #000000 !important;
+  color: #E5E7EB !important;
+  border-top: 1px solid #262626 !important;
+}
+
+.site-footer h2,
+.site-footer h3,
+.site-footer h4,
+.site-footer strong {
+  color: #FFFFFF !important;
+}
+
+.site-footer p,
+.site-footer li,
+.site-footer .footer-tagline,
+.site-footer .footer-disclaimer,
+.site-footer .footer-copy {
+  color: #E5E7EB !important;
+}
+
+.site-footer a {
+  color: #FFFFFF !important;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: #00D09C !important;
+}
+
+.site-footer .footer-bottom {
+  border-top: 1px solid #262626 !important;
+}
