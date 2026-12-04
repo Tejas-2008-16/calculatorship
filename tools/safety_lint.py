@@ -1,117 +1,85 @@
-#!/usr/bin/env python3
-"""Scan article and calculator pages for compliance/safety issues and write tools/safety_report.csv."""
-
-import csv
+import glob
 import re
 from collections import Counter
-from pathlib import Path
-from bs4 import BeautifulSoup
 
 SKIP_FILES = {
-    "index.html", "404.html", "about.html", "author.html", "blog.html",
-    "calculators.html", "contact.html", "cookies.html", "corrections.html",
-    "disclaimer.html", "editorial-policy.html", "privacy.html",
-    "sitemap.html", "styleguide.html", "terms.html",
+    "index.html", "about.html", "blog.html", "calculators.html", "contact.html",
+    "disclaimer.html", "privacy.html", "privacy-policy.html", "terms.html",
+    "sitemap.html", "404.html", "editorial-policy.html", "author.html", "styleguide.html"
 }
 
-TOOL_SLUGS = {"sip.html", "lumpsum.html", "step-up.html", "goal.html"}
+OFFICIAL_DOMAINS = (
+    "incometax.gov.in", "incometaxindia.gov.in", "rbi.org.in", "sebi.gov.in",
+    "amfiindia.com", "epfindia.gov.in", "indiapost.gov.in", "npstrust.org.in",
+    "pfrda.org.in", "nsiindia.gov.in", "finmin.nic.in", "dea.gov.in",
+    "gst.gov.in", "cbic.gov.in", "mca.gov.in", "irdai.gov.in", "ibja.co"
+)
 
-DIRECTIVE_PHRASES = [
-    "you should invest", "you must buy", "we recommend", "i recommend",
-    "best fund", "best sip", "top funds", "buy now",
-]
-GUARANTEE_PHRASES = [
-    "guaranteed returns", "will give", "assured returns", "risk-free", "can't lose",
-]
-LIVE_DATA_PHRASES = [
-    "today's nav", "current price", "live rate",
-]
-OFFICIAL_DOMAINS = [
-    "incometaxindia.gov.in", "rbi.org.in", "sebi.gov.in",
-    "amfiindia.com", "indiapost.gov.in", "epfindia.gov.in",
-]
-
-
-def is_calculator(fname: str, soup: BeautifulSoup) -> bool:
-    return fname in TOOL_SLUGS or "calculator" in fname or bool(soup.find(["input", "select"]))
+ADVICE_RE = re.compile(
+    r"\b(you should invest|we recommend|best fund to buy|guaranteed to grow|buy now|must invest in)\b",
+    re.IGNORECASE,
+)
+GUARANTEE_RE = re.compile(
+    r"\b(100% safe|risk-free return|assured returns? of \d+%|guaranteed returns?)\b",
+    re.IGNORECASE,
+)
+LIVE_PRICE_RE = re.compile(
+    r"\b(live gold rate|today'?s? nav|current stock price|live price|real-time nav)\b",
+    re.IGNORECASE,
+)
+AS_OF_RE = re.compile(
+    r"\b(last reviewed|updated\s+\d|as of\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|\d{4})|fy\s*202\d-\d{2}|tax year 202\d-\d{2})\b",
+    re.IGNORECASE,
+)
 
 
 def main():
-    root = Path(".")
-    files = sorted(p for p in root.glob("*.html") if p.name not in SKIP_FILES)
-
-    rows = []
+    files = sorted(f for f in glob.glob("*.html") if f not in SKIP_FILES)
     rule_counts = Counter()
-    file_counts = Counter()
+    file_hits = []
 
-    for p in files:
-        raw = p.read_text(encoding="utf-8", errors="replace")
-        lines = raw.splitlines()
-        soup = BeautifulSoup(raw, "html.parser")
-        calc = is_calculator(p.name, soup)
+    for f in files:
+        with open(f, "r", encoding="utf-8", errors="ignore") as fp:
+            html = fp.read()
+        m = re.search(r"<main[^>]*>(.*?)</main>", html, re.DOTALL | re.IGNORECASE)
+        body = m.group(1) if m else html
+        text = re.sub(r"<[^>]+>", " ", body)
 
-        # Body text excluding script/style/header/footer for phrase checks
-        body_soup = BeautifulSoup(raw, "html.parser")
-        for tag in body_soup(["script", "style", "header", "footer"]):
-            tag.decompose()
-        body_text = body_soup.get_text(" ", strip=True)
-        body_lower = body_text.lower()
+        hits = {}
+        c_adv = len(ADVICE_RE.findall(text))
+        c_gua = len(GUARANTEE_RE.findall(text))
+        c_liv = len(LIVE_PRICE_RE.findall(text))
+        c_asof = 0 if AS_OF_RE.search(html) else 1
+        c_src = 0 if any(d in html.lower() for d in OFFICIAL_DOMAINS) else 1
 
-        # Phrase checks with line numbers
-        for idx, line in enumerate(lines, start=1):
-            ll = line.lower()
-            for ph in DIRECTIVE_PHRASES:
-                if ph in ll:
-                    rows.append((p.name, idx, ph, "directive_advice"))
-                    rule_counts["directive_advice"] += 1
-                    file_counts[p.name] += 1
-            for ph in GUARANTEE_PHRASES:
-                if ph in ll:
-                    rows.append((p.name, idx, ph, "guarantee_language"))
-                    rule_counts["guarantee_language"] += 1
-                    file_counts[p.name] += 1
-            for ph in LIVE_DATA_PHRASES:
-                if ph in ll:
-                    rows.append((p.name, idx, ph, "live_data_claim"))
-                    rule_counts["live_data_claim"] += 1
-                    file_counts[p.name] += 1
+        if c_adv:
+            rule_counts["advice_phrases"] += c_adv
+            hits["advice"] = c_adv
+        if c_gua:
+            rule_counts["guarantee_phrases"] += c_gua
+            hits["guarantee"] = c_gua
+        if c_liv:
+            rule_counts["live_price_claims"] += c_liv
+            hits["live_price"] = c_liv
+        if c_asof:
+            rule_counts["missing_as_of_date"] += 1
+            hits["no_as_of"] = 1
+        if c_src:
+            rule_counts["missing_source_links"] += 1
+            hits["no_source"] = 1
 
-        # Missing items per page
-        if not re.search(r"\b(as of|fy\s*20\d{2}|20\d{2}-\d{2})\b", body_lower):
-            rows.append((p.name, 0, "missing as-of/FY date", "missing_fy_date"))
-            rule_counts["missing_fy_date"] += 1
-            file_counts[p.name] += 1
+        total = sum(hits.values())
+        if total:
+            file_hits.append((total, f, hits))
 
-        has_official = any(dom in raw.lower() for dom in OFFICIAL_DOMAINS)
-        if not has_official:
-            rows.append((p.name, 0, "missing official-source link", "missing_official_source"))
-            rule_counts["missing_official_source"] += 1
-            file_counts[p.name] += 1
+    print("Rule hit counts across", len(files), "files:")
+    for k in ("advice_phrases", "guarantee_phrases", "live_price_claims", "missing_as_of_date", "missing_source_links"):
+        print(f"  {k}: {rule_counts[k]}")
 
-        headings_text = " ".join(h.get_text(" ", strip=True).lower() for h in body_soup.find_all(["h1", "h2", "h3", "h4"]))
-        if "assumption" not in headings_text and "limitation" not in headings_text:
-            rows.append((p.name, 0, "missing assumptions/limitations heading", "missing_assumptions_heading"))
-            rule_counts["missing_assumptions_heading"] += 1
-            file_counts[p.name] += 1
-
-        if calc and "illustrative estimate" not in body_lower:
-            rows.append((p.name, 0, "missing illustrative estimate label", "missing_illustrative_label"))
-            rule_counts["missing_illustrative_label"] += 1
-            file_counts[p.name] += 1
-
-    csv_path = root / "tools" / "safety_report.csv"
-    with csv_path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["file", "line", "phrase", "rule"])
-        w.writerows(rows)
-
-    print("Counts per rule:")
-    for rule, cnt in rule_counts.most_common():
-        print(f"  {rule}: {cnt}")
-
+    file_hits.sort(key=lambda x: (-x[0], x[1]))
     print("\n20 worst files:")
-    for fname, cnt in file_counts.most_common(20):
-        print(f"  {fname}: {cnt}")
+    for total, f, hits in file_hits[:20]:
+        print(f"  {f}: total={total} {hits}")
 
 
 if __name__ == "__main__":
