@@ -10,11 +10,6 @@
 
 ## Popular Calculators
 - [SIP Calculator](https://www.calculatorship.in/sip)
-- [EMI Calculator](https://www.calculatorship.in/emi-calculator)
-- [Income Tax Calculator](https://www.calculatorship.in/income-tax-calculator)
-- [PPF Calculator](https://www.calculatorship.in/ppf-calculator)
-- [FD Calculator](https://www.calculatorship.in/fd-calculator)
-- [Lumpsum Calculator](https://www.calculatorship.in/lumpsum)
 - [Advance Tax Calculator](https://www.calculatorship.in/advance-tax-calculator)
 
 ## Featured Guides

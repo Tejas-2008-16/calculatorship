@@ -232,16 +232,6 @@
       "statusCode": 301
     },
     {
-      "source": "/emi-vs-sip-extra-money-india.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/emi-vs-sip-extra-money-india",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/epf-vs-ppf-vs-nps-retirement-account-india.html",
       "destination": "/elss-tax-saving",
       "statusCode": 301
@@ -249,16 +239,6 @@
     {
       "source": "/epf-vs-ppf-vs-nps-retirement-account-india",
       "destination": "/elss-tax-saving",
-      "statusCode": 301
-    },
-    {
-      "source": "/epf-vs-ppf-vs-vpf.html",
-      "destination": "/ppf-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/epf-vs-ppf-vs-vpf",
-      "destination": "/ppf-calculator",
       "statusCode": 301
     },
     {
@@ -299,26 +279,6 @@
     {
       "source": "/form-26as-vs-ais-vs-tis",
       "destination": "/how-to-file-itr-1-online-salaried-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-emi-explained-india.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-emi-explained-india",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-prepayment-vs-sip.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-prepayment-vs-sip",
-      "destination": "/emi-calculator",
       "statusCode": 301
     },
     {
@@ -632,21 +592,6 @@
       "statusCode": 301
     },
     {
-      "source": "/sovereign-gold-bond-guide.html",
-      "destination": "/sgb-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/sovereign-gold-bond-guide",
-      "destination": "/sgb-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/sovereign-gold-bond-guide-india.html",
-      "destination": "/sgb-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/sovereign-gold-bond-guide-india",
       "destination": "/sovereign-gold-bond-sgb-guide-india",
       "statusCode": 301
@@ -702,16 +647,6 @@
       "statusCode": 301
     },
     {
-      "source": "/what-is-a-step-up-sip.html",
-      "destination": "/step-up",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-is-a-step-up-sip",
-      "destination": "/step-up",
-      "statusCode": 301
-    },
-    {
       "source": "/what-is-cagr-mutual-fund-returns.html",
       "destination": "/cagr-vs-xirr-vs-absolute-return-guide-india",
       "statusCode": 301
@@ -747,21 +682,6 @@
       "statusCode": 301
     },
     {
-      "source": "/zero-based-budgeting.html",
-      "destination": "/budget-planner",
-      "statusCode": 301
-    },
-    {
-      "source": "/zero-based-budgeting",
-      "destination": "/budget-planner",
-      "statusCode": 301
-    },
-    {
-      "source": "/50-30-20-rule-india.html",
-      "destination": "/budget-planner",
-      "statusCode": 301
-    },
-    {
       "source": "/50000-salary-how-much-save-invest-spend.html",
       "destination": "/50000-salary-how-much-save-invest-spend",
       "statusCode": 301
@@ -769,11 +689,6 @@
     {
       "source": "/80c-deductions-guide.html",
       "destination": "/80c-deductions-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/80tta-vs-80ttb-interest-exemption-guide.html",
-      "destination": "/fd-calculator",
       "statusCode": 301
     },
     {
@@ -812,11 +727,6 @@
       "statusCode": 301
     },
     {
-      "source": "/budget-planner.html",
-      "destination": "/budget-planner",
-      "statusCode": 301
-    },
-    {
       "source": "/cagr-calculator.html",
       "destination": "/cagr-calculator",
       "statusCode": 301
@@ -834,11 +744,6 @@
     {
       "source": "/capital-gains-tax-india.html",
       "destination": "/mutual-fund-taxation-india-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/child-education-planning.html",
-      "destination": "/goal",
       "statusCode": 301
     },
     {
@@ -907,11 +812,6 @@
       "statusCode": 301
     },
     {
-      "source": "/emi-calculator.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/epf-calculator.html",
       "destination": "/epf-calculator",
       "statusCode": 301
@@ -919,16 +819,6 @@
     {
       "source": "/epf-withdrawal-rules-25-percent-minimum-balance.html",
       "destination": "/epf-withdrawal-rules-25-percent-minimum-balance",
-      "statusCode": 301
-    },
-    {
-      "source": "/fd-calculator.html",
-      "destination": "/fd-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/fd-laddering-strategy.html",
-      "destination": "/fd-calculator",
       "statusCode": 301
     },
     {
@@ -962,11 +852,6 @@
       "statusCode": 301
     },
     {
-      "source": "/goal.html",
-      "destination": "/goal",
-      "statusCode": 301
-    },
-    {
       "source": "/gold-vs-mutual-funds.html",
       "destination": "/gold-vs-mutual-funds",
       "statusCode": 301
@@ -994,16 +879,6 @@
     {
       "source": "/health-insurance-80d-tax-deduction-guide.html",
       "destination": "/health-insurance-80d-tax-deduction-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-balance-transfer-guide-india.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-prepayment-vs-sip-strategy.html",
-      "destination": "/emi-calculator",
       "statusCode": 301
     },
     {
@@ -1072,11 +947,6 @@
       "statusCode": 301
     },
     {
-      "source": "/income-tax-calculator.html",
-      "destination": "/income-tax-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/index-funds-vs-active-funds.html",
       "destination": "/nifty-50-index-fund-guide-india",
       "statusCode": 301
@@ -1102,11 +972,6 @@
       "statusCode": 301
     },
     {
-      "source": "/joint-home-loan-tax-benefits-india-guide.html",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/leave-encashment-tax-exemption-guide.html",
       "destination": "/gratuity-calculator",
       "statusCode": 301
@@ -1114,11 +979,6 @@
     {
       "source": "/life-insurance-tax-deduction-india-guide.html",
       "destination": "/life-insurance-tax-deduction-india-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/lumpsum.html",
-      "destination": "/lumpsum",
       "statusCode": 301
     },
     {
@@ -1192,16 +1052,6 @@
       "statusCode": 301
     },
     {
-      "source": "/ppf-calculator.html",
-      "destination": "/ppf-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/ppf-rules-benefits-wealth-guide.html",
-      "destination": "/ppf-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/ppf-vs-elss-vs-nps-india-2026.html",
       "destination": "/elss-tax-saving",
       "statusCode": 301
@@ -1239,11 +1089,6 @@
     {
       "source": "/rupee-cost-averaging.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/salary-hike-calculator.html",
-      "destination": "/salary-hike-calculator",
       "statusCode": 301
     },
     {
@@ -1297,11 +1142,6 @@
       "statusCode": 301
     },
     {
-      "source": "/sip-vs-lumpsum.html",
-      "destination": "/lumpsum",
-      "statusCode": 301
-    },
-    {
       "source": "/sitemap.html",
       "destination": "/sitemap",
       "statusCode": 301
@@ -1312,21 +1152,6 @@
       "statusCode": 301
     },
     {
-      "source": "/sovereign-gold-bond-sgb-guide-india.html",
-      "destination": "/sgb-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/step-up-sip-guide.html",
-      "destination": "/step-up",
-      "statusCode": 301
-    },
-    {
-      "source": "/step-up.html",
-      "destination": "/step-up",
-      "statusCode": 301
-    },
-    {
       "source": "/stock-average-calculator-guide-india.html",
       "destination": "/stock-average-calculator-guide-india",
       "statusCode": 301
@@ -1334,11 +1159,6 @@
     {
       "source": "/sukanya-samriddhi-yojana-ssy-guide.html",
       "destination": "/sukanya-samriddhi-yojana-ssy-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/systematic-transfer-plan-stp-guide.html",
-      "destination": "/lumpsum",
       "statusCode": 301
     },
     {
@@ -1379,11 +1199,6 @@
     {
       "source": "/us-stocks-india-tax-schedule-fa-guide.html",
       "destination": "/us-stocks-india-tax-schedule-fa-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/wedding-budget-planning.html",
-      "destination": "/goal",
       "statusCode": 301
     },
     {
@@ -1437,28 +1252,8 @@
       "statusCode": 301
     },
     {
-      "source": "/sgb-calculator.html",
-      "destination": "/sgb-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/cumulative-fd-calculator.html",
-      "destination": "/cumulative-fd-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/:path*.html",
       "destination": "/:path*",
-      "statusCode": 301
-    },
-    {
-      "source": "/50-30-20-rule-india",
-      "destination": "/budget-planner",
-      "statusCode": 301
-    },
-    {
-      "source": "/80tta-vs-80ttb-interest-exemption-guide",
-      "destination": "/fd-calculator",
       "statusCode": 301
     },
     {
@@ -1474,16 +1269,6 @@
     {
       "source": "/capital-gains-tax-india",
       "destination": "/mutual-fund-taxation-india-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/child-education-planning",
-      "destination": "/goal",
-      "statusCode": 301
-    },
-    {
-      "source": "/fd-laddering-strategy",
-      "destination": "/fd-calculator",
       "statusCode": 301
     },
     {
@@ -1504,16 +1289,6 @@
     {
       "source": "/gratuity-calculation-tax-exemption-india",
       "destination": "/gratuity-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-balance-transfer-guide-india",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/home-loan-prepayment-vs-sip-strategy",
-      "destination": "/emi-calculator",
       "statusCode": 301
     },
     {
@@ -1542,11 +1317,6 @@
       "statusCode": 301
     },
     {
-      "source": "/joint-home-loan-tax-benefits-india-guide",
-      "destination": "/emi-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/mahila-samman-savings-certificate-mssc-guide",
       "destination": "/post-office-time-deposit-potd-guide",
       "statusCode": 301
@@ -1554,11 +1324,6 @@
     {
       "source": "/nps-vatsalya-scheme-complete-guide",
       "destination": "/nps-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/ppf-rules-benefits-wealth-guide",
-      "destination": "/ppf-calculator",
       "statusCode": 301
     },
     {
@@ -1602,11 +1367,6 @@
       "statusCode": 301
     },
     {
-      "source": "/step-up-sip-guide",
-      "destination": "/step-up",
-      "statusCode": 301
-    },
-    {
       "source": "/tax-loss-harvesting-india",
       "destination": "/mutual-fund-taxation-india-complete-guide",
       "statusCode": 301
@@ -1614,11 +1374,6 @@
     {
       "source": "/term-insurance-guide-india",
       "destination": "/term-insurance-vs-endowment-plans",
-      "statusCode": 301
-    },
-    {
-      "source": "/wedding-budget-planning",
-      "destination": "/goal",
       "statusCode": 301
     },
     {
@@ -1630,6 +1385,126 @@
       "source": "/why-your-brain-is-your-biggest-investment-enemy",
       "destination": "/how-to-start-your-first-sip-step-by-step",
       "statusCode": 301
+    },
+    {
+      "source": "/step-up",
+      "destination": "/?calc=sip#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/step-up.html",
+      "destination": "/?calc=sip#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/lumpsum",
+      "destination": "/?calc=lumpsum#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/lumpsum.html",
+      "destination": "/?calc=lumpsum#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/emi-calculator",
+      "destination": "/?calc=emi#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/emi-calculator.html",
+      "destination": "/?calc=emi#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/fd-calculator",
+      "destination": "/?calc=fd#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/fd-calculator.html",
+      "destination": "/?calc=fd#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/cumulative-fd-calculator",
+      "destination": "/?calc=fd#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/cumulative-fd-calculator.html",
+      "destination": "/?calc=fd#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/income-tax-calculator",
+      "destination": "/?calc=tax#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/income-tax-calculator.html",
+      "destination": "/?calc=tax#home-calc-widget",
+      "permanent": true
+    },
+    {
+      "source": "/salary-hike-calculator",
+      "destination": "/ctc-vs-in-hand-salary-explained",
+      "permanent": true
+    },
+    {
+      "source": "/salary-hike-calculator.html",
+      "destination": "/ctc-vs-in-hand-salary-explained",
+      "permanent": true
+    },
+    {
+      "source": "/swp-calculator",
+      "destination": "/swp-systematic-withdrawal-plan-guide",
+      "permanent": true
+    },
+    {
+      "source": "/swp-calculator.html",
+      "destination": "/swp-systematic-withdrawal-plan-guide",
+      "permanent": true
+    },
+    {
+      "source": "/sgb-calculator",
+      "destination": "/sovereign-gold-bond-sgb-guide-india",
+      "permanent": true
+    },
+    {
+      "source": "/sgb-calculator.html",
+      "destination": "/sovereign-gold-bond-sgb-guide-india",
+      "permanent": true
+    },
+    {
+      "source": "/goal",
+      "destination": "/calculators",
+      "permanent": true
+    },
+    {
+      "source": "/goal.html",
+      "destination": "/calculators",
+      "permanent": true
+    },
+    {
+      "source": "/ppf-calculator",
+      "destination": "/calculators",
+      "permanent": true
+    },
+    {
+      "source": "/ppf-calculator.html",
+      "destination": "/calculators",
+      "permanent": true
+    },
+    {
+      "source": "/budget-planner",
+      "destination": "/calculators",
+      "permanent": true
+    },
+    {
+      "source": "/budget-planner.html",
+      "destination": "/calculators",
+      "permanent": true
     }
   ]
 }
