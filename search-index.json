@@ -1,10 +1,10 @@
 [
   {
-    "title": "₹50,000 Salary Plan India: How Much to Save, Invest & Spend",
-    "h1": "₹50,000 Salary: How Much Should You Save, Invest & Spend?",
+    "title": "\u20b950,000 Salary Plan India: How Much to Save, Invest & Spend",
+    "h1": "\u20b950,000 Salary: How Much Should You Save, Invest & Spend?",
     "url": "/50000-salary-how-much-save-invest-spend",
     "category": "Goal Planning & Wealth",
-    "description": "Earn ₹50,000 salary in India? Learn how much to save, invest, and spend each month with practical rupee budgets, emergency fund targets, and SIP math.",
+    "description": "Earn \u20b950,000 salary in India? Learn how much to save, invest, and spend each month with practical rupee budgets, emergency fund targets, and SIP math.",
     "tags": [
       "50000",
       "salary",
@@ -16,11 +16,11 @@
     ]
   },
   {
-    "title": "Section 80C Deductions India: Eligible Options & ₹1.5L Cap",
+    "title": "Section 80C Deductions India: Eligible Options & \u20b91.5L Cap",
     "h1": "Section 80C Deductions in India: Eligible Options, Limits & Rules",
     "url": "/80c-deductions-guide",
     "category": "Tax & Financial Planning",
-    "description": "Complete guide to Section 80C deductions in India up to ₹1.5 Lakh. Compare ELSS, EPF, PPF, VPF, home loan principal, SSY, NSC, and 5-year tax-saving FDs.",
+    "description": "Complete guide to Section 80C deductions in India up to \u20b91.5 Lakh. Compare ELSS, EPF, PPF, VPF, home loan principal, SSY, NSC, and 5-year tax-saving FDs.",
     "tags": [
       "80c",
       "deductions",
@@ -58,7 +58,7 @@
     "h1": "Advance Tax in India: Due Dates, Calculation & Penalties Guide",
     "url": "/advance-tax-india-guide",
     "category": "Tax & Financial Planning",
-    "description": "Advance Tax guide for FY 2026-27: Section 208 ₹10,000 threshold, quarterly due dates (15/45/75/100%), senior exemptions, and Sec 234B/234C interest.",
+    "description": "Advance Tax guide for FY 2026-27: Section 208 \u20b910,000 threshold, quarterly due dates (15/45/75/100%), senior exemptions, and Sec 234B/234C interest.",
     "tags": [
       "advance",
       "tax",
@@ -98,17 +98,6 @@
     "description": "Browse 130+ plain-English Indian personal finance guides and calculators covering SIP math, mutual funds, FY 2026-27 tax slabs, PPF, EPF, and home loans.",
     "tags": [
       "blog"
-    ]
-  },
-  {
-    "title": "50-30-20 Budget Planner India: Monthly Salary Split Tool",
-    "h1": "50-30-20 Budget Planner",
-    "url": "/budget-planner",
-    "category": "Guide",
-    "description": "Free 50/30/20 budget planner India to split monthly take-home salary into essential needs, lifestyle wants, and SIP savings with worked rupee examples.",
-    "tags": [
-      "budget",
-      "planner"
     ]
   },
   {
@@ -229,17 +218,6 @@
     ]
   },
   {
-    "title": "Cumulative FD Calculator India: Maturity & Monthly Interest",
-    "h1": "Cumulative FD Calculator India: Maturity, Monthly Interest & Payouts",
-    "url": "/cumulative-fd-calculator",
-    "category": "FD & Banking Maths",
-    "description": "Calculate cumulative bank FD maturity with quarterly compounding in India, monthly vs quarterly payouts, senior rates, and a ₹50K–₹1 Crore deposit table.",
-    "tags": [
-      "cumulative",
-      "calculator"
-    ]
-  },
-  {
     "title": "Direct vs Regular Mutual Funds India: Expense Ratio Math",
     "h1": "Direct vs Regular Mutual Funds: The Hidden Cost That reduces Compounding in India",
     "url": "/direct-vs-regular-mutual-funds",
@@ -299,17 +277,6 @@
     ]
   },
   {
-    "title": "Loan EMI Calculator India: Home, Car & Prepayment Math",
-    "h1": "Loan EMI & Prepayment Calculator",
-    "url": "/emi-calculator",
-    "category": "Calculator",
-    "description": "Free loan EMI calculator India for home, car, and personal loans. Check monthly EMI, full amortization schedules, and part-prepayment interest savings.",
-    "tags": [
-      "emi",
-      "calculator"
-    ]
-  },
-  {
     "title": "EPF Calculator India (8.25%): PF Corpus & EPS Split Tool",
     "h1": "EPF Calculator (Employee Provident Fund)",
     "url": "/epf-calculator",
@@ -325,7 +292,7 @@
     "h1": "EPF Withdrawal Rules 2026: The 25% Minimum Balance Rule & 3 New Categories",
     "url": "/epf-withdrawal-rules-25-percent-minimum-balance",
     "category": "Retirement & Pension",
-    "description": "EPF withdrawal rules in India explained: the 25% minimum balance rule, consolidated advance categories, unemployment claims, and ₹5 Lakh auto-settlement.",
+    "description": "EPF withdrawal rules in India explained: the 25% minimum balance rule, consolidated advance categories, unemployment claims, and \u20b95 Lakh auto-settlement.",
     "tags": [
       "epf",
       "withdrawal",
@@ -336,21 +303,11 @@
     ]
   },
   {
-    "title": "FD Calculator India: Bank Fixed Deposit Interest & Maturity",
-    "h1": "Fixed Deposit (FD) Calculator",
-    "url": "/fd-calculator",
-    "category": "Calculator",
-    "description": "Free FD calculator India to compute Fixed Deposit maturity and quarterly interest for general and senior citizens, with FY 2026-27 Sec 194A TDS rules.",
-    "tags": [
-      "calculator"
-    ]
-  },
-  {
     "title": "FD vs Mutual Funds India (FY 2026-27): Post-Tax Math",
     "h1": "FD vs Mutual Funds in India: Returns, Tax Rules (FY 2026-27) & When to Pick Each",
     "url": "/fd-vs-mutual-funds-india",
     "category": "Fixed Income & Mutual Funds",
-    "description": "Compare Bank FDs vs Equity, Debt (Section 50AA), and Arbitrage Mutual Funds in India: FY 2026-27 TDS rules, ₹5L DICGC cover, liquidity, and 15-year math.",
+    "description": "Compare Bank FDs vs Equity, Debt (Section 50AA), and Arbitrage Mutual Funds in India: FY 2026-27 TDS rules, \u20b95L DICGC cover, liquidity, and 15-year math.",
     "tags": [
       "mutual",
       "funds",
@@ -362,7 +319,7 @@
     "h1": "Freelancer & Gig Worker Tax Guide in India: Advance Tax, Section 44ADA & GST",
     "url": "/freelancer-tax-guide-india",
     "category": "Tax & Financial Planning",
-    "description": "Freelancer tax guide India: Section 44ADA 50% presumptive tax on ₹75L receipts, March 15 advance tax rule, ITR-4 filing, and zero-rated GST LUT exports.",
+    "description": "Freelancer tax guide India: Section 44ADA 50% presumptive tax on \u20b975L receipts, March 15 advance tax rule, ITR-4 filing, and zero-rated GST LUT exports.",
     "tags": [
       "freelancer",
       "tax",
@@ -371,11 +328,11 @@
     ]
   },
   {
-    "title": "Gift Tax Rules India: Section 56(2)(x) & ₹50k Limit",
+    "title": "Gift Tax Rules India: Section 56(2)(x) & \u20b950k Limit",
     "h1": "Gift Tax Rules in India: Section 56(2)(x) Exemptions & Limits",
     "url": "/gift-tax-rules-india-section-56-guide",
     "category": "Tax & Financial Planning",
-    "description": "Statutory guide to Gift Tax rules under Section 56(2)(x) in India: ₹50,000 non-relative cap, exempt relatives list, wedding gifts, and clubbing rules.",
+    "description": "Statutory guide to Gift Tax rules under Section 56(2)(x) in India: \u20b950,000 non-relative cap, exempt relatives list, wedding gifts, and clubbing rules.",
     "tags": [
       "gift",
       "tax",
@@ -383,16 +340,6 @@
       "india",
       "section",
       "guide"
-    ]
-  },
-  {
-    "title": "Goal Planner Calculator India: Monthly SIP for Target Corpus",
-    "h1": "Goal-Based SIP Planner",
-    "url": "/goal",
-    "category": "Calculator",
-    "description": "Free goal planner calculator India to find the exact monthly SIP needed for retirement, child education, or a home, with inflation-adjusted rupee formulas.",
-    "tags": [
-      "goal"
     ]
   },
   {
@@ -496,7 +443,7 @@
     "h1": "Income Tax Slabs, Regimes & Planning Hub (FY 2026-27)",
     "url": "/guides/tax-planning",
     "category": "Topic Reference Hub",
-    "description": "FY 2026-27 Indian income tax calculators & guides: Old vs New Regime breakevens, Sec 87A ₹12.75L rebate, Sec 80C, HRA, capital gains, and ITR filing.",
+    "description": "FY 2026-27 Indian income tax calculators & guides: Old vs New Regime breakevens, Sec 87A \u20b912.75L rebate, Sec 80C, HRA, capital gains, and ITR filing.",
     "tags": [
       "guides/tax",
       "planning"
@@ -507,7 +454,7 @@
     "h1": "Health Insurance & Section 80D Deductions: Complete Tax Guide for India",
     "url": "/health-insurance-80d-tax-deduction-guide",
     "category": "Tax & Financial Planning",
-    "description": "Complete Section 80D health insurance tax deduction guide for India FY 2026-27: ₹25,000 self limit, ₹50,000 senior parents cap, and preventive check-ups.",
+    "description": "Complete Section 80D health insurance tax deduction guide for India FY 2026-27: \u20b925,000 self limit, \u20b950,000 senior parents cap, and preventive check-ups.",
     "tags": [
       "health",
       "insurance",
@@ -537,7 +484,7 @@
     "h1": "How to Apply for an IPO in India via UPI: Step-by-Step Guide, Allotment & Tax",
     "url": "/how-to-apply-ipo-india-upi-asba-guide",
     "category": "Primary Market & IPOs",
-    "description": "Step-by-step guide on how to apply for an IPO in India using UPI and bank ASBA: lot size math, ₹5 Lakh UPI limit, mandate approval, and T+3 listing rules.",
+    "description": "Step-by-step guide on how to apply for an IPO in India using UPI and bank ASBA: lot size math, \u20b95 Lakh UPI limit, mandate approval, and T+3 listing rules.",
     "tags": [
       "how",
       "apply",
@@ -553,7 +500,7 @@
     "h1": "How to File ITR-1 Online in India: Step-by-Step for Salaried Investors",
     "url": "/how-to-file-itr-1-online-salaried-guide",
     "category": "Tax & Financial Planning",
-    "description": "Step-by-step guide to filing ITR-1 (Sahaj) online: eligibility up to ₹50L income, Form 16 vs AIS & 26AS checks, e-verification, and defect notice traps.",
+    "description": "Step-by-step guide to filing ITR-1 (Sahaj) online: eligibility up to \u20b950L income, Form 16 vs AIS & 26AS checks, e-verification, and defect notice traps.",
     "tags": [
       "how",
       "file",
@@ -662,18 +609,6 @@
     ]
   },
   {
-    "title": "Income Tax Calculator India FY 2026-27: Old vs New Regime",
-    "h1": "Income Tax Calculator (Old vs New Regime)",
-    "url": "/income-tax-calculator",
-    "category": "Calculator",
-    "description": "Free income tax calculator India for FY 2026-27: compare Old vs New Regime with ₹75k Standard Deduction, ₹12.75L Sec 87A rebate, and marginal relief.",
-    "tags": [
-      "income",
-      "tax",
-      "calculator"
-    ]
-  },
-  {
     "title": "SIP Calculator India: Mutual Fund Returns & Growth Table",
     "h1": "SIP Calculator (Systematic Investment Plan)",
     "url": "/",
@@ -699,7 +634,7 @@
     "h1": "Life Insurance Tax Benefits in India: Section 80C, 10(10D) & ULIP Rules After Budget 2021",
     "url": "/life-insurance-tax-deduction-india-guide",
     "category": "Tax & Financial Planning",
-    "description": "Life insurance tax rules in India: Section 80C limits, Section 10(10D) maturity exemption rules, ₹5L non-ULIP cap, and ₹2.5L ULIP tax threshold.",
+    "description": "Life insurance tax rules in India: Section 80C limits, Section 10(10D) maturity exemption rules, \u20b95L non-ULIP cap, and \u20b92.5L ULIP tax threshold.",
     "tags": [
       "life",
       "insurance",
@@ -707,16 +642,6 @@
       "deduction",
       "india",
       "guide"
-    ]
-  },
-  {
-    "title": "Lumpsum Calculator India: Mutual Fund One-Time Returns",
-    "h1": "Lumpsum Investment Calculator",
-    "url": "/lumpsum",
-    "category": "Calculator",
-    "description": "Free lumpsum calculator India to project one-time mutual fund compounding returns, total gain, year-by-year growth tables, and equity LTCG tax impact.",
-    "tags": [
-      "lumpsum"
     ]
   },
   {
@@ -751,7 +676,7 @@
     "h1": "Mutual Fund Taxation in India 2026: LTCG, STCG & Debt Fund Rules Explained",
     "url": "/mutual-fund-taxation-india-complete-guide",
     "category": "Tax & Financial Planning",
-    "description": "Complete mutual fund taxation guide in India for FY 2026-27: 12.5% equity LTCG above ₹1.25 Lakh, 20% STCG, post-2023 debt slab tax, and FIFO math.",
+    "description": "Complete mutual fund taxation guide in India for FY 2026-27: 12.5% equity LTCG above \u20b91.25 Lakh, 20% STCG, post-2023 debt slab tax, and FIFO math.",
     "tags": [
       "mutual",
       "fund",
@@ -817,7 +742,7 @@
     "h1": "Old vs New Tax Regime in India (FY 2026-27): Complete Comparison Guide",
     "url": "/old-vs-new-tax-regime",
     "category": "Tax & Financial Planning",
-    "description": "Compare Old vs New Tax Regime in India for FY 2026-27 (AY 2027-28): slab rates, ₹75,000 Standard Deduction, Section 87A rebate, and exact break-even math.",
+    "description": "Compare Old vs New Tax Regime in India for FY 2026-27 (AY 2027-28): slab rates, \u20b975,000 Standard Deduction, Section 87A rebate, and exact break-even math.",
     "tags": [
       "old",
       "new",
@@ -851,17 +776,6 @@
       "deposit",
       "potd",
       "guide"
-    ]
-  },
-  {
-    "title": "PPF Calculator India (7.1%): 15-Year Maturity & Tax Schedule",
-    "h1": "Public Provident Fund (PPF) Calculator",
-    "url": "/ppf-calculator",
-    "category": "Calculator",
-    "description": "Free PPF calculator India at 7.1% interest. Compute Public Provident Fund maturity value, 5th-of-the-month interest rules, and 15-to-30-year EEE schedules.",
-    "tags": [
-      "ppf",
-      "calculator"
     ]
   },
   {
@@ -907,7 +821,7 @@
     "h1": "RBI Repo Rate Hike (Oct 2026): How Much Will Your Home Loan EMI Increase?",
     "url": "/repo-rate-hike-home-loan-emi-impact-india",
     "category": "Loans & Real Estate",
-    "description": "How RBI repo rate changes (5.50% Oct 2026) alter floating home loan EMIs and tenures, with worked +50 bps interest cost math on a ₹50L loan.",
+    "description": "How RBI repo rate changes (5.50% Oct 2026) alter floating home loan EMIs and tenures, with worked +50 bps interest cost math on a \u20b950L loan.",
     "tags": [
       "repo",
       "rate",
@@ -932,23 +846,11 @@
     ]
   },
   {
-    "title": "Salary Hike Calculator India: New CTC & In-Hand Gain",
-    "h1": "Salary Hike Calculator India: Hike %, New CTC & Real In-Hand Gain",
-    "url": "/salary-hike-calculator",
-    "category": "Calculator",
-    "description": "Free salary hike calculator India: compute increment percentage, revised CTC, and estimated monthly in-hand increase after tax, EPF, and inflation.",
-    "tags": [
-      "salary",
-      "hike",
-      "calculator"
-    ]
-  },
-  {
     "title": "SCSS vs Senior Citizen FD India: 8.2% Rate & Tax Math",
     "h1": "Senior Citizen Savings Scheme (SCSS) vs Bank FD: 8.2% Rate, Tax Rules & Strategy",
     "url": "/scss-vs-fixed-deposit",
     "category": "Fixed Income & FDs",
-    "description": "Compare Senior Citizen Savings Scheme (SCSS @ 8.2%) vs Senior Citizen Bank FDs: quarterly interest math, ₹1L Section 194A TDS ceiling, and DICGC safety.",
+    "description": "Compare Senior Citizen Savings Scheme (SCSS @ 8.2%) vs Senior Citizen Bank FDs: quarterly interest math, \u20b91L Section 194A TDS ceiling, and DICGC safety.",
     "tags": [
       "scss",
       "fixed",
@@ -960,7 +862,7 @@
     "h1": "Section 54F Capital Gains Exemption Guide: Invest Sale Proceeds to Save Tax",
     "url": "/section-54f-capital-gains-tax-exemption-guide",
     "category": "Tax & Financial Planning",
-    "description": "Section 54F capital gains exemption: reinvest net sale proceeds from shares, gold, or land into residential property with proportional ₹10 Crore limit.",
+    "description": "Section 54F capital gains exemption: reinvest net sale proceeds from shares, gold, or land into residential property with proportional \u20b910 Crore limit.",
     "tags": [
       "section",
       "54f",
@@ -976,24 +878,13 @@
     "h1": "Section 80CCD(2) Corporate NPS Guide: 14% Deduction Limit, New Tax Regime & CTC Restructuring",
     "url": "/section-80ccd2-corporate-nps-guide",
     "category": "Tax & Financial Planning",
-    "description": "Section 80CCD(2) Corporate NPS guide: 14% employer contribution deduction in the New Tax Regime, ₹7.5L Section 17(2)(vii) cap, and payslip tax savings.",
+    "description": "Section 80CCD(2) Corporate NPS guide: 14% employer contribution deduction in the New Tax Regime, \u20b97.5L Section 17(2)(vii) cap, and payslip tax savings.",
     "tags": [
       "section",
       "80ccd2",
       "corporate",
       "nps",
       "guide"
-    ]
-  },
-  {
-    "title": "SGB Calculator India — 2.5% Coupon, Return & Tax Tool",
-    "h1": "SGB Calculator: Sovereign Gold Bond Return, Coupon & Tax Tool",
-    "url": "/sgb-calculator",
-    "category": "Gold & Sovereign Gold Bonds",
-    "description": "Calculate Sovereign Gold Bond returns in India: 2.5% annual interest, gold price appreciation, pre-maturity vs 8-year tax rules, and Gold ETF comparison.",
-    "tags": [
-      "sgb",
-      "calculator"
     ]
   },
   {
@@ -1006,16 +897,6 @@
       "simple",
       "interest",
       "calculator"
-    ]
-  },
-  {
-    "title": "Step-Up SIP Calculator India: Annual Top-Up Mutual Fund Math",
-    "h1": "Step-Up SIP Calculator (Top-Up SIP)",
-    "url": "/step-up",
-    "category": "Calculator",
-    "description": "Free Step-Up SIP calculator India to estimate mutual fund wealth growth when you raise your monthly SIP by 5% to 20% every year alongside salary hikes.",
-    "tags": [
-      "step"
     ]
   },
   {
@@ -1034,7 +915,7 @@
   },
   {
     "title": "Sukanya Samriddhi Yojana (SSY): 8.2% Rate & 21-Yr Rules",
-    "h1": "Sukanya Samriddhi Yojana (SSY) Guide 2026: 8.2% Interest, Rules & ₹70L+ Math",
+    "h1": "Sukanya Samriddhi Yojana (SSY) Guide 2026: 8.2% Interest, Rules & \u20b970L+ Math",
     "url": "/sukanya-samriddhi-yojana-ssy-guide",
     "category": "Goal Planning & Wealth",
     "description": "Sukanya Samriddhi Yojana (SSY) guide: 8.20% sovereign rate, 15-year deposit rule, 21-year maturity math, Section 10(11A) EEE tax status, and withdrawals.",
@@ -1044,17 +925,6 @@
       "yojana",
       "ssy",
       "guide"
-    ]
-  },
-  {
-    "title": "SWP Calculator India: Monthly Withdrawal & Corpus Longevity",
-    "h1": "Systematic Withdrawal Plan (SWP) Calculator",
-    "url": "/swp-calculator",
-    "category": "Calculator",
-    "description": "Free SWP calculator India to simulate monthly mutual fund withdrawals, total cash flow received, remaining portfolio balance, and FIFO capital gains tax.",
-    "tags": [
-      "swp",
-      "calculator"
     ]
   },
   {
@@ -1094,11 +964,11 @@
     ]
   },
   {
-    "title": "ULIPs vs Mutual Funds India: Charges, ₹2.5L Tax & Returns",
+    "title": "ULIPs vs Mutual Funds India: Charges, \u20b92.5L Tax & Returns",
     "h1": "ULIPs vs Mutual Funds: The Real Cost of Mixing Insurance with Investment",
     "url": "/ulips-vs-mutual-funds-india",
     "category": "Guide",
-    "description": "ULIPs vs Mutual Funds India: compare mortality and allocation charges, 5-year lock-in, ₹2.5 Lakh Section 10(10D) tax rule, and 15-year compounding.",
+    "description": "ULIPs vs Mutual Funds India: compare mortality and allocation charges, 5-year lock-in, \u20b92.5 Lakh Section 10(10D) tax rule, and 15-year compounding.",
     "tags": [
       "ulips",
       "mutual",
@@ -1139,7 +1009,7 @@
     "h1": "What Happens If You Miss a SIP Payment in India? Bank Charges & Cancellation Rules",
     "url": "/what-happens-if-you-miss-sip-payment",
     "category": "SIP Investing",
-    "description": "Missed a mutual fund SIP debit? See why AMCs charge ₹0 penalty, bank NACH bounce fees (SBI, HDFC, ICICI), the 3-miss cancel rule, and SIP pauses.",
+    "description": "Missed a mutual fund SIP debit? See why AMCs charge \u20b90 penalty, bank NACH bounce fees (SBI, HDFC, ICICI), the 3-miss cancel rule, and SIP pauses.",
     "tags": [
       "what",
       "happens",
@@ -1182,7 +1052,7 @@
     "h1": "Senior Citizen Savings Scheme (SCSS) Calculator",
     "url": "/scss-calculator",
     "category": "Fixed Income & Small Savings",
-    "description": "Calculate quarterly SCSS payouts at 8.2% p.a., 5+3 year extension interest, and ₹1L TDS check.",
+    "description": "Calculate quarterly SCSS payouts at 8.2% p.a., 5+3 year extension interest, and \u20b91L TDS check.",
     "tags": [
       "scss",
       "senior citizen",
@@ -1201,7 +1071,7 @@
     "title": "Dividend Income Tax India: Slab Rates, 10% TDS & Form 15G",
     "url": "/dividend-income-tax-india-guide",
     "category": "Guide",
-    "description": "Learn how dividend income from Indian stocks and mutual funds is taxed at slab rates, 10% TDS above ₹10,000 (FY 2025-26+), Form 15G/15H, and ITR rules."
+    "description": "Learn how dividend income from Indian stocks and mutual funds is taxed at slab rates, 10% TDS above \u20b910,000 (FY 2025-26+), Form 15G/15H, and ITR rules."
   },
   {
     "title": "What Is a Flexi Cap Fund in India? Beginner Guide (2026)",
@@ -1213,13 +1083,13 @@
     "title": "Post Office MIS (POMIS): 7.4% Rate, Limits & Rules",
     "url": "/post-office-monthly-income-scheme-pomis-guide",
     "category": "Guide",
-    "description": "Post Office Monthly Income Scheme (POMIS): 7.40% annual interest paid monthly, ₹9L single and ₹15L joint caps, 5-year maturity, and tax rules."
+    "description": "Post Office Monthly Income Scheme (POMIS): 7.40% annual interest paid monthly, \u20b99L single and \u20b915L joint caps, 5-year maturity, and tax rules."
   },
   {
-    "title": "How to Build ₹1 Crore on a ₹30,000 Salary in India",
+    "title": "How to Build \u20b91 Crore on a \u20b930,000 Salary in India",
     "url": "/how-to-build-1-crore-corpus-30000-salary-india",
     "category": "Guide",
-    "description": "Realistic rupee math to reach ₹1 Crore starting from a ₹30,000 monthly salary using a 10% step-up SIP, EPF, and expense discipline."
+    "description": "Realistic rupee math to reach \u20b91 Crore starting from a \u20b930,000 monthly salary using a 10% step-up SIP, EPF, and expense discipline."
   },
   {
     "title": "SIP Pause vs SIP Stop India: Mandate, Units & Penalty Guide",
@@ -1228,10 +1098,10 @@
     "description": "Compare SIP Pause vs SIP Stop in India: learn what happens to accumulated mutual fund units, bank NACH mandates, compounding, and bounce fee prevention."
   },
   {
-    "title": "Section 54EC Capital Gains Bonds: ₹50L Cap & 5-Yr Rules",
+    "title": "Section 54EC Capital Gains Bonds: \u20b950L Cap & 5-Yr Rules",
     "url": "/section-54ec-capital-gains-bonds-guide",
     "category": "Guide",
-    "description": "Section 54EC Capital Gains Bonds guide: save property LTCG tax within 6 months, ₹50 Lakh annual cap, 5.25% interest, 5-year lock-in, and eligible bonds."
+    "description": "Section 54EC Capital Gains Bonds guide: save property LTCG tax within 6 months, \u20b950 Lakh annual cap, 5.25% interest, 5-year lock-in, and eligible bonds."
   },
   {
     "title": "Car Loan EMI Calculator & Guide India (2026 Interest Math)",
@@ -1255,7 +1125,7 @@
     "title": "Section 80G Donations Tax Deduction: 50%/100% & Form 10BE",
     "url": "/section-80g-donations-tax-deduction-guide",
     "category": "Guide",
-    "description": "Section 80G charity tax deduction guide: 100% vs 50% deduction tiers, 10% Adjusted GTI cap, ₹2,000 cash limit, and Form 10BE certificate rules."
+    "description": "Section 80G charity tax deduction guide: 100% vs 50% deduction tiers, 10% Adjusted GTI cap, \u20b92,000 cash limit, and Form 10BE certificate rules."
   },
   {
     "title": "RBI Floating Rate Savings Bonds: 8.05% Rate & Tax Rules",
@@ -1267,13 +1137,13 @@
     "title": "Kisan Vikas Patra (KVP): 7.5% Rate & Doubling Rules",
     "url": "/kisan-vikas-patra-kvp-guide",
     "category": "Guide",
-    "description": "Complete Kisan Vikas Patra (KVP) guide: 7.5% interest rate, 115-month statutory doubling schedule (₹1L to ₹2L), zero upper investment limit, and tax rules."
+    "description": "Complete Kisan Vikas Patra (KVP) guide: 7.5% interest rate, 115-month statutory doubling schedule (\u20b91L to \u20b92L), zero upper investment limit, and tax rules."
   },
   {
     "title": "Income Tax Slabs India FY 2026-27: New vs Old Regime",
     "url": "/income-tax-slabs-india-2026",
     "category": "Guide",
-    "description": "FY 2026-27 Indian income tax slabs: Section 115BAC New Regime rates (0% to 30%), ₹75,000 standard deduction, Section 87A rebate, and Old Regime comparison."
+    "description": "FY 2026-27 Indian income tax slabs: Section 115BAC New Regime rates (0% to 30%), \u20b975,000 standard deduction, Section 87A rebate, and Old Regime comparison."
   },
   {
     "title": "Diwali Muhurat Trading 2026 India: Timings & Rules",
@@ -1282,10 +1152,10 @@
     "description": "Diwali Muhurat Trading 2026 guide: NSE and BSE 1-hour session structure, BSE 1957 history, Samvat calendar meaning, and risk rules."
   },
   {
-    "title": "PMJJBY & PMSBY Jan Suraksha Schemes: ₹436 & ₹20 Cover Guide",
+    "title": "PMJJBY & PMSBY Jan Suraksha Schemes: \u20b9436 & \u20b920 Cover Guide",
     "url": "/pmjjby-pmsby-jan-suraksha-scheme-guide",
     "category": "Guide",
-    "description": "Guide to PMJJBY (₹436/year life cover) and PMSBY (₹20/year accidental cover) Jan Suraksha schemes in India: eligibility, auto-debit dates, and claims."
+    "description": "Guide to PMJJBY (\u20b9436/year life cover) and PMSBY (\u20b920/year accidental cover) Jan Suraksha schemes in India: eligibility, auto-debit dates, and claims."
   },
   {
     "title": "REITs and InvITs India: Yield, Lot Size & Tax Rules",
@@ -1315,7 +1185,7 @@
     "title": "What Is NAV in Mutual Funds India? Why Low NAV Is a Myth",
     "url": "/what-is-nav-in-mutual-funds",
     "category": "Guide",
-    "description": "Learn what NAV means in Indian mutual funds, how daily Net Asset Value is calculated after expenses, and why a ₹10 NFO is not cheaper than a ₹100 NAV."
+    "description": "Learn what NAV means in Indian mutual funds, how daily Net Asset Value is calculated after expenses, and why a \u20b910 NFO is not cheaper than a \u20b9100 NAV."
   },
   {
     "title": "Income-tax Act 2025: Old vs New Section Mapping Guide India",
@@ -1324,10 +1194,10 @@
     "description": "Guide to the Income-tax Act, 2025 in India: official old vs new section mapping (80C, 87A, 115BAC), Tax Year vs AY changes, and what stays unchanged."
   },
   {
-    "title": "Section 80GG Rent Deduction: ₹60,000 Rule & Form 10BA",
+    "title": "Section 80GG Rent Deduction: \u20b960,000 Rule & Form 10BA",
     "url": "/section-80gg-rent-deduction-without-hra-guide",
     "category": "Guide",
-    "description": "Claim house rent tax deduction without HRA under Section 80GG: ₹5,000/month cap, 3-tier formula, Form 10BA e-filing, and Old Regime rules."
+    "description": "Claim house rent tax deduction without HRA under Section 80GG: \u20b95,000/month cap, 3-tier formula, Form 10BA e-filing, and Old Regime rules."
   },
   {
     "title": "ITR-U Updated Return India: Sec 139(8A) Tax & Rules",
@@ -1339,13 +1209,13 @@
     "title": "TCS on LRS India: Sec 206C(1G) Rates & Thresholds",
     "url": "/tcs-on-lrs-overseas-remittance-guide",
     "category": "Guide",
-    "description": "Guide to TCS on LRS overseas remittances under Section 206C(1G) in India: ₹10 Lakh threshold, 20% general vs 5% education/medical rates, and ITR refund."
+    "description": "Guide to TCS on LRS overseas remittances under Section 206C(1G) in India: \u20b910 Lakh threshold, 20% general vs 5% education/medical rates, and ITR refund."
   },
   {
-    "title": "Leave Encashment Tax Exemption: Sec 10(10AA) ₹25L Cap",
+    "title": "Leave Encashment Tax Exemption: Sec 10(10AA) \u20b925L Cap",
     "url": "/leave-encashment-tax-exemption-guide",
     "category": "Guide",
-    "description": "Leave Encashment tax exemption u/s 10(10AA): ₹25 Lakh private-employee retirement cap, 10-month average salary calculation, and in-service taxability."
+    "description": "Leave Encashment tax exemption u/s 10(10AA): \u20b925 Lakh private-employee retirement cap, 10-month average salary calculation, and in-service taxability."
   },
   {
     "title": "Form 26AS vs AIS vs TIS India: How to Reconcile Before ITR",
