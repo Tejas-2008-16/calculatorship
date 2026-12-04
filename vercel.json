@@ -71,91 +71,6 @@
       "permanent": true
     },
     {
-      "source": "/goal",
-      "destination": "/?calc=goal#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/inflation-calculator",
-      "destination": "/?calc=inflation#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/nps-calculator",
-      "destination": "/?calc=nps#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/gst-calculator",
-      "destination": "/?calc=gst#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/gratuity-calculator",
-      "destination": "/?calc=gratuity#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/hra-calculator",
-      "destination": "/?calc=hra#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/simple-interest-calculator",
-      "destination": "/?calc=si#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/compound-interest-calculator",
-      "destination": "/?calc=ci#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/cagr-calculator",
-      "destination": "/?calc=cagr#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/swp-calculator",
-      "destination": "/?calc=swp#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/epf-calculator",
-      "destination": "/?calc=epf#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/ppf-calculator",
-      "destination": "/?calc=ppf#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/step-up",
-      "destination": "/?calc=stepup#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/income-tax-calculator",
-      "destination": "/?calc=tax#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/fd-calculator",
-      "destination": "/?calc=fd#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/emi-calculator",
-      "destination": "/?calc=emi#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/lumpsum",
-      "destination": "/?calc=lumpsum#home-calc-widget",
-      "permanent": true
-    },
-    {
       "source": "/sip",
       "destination": "/?calc=sip#home-calc-widget",
       "permanent": true
@@ -204,11 +119,6 @@
     {
       "source": "/retirement-planning",
       "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/author",
-      "destination": "/about",
       "permanent": true
     },
     {
