@@ -640,21 +640,53 @@ tr:last-child td { border-bottom: 0; }
 /* Consent Banner */
 .consent-banner {
   position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: var(--navy-dark);
-  color: #FFFFFF;
-  padding: 12px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  bottom: 16px;
+  left: 16px;
+  max-width: 380px;
+  width: calc(100% - 32px);
+  background: var(--surface, #ffffff);
+  color: var(--text, #0f172a);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius, 10px);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.14);
+  padding: 16px;
   z-index: 60;
+  font-family: inherit;
   font-size: 13px;
+  line-height: 1.45;
 }
 .consent-banner[hidden] { display: none; }
-.consent-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.consent-title { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+.consent-desc { margin: 0 0 12px; color: var(--muted, #475569); }
+.consent-desc a { color: inherit; text-decoration: underline; }
+.consent-prefs { display: grid; gap: 8px; margin-bottom: 12px; padding-top: 8px; border-top: 1px solid var(--border, #e2e8f0); }
+.consent-prefs[hidden] { display: none; }
+.consent-row { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; }
+.consent-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.consent-btn {
+  padding: 8px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid var(--border, #cbd5e1);
+  background: var(--bg, #f8fafc);
+  color: var(--text, #0f172a);
+  cursor: pointer;
+  text-align: center;
+}
+.consent-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  .consent-banner { background: #1e293b; color: #f8fafc; border-color: #334155; }
+  .consent-desc { color: #cbd5e1; }
+  .consent-btn { background: #0f172a; color: #f8fafc; border-color: #475569; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .consent-banner, .consent-btn { transition: none; }
+}
+@media (max-width: 600px) {
+  .consent-banner { left: 0; right: 0; bottom: 0; max-width: none; width: 100%; border-radius: 12px 12px 0 0; }
+  .consent-actions { grid-template-columns: 1fr; }
+}
 
 /* Responsive */
 @media (max-width: 1024px) {
