@@ -53,71 +53,115 @@
   }
 
   // 3. Google Consent Mode v2 Banner
-  document.querySelectorAll('#cookie-banner').forEach(function (el) { el.remove(); });
-  var allBanners = document.querySelectorAll('#consent-banner');
-  for (var bi = 1; bi < allBanners.length; bi++) { allBanners[bi].remove(); }
-  var banner = allBanners[0] || null;
-  if (!banner) {
-    banner = document.createElement('div');
-    banner.id = 'consent-banner';
-    banner.className = 'consent-banner';
-    banner.hidden = true;
-    document.body.appendChild(banner);
-  }
+  var CONSENT_KEY = 'calc_consent_v2';
+  var CONSENT_VER = 1;
+  var TWELVE_MONTHS = 365 * 24 * 60 * 60 * 1000;
+
+  document.querySelectorAll('#cookie-banner, #consent-banner').forEach(function (el) { el.remove(); });
+
+  var banner = document.createElement('div');
+  banner.id = 'consent-banner';
+  banner.className = 'consent-banner';
+  banner.setAttribute('role', 'dialog');
+  banner.setAttribute('aria-labelledby', 'consent-title');
+  banner.hidden = true;
+  banner.innerHTML =
+    '<h2 class="consent-title" id="consent-title">Your privacy choices</h2>' +
+    '<p class="consent-desc">We use essential cookies to keep this site working, and optional cookies for analytics and ads. Read our <a href="/privacy">Privacy Policy</a>.</p>' +
+    '<div class="consent-prefs" id="consent-prefs" hidden>' +
+      '<label class="consent-row"><input type="checkbox" checked disabled><span><strong>Essential</strong> — Required for core site features and saving your privacy choice.</span></label>' +
+      '<label class="consent-row"><input type="checkbox" id="consent-analytics"><span><strong>Analytics</strong> — Helps us understand which calculators and guides are most useful.</span></label>' +
+      '<label class="consent-row"><input type="checkbox" id="consent-ads"><span><strong>Advertising</strong> — Allows AdSense to show relevant ads instead of non-personalised ads.</span></label>' +
+    '</div>' +
+    '<div class="consent-actions">' +
+      '<button type="button" class="consent-btn" id="consent-accept">Accept all</button>' +
+      '<button type="button" class="consent-btn" id="consent-reject">Reject non-essential</button>' +
+      '<button type="button" class="consent-btn" id="consent-customize" aria-expanded="false">Customize</button>' +
+    '</div>';
+  document.body.appendChild(banner);
+
   var acceptBtn = document.getElementById('consent-accept');
-  var declineBtn = document.getElementById('consent-decline');
-  var storedConsent = null;
-  try { storedConsent = localStorage.getItem('calc_consent'); } catch (e) {}
+  var rejectBtn = document.getElementById('consent-reject');
+  var custBtn = document.getElementById('consent-customize');
+  var prefsBox = document.getElementById('consent-prefs');
+  var analyticsChk = document.getElementById('consent-analytics');
+  var adsChk = document.getElementById('consent-ads');
 
-    // Phase 4: Enhance consent-banner into compact dialog with Customize preferences
-  if (banner && !banner.querySelector('.v3-consent-head')) {
-    banner.innerHTML =
-      '<div class="v3-consent-head">Cookie &amp; Privacy Preferences</div>' +
-      '<p class="v3-consent-body">We use necessary cookies for core site functionality, and optional cookies for analytics and advertising. Read our <a href="/privacy">Privacy Policy</a> and <a href="/cookies">Cookie Policy</a>.</p>' +
-      '<div class="v3-consent-prefs" id="v3-consent-prefs">' +
-        '<div class="v3-pref-row"><span><strong>Necessary</strong> (Core site &amp; consent state)</span><span>Always active</span></div>' +
-        '<label class="v3-pref-row"><input type="checkbox" id="v3-pref-opt"> <span><strong>Analytics &amp; Advertising</strong> (Optional)</span></label>' +
-      '</div>' +
-      '<div class="consent-actions">' +
-        '<button type="button" id="consent-customize">Customize</button>' +
-        '<button type="button" id="consent-decline" class="btn btn-secondary btn-sm">Reject optional</button>' +
-        '<button type="button" id="consent-accept" class="btn btn-primary btn-sm">Accept all</button>' +
-      '</div>';
-    acceptBtn = document.getElementById('consent-accept');
-    declineBtn = document.getElementById('consent-decline');
-    var custBtn = document.getElementById('consent-customize');
-    var prefsBox = document.getElementById('v3-consent-prefs');
-    var optCheck = document.getElementById('v3-pref-opt');
-    if (custBtn && prefsBox) {
-      custBtn.addEventListener('click', function () {
-        var open = prefsBox.classList.toggle('is-open');
-        if (open && acceptBtn) {
-          acceptBtn.textContent = 'Save preferences';
-          acceptBtn.onclick = function () { setConsent(!!(optCheck && optCheck.checked)); };
-        }
-      });
-    }
+  function loadScriptOnce(src, attrs) {
+    if (document.querySelector('script[src="' + src + '"]')) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    if (attrs) Object.keys(attrs).forEach(function (k) { s.setAttribute(k, attrs[k]); });
+    document.head.appendChild(s);
   }
 
-  if (banner && !storedConsent) {
-    banner.removeAttribute('hidden');
-  }
-
-  function setConsent(granted) {
-    try { localStorage.setItem('calc_consent', granted ? 'granted' : 'denied'); } catch (e) {}
+  function applyConsent(analytics, ads) {
     if (typeof window.gtag === 'function') {
       window.gtag('consent', 'update', {
-        ad_storage: granted ? 'granted' : 'denied',
-        ad_user_data: granted ? 'granted' : 'denied',
-        ad_personalization: granted ? 'granted' : 'denied',
-        analytics_storage: granted ? 'granted' : 'denied'
+        analytics_storage: analytics ? 'granted' : 'denied',
+        ad_storage: ads ? 'granted' : 'denied',
+        ad_user_data: ads ? 'granted' : 'denied',
+        ad_personalization: ads ? 'granted' : 'denied'
       });
     }
-    if (banner) banner.setAttribute('hidden', '');
+    if (analytics) {
+      loadScriptOnce('https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP');
+    }
+    if (ads) {
+      loadScriptOnce('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798', { crossorigin: 'anonymous' });
+    } else {
+      window.adsbygoogle = window.adsbygoogle || [];
+      window.adsbygoogle.requestNonPersonalizedAds = 1;
+    }
   }
 
-  if (acceptBtn) acceptBtn.addEventListener('click', function () { setConsent(true); });
-  if (declineBtn) declineBtn.addEventListener('click', function () { setConsent(false); });
+  function saveConsent(analytics, ads) {
+    try {
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ v: CONSENT_VER, ts: Date.now(), analytics: !!analytics, ads: !!ads }));
+    } catch (e) {}
+    applyConsent(analytics, ads);
+    banner.hidden = true;
+  }
+
+  var saved = null;
+  try { saved = JSON.parse(localStorage.getItem(CONSENT_KEY) || 'null'); } catch (e) {}
+  if (saved && saved.v === CONSENT_VER && (Date.now() - saved.ts) < TWELVE_MONTHS) {
+    applyConsent(saved.analytics, saved.ads);
+  } else {
+    banner.hidden = false;
+  }
+
+  acceptBtn.addEventListener('click', function () {
+    if (!prefsBox.hidden) {
+      saveConsent(analyticsChk.checked, adsChk.checked);
+    } else {
+      saveConsent(true, true);
+    }
+  });
+  rejectBtn.addEventListener('click', function () { saveConsent(false, false); });
+  custBtn.addEventListener('click', function () {
+    var opening = prefsBox.hidden;
+    prefsBox.hidden = !opening;
+    custBtn.setAttribute('aria-expanded', String(opening));
+    acceptBtn.textContent = opening ? 'Save choices' : 'Accept all';
+  });
+  banner.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !prefsBox.hidden) {
+      prefsBox.hidden = true;
+      custBtn.setAttribute('aria-expanded', 'false');
+      acceptBtn.textContent = 'Accept all';
+      custBtn.focus();
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('[data-cookie-settings]')) {
+      e.preventDefault();
+      banner.hidden = false;
+      acceptBtn.focus();
+    }
+  });
 
   // 4. Blog category filter chips
   var filterBar = document.getElementById('blog-filter-bar') || document.querySelector('.filter-bar');
