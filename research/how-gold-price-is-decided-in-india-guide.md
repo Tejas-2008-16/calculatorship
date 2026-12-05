@@ -9,7 +9,7 @@ Checked on: 2026-12-05
 | BIS hallmark components | BIS logo, purity grade, 6-digit HUID | https://www.bis.gov.in/ | 2026-12-05 |
 | GST on gold | 3% on gold value | https://www.cbic.gov.in/ | 2026-12-05 |
 | GST on making charges | 5% on making charges | https://www.cbic.gov.in/ | 2026-12-05 |
-| Customs duty & AIDC | Notified by CBIC on gold imports | https://www.cbic.gov.in/ | 2026-12-05 |
+| Customs duty & AIDC | Notified by CBIC on gold imports | https://www.finmin.gov.in/ | 2026-12-05 |
 | USD-INR exchange rate | Published daily by RBI/FBIL | https://www.rbi.org.in/ | 2026-12-05 |
 | International benchmark | London Bullion / COMEX USD per troy ounce | https://www.rbi.org.in/ | 2026-12-05 |
 | Troy ounce conversion | 1 troy ounce = 31.1035 grams | https://www.bis.gov.in/ | 2026-12-05 |
