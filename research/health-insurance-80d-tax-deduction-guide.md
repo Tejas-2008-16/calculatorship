@@ -12,7 +12,7 @@ Checked on: 2026-12-05
 | Preventive health check-up | Up to Rs 5,000 within overall limit | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | Cash payment rule | Allowed only for preventive check-up, not premiums | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | Uninsured senior medical exp | Up to Rs 50,000 if no health policy | https://www.incometaxindia.gov.in/ | 2026-12-05 |
-| New Tax Regime | Section 80D NOT available under 115BAC | https://www.incometax.gov.in/ | 2026-12-05 |
+| New Tax Regime | Section 80D NOT available under 115BAC | https://www.finmin.gov.in/ | 2026-12-05 |
 | Salaried vs Self-employed | Same 80D limits; salaried submit proof to employer | https://www.incometax.gov.in/ | 2026-12-05 |
 | Multi-year policy rule | Proportionate deduction over policy years | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | IRDAI regulation | Health policies regulated by IRDAI | https://www.irdai.gov.in/ | 2026-12-05 |
