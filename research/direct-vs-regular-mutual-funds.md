@@ -10,7 +10,7 @@ Checked on: 2026-12-05
 | SEBI TER regulation | Regulation 52 of SEBI (Mutual Funds) Regulations | https://www.sebi.gov.in/ | 2026-12-05 |
 | Direct plan NAV | Higher NAV due to lower daily expense deduction | https://www.amfiindia.com/ | 2026-12-05 |
 | How to identify in CAS | Look for 'Direct' vs 'Regular' in scheme name | https://www.amfiindia.com/ | 2026-12-05 |
-| Switching Regular to Direct | Treated as redemption + purchase (triggers tax) | https://www.incometaxindia.gov.in/ | 2026-12-05 |
+| Switching Regular to Direct | Treated as redemption + purchase (triggers tax) | https://www.incometax.gov.in/ | 2026-12-05 |
 | Exit load on switch | Applies if within scheme exit-load period | https://www.sebi.gov.in/ | 2026-12-05 |
 | Stamp duty on purchase | 0.005% on mutual fund purchases | https://www.amfiindia.com/ | 2026-12-05 |
 | Equity LTCG tax | 12.5% above Rs 1.25 lakh/FY | https://www.incometaxindia.gov.in/ | 2026-12-05 |
