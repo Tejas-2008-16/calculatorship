@@ -15,7 +15,7 @@ Checked on: 2026-12-05
 | Equity LTCG (>12m) | 12.5% above Rs 1.25 lakh/FY | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | Debt fund tax (50AA) | Slab rate regardless of holding period | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | Riskometer | 6-level SEBI Riskometer (Low to Very High) | https://www.sebi.gov.in/ | 2026-12-05 |
-| Hybrid equity threshold | >=65% domestic equity for equity taxation | https://www.incometaxindia.gov.in/ | 2026-12-05 |
+| Hybrid equity threshold | >=65% domestic equity for equity taxation | https://www.incometax.gov.in/ | 2026-12-05 |
 
 ## Content Gaps
 1. AMFI 1-100 / 101-250 / 251+ definitions. 2. Risk profile comparison table. 3. Taxation across equity, hybrid, and debt categories.
