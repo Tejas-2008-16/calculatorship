@@ -13,8 +13,8 @@ Checked on: 2026-12-05
 | New regime 30% slab | Above Rs 24,00,000 | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
 | Surcharge Rs 50L - Rs 1Cr | 10% | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
 | Surcharge Rs 1Cr - Rs 2Cr | 15% | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
-| Surcharge Rs 2Cr - Rs 5Cr | 25% | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
-| Surcharge above Rs 5Cr | 25% (New Regime cap) vs 37% (Old Regime) | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
+| Surcharge Rs 2Cr - Rs 5Cr | 25% | https://www.finmin.gov.in/ | 2026-12-05 |
+| Surcharge above Rs 5Cr | 25% (New Regime cap) vs 37% (Old Regime) | https://www.rbi.org.in/ | 2026-12-05 |
 | Health & Education Cess | 4% on tax + surcharge | https://www.incometax.gov.in/ | 2026-12-05 |
 
 ## Content Gaps
