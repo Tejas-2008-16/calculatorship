@@ -6,8 +6,8 @@ Checked on: 2026-12-05
 | :--- | :--- | :--- | :--- |
 | Credit score range | 300 to 900 across 4 RBI-licensed bureaus | https://www.rbi.org.in/ | 2026-12-05 |
 | 4 licensed bureaus | CIBIL, Experian, Equifax, CRIF High Mark | https://www.rbi.org.in/ | 2026-12-05 |
-| Free annual report | 1 Free Full Credit Report (FFCR) per calendar year | https://www.rbi.org.in/ | 2026-12-05 |
-| 15-day update rule | Lenders must report data every 15 days | https://www.rbi.org.in/ | 2026-12-05 |
+| Free annual report | 1 Free Full Credit Report (FFCR) per calendar year | https://www.finmin.gov.in/ | 2026-12-05 |
+| 15-day update rule | Lenders must report data every 15 days | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | Good score threshold | 750+ generally considered strong by lenders | https://www.rbi.org.in/ | 2026-12-05 |
 | Payment history | Largest factor in score calculation | https://www.rbi.org.in/ | 2026-12-05 |
 | Credit utilization | Keeping below 30% of limit supports score | https://www.rbi.org.in/ | 2026-12-05 |
