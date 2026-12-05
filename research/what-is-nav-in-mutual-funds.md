@@ -13,8 +13,8 @@ Checked on: 2026-12-05
 | NFO face value | Typically Rs 10 per unit | https://www.amfiindia.com/ | 2026-12-05 |
 | Low NAV myth | Percentage return depends on portfolio, not NAV level | https://www.amfiindia.com/ | 2026-12-05 |
 | TER deduction | Daily expenses deducted before NAV is declared | https://www.sebi.gov.in/ | 2026-12-05 |
-| Direct vs Regular NAV | Direct plan has higher NAV due to lower TER | https://www.amfiindia.com/ | 2026-12-05 |
-| Valuation day | Business day on which NAV is calculated | https://www.sebi.gov.in/ | 2026-12-05 |
+| Direct vs Regular NAV | Direct plan has higher NAV due to lower TER | https://www.incometaxindia.gov.in/ | 2026-12-05 |
+| Valuation day | Business day on which NAV is calculated | https://www.rbi.org.in/ | 2026-12-05 |
 | IDCW impact on NAV | NAV drops by dividend payout amount | https://www.amfiindia.com/ | 2026-12-05 |
 
 ## Content Gaps
