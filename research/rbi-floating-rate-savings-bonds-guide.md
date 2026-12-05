@@ -4,10 +4,10 @@ Checked on: 2026-12-05
 ## Facts Table
 | Fact | Value | Source URL | As of / Valid Until |
 | :--- | :--- | :--- | :--- |
-| Current interest rate | 8.05% p.a. (NSC rate 7.70% + 0.35% spread) | https://www.rbi.org.in/ | Valid until 2026-12-31 |
+| Current interest rate | 8.05% p.a. (NSC rate 7.70% + 0.35% spread) | https://www.finmin.gov.in/ | Valid until 2026-12-31 |
 | Rate reset frequency | Semi-annually (Jan 1 and Jul 1) | https://www.rbi.org.in/ | 2026-12-05 |
 | Tenor | 7 years from date of issue | https://www.rbi.org.in/ | 2026-12-05 |
-| Taxability | Fully taxable at slab rate (NOT tax-free) | https://www.incometaxindia.gov.in/ | 2026-12-05 |
+| Taxability | Fully taxable at slab rate (NOT tax-free) | https://www.incometax.gov.in/ | 2026-12-05 |
 | TDS threshold | 10% TDS if annual interest > Rs 10,000 | https://www.incometaxindia.gov.in/ | 2026-12-05 |
 | Senior lock-in (60-70 yrs) | 6 years | https://www.rbi.org.in/ | 2026-12-05 |
 | Senior lock-in (70-80 yrs) | 5 years | https://www.rbi.org.in/ | 2026-12-05 |
