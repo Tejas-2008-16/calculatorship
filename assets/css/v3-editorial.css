@@ -1205,3 +1205,7 @@ h1, h2, h3 {
   min-width: 0;
   box-sizing: border-box;
 }
+
+.article-main .in-brief-box { background: var(--bg-soft); border-left: 4px solid var(--navy); border-radius: var(--radius); padding: 16px 20px; margin: 20px 0; }
+.article-main .in-brief-box h3 { margin-top: 0; }
+.article-main .in-brief-box ul { margin-bottom: 0; }

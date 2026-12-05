@@ -1,25 +1,39 @@
-# Research: What Happens If You Miss a SIP Payment in India?
+# Research: what-happens-if-you-miss-sip-payment
+Checked on: 2026-12-05
 
-- **Slug:** `what-happens-if-you-miss-sip-payment`
-- **Checked Date:** 2026-12-04
-- **Applicable Framework:** FY 2026-27
+## Facts Table
+| Fact | Value | Source URL | As of / Valid Until |
+| :--- | :--- | :--- | :--- |
+| AMC penalty for missed SIP | Nil (Rs 0) | https://www.amfiindia.com/investor-corner/knowledge-center/systematic-investment-plan.html | 2026-12-05 |
+| Bank NACH bounce charge | Rs 250 to Rs 750+ per failed debit | https://www.rbi.org.in/Scripts/NotificationUser.aspx | 2026-12-05 |
+| CIBIL / credit score impact | None (SIP is investment, not debt) | https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx | 2026-12-05 |
+| Auto-cancellation threshold | 3 consecutive missed monthly installments | https://www.amfiindia.com/investor-corner/knowledge-center/systematic-investment-plan.html | 2026-12-05 |
+| Existing units status | Remain invested and earn/lose with NAV | https://www.amfiindia.com/investor-corner/knowledge-center/systematic-investment-plan.html | 2026-12-05 |
+| NACH mandate | Operated by NPCI; bank charges return fee | https://www.npci.org.in/what-we-do/nach/product-overview | 2026-12-05 |
+| Manual SIP / UPI | No NACH bounce fee if not auto-debited | https://www.npci.org.in/what-we-do/upi/upi-autopay | 2026-12-05 |
+| Multiple SIPs on same day | Each failed debit attracts separate bank fee | https://www.rbi.org.in/Scripts/NotificationUser.aspx | 2026-12-05 |
+| GST on bank bounce charges | 18% GST applies on bank penalty fees | https://www.cbic.gov.in/ | 2026-12-05 |
+| SEBI cut-off for catch-up lumpsum | 3:00 PM IST on business day | https://www.sebi.gov.in/legal/master-circulars/jun-2024/master-circular-for-mutual-funds_84441.html | 2026-12-05 |
+| ELSS lock-in on missed SIP | Only paid installments have 3-year lock-in | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
+| How to make up missed SIP | Invest via additional purchase / lumpsum | https://www.amfiindia.com/investor-corner/knowledge-center/systematic-investment-plan.html | 2026-12-05 |
 
-## Verified Official Rules & Sources
+## Content Gaps
+1. Manual SIP vs Auto-debit NACH bounce charges. 2. Multiple SIPs bouncing on the same day. 3. Exact CIBIL score distinction between SIP and loan EMI.
 
-1. **No AMC Penalty & No CIBIL Impact:**
-   - Mutual fund houses (AMCs) do not charge any penalty or late fee for a missed SIP installment.
-   - A mutual fund SIP is an investment instruction, not a loan or credit facility, so missing a SIP payment does not affect your CIBIL/credit score.
-   - Source: AMFI (`https://www.amfiindia.com/`)
+## Planned Outline (8+ H2s, >=130 words each)
+- What happens immediately when you miss an SIP payment?
+- Do mutual fund houses or banks charge a penalty for a missed SIP?
+- Does a missed SIP affect your CIBIL or credit score?
+- How many missed SIP payments trigger automatic cancellation?
+- What happens with manual SIPs vs NACH or UPI AutoPay?
+- Worked examples: bank bounce fees and opportunity cost
+- How to prevent SIP bounce charges and fix a missed installment
+- Frequently Asked Questions
 
-2. **Auto-Cancellation After Consecutive Failures:**
-   - Under SEBI guidelines, AMCs automatically cancel a daily, weekly, fortnightly, or monthly SIP after **3 consecutive failed debit attempts** (and after **2 consecutive failed attempts** for bi-monthly, quarterly, or longer-interval SIPs).
-   - Source: SEBI (`https://www.sebi.gov.in/`)
+## Worked Examples (Python-Verified)
+`	ext
+3 missed SIPs @ Rs 590 (Rs 500 + 18% GST) = Rs 1,770 bank fee. Missed Rs 10,000 installment @ 12% p.a. for 12m = Rs 11,268 opportunity value.
+`
 
-3. **Auto-Debit (NACH/ECS) vs Manual SIP Bounce Charges:**
-   - **Auto-debit SIP (NACH/ECS/e-Mandate):** If the linked bank account has insufficient funds when the debit is presented, the bank may levy a NACH/ECS return/dishonour charge (typically ₹250–₹500 + 18% GST = ₹295–₹590, depending on the bank's schedule of charges).
-   - **Manual SIP (UPI / NetBanking):** In a manual SIP where no NACH/auto-debit mandate is triggered and you simply do not approve the payment request, there is **no NACH bounce charge** because no bank debit mandate is dishonoured.
-   - Source: NPCI (`https://www.npci.org.in/`), RBI (`https://www.rbi.org.in/`)
-
-4. **Existing Units Remain Invested:**
-   - Missing or stopping a SIP does not redeem or freeze your existing units; they remain invested and continue to track the scheme's daily NAV.
-   - Source: AMFI (`https://www.amfiindia.com/investor-corner/knowledge-center/systematic-investment-plan.html`)
+## Owner to-do
+- Review worked examples and verify any personal anecdotes if desired.
