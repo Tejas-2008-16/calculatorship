@@ -13,7 +13,7 @@ Checked on: 2026-12-05
 | Section 80C in Old Regime | Up to Rs 1,50,000 | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
 | Section 80CCD(2) employer NPS | Allowed in both regimes (up to 14% in new) | https://www.npstrust.org.in/ | 2026-12-05 |
 | Old regime 87A rebate | Up to Rs 12,500 for taxable income <= Rs 5,00,000 | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
-| Health & Education Cess | 4% in both regimes | https://www.incometaxindia.gov.in/Pages/acts/income-tax-act.aspx | 2026-12-05 |
+| Health & Education Cess | 4% in both regimes | https://www.finmin.gov.in/ | 2026-12-05 |
 | Switching frequency (salaried) | Can switch every year before ITR due date | https://www.incometax.gov.in/iec/foportal/ | 2026-12-05 |
 | Switching frequency (business) | Form 10-IEA; once opted out, one-time return | https://www.incometax.gov.in/iec/foportal/ | 2026-12-05 |
 
