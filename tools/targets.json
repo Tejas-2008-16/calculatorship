@@ -1,12 +1,157 @@
 {
- "how-gold-price-is-decided-in-india-guide": {"main": "how is gold price decided in india", "queries": ["on what basis gold price is decided in india", "how the gold rate is decided in india", "22k vs 24k gold price difference in india", "how do jewellers convert 22k rate to 24k rate", "factors affecting 22k and 24k gold prices in india"]},
- "term-insurance-vs-endowment-plans": {"main": "term insurance vs endowment plans", "queries": ["term insurance vs endowment plans which one is more practical in india", "cost difference between term insurance and endowment plans over 20 years", "endowment plan returns vs fd"]},
- "direct-vs-regular-mutual-funds": {"main": "direct vs regular mutual funds", "queries": ["difference between direct and regular mutual fund plans expense ratio", "direct vs regular mutual fund plans fees india", "direct mutual fund vs regular mutual fund calculator"]},
- "mutual-fund-categories-guide": {"main": "large cap mid cap small cap mutual funds", "queries": ["small cap vs mid cap fund performance comparison", "sebi categories of mutual funds", "how are large and mid cap funds taxed in india"]},
- "health-insurance-80d-tax-deduction-guide": {"main": "section 80d deduction for health insurance", "queries": ["how to claim tax deduction under section 80d", "difference in 80d for salaried and self employed"]},
- "what-is-nav-in-mutual-funds": {"main": "what is nav in mutual fund", "queries": ["what is net asset value in mutual fund", "nav in mutual fund with example", "the day on which nav is calculated by a fund is known as", "how much nav is good in mutual fund"]},
- "swp-systematic-withdrawal-plan-guide": {"main": "what is systematic withdrawal plan in mutual funds", "queries": ["what is systematic withdrawal plan in mutual fund"]},
- "credit-score-guide-india": {"main": "good credit score in india", "queries": ["is 767 a good credit score in india", "how to increase cibil score from 300 to 750", "how to increase my cibil score to 700", "what will my credit score be after 6 months"]},
- "rbi-floating-rate-savings-bonds-guide": {"main": "rbi floating rate savings bonds for senior citizens", "queries": ["rbi flexi bond interest rate for senior citizens", "rbi tax free bonds interest rate for senior citizens"]},
- "emergency-fund-guide-india": {"main": "how much emergency fund should i have in india", "queries": ["liquid fund vs savings account which is better for an emergency corpus"]}
+ "how-gold-price-is-decided-in-india-guide": {
+  "main": "how is gold price decided in india",
+  "queries": [
+   "on what basis gold price is decided in india",
+   "how the gold rate is decided in india",
+   "22k vs 24k gold price difference in india",
+   "how do jewellers convert 22k rate to 24k rate",
+   "factors affecting 22k and 24k gold prices in india"
+  ]
+ },
+ "term-insurance-vs-endowment-plans": {
+  "main": "term insurance vs endowment plans",
+  "queries": [
+   "term insurance vs endowment plans which one is more practical in india",
+   "cost difference between term insurance and endowment plans over 20 years",
+   "endowment plan returns vs fd"
+  ]
+ },
+ "direct-vs-regular-mutual-funds": {
+  "main": "direct vs regular mutual funds",
+  "queries": [
+   "difference between direct and regular mutual fund plans expense ratio",
+   "direct vs regular mutual fund plans fees india",
+   "direct mutual fund vs regular mutual fund calculator"
+  ]
+ },
+ "mutual-fund-categories-guide": {
+  "main": "large cap mid cap small cap mutual funds",
+  "queries": [
+   "small cap vs mid cap fund performance comparison",
+   "sebi categories of mutual funds",
+   "how are large and mid cap funds taxed in india"
+  ]
+ },
+ "health-insurance-80d-tax-deduction-guide": {
+  "main": "section 80d deduction for health insurance",
+  "queries": [
+   "how to claim tax deduction under section 80d",
+   "difference in 80d for salaried and self employed"
+  ]
+ },
+ "what-is-nav-in-mutual-funds": {
+  "main": "what is nav in mutual fund",
+  "queries": [
+   "what is net asset value in mutual fund",
+   "nav in mutual fund with example",
+   "the day on which nav is calculated by a fund is known as",
+   "how much nav is good in mutual fund"
+  ]
+ },
+ "swp-systematic-withdrawal-plan-guide": {
+  "main": "what is systematic withdrawal plan in mutual funds",
+  "queries": [
+   "what is systematic withdrawal plan in mutual fund"
+  ]
+ },
+ "credit-score-guide-india": {
+  "main": "good credit score in india",
+  "queries": [
+   "is 767 a good credit score in india",
+   "how to increase cibil score from 300 to 750",
+   "how to increase my cibil score to 700",
+   "what will my credit score be after 6 months"
+  ]
+ },
+ "rbi-floating-rate-savings-bonds-guide": {
+  "main": "rbi floating rate savings bonds for senior citizens",
+  "queries": [
+   "rbi flexi bond interest rate for senior citizens",
+   "rbi tax free bonds interest rate for senior citizens"
+  ]
+ },
+ "emergency-fund-guide-india": {
+  "main": "how much emergency fund should i have in india",
+  "queries": [
+   "liquid fund vs savings account which is better for an emergency corpus"
+  ]
+ },
+ "tax-by-salary-guide": {
+  "main": "how to save tax on salary in india",
+  "queries": [
+   "how to save tax on 8.5 lakh salary",
+   "how to save tax for salary above 50 lakhs",
+   "how to save tax in old regime for 25 lakh salary",
+   "best salary breakup to save tax in india"
+  ]
+ },
+ "senior-citizen-investment-options": {
+  "main": "investment options for senior citizens in india",
+  "queries": [
+   "post office monthly income scheme for senior citizens",
+   "scss vs senior citizen fd",
+   "how much fd interest is tax free for senior citizen",
+   "should a retired person put savings in an fd or a debt mutual fund"
+  ]
+ },
+ "home-loan-interest-and-pre-emi-guide": {
+  "main": "how home loan interest is calculated in india",
+  "queries": [
+   "how pre emi is calculated on home loan",
+   "ratio of principal and interest in home loan emi",
+   "how to calculate principal amount of home loan",
+   "paying one extra emi every year impact on interest and tenure"
+  ]
+ },
+ "fd-interest-calculation-guide": {
+  "main": "how to calculate fixed deposit interest",
+  "queries": [
+   "how to calculate quarterly interest on fixed deposit",
+   "how to calculate accrued interest on fixed deposit",
+   "how to calculate fixed deposit interest per month"
+  ]
+ },
+ "monthly-sip-needed-for-1-crore-3-crore-goals": {
+  "main": "monthly sip needed for 3 crore in 20 years",
+  "queries": [
+   "how much percentage of salary should be invested in sip",
+   "minimum amount needed to start monthly sip investment",
+   "how much do i need to invest to make 1000 a month",
+   "what should i enter into a sip calculator to estimate future value"
+  ]
+ },
+ "how-to-read-mutual-fund-statement-india": {
+  "main": "how to read mutual fund statement",
+  "queries": [
+   "how do you read a mutual fund statement",
+   "does cams kfintech detailed statement provide redemption transactions",
+   "mutual fund factsheet key information it holds and how to read it"
+  ]
+ },
+ "cagr-vs-xirr-vs-absolute-return-guide-india": {
+  "main": "difference between absolute return and cagr in mutual fund",
+  "queries": [
+   "how do i calculate compound annual growth rate"
+  ]
+ },
+ "section-80g-donations-tax-deduction-guide": {
+  "main": "section 80g deduction for donations",
+  "queries": [
+   "donation to charitable trust under income tax act",
+   "80g deduction in new tax regime"
+  ]
+ },
+ "dividend-income-tax-india-guide": {
+  "main": "how to avoid tax on dividend income india",
+  "queries": [
+   "tax on dividend income from mutual funds"
+  ]
+ },
+ "rbi-retail-direct-scheme-guide": {
+  "main": "what is rbi retail direct and how does it work",
+  "queries": [
+   "how to invest in government securities through rbi retail direct"
+  ]
+ }
 }
