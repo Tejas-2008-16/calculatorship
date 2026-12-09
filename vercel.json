@@ -457,16 +457,6 @@
       "statusCode": 301
     },
     {
-      "source": "/rd-calculator.html",
-      "destination": "/recurring-deposit-rd-calculator-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/rd-calculator",
-      "destination": "/recurring-deposit-rd-calculator-guide-india",
-      "statusCode": 301
-    },
-    {
       "source": "/retirement-planning-guide.html",
       "destination": "/retirement-planning-india",
       "statusCode": 301
@@ -917,126 +907,6 @@
       "statusCode": 301
     },
     {
-      "source": "/step-up",
-      "destination": "/?calc=sip#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/step-up.html",
-      "destination": "/?calc=sip#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/lumpsum",
-      "destination": "/?calc=lumpsum#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/lumpsum.html",
-      "destination": "/?calc=lumpsum#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/emi-calculator",
-      "destination": "/?calc=emi#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/emi-calculator.html",
-      "destination": "/?calc=emi#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/fd-calculator",
-      "destination": "/?calc=fd#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/fd-calculator.html",
-      "destination": "/?calc=fd#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/cumulative-fd-calculator",
-      "destination": "/?calc=fd#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/cumulative-fd-calculator.html",
-      "destination": "/?calc=fd#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/income-tax-calculator",
-      "destination": "/?calc=tax#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/income-tax-calculator.html",
-      "destination": "/?calc=tax#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/salary-hike-calculator",
-      "destination": "/ctc-vs-in-hand-salary-explained",
-      "permanent": true
-    },
-    {
-      "source": "/salary-hike-calculator.html",
-      "destination": "/ctc-vs-in-hand-salary-explained",
-      "permanent": true
-    },
-    {
-      "source": "/swp-calculator",
-      "destination": "/swp-systematic-withdrawal-plan-guide",
-      "permanent": true
-    },
-    {
-      "source": "/swp-calculator.html",
-      "destination": "/swp-systematic-withdrawal-plan-guide",
-      "permanent": true
-    },
-    {
-      "source": "/sgb-calculator",
-      "destination": "/sovereign-gold-bond-sgb-guide-india",
-      "permanent": true
-    },
-    {
-      "source": "/sgb-calculator.html",
-      "destination": "/sovereign-gold-bond-sgb-guide-india",
-      "permanent": true
-    },
-    {
-      "source": "/goal",
-      "destination": "/calculators",
-      "permanent": true
-    },
-    {
-      "source": "/goal.html",
-      "destination": "/calculators",
-      "permanent": true
-    },
-    {
-      "source": "/ppf-calculator",
-      "destination": "/calculators",
-      "permanent": true
-    },
-    {
-      "source": "/ppf-calculator.html",
-      "destination": "/calculators",
-      "permanent": true
-    },
-    {
-      "source": "/budget-planner",
-      "destination": "/calculators",
-      "permanent": true
-    },
-    {
-      "source": "/budget-planner.html",
-      "destination": "/calculators",
-      "permanent": true
-    },
-    {
       "source": "/what-happens-if-you-miss-sip-payment",
       "destination": "/sip-pause-vs-stop-mutual-fund",
       "statusCode": 301
@@ -1054,6 +924,36 @@
     {
       "source": "/home-loan-prepayment-calculator",
       "destination": "/home-loan-interest-and-pre-emi-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/lumpsum-calculator",
+      "destination": "/lumpsum",
+      "statusCode": 301
+    },
+    {
+      "source": "/lumpsum-calculator.html",
+      "destination": "/lumpsum",
+      "statusCode": 301
+    },
+    {
+      "source": "/step-up-sip-calculator",
+      "destination": "/step-up",
+      "statusCode": 301
+    },
+    {
+      "source": "/step-up-sip-calculator.html",
+      "destination": "/step-up",
+      "statusCode": 301
+    },
+    {
+      "source": "/goal-planner-calculator",
+      "destination": "/goal",
+      "statusCode": 301
+    },
+    {
+      "source": "/goal-planner-calculator.html",
+      "destination": "/goal",
       "statusCode": 301
     }
   ]
