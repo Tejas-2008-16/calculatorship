@@ -962,11 +962,6 @@
       "statusCode": 302
     },
     {
-      "source": "/emi-calculator",
-      "destination": "/?calc=emi",
-      "statusCode": 302
-    },
-    {
       "source": "/fd-calculator",
       "destination": "/?calc=fd",
       "statusCode": 302
