@@ -464,6 +464,26 @@
 </svg><figcaption>Takeaway: SSY and SCSS lead at 8.20% p.a., followed by NSC (7.70%), 5-Yr POTD/KVP (7.50%), POMIS (7.40%), and PPF (7.10%).</figcaption></figure>
 <section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
+
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This EPF calculator estimates your Employees Provident Fund corpus at retirement based on monthly basic salary, employee and employer contributions, and the EPF interest rate.</p>
+  <h2>Formula</h2>
+  <p><code>EPF_m = (EPF_{m-1} + Emp_m + Er_EPF_m) * (1 + r/12)</code></p>
+  <p>Where Emp_m is 12% of basic+DA, Er_EPF_m is the employer share after EPS allocation, and r is the annual EPF rate (8.25% <!-- TODO-VERIFY -->).</p>
+  <h2>Worked example</h2>
+  <p>For Basic ₹30,000/month, age 25 to 58, 5% annual salary growth, and 8.25% rate: Estimated EPF corpus grows with compounding over 33 years. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>Assumes a constant EPF rate and salary growth; ignores job breaks or partial withdrawals.</p>
+  <h2>FAQs</h2>
+  <details><summary>How much goes to EPF vs EPS?</summary><p>Employee contributes 12% to EPF. Employer contributes 12%, of which 8.33% (capped at ₹15,000 wage ceiling) goes to EPS and the rest to EPF.</p></details>
+<details><summary>Is EPF interest taxable?</summary><p>Interest on employee contributions above ₹2.5 lakh in a financial year is taxable.</p></details>
+<details><summary>When can I withdraw 100% of EPF?</summary><p>Full withdrawal is permitted upon retirement at age 58 or after two months of continuous unemployment.</p></details>
+<details><summary>Does EPF rate change?</summary><p>Yes, EPFO declares the EPF interest rate annually.</p></details>
+  <h2>Related</h2>
+  <p><a href="/nps-calculator">NPS Calculator</a> &middot; <a href="/gratuity-calculator">Gratuity Calculator</a> &middot; <a href="/epf-withdrawal-rules-25-percent-minimum-balance">EPF Withdrawal Rules</a></p>
+</section>
+
 </main>
 <section class="official-sources">
 <h2>Official Sources &amp; Regulatory References</h2>
@@ -665,5 +685,8 @@
 </div>
 <!--/FOOTER-->  <script defer src="/site.js"></script>
   <script type="module" src="/assets/js/site.js" defer></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "EPF Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/epf-calculator"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much goes to EPF vs EPS?", "acceptedAnswer": {"@type": "Answer", "text": "Employee contributes 12% to EPF. Employer contributes 12%, of which 8.33% (capped at \u20b915,000 wage ceiling) goes to EPS and the rest to EPF."}}, {"@type": "Question", "name": "Is EPF interest taxable?", "acceptedAnswer": {"@type": "Answer", "text": "Interest on employee contributions above \u20b92.5 lakh in a financial year is taxable."}}, {"@type": "Question", "name": "When can I withdraw 100% of EPF?", "acceptedAnswer": {"@type": "Answer", "text": "Full withdrawal is permitted upon retirement at age 58 or after two months of continuous unemployment."}}, {"@type": "Question", "name": "Does EPF rate change?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, EPFO declares the EPF interest rate annually."}}]}</script>
 </body>
 </html>
