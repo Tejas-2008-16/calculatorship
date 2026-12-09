@@ -239,6 +239,26 @@
     <p>All rates, tax slabs, and assumptions on Calculatorship are reviewed against official Income Tax, RBI, SEBI, and India Post circulars as of 30 Nov 2026.</p>
   </div>
 </section>
+
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This SIP calculator estimates the future value of a fixed monthly mutual fund investment over a chosen tenure and assumed annual return rate. It separates your total invested amount from the estimated wealth gained so you can see how monthly compounding works over time.</p>
+  <h2>Formula</h2>
+  <p><code>FV = P * [((1 + i)^n - 1) / i] * (1 + i)</code></p>
+  <p>Where P is the monthly SIP amount, i is the monthly rate of return (annual rate / 12 / 100), and n is the total number of monthly instalments (years * 12).</p>
+  <h2>Worked example</h2>
+  <p>For P = ₹10,000 per month, annual rate = 12% (i = 0.01), and tenure = 10 years (n = 120): Total invested = ₹12,00,000; Estimated corpus FV = ₹23,23,391; Estimated gain = ₹11,23,391. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>This tool assumes a constant monthly return, ignores exit loads, expense ratios, and capital gains taxes, and does not account for inflation or missed instalments.</p>
+  <h2>FAQs</h2>
+  <details><summary>How is SIP return calculated?</summary><p>SIP returns are calculated using the future value of an annuity-due formula, compounding each monthly instalment at the assumed monthly rate until the end of the tenure.</p></details>
+<details><summary>Does the SIP calculator include mutual fund taxes?</summary><p>No, the calculator shows pre-tax estimates. Equity and debt mutual fund gains are subject to short-term or long-term capital gains tax upon redemption.</p></details>
+<details><summary>Is 12% return guaranteed in a SIP?</summary><p>No, 12% is an illustrative assumption, not a prediction or guaranteed return. Actual mutual fund returns fluctuate with market performance.</p></details>
+<details><summary>What happens if I miss a SIP instalment?</summary><p>Missing an instalment reduces the total invested amount and final corpus. Your existing units stay invested and continue to move with the fund NAV.</p></details>
+  <h2>Related</h2>
+  <p><a href="/step-up">Step-Up SIP Calculator</a> &middot; <a href="/lumpsum">Lumpsum Calculator</a> &middot; <a href="/sip-vs-lumpsum">SIP vs Lumpsum Guide</a></p>
+</section>
+
 </main>
 <!--FOOTER-->
 <!-- FOOTER -->
@@ -330,5 +350,8 @@
 <script src="/calculators.js" defer></script>
   <script defer src="/site.js"></script>
   <script type="module" src="/assets/js/site.js" defer></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SIP Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/sip"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is SIP return calculated?", "acceptedAnswer": {"@type": "Answer", "text": "SIP returns are calculated using the future value of an annuity-due formula, compounding each monthly instalment at the assumed monthly rate until the end of the tenure."}}, {"@type": "Question", "name": "Does the SIP calculator include mutual fund taxes?", "acceptedAnswer": {"@type": "Answer", "text": "No, the calculator shows pre-tax estimates. Equity and debt mutual fund gains are subject to short-term or long-term capital gains tax upon redemption."}}, {"@type": "Question", "name": "Is 12% return guaranteed in a SIP?", "acceptedAnswer": {"@type": "Answer", "text": "No, 12% is an illustrative assumption, not a prediction or guaranteed return. Actual mutual fund returns fluctuate with market performance."}}, {"@type": "Question", "name": "What happens if I miss a SIP instalment?", "acceptedAnswer": {"@type": "Answer", "text": "Missing an instalment reduces the total invested amount and final corpus. Your existing units stay invested and continue to move with the fund NAV."}}]}</script>
 </body>
 </html>
