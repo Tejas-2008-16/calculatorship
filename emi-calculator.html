@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html lang="en-IN">
+<head>
+  <!-- SEO: title, description, canonical, robots -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMI Calculator India: Home, Car & Personal Loan EMI</title>
+  <meta name="description" content="Calculate your monthly loan EMI, total interest payable, and total repayment for home, car, or personal loans in India.">
+  <link rel="canonical" href="https://www.calculatorship.in/emi-calculator">
+  <meta name="robots" content="index, follow">
+
+  <!-- SOCIAL: Open Graph and Twitter cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CAGR Calculator India: Compound Annual Growth Rate Tool">
+  <meta property="og:description" content="Free CAGR calculator India to compute Compound Annual Growth Rate and future value for stocks and mutual funds with clear formulas and rupee examples.">
+  <meta property="og:url" content="https://www.calculatorship.in/cagr-calculator">
+  <meta property="og:image" content="https://calculatorship.in/og-image.webp">
+  <meta property="og:image:width" content="764">
+  <meta property="og:image:height" content="401">
+  <meta property="og:image:alt" content="CAGR Calculator India: Compound Annual Growth Rate Tool">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CAGR Calculator India: Compound Annual Growth Rate Tool">
+  <meta name="twitter:description" content="Free CAGR calculator India to compute Compound Annual Growth Rate and future value for stocks and mutual funds with clear formulas and rupee examples.">
+  <meta name="twitter:image" content="https://calculatorship.in/og-image.webp">
+
+  <!-- GOOGLE SEARCH CONSOLE: site ownership verification -->
+  <meta name="google-site-verification" content="calculatorship-gsc">
+
+  <!-- GOOGLE CONSENT MODE v2: default denied for EEA/UK/CH, updated by the cookie banner -->
+  <script>
+(function(){
+const fmt = n => '₹' + Math.round(n).toLocaleString('en-IN');
+       const calc = () => {
+         const p = +document.getElementById('em-loan').value || 0;
+         const r = (+document.getElementById('em-rate').value || 0) / 12 / 100;
+         const n = (+document.getElementById('em-years').value || 0) * 12;
+         const emi = r > 0 && n > 0 ? p * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1) : (n > 0 ? p / n : 0);
+         const total = emi * n;
+         document.getElementById('em-emi').textContent = fmt(emi);
+         document.getElementById('em-interest').textContent = fmt(total - p);
+         document.getElementById('em-total').textContent = fmt(total);
+       };
+       ['em-loan','em-rate','em-years'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+       calc();
+})();
+</script>
+</body>
+</html>
