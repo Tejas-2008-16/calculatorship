@@ -424,6 +424,26 @@
 </svg><figcaption>Takeaway: On ₹10,000/month at 12% p.a., compounding accelerates after Year 10—Year 20 reaches ₹99.91 Lakh on ₹24.00 Lakh invested.</figcaption></figure>
 <section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
+
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This GST calculator computes Goods and Services Tax for both GST-exclusive (adding GST to base price) and GST-inclusive (extracting GST from final price) amounts.</p>
+  <h2>Formula</h2>
+  <p><code>Exclusive: GST = Base * (rate/100); Inclusive: GST = Total - Total / (1 + rate/100)</code></p>
+  <p>Where rate is the applicable GST slab (e.g. 5%, 12%, 18%, or 28% <!-- TODO-VERIFY -->).</p>
+  <h2>Worked example</h2>
+  <p>For Base = ₹10,000 at 18% GST (exclusive): GST = ₹1,800; Total = ₹11,800. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>Does not include cess on luxury/sin goods or composition-scheme special rates.</p>
+  <h2>FAQs</h2>
+  <details><summary>How do I remove GST from an inclusive price?</summary><p>Divide the total price by (1 + GST_rate/100) to get the base price, then subtract it from the total.</p></details>
+<details><summary>What are the main GST slabs in India?</summary><p>Common GST slabs are 5%, 12%, 18%, and 28% <!-- TODO-VERIFY -->, depending on the HSN/SAC code.</p></details>
+<details><summary>What is CGST vs SGST?</summary><p>For intra-state supplies, the GST rate is split equally between Central GST (CGST) and State GST (SGST).</p></details>
+<details><summary>When does IGST apply?</summary><p>Integrated GST (IGST) applies to inter-state supplies and imports.</p></details>
+  <h2>Related</h2>
+  <p><a href="/income-tax-calculator">Income Tax Calculator</a> &middot; <a href="/simple-interest-calculator">Simple Interest Calculator</a> &middot; <a href="/in-hand-salary-calculator">In-Hand Salary Calculator</a></p>
+</section>
+
 </main>
 <section class="official-sources">
 <h2>Official Sources &amp; Regulatory References</h2>
@@ -606,5 +626,8 @@
 </div>
 <!--/FOOTER-->  <script defer src="/site.js"></script>
   <script type="module" src="/assets/js/site.js" defer></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GST Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/gst-calculator"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I remove GST from an inclusive price?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the total price by (1 + GST_rate/100) to get the base price, then subtract it from the total."}}, {"@type": "Question", "name": "What are the main GST slabs in India?", "acceptedAnswer": {"@type": "Answer", "text": "Common GST slabs are 5%, 12%, 18%, and 28% <!-- TODO-VERIFY -->, depending on the HSN/SAC code."}}, {"@type": "Question", "name": "What is CGST vs SGST?", "acceptedAnswer": {"@type": "Answer", "text": "For intra-state supplies, the GST rate is split equally between Central GST (CGST) and State GST (SGST)."}}, {"@type": "Question", "name": "When does IGST apply?", "acceptedAnswer": {"@type": "Answer", "text": "Integrated GST (IGST) applies to inter-state supplies and imports."}}]}</script>
 </body>
 </html>

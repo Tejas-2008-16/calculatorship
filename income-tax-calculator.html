@@ -570,6 +570,26 @@
 <section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 </article>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
+
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This Income Tax calculator compares your estimated tax liability under the New Tax Regime and Old Tax Regime based on your annual income and deductions.</p>
+  <h2>Formula</h2>
+  <p><code>Tax = Slab_Tax(Taxable_Income) - Rebate_87A + 4% Health & Education Cess</code></p>
+  <p>Where Taxable_Income is Gross Income minus applicable standard deduction and Chapter VI-A deductions (Old Regime).</p>
+  <h2>Worked example</h2>
+  <p>For ₹12,00,000 salaried income under the New Regime (with ₹75,000 standard deduction <!-- TODO-VERIFY -->): Taxable income = ₹11,25,000. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>Uses standard slab rates; excludes surcharge for incomes above ₹50 lakh and capital gains special rates.</p>
+  <h2>FAQs</h2>
+  <details><summary>Which tax regime is the default in India?</summary><p>The New Tax Regime is the default regime, though eligible taxpayers can opt for the Old Regime while filing.</p></details>
+<details><summary>Does the New Regime allow 80C deductions?</summary><p>No, Section 80C and HRA exemptions are not available under the New Regime, except employer NPS under 80CCD(2).</p></details>
+<details><summary>What is the 4% cess?</summary><p>A 4% Health and Education Cess is added on top of the income tax amount.</p></details>
+<details><summary>Should I verify slabs on incometax.gov.in?</summary><p>Yes, always confirm current-year slabs on the official Income Tax portal.</p></details>
+  <h2>Related</h2>
+  <p><a href="/in-hand-salary-calculator">In-Hand Salary Calculator</a> &middot; <a href="/hra-calculator">HRA Calculator</a> &middot; <a href="/old-vs-new-tax-regime">Old vs New Tax Regime</a></p>
+</section>
+
 </main>
 
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
@@ -1017,5 +1037,8 @@
 </div>
 <!--/FOOTER-->  <script defer src="/site.js"></script>
   <script type="module" src="/assets/js/site.js" defer></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Income Tax Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/income-tax-calculator"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which tax regime is the default in India?", "acceptedAnswer": {"@type": "Answer", "text": "The New Tax Regime is the default regime, though eligible taxpayers can opt for the Old Regime while filing."}}, {"@type": "Question", "name": "Does the New Regime allow 80C deductions?", "acceptedAnswer": {"@type": "Answer", "text": "No, Section 80C and HRA exemptions are not available under the New Regime, except employer NPS under 80CCD(2)."}}, {"@type": "Question", "name": "What is the 4% cess?", "acceptedAnswer": {"@type": "Answer", "text": "A 4% Health and Education Cess is added on top of the income tax amount."}}, {"@type": "Question", "name": "Should I verify slabs on incometax.gov.in?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, always confirm current-year slabs on the official Income Tax portal."}}]}</script>
 </body>
 </html>

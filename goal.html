@@ -533,6 +533,26 @@
 <section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 </article>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
+
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This Goal Planner calculator estimates the monthly SIP required to reach a target financial corpus within a given timeframe at an assumed annual return.</p>
+  <h2>Formula</h2>
+  <p><code>P = Target * i / [((1 + i)^n - 1) * (1 + i)]</code></p>
+  <p>Where Target is your goal corpus, i is the monthly return rate (annual rate / 12 / 100), and n is the number of months (years * 12).</p>
+  <h2>Worked example</h2>
+  <p>For Target = ₹50,00,000 in 10 years (n = 120) at an assumed 12% annual return (i = 0.01): Required monthly SIP P = ₹21,520. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>Assumes a constant monthly return and does not adjust the target for inflation unless you enter an inflation-adjusted target.</p>
+  <h2>FAQs</h2>
+  <details><summary>How do I account for inflation in my goal?</summary><p>You can first use the Inflation Calculator to find the future cost of your goal, then enter that amount as the target here.</p></details>
+<details><summary>What return rate should I assume?</summary><p>Use a conservative illustrative rate based on your asset mix; equity-heavy goals are volatile over short periods.</p></details>
+<details><summary>Can I reach a goal with a Step-Up SIP instead?</summary><p>Yes, a Step-Up SIP lets you start with a lower monthly amount and increase it each year.</p></details>
+<details><summary>Does this include taxes?</summary><p>No, the target corpus is pre-tax.</p></details>
+  <h2>Related</h2>
+  <p><a href="/sip">SIP Calculator</a> &middot; <a href="/inflation-calculator">Inflation Calculator</a> &middot; <a href="/retirement-planning-india">Retirement Planning Guide</a></p>
+</section>
+
 </main>
 <section class="merged-section">
 <h2>The Compounding Cost of Higher Education in India</h2>
@@ -941,5 +961,8 @@
 </div>
 <!--/FOOTER-->  <script defer src="/site.js"></script>
   <script type="module" src="/assets/js/site.js" defer></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Goal Planner Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/goal"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I account for inflation in my goal?", "acceptedAnswer": {"@type": "Answer", "text": "You can first use the Inflation Calculator to find the future cost of your goal, then enter that amount as the target here."}}, {"@type": "Question", "name": "What return rate should I assume?", "acceptedAnswer": {"@type": "Answer", "text": "Use a conservative illustrative rate based on your asset mix; equity-heavy goals are volatile over short periods."}}, {"@type": "Question", "name": "Can I reach a goal with a Step-Up SIP instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a Step-Up SIP lets you start with a lower monthly amount and increase it each year."}}, {"@type": "Question", "name": "Does this include taxes?", "acceptedAnswer": {"@type": "Answer", "text": "No, the target corpus is pre-tax."}}]}</script>
 </body>
 </html>

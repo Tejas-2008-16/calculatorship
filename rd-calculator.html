@@ -415,7 +415,27 @@
         </div>
       </div>
     </div>
-  </main>
+  
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This Recurring Deposit (RD) calculator estimates the maturity amount of fixed monthly deposits compounded quarterly.</p>
+  <h2>Formula</h2>
+  <p><code>M = Sum over k=1..n of [ P * (1 + r / 4)^(4 * (n - k + 1) / 12) ]</code></p>
+  <p>Where P is the monthly deposit, r is the annual interest rate, and n is the tenure in months.</p>
+  <h2>Worked example</h2>
+  <p>For P = ₹5,000/month at 6.5% p.a. for 5 years (60 months): Total deposited = ₹3,00,000; Estimated maturity = ₹3,54,954. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>Assumes quarterly compounding and excludes TDS or slab-rate income tax.</p>
+  <h2>FAQs</h2>
+  <details><summary>How is RD interest calculated?</summary><p>Most banks compound RD interest quarterly on the running monthly deposit balance.</p></details>
+<details><summary>Is RD interest taxable?</summary><p>Yes, RD interest is taxed at your income tax slab rate and may attract TDS.</p></details>
+<details><summary>What happens if I miss an RD instalment?</summary><p>Banks may charge a small penalty for delayed monthly instalments.</p></details>
+<details><summary>Can I open an RD at India Post?</summary><p>Yes, India Post offers a 5-year Recurring Deposit scheme.</p></details>
+  <h2>Related</h2>
+  <p><a href="/fd-calculator">FD Calculator</a> &middot; <a href="/sip">SIP Calculator</a> &middot; <a href="/recurring-deposit-rd-calculator-guide-india">RD Guide</a></p>
+</section>
+
+</main>
 
   <footer class="site-footer">
     <div class="footer-inner">
@@ -567,5 +587,8 @@
       calculateRD();
     })();
   </script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "RD Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/rd-calculator"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is RD interest calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Most banks compound RD interest quarterly on the running monthly deposit balance."}}, {"@type": "Question", "name": "Is RD interest taxable?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, RD interest is taxed at your income tax slab rate and may attract TDS."}}, {"@type": "Question", "name": "What happens if I miss an RD instalment?", "acceptedAnswer": {"@type": "Answer", "text": "Banks may charge a small penalty for delayed monthly instalments."}}, {"@type": "Question", "name": "Can I open an RD at India Post?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, India Post offers a 5-year Recurring Deposit scheme."}}]}</script>
 </body>
 </html>
