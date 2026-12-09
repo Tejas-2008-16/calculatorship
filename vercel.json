@@ -928,33 +928,98 @@
     },
     {
       "source": "/lumpsum-calculator",
-      "destination": "/lumpsum",
+      "destination": "/?calc=lumpsum",
       "statusCode": 301
     },
     {
       "source": "/lumpsum-calculator.html",
-      "destination": "/lumpsum",
+      "destination": "/?calc=lumpsum",
       "statusCode": 301
     },
     {
       "source": "/step-up-sip-calculator",
-      "destination": "/step-up",
+      "destination": "/?calc=sip",
       "statusCode": 301
     },
     {
       "source": "/step-up-sip-calculator.html",
-      "destination": "/step-up",
+      "destination": "/?calc=sip",
       "statusCode": 301
     },
     {
       "source": "/goal-planner-calculator",
-      "destination": "/goal",
+      "destination": "/calculators",
       "statusCode": 301
     },
     {
       "source": "/goal-planner-calculator.html",
-      "destination": "/goal",
+      "destination": "/calculators",
       "statusCode": 301
+    },
+    {
+      "source": "/lumpsum",
+      "destination": "/?calc=lumpsum",
+      "statusCode": 302
+    },
+    {
+      "source": "/emi-calculator",
+      "destination": "/?calc=emi",
+      "statusCode": 302
+    },
+    {
+      "source": "/fd-calculator",
+      "destination": "/?calc=fd",
+      "statusCode": 302
+    },
+    {
+      "source": "/income-tax-calculator",
+      "destination": "/?calc=tax",
+      "statusCode": 302
+    },
+    {
+      "source": "/step-up",
+      "destination": "/?calc=sip",
+      "statusCode": 302
+    },
+    {
+      "source": "/goal",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/cumulative-fd-calculator",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/rd-calculator",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/swp-calculator",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/ppf-calculator",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/budget-planner",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/salary-hike-calculator",
+      "destination": "/calculators",
+      "statusCode": 302
+    },
+    {
+      "source": "/sgb-calculator",
+      "destination": "/calculators",
+      "statusCode": 302
     }
   ]
 }
