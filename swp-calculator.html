@@ -611,6 +611,26 @@
 <section class="updates-corrections"><p><strong>Updates and corrections:</strong> Last reviewed: 2026-11-30. Found a rate change or calculation error? <a href="/contact">Report it on our Contact page</a> (logged under our <a href="/corrections">Corrections Policy</a>).</p></section>
 </article>
 <aside aria-hidden="true" class="ad-slot-reserved"></aside>
+
+<section id="calc-guide-sections" class="card" style="margin-top:1.5rem;padding:1.25rem;">
+  <h2>What this calculator does</h2>
+  <p>This SWP (Systematic Withdrawal Plan) calculator estimates how long your mutual fund corpus will last or what closing balance remains when you withdraw a fixed monthly amount.</p>
+  <h2>Formula</h2>
+  <p><code>Balance_m = (Balance_{m-1} - W) * (1 + i)</code></p>
+  <p>Where W is the monthly withdrawal, i is the monthly return rate (annual rate / 12 / 100), applied month by month over n months.</p>
+  <h2>Worked example</h2>
+  <p>For initial corpus ₹10,00,000, monthly withdrawal W = ₹8,000, assumed 8% annual return over 10 years: Total withdrawn = ₹9,60,000; Closing balance = ₹9,48,805. <em>(Illustrative assumption, not a prediction.)</em></p>
+  <h2>Assumptions and limits</h2>
+  <p>Assumes a constant monthly return; real-world market sequence-of-returns risk can deplete a corpus faster during early downturns. Excludes taxes.</p>
+  <h2>FAQs</h2>
+  <details><summary>What is SWP in mutual funds?</summary><p>SWP lets you withdraw a fixed amount from your mutual fund investment at regular intervals while the remaining corpus stays invested.</p></details>
+<details><summary>How is SWP taxed?</summary><p>Only the capital gains portion of each withdrawal is taxed, based on the holding period and fund type, not the entire withdrawal amount.</p></details>
+<details><summary>Can my SWP corpus run out early?</summary><p>Yes, if your withdrawal rate exceeds the actual return or if markets fall sharply early in the withdrawal phase.</p></details>
+<details><summary>Is 8% return guaranteed?</summary><p>No, 8% is an illustrative assumption.</p></details>
+  <h2>Related</h2>
+  <p><a href="/sip">SIP Calculator</a> &middot; <a href="/fd-calculator">FD Calculator</a> &middot; <a href="/swp-systematic-withdrawal-plan-guide">SWP Guide</a></p>
+</section>
+
 </main>
 
 <button aria-label="Back to top" class="back-to-top" id="back-to-top"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
@@ -926,5 +946,8 @@
 </div>
 <!--/FOOTER-->  <script defer src="/site.js"></script>
   <script type="module" src="/assets/js/site.js" defer></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SWP Calculator India", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "url": "https://www.calculatorship.in/swp-calculator"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is SWP in mutual funds?", "acceptedAnswer": {"@type": "Answer", "text": "SWP lets you withdraw a fixed amount from your mutual fund investment at regular intervals while the remaining corpus stays invested."}}, {"@type": "Question", "name": "How is SWP taxed?", "acceptedAnswer": {"@type": "Answer", "text": "Only the capital gains portion of each withdrawal is taxed, based on the holding period and fund type, not the entire withdrawal amount."}}, {"@type": "Question", "name": "Can my SWP corpus run out early?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if your withdrawal rate exceeds the actual return or if markets fall sharply early in the withdrawal phase."}}, {"@type": "Question", "name": "Is 8% return guaranteed?", "acceptedAnswer": {"@type": "Answer", "text": "No, 8% is an illustrative assumption."}}]}</script>
 </body>
 </html>
