@@ -61,21 +61,6 @@
   ],
   "redirects": [
     {
-      "source": "/scss-calculator",
-      "destination": "/?calc=scss#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/ssy-calculator",
-      "destination": "/?calc=ssy#home-calc-widget",
-      "permanent": true
-    },
-    {
-      "source": "/sip",
-      "destination": "/?calc=sip#home-calc-widget",
-      "permanent": true
-    },
-    {
       "source": "/(.*)",
       "has": [
         {
