@@ -68,13 +68,13 @@
           "value": "calculatorship.in"
         }
       ],
-      "destination": "https://www.calculatorship.in/",
-      "permanent": true
+      "destination": "https://www.calculatorship.in/$1",
+      "statusCode": 301
     },
     {
       "source": "/guides/(.*)",
       "destination": "/blog",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/sip-and-mutual-funds",
@@ -218,12 +218,12 @@
     },
     {
       "source": "/epf-vs-ppf-vs-nps-retirement-account-india.html",
-      "destination": "/elss-tax-saving",
+      "destination": "/retirement-planning-india",
       "statusCode": 301
     },
     {
       "source": "/epf-vs-ppf-vs-nps-retirement-account-india",
-      "destination": "/elss-tax-saving",
+      "destination": "/retirement-planning-india",
       "statusCode": 301
     },
     {
@@ -398,7 +398,7 @@
     },
     {
       "source": "/mutual-fund-nav-explained-india.html",
-      "destination": "/direct-vs-regular-mutual-funds",
+      "destination": "/what-is-nav-in-mutual-funds",
       "statusCode": 301
     },
     {
@@ -454,16 +454,6 @@
     {
       "source": "/old-vs-new-tax-regime-comparison",
       "destination": "/old-vs-new-tax-regime",
-      "statusCode": 301
-    },
-    {
-      "source": "/presumptive-taxation-44ada-india.html",
-      "destination": "/freelancer-tax-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/presumptive-taxation-44ada-india",
-      "destination": "/freelancer-tax-guide-india",
       "statusCode": 301
     },
     {
@@ -642,11 +632,6 @@
       "statusCode": 301
     },
     {
-      "source": "/what-is-flexi-cap-fund-india-beginners.html",
-      "destination": "/mutual-fund-categories-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/what-is-inflation-and-how-it-affects-you.html",
       "destination": "/inflation-calculator",
       "statusCode": 301
@@ -667,31 +652,6 @@
       "statusCode": 301
     },
     {
-      "source": "/50000-salary-how-much-save-invest-spend.html",
-      "destination": "/50000-salary-how-much-save-invest-spend",
-      "statusCode": 301
-    },
-    {
-      "source": "/80c-deductions-guide.html",
-      "destination": "/80c-deductions-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/8th-pay-commission-salary-calculator-fitment-factor.html",
-      "destination": "/8th-pay-commission-salary-calculator-fitment-factor",
-      "statusCode": 301
-    },
-    {
-      "source": "/about.html",
-      "destination": "/about",
-      "statusCode": 301
-    },
-    {
-      "source": "/advance-tax-india-guide.html",
-      "destination": "/advance-tax-india-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/arbitrage-funds-india-complete-guide.html",
       "destination": "/fd-vs-mutual-funds-india",
       "statusCode": 301
@@ -702,113 +662,8 @@
       "statusCode": 301
     },
     {
-      "source": "/best-date-for-sip-in-india.html",
-      "destination": "/best-date-for-sip-in-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog.html",
-      "destination": "/blog",
-      "statusCode": 301
-    },
-    {
-      "source": "/cagr-calculator.html",
-      "destination": "/cagr-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/cagr-vs-xirr-vs-absolute-return-guide-india.html",
-      "destination": "/cagr-vs-xirr-vs-absolute-return-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/calculators.html",
-      "destination": "/calculators",
-      "statusCode": 301
-    },
-    {
       "source": "/capital-gains-tax-india.html",
       "destination": "/mutual-fund-taxation-india-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/compound-interest-calculator.html",
-      "destination": "/compound-interest-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/contact.html",
-      "destination": "/contact",
-      "statusCode": 301
-    },
-    {
-      "source": "/cookies.html",
-      "destination": "/cookies",
-      "statusCode": 301
-    },
-    {
-      "source": "/corrections.html",
-      "destination": "/corrections",
-      "statusCode": 301
-    },
-    {
-      "source": "/credit-score-guide-india.html",
-      "destination": "/credit-score-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/crypto-vda-tax-india.html",
-      "destination": "/crypto-vda-tax-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/ctc-vs-in-hand-salary-explained.html",
-      "destination": "/ctc-vs-in-hand-salary-explained",
-      "statusCode": 301
-    },
-    {
-      "source": "/direct-vs-regular-mutual-funds.html",
-      "destination": "/direct-vs-regular-mutual-funds",
-      "statusCode": 301
-    },
-    {
-      "source": "/disclaimer.html",
-      "destination": "/disclaimer",
-      "statusCode": 301
-    },
-    {
-      "source": "/dividend-income-tax-india-guide.html",
-      "destination": "/mutual-fund-taxation-india-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/editorial-policy.html",
-      "destination": "/editorial-policy",
-      "statusCode": 301
-    },
-    {
-      "source": "/elss-tax-saving.html",
-      "destination": "/elss-tax-saving",
-      "statusCode": 301
-    },
-    {
-      "source": "/emergency-fund-guide-india.html",
-      "destination": "/emergency-fund-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/epf-calculator.html",
-      "destination": "/epf-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/epf-withdrawal-rules-25-percent-minimum-balance.html",
-      "destination": "/epf-withdrawal-rules-25-percent-minimum-balance",
-      "statusCode": 301
-    },
-    {
-      "source": "/fd-vs-mutual-funds-india.html",
-      "destination": "/fd-vs-mutual-funds-india",
       "statusCode": 301
     },
     {
@@ -822,26 +677,6 @@
       "statusCode": 301
     },
     {
-      "source": "/form-26as-vs-ais-vs-tis-guide.html",
-      "destination": "/how-to-file-itr-1-online-salaried-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/freelancer-tax-guide-india.html",
-      "destination": "/freelancer-tax-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/gift-tax-rules-india-section-56-guide.html",
-      "destination": "/gift-tax-rules-india-section-56-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/gold-vs-mutual-funds.html",
-      "destination": "/gold-vs-mutual-funds",
-      "statusCode": 301
-    },
-    {
       "source": "/got-first-salary-investing-guide-india.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
       "statusCode": 301
@@ -852,83 +687,13 @@
       "statusCode": 301
     },
     {
-      "source": "/gratuity-calculator.html",
-      "destination": "/gratuity-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/gst-calculator.html",
-      "destination": "/gst-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/health-insurance-80d-tax-deduction-guide.html",
-      "destination": "/health-insurance-80d-tax-deduction-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-gold-price-is-decided-in-india-guide.html",
-      "destination": "/how-gold-price-is-decided-in-india-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-apply-ipo-india-upi-asba-guide.html",
-      "destination": "/how-to-apply-ipo-india-upi-asba-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-file-itr-1-online-salaried-guide.html",
-      "destination": "/how-to-file-itr-1-online-salaried-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/how-to-read-mutual-fund-factsheet.html",
       "destination": "/how-to-read-mutual-fund-statement-india",
       "statusCode": 301
     },
     {
-      "source": "/how-to-read-mutual-fund-statement-india.html",
-      "destination": "/how-to-read-mutual-fund-statement-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-redeem-mutual-funds-india.html",
-      "destination": "/how-to-redeem-mutual-funds-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-start-your-first-sip-step-by-step.html",
-      "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/how-to-use-sip-calculator-complete-guide.html",
-      "destination": "/how-to-use-sip-calculator-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/hra-calculator.html",
-      "destination": "/hra-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/hra-exemption-calculation-india.html",
       "destination": "/hra-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/hra-exemption-rent-paid-to-parents-india.html",
-      "destination": "/hra-exemption-rent-paid-to-parents-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/in-hand-salary-calculator.html",
-      "destination": "/in-hand-salary-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/income-tax-act-2025-old-vs-new-section-mapping-guide.html",
-      "destination": "/old-vs-new-tax-regime",
       "statusCode": 301
     },
     {
@@ -942,28 +707,8 @@
       "statusCode": 301
     },
     {
-      "source": "/inflation-calculator.html",
-      "destination": "/inflation-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/inflation-impact-on-savings-india.html",
       "destination": "/inflation-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/itr-u-updated-return-section-139-8a-guide.html",
-      "destination": "/how-to-file-itr-1-online-salaried-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/leave-encashment-tax-exemption-guide.html",
-      "destination": "/gratuity-calculator",
-      "statusCode": 301
-    },
-    {
-      "source": "/life-insurance-tax-deduction-india-guide.html",
-      "destination": "/life-insurance-tax-deduction-india-guide",
       "statusCode": 301
     },
     {
@@ -972,123 +717,18 @@
       "statusCode": 301
     },
     {
-      "source": "/muhurat-trading-2026-diwali-guide-india.html",
-      "destination": "/guides/sip-and-mutual-funds",
-      "statusCode": 301
-    },
-    {
-      "source": "/mutual-fund-categories-guide.html",
-      "destination": "/mutual-fund-categories-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/mutual-fund-nomination-guide-india.html",
-      "destination": "/mutual-fund-nomination-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/mutual-fund-taxation-india-complete-guide.html",
-      "destination": "/mutual-fund-taxation-india-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/national-savings-certificate-nsc-guide.html",
-      "destination": "/national-savings-certificate-nsc-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/nifty-50-index-fund-guide-india.html",
-      "destination": "/nifty-50-index-fund-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/nps-calculator.html",
-      "destination": "/nps-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/nps-vatsalya-scheme-complete-guide.html",
       "destination": "/nps-calculator",
       "statusCode": 301
     },
     {
-      "source": "/nps-vs-mutual-funds.html",
-      "destination": "/nps-vs-mutual-funds",
-      "statusCode": 301
-    },
-    {
-      "source": "/old-vs-new-tax-regime.html",
-      "destination": "/old-vs-new-tax-regime",
-      "statusCode": 301
-    },
-    {
-      "source": "/pmjjby-pmsby-jan-suraksha-scheme-guide.html",
-      "destination": "/term-insurance-vs-endowment-plans",
-      "statusCode": 301
-    },
-    {
-      "source": "/portfolio-rebalancing-guide-india.html",
-      "destination": "/portfolio-rebalancing-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/post-office-time-deposit-potd-guide.html",
-      "destination": "/post-office-time-deposit-potd-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/ppf-vs-elss-vs-nps-india-2026.html",
-      "destination": "/elss-tax-saving",
-      "statusCode": 301
-    },
-    {
-      "source": "/privacy.html",
-      "destination": "/privacy",
-      "statusCode": 301
-    },
-    {
-      "source": "/rbi-retail-direct-scheme-guide.html",
-      "destination": "/rbi-retail-direct-scheme-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/recurring-deposit-rd-calculator-guide-india.html",
-      "destination": "/recurring-deposit-rd-calculator-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/reits-and-invits-in-india-guide.html",
-      "destination": "/mutual-fund-taxation-india-complete-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/repo-rate-hike-home-loan-emi-impact-india.html",
-      "destination": "/repo-rate-hike-home-loan-emi-impact-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/retirement-planning-india.html",
       "destination": "/retirement-planning-india",
       "statusCode": 301
     },
     {
       "source": "/rupee-cost-averaging.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/scss-vs-fixed-deposit.html",
-      "destination": "/scss-vs-fixed-deposit",
-      "statusCode": 301
-    },
-    {
-      "source": "/section-54f-capital-gains-tax-exemption-guide.html",
-      "destination": "/section-54f-capital-gains-tax-exemption-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/section-80ccd2-corporate-nps-guide.html",
-      "destination": "/section-80ccd2-corporate-nps-guide",
       "statusCode": 301
     },
     {
@@ -1112,38 +752,13 @@
       "statusCode": 301
     },
     {
-      "source": "/silver-etf-vs-gold-etf-india-tax-guide.html",
-      "destination": "/gold-vs-mutual-funds",
-      "statusCode": 301
-    },
-    {
-      "source": "/simple-interest-calculator.html",
-      "destination": "/simple-interest-calculator",
-      "statusCode": 301
-    },
-    {
       "source": "/sip-mistakes-to-avoid.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
       "statusCode": 301
     },
     {
-      "source": "/sitemap.html",
-      "destination": "/sitemap",
-      "statusCode": 301
-    },
-    {
       "source": "/small-cap-mid-cap-large-cap-funds-india.html",
       "destination": "/mutual-fund-categories-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/stock-average-calculator-guide-india.html",
-      "destination": "/stock-average-calculator-guide-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/sukanya-samriddhi-yojana-ssy-guide.html",
-      "destination": "/sukanya-samriddhi-yojana-ssy-guide",
       "statusCode": 301
     },
     {
@@ -1157,43 +772,8 @@
       "statusCode": 301
     },
     {
-      "source": "/term-insurance-vs-endowment-plans.html",
-      "destination": "/term-insurance-vs-endowment-plans",
-      "statusCode": 301
-    },
-    {
-      "source": "/terms.html",
-      "destination": "/terms",
-      "statusCode": 301
-    },
-    {
-      "source": "/treasury-bills-india-guide.html",
-      "destination": "/treasury-bills-india-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/ulips-vs-mutual-funds-india.html",
-      "destination": "/ulips-vs-mutual-funds-india",
-      "statusCode": 301
-    },
-    {
-      "source": "/unified-pension-scheme-ups-guide.html",
-      "destination": "/unified-pension-scheme-ups-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/us-stocks-india-tax-schedule-fa-guide.html",
-      "destination": "/us-stocks-india-tax-schedule-fa-guide",
-      "statusCode": 301
-    },
-    {
       "source": "/what-happens-if-you-miss-sip-payment.html",
       "destination": "/sip-pause-vs-stop-mutual-fund",
-      "statusCode": 301
-    },
-    {
-      "source": "/what-is-nav-in-mutual-funds.html",
-      "destination": "/direct-vs-regular-mutual-funds",
       "statusCode": 301
     },
     {
@@ -1204,41 +784,6 @@
     {
       "source": "/why-your-brain-is-your-biggest-investment-enemy.html",
       "destination": "/how-to-start-your-first-sip-step-by-step",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides/budgeting-and-salary.html",
-      "destination": "/guides/budgeting-and-salary",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides/fd-and-fixed-income.html",
-      "destination": "/guides/fd-and-fixed-income",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides/gold-and-sgb.html",
-      "destination": "/guides/gold-and-sgb",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides/loans-and-emi.html",
-      "destination": "/guides/loans-and-emi",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides/sip-and-mutual-funds.html",
-      "destination": "/guides/sip-and-mutual-funds",
-      "statusCode": 301
-    },
-    {
-      "source": "/guides/tax-planning.html",
-      "destination": "/guides/tax-planning",
-      "statusCode": 301
-    },
-    {
-      "source": "/:path*.html",
-      "destination": "/:path*",
       "statusCode": 301
     },
     {
@@ -1313,7 +858,7 @@
     },
     {
       "source": "/ppf-vs-elss-vs-nps-india-2026",
-      "destination": "/elss-tax-saving",
+      "destination": "/retirement-planning-india",
       "statusCode": 301
     },
     {

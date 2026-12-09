@@ -125,3 +125,21 @@
 29. `silver-etf-vs-gold-etf-india-tax-guide.html`
 30. `ctc-vs-in-hand-salary-explained.html`
 31. `50000-salary-how-much-save-invest-spend.html`
+
+
+---
+
+## 4. Topic-Distinct Redirects (Awaiting Decision: Merge vs 410)
+
+> [!NOTE]
+> These redirects are left unchanged in `vercel.json` for now. Review the unique useful sections below to decide whether to merge into a keeper or return 410.
+
+| Redirected Slug | Current Target | Unique Useful Sections (if restored/merged) |
+| :--- | :--- | :--- |
+| `/sip-during-market-crash` | Keeper in `vercel.json` | Bear-market rupee-cost-averaging math & drawdown recovery table |
+| `/sip-goal-planning-guide` | Keeper in `vercel.json` | Goal-based SIP step-up formula & milestone bucket table |
+| `/rupee-cost-averaging`, `/rupee-cost-averaging-explained` | Keeper in `vercel.json` | Worked NAV-averaging table across volatile months |
+| `/why-your-brain-is-your-biggest-investment-enemy` | Keeper in `vercel.json` | Behavioural biases checklist (loss aversion, recency bias) |
+| `/got-first-salary-investing-guide-india` | Keeper in `vercel.json` | First-salary 50/30/20 + emergency fund + SIP starter checklist |
+| `/sip-mistakes-to-avoid`, `/5-common-sip-mistakes-to-avoid` | Keeper in `vercel.json` | Common SIP pitfalls (stopping in crashes, ignoring step-up, wrong date) |
+| `/how-to-invest-your-first-1000...` | Keeper in `vercel.json` | Micro-SIP ₹1,000/month starter allocation example |
