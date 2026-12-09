@@ -1203,7 +1203,7 @@
     },
     {
       "source": "/what-happens-if-you-miss-sip-payment.html",
-      "destination": "/what-happens-if-you-miss-sip-payment",
+      "destination": "/sip-pause-vs-stop-mutual-fund",
       "statusCode": 301
     },
     {
@@ -1505,6 +1505,26 @@
       "source": "/budget-planner.html",
       "destination": "/calculators",
       "permanent": true
+    },
+    {
+      "source": "/what-happens-if-you-miss-sip-payment",
+      "destination": "/sip-pause-vs-stop-mutual-fund",
+      "statusCode": 301
+    },
+    {
+      "source": "/old-vs-new-tax-regime-calculator",
+      "destination": "/old-vs-new-tax-regime",
+      "statusCode": 301
+    },
+    {
+      "source": "/hra-exemption-calculator",
+      "destination": "/hra-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/home-loan-prepayment-calculator",
+      "destination": "/home-loan-interest-and-pre-emi-guide",
+      "statusCode": 301
     }
   ]
 }
