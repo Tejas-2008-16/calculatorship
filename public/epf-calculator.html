@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPF Calculator — Employees Provident Fund | Calculatorship</title>
+  <meta name="description" content="Estimate your Employees Provident Fund (EPF) retirement corpus based on monthly basic salary, contribution %, and 8.25% p.a. interest.">
+  <link rel="canonical" href="https://www.calculatorship.in/epf-calculator">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta property="og:title" content="EPF Calculator — Employees Provident Fund | Calculatorship">
+  <meta property="og:description" content="Estimate your Employees Provident Fund (EPF) retirement corpus based on monthly basic salary, contribution %, and 8.25% p.a. interest.">
+  <meta property="og:url" content="https://www.calculatorship.in/epf-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Calculatorship">
+  <meta property="og:image" content="https://www.calculatorship.in/og-image.jpg">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- @partial:snippets-ads -->
+<!-- Google AdSense: lets Google show ads on this site and verifies site ownership for AdSense -->
+<meta name="google-adsense-account" content="ca-pub-7598871729388798">
+<!-- Google Search Console: proves site ownership -->
+<meta name="google-site-verification" content="calculatorship-gsc">
+<!-- Google AdSense loader -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
+<!-- Google Analytics 4: anonymous visit statistics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0C93Q0VBQP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0C93Q0VBQP');
+</script>
+<!-- @endpartial:snippets-ads -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"EPF Calculator","url":"https://www.calculatorship.in/epf-calculator","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"WebPage","name":"EPF Calculator","url":"https://www.calculatorship.in/epf-calculator","description":"Estimate your Employees Provident Fund (EPF) retirement corpus based on monthly basic salary, contribution %, and 8.25% p.a. interest."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.calculatorship.in/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.calculatorship.in/calculators"},{"@type":"ListItem","position":3,"name":"EPF Calculator","item":"https://www.calculatorship.in/epf-calculator"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is employer EPF contribution 3.67%?","acceptedAnswer":{"@type":"Answer","text":"Out of the employer’s 12% contribution, 8.33% goes to EPS (pension) and 3.67% goes to EPF."}},{"@type":"Question","name":"Is EPF interest tax-free?","acceptedAnswer":{"@type":"Answer","text":"Interest on employee contributions up to ₹2.5 lakh per year is tax-free if you complete 5 years of continuous service."}},{"@type":"Question","name":"Can I increase my EPF contribution?","acceptedAnswer":{"@type":"Answer","text":"Yes, through Voluntary Provident Fund (VPF)."}}]}]}</script>
+</head>
+<body>
+  <!-- @partial:header -->
+<!-- header.html — Shared site header -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="/" aria-label="Calculatorship Home">
+      <img src="/logo.svg" alt="Calculatorship" width="160" height="29">
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap">Menu</button>
+    <nav class="nav-wrap" id="nav-wrap" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li class="nav-dropdown">
+          <a href="/calculators">Calculators</a>
+          <div class="nav-dropdown-menu" aria-label="Calculator categories">
+            <div class="nav-dropdown-group">
+              <h4>Investing</h4>
+              <a href="/">SIP Calculator</a>
+              <a href="/lumpsum">Lumpsum Calculator</a>
+              <a href="/cagr-calculator">CAGR Calculator</a>
+              <a href="/compound-interest-calculator">Compound Interest</a>
+              <a href="/simple-interest-calculator">Simple Interest</a>
+              <a href="/inflation-calculator">Inflation Calculator</a>
+            </div>
+            <div class="nav-dropdown-group">
+              <h4>Loans &amp; Deposits</h4>
+              <a href="/emi-calculator">EMI Calculator</a>
+              <a href="/fd-calculator">FD Calculator</a>
+              <a href="/scss-calculator">SCSS Calculator</a>
+              <a href="/ssy-calculator">SSY Calculator</a>
+              <a href="/epf-calculator">EPF Calculator</a>
+              <a href="/nps-calculator">NPS Calculator</a>
+            </div>
+            <div class="nav-dropdown-group">
+              <h4>Tax &amp; Salary</h4>
+              <a href="/income-tax-calculator">Income Tax</a>
+              <a href="/advance-tax-calculator">Advance Tax</a>
+              <a href="/hra-calculator">HRA Calculator</a>
+              <a href="/in-hand-salary-calculator">In-Hand Salary</a>
+              <a href="/gratuity-calculator">Gratuity Calculator</a>
+              <a href="/gst-calculator">GST Calculator</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary" href="/calculators">Browse calculators</a>
+    </nav>
+  </div>
+</header>
+<!-- @endpartial:header -->
+  <nav class="calc-strip" aria-label="Calculators">
+  <div class="container calc-strip-inner">
+    <a class="calc-strip-link" href="/calculators">All</a>
+    <a class="calc-strip-link" href="/">SIP</a>
+    <a class="calc-strip-link" href="/lumpsum">Lumpsum</a>
+    <a class="calc-strip-link" href="/cagr-calculator">CAGR</a>
+    <a class="calc-strip-link" href="/compound-interest-calculator">Compound Interest</a>
+    <a class="calc-strip-link" href="/simple-interest-calculator">Simple Interest</a>
+    <a class="calc-strip-link" href="/inflation-calculator">Inflation</a>
+    <a class="calc-strip-link" href="/emi-calculator">EMI</a>
+    <a class="calc-strip-link" href="/fd-calculator">FD</a>
+    <a class="calc-strip-link" href="/scss-calculator">SCSS</a>
+    <a class="calc-strip-link" href="/ssy-calculator">SSY</a>
+    <a class="calc-strip-link is-active" href="/epf-calculator" aria-current="page">EPF</a>
+    <a class="calc-strip-link" href="/nps-calculator">NPS</a>
+    <a class="calc-strip-link" href="/income-tax-calculator">Income Tax</a>
+    <a class="calc-strip-link" href="/advance-tax-calculator">Advance Tax</a>
+    <a class="calc-strip-link" href="/hra-calculator">HRA</a>
+    <a class="calc-strip-link" href="/in-hand-salary-calculator">In-Hand Salary</a>
+    <a class="calc-strip-link" href="/gratuity-calculator">Gratuity</a>
+    <a class="calc-strip-link" href="/gst-calculator">GST</a>
+  </div>
+</nav>
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">EPF Calculator</span>
+    </nav>
+    <h1>EPF Calculator</h1>
+    <div class="callout direct-answer">The Employees’ Provident Fund (EPF) combines your 12% monthly basic salary contribution with your employer’s 3.67% EPF share, compounding at 8.25% p.a. On a ₹30,000 monthly basic salary over 25 years, the estimated corpus reaches ₹43,19,200.</div>
+
+    <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
+
+    <section class="calc-layout" aria-label="EPF Calculator">
+      <form id="calc-form" class="card">
+        <h2>Inputs</h2>
+        <div class="field"><label for="inp-basic">Monthly Basic + DA (₹)</label><input id="inp-basic" name="basic" type="number" inputmode="decimal" value="30000" min="1000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-basic" aria-label="Monthly Basic + DA (₹) slider" value="30000" min="1000" max="150000" step="1000"><div class="field-limits"><span>1000</span><span>150000</span></div></div>
+          <div class="field"><label for="inp-empPct">Employee Contribution (%)</label><input id="inp-empPct" name="empPct" type="number" inputmode="decimal" value="12" min="1" max="100" step="0.5" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-empPct" aria-label="Employee Contribution (%) slider" value="12" min="1" max="100" step="0.5"><div class="field-limits"><span>1</span><span>100</span></div></div>
+          <div class="field"><label for="inp-erPct">Employer EPF (%)</label><input id="inp-erPct" name="erPct" type="number" inputmode="decimal" value="3.67" min="0" max="12" step="0.01" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-erPct" aria-label="Employer EPF (%) slider" value="3.67" min="0" max="12" step="0.01"><div class="field-limits"><span>0</span><span>12</span></div></div>
+          <div class="field"><label for="inp-rate">EPF Interest Rate (% p.a.)</label><input id="inp-rate" name="rate" type="number" inputmode="decimal" value="8.25" min="1" max="15" step="0.05" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-rate" aria-label="EPF Interest Rate (% p.a.) slider" value="8.25" min="1" max="15" step="0.05"><div class="field-limits"><span>1</span><span>15</span></div></div>
+          <div class="field"><label for="inp-years">Years to Retirement</label><input id="inp-years" name="years" type="number" inputmode="decimal" value="25" min="1" max="45" step="1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-years" aria-label="Years to Retirement slider" value="25" min="1" max="45" step="1"><div class="field-limits"><span>1</span><span>45</span></div></div>
+        <p id="calc-error" class="field-error" role="alert" hidden></p>
+        <button type="button" id="calc-reset" class="btn btn-secondary">Reset</button>
+      </form>
+      <div class="card calc-results-card">
+        <h2>Your result</h2>
+        <div id="calc-results" class="stat-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How This Is Calculated</h2>
+      <div class="formula-box">Annual Balance = (Previous Balance + Employee Annual Contribution + Employer EPF Contribution) × (1 + r).</div>
+
+      <h2>Worked Example</h2>
+      <p>With ₹30,000 monthly basic salary over 25 years at 8.25% p.a., employee contribution is ₹10,80,000, employer contribution is ₹3,30,300, and total corpus is ₹46,30,657.</p>
+
+      <h2>Assumptions &amp; Scope</h2>
+      <p>Use this EPF Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+
+      <h2>Assumptions &amp; Limitations</h2>
+      <ul>
+        <li>Uses 8.25% p.a. EPF rate from the existing codebase.</li>
+        <li>Employer 8.33% EPS pension share is excluded from the EPF corpus calculation.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details><summary>Why is employer EPF contribution 3.67%?</summary><p>Out of the employer’s 12% contribution, 8.33% goes to EPS (pension) and 3.67% goes to EPF.</p></details>
+        <details><summary>Is EPF interest tax-free?</summary><p>Interest on employee contributions up to ₹2.5 lakh per year is tax-free if you complete 5 years of continuous service.</p></details>
+        <details><summary>Can I increase my EPF contribution?</summary><p>Yes, through Voluntary Provident Fund (VPF).</p></details>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Related Calculators</h2>
+      <div class="grid grid-3">
+        <a class="card calc-card" href="/nps-calculator"><span class="calc-card-title">NPS Calculator</span></a>
+        <a class="card calc-card" href="/gratuity-calculator"><span class="calc-card-title">Gratuity Calculator</span></a>
+        <a class="card calc-card" href="/in-hand-salary-calculator"><span class="calc-card-title">In-Hand Salary Calculator</span></a>
+      </div>
+    </section>
+
+    <p class="disclaimer-note">Calculated returns and results are estimates for educational use only, are not assured, and may vary with market performance or statutory changes. Read the full <a href="/disclaimer">Disclaimer</a>.</p>
+  </main>
+  <!-- @partial:footer -->
+<!-- footer.html — Shared site footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <img src="/logo-white.svg" alt="Calculatorship" width="160" height="29">
+      <p>Free calculators for Indian personal finance. Educational use only.</p>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Investing</h3>
+        <ul>
+          <li><a href="/">SIP Calculator</a></li>
+          <li><a href="/lumpsum">Lumpsum Calculator</a></li>
+          <li><a href="/cagr-calculator">CAGR Calculator</a></li>
+          <li><a href="/compound-interest-calculator">Compound Interest</a></li>
+          <li><a href="/simple-interest-calculator">Simple Interest</a></li>
+          <li><a href="/inflation-calculator">Inflation Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Loans &amp; Deposits</h3>
+        <ul>
+          <li><a href="/emi-calculator">EMI Calculator</a></li>
+          <li><a href="/fd-calculator">FD Calculator</a></li>
+          <li><a href="/scss-calculator">SCSS Calculator</a></li>
+          <li><a href="/ssy-calculator">SSY Calculator</a></li>
+          <li><a href="/epf-calculator">EPF Calculator</a></li>
+          <li><a href="/nps-calculator">NPS Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Tax &amp; Salary</h3>
+        <ul>
+          <li><a href="/income-tax-calculator">Income Tax Calculator</a></li>
+          <li><a href="/advance-tax-calculator">Advance Tax Calculator</a></li>
+          <li><a href="/hra-calculator">HRA Calculator</a></li>
+          <li><a href="/in-hand-salary-calculator">In-Hand Salary</a></li>
+          <li><a href="/gratuity-calculator">Gratuity Calculator</a></li>
+          <li><a href="/gst-calculator">GST Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/sitemap">Sitemap</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/editorial-policy">Editorial Policy</a></li>
+          <li><a href="/corrections">Corrections</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+          <li><a href="/cookies">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Calculatorship. All rights reserved.</span>
+      <span>Results are estimates for educational purposes only, not investment, tax, or legal advice. Calculatorship is not a SEBI-registered investment adviser.</span>
+    </div>
+  </div>
+</footer>
+<!-- @endpartial:footer -->
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/rates.js" defer></script>
+  <script src="/assets/js/calc-core.js" defer></script>
+  <script src="/assets/js/disclaimers.js" defer></script>
+  <script src="/assets/js/calc-ui.js" defer></script>
+  <script src="/assets/js/pages/epf-calculator.js" defer></script>
+</body>
+</html>
