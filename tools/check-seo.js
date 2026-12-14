@@ -58,7 +58,7 @@ for (const file of htmlFiles) {
     }
   }
 
-  if (/href=["']\/(blog|author)\b/i.test(c)) errors.push(`${file}: contains link to /blog or /author`);
+  if (/href=["']\/blog\b/i.test(c)) errors.push(`${file}: contains link to /blog`);
   if (/\bTODO\b|\bNo\. 1\b|\bmost accurate\b/i.test(c)) errors.push(`${file}: contains disallowed claim/TODO`);
 }
 

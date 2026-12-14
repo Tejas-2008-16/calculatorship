@@ -115,6 +115,7 @@
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">Compound Interest Calculator</span>
     </nav>
     <h1>Compound Interest Calculator</h1>
+      <p class="byline-strip">Built by <a href="/author">Tejas Waghmare</a> &middot; Last updated December 2026</p>
     <div class="callout direct-answer">Compound interest earns interest on both the initial principal and accumulated interest from prior periods. At 10% p.a. compounded annually, ₹1,00,000 grows to ₹1,21,000 in 2 years (₹21,000 interest). More frequent compounding increases the effective yield.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
@@ -131,7 +132,7 @@
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><svg class="calc-donut" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Principal 83%, Interest 17%"><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-2)" stroke-width="12"></circle><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-1)" stroke-width="12" stroke-dasharray="186.9 226.2" transform="rotate(-90 48 48)"></circle></svg><div class="stat-row"><span>Principal</span><strong>₹1,00,000</strong></div><div class="stat-row"><span>Total Interest</span><strong>₹21,000</strong></div><div class="stat-row"><span>Total Amount</span><strong>₹1,21,000</strong></div><p class="calc-short-note">Assumes a fixed interest rate and selected compounding frequency. Does not deduct TDS or income tax.</p><div class="calc-actions-bar"><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button><button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button><button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button></div><!-- END generated --></div>
       </div>
     </section>
 
@@ -169,6 +170,18 @@
     </section>
 
     <p class="disclaimer-note">Calculated returns and results are estimates for educational use only, are not assured, and may vary with market performance or statutory changes. Read the full <a href="/disclaimer">Disclaimer</a>.</p>
+  
+    <section class="author-box" aria-label="About the creator">
+      <img class="author-box-img" src="/assets/img/author-400.jpg" alt="Portrait of Tejas Waghmare, creator of Calculatorship" width="72" height="72">
+      <div class="author-box-body">
+        <h3>About the creator</h3>
+        <p>Built by Tejas Waghmare, a solo developer learning web technology by building free Indian personal-finance tools. Educational only, not financial or tax advice.</p>
+        <div class="author-box-links">
+          <a href="/author">About the creator</a>
+          <a href="mailto:tejascopywrites@gmail.com?subject=Calculatorship%20mistake%20report">Report a mistake</a>
+        </div>
+      </div>
+    </section>
   </main>
   <!-- @partial:footer -->
 <!-- footer.html — Shared site footer -->
@@ -216,6 +229,7 @@
         <h3>Company</h3>
         <ul>
           <li><a href="/about">About</a></li>
+          <li><a href="/author">About the creator</a></li>
           <li><a href="/sitemap">Sitemap</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/editorial-policy">Editorial Policy</a></li>

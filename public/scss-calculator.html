@@ -115,6 +115,7 @@
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">SCSS Calculator</span>
     </nav>
     <h1>SCSS Calculator</h1>
+      <p class="byline-strip">Built by <a href="/author">Tejas Waghmare</a> &middot; Last updated December 2026</p>
     <div class="callout direct-answer">The Senior Citizens Savings Scheme (SCSS) pays quarterly interest over a 5-year tenure. At 8.2% p.a., a ₹15,00,000 deposit pays ₹30,750 every quarter, totalling ₹6,15,000 in interest over 5 years, with the ₹15,00,000 principal returned at maturity.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
@@ -129,7 +130,7 @@
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Deposit</span><strong>₹15,00,000</strong></div><div class="stat-row"><span>Quarterly Interest</span><strong>₹30,750</strong></div><div class="stat-row"><span>Total Interest (5 Yrs)</span><strong>₹6,15,000</strong></div><div class="stat-row"><span>Maturity Value</span><strong>₹21,15,000</strong></div><p class="calc-short-note">Uses 8.2% p.a. quarterly payout over 5 years. Rates are notified by the Government of India and interest is taxable.</p><div class="calc-actions-bar"><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button><button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button><button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button></div><!-- END generated --></div>
       </div>
     </section>
 
@@ -167,6 +168,18 @@
     </section>
 
     <p class="disclaimer-note">Calculated returns and results are estimates for educational use only, are not assured, and may vary with market performance or statutory changes. Read the full <a href="/disclaimer">Disclaimer</a>.</p>
+  
+    <section class="author-box" aria-label="About the creator">
+      <img class="author-box-img" src="/assets/img/author-400.jpg" alt="Portrait of Tejas Waghmare, creator of Calculatorship" width="72" height="72">
+      <div class="author-box-body">
+        <h3>About the creator</h3>
+        <p>Built by Tejas Waghmare, a solo developer learning web technology by building free Indian personal-finance tools. Educational only, not financial or tax advice.</p>
+        <div class="author-box-links">
+          <a href="/author">About the creator</a>
+          <a href="mailto:tejascopywrites@gmail.com?subject=Calculatorship%20mistake%20report">Report a mistake</a>
+        </div>
+      </div>
+    </section>
   </main>
   <!-- @partial:footer -->
 <!-- footer.html — Shared site footer -->
@@ -214,6 +227,7 @@
         <h3>Company</h3>
         <ul>
           <li><a href="/about">About</a></li>
+          <li><a href="/author">About the creator</a></li>
           <li><a href="/sitemap">Sitemap</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/editorial-policy">Editorial Policy</a></li>

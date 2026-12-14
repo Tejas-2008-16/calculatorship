@@ -154,6 +154,8 @@
         html += '<div class="calc-actions-bar">' +
           '<button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button>' +
           '<button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button>' +
+          '<button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button>' +
+          '<button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button>' +
           '</div>';
         resultsEl.innerHTML = html;
 
@@ -176,6 +178,26 @@
               copyLinkBtn.textContent = 'Link copied';
               setTimeout(function () { copyLinkBtn.textContent = 'Copy link with inputs'; }, 1500);
             });
+          });
+        }
+        var shareBtn = document.getElementById('calc-share');
+        if (shareBtn) {
+          shareBtn.addEventListener('click', function () {
+            var shareUrl = buildShareUrl(form);
+            if (navigator.share) {
+              navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
+            } else if (navigator.clipboard) {
+              navigator.clipboard.writeText(shareUrl).then(function () {
+                shareBtn.textContent = 'Link copied';
+                setTimeout(function () { shareBtn.textContent = 'Share'; }, 1500);
+              });
+            }
+          });
+        }
+        var printBtn = document.getElementById('calc-print');
+        if (printBtn) {
+          printBtn.addEventListener('click', function () {
+            window.print();
           });
         }
       } catch (err) {
