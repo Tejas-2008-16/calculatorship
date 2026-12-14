@@ -112,6 +112,7 @@
 </nav>
   <main id="main-content" class="container">
     <h1>SIP Calculator</h1>
+      <p class="byline-strip">Built by <a href="/author">Tejas Waghmare</a> &middot; Last updated December 2026</p>
     <div class="callout direct-answer">A Systematic Investment Plan (SIP) invests a fixed amount every month into a mutual fund. At 12% p.a. expected return over 10 years, a ₹10,000 monthly SIP invests ₹12,00,000 and grows to an estimated ₹23,23,391. Actual mutual fund returns vary with market performance.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
@@ -128,7 +129,7 @@
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="calc-results-navy" class="stat-grid" aria-live="polite"></div>
+        <div id="calc-results" class="calc-results-navy" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><svg class="calc-donut" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Invested 52%, Returns 48%"><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-2)" stroke-width="12"></circle><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-1)" stroke-width="12" stroke-dasharray="116.8 226.2" transform="rotate(-90 48 48)"></circle></svg><div class="stat-row"><span><span class="home-live-dot" aria-hidden="true"></span>Invested Amount</span><strong>₹12,00,000</strong></div><div class="stat-row"><span>Estimated Returns</span><strong>₹11,23,391</strong></div><div class="stat-row"><span>Total Value</span><strong class="result-value">₹23,23,391</strong></div><p class="calc-short-note">Estimate only, not a promise. Mutual fund returns are linked to market performance and can be lower than assumed, or negative. Excludes expense ratio, exit load, and tax.</p><div class="calc-actions-bar"><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button><button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button><button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button></div><!-- END generated --></div>
       </div>
     </section>
 
@@ -190,6 +191,19 @@
     </section>
 
     <p class="disclaimer-note">Calculated returns and results are estimates for educational use only, are not assured, and may vary with market performance or statutory changes. Read the full <a href="/disclaimer">Disclaimer</a>.</p>
+  
+    <!-- BEGIN generated: worked-example --><p><strong>Worked example (engine-computed):</strong> Investing ₹15,000/month for 15 years at 12% p.a. gives a total invested amount of <strong>₹27,00,000</strong>, estimated returns of <strong>₹48,68,640</strong>, and a final corpus of <strong>₹NaN</strong>.</p><!-- END generated -->
+    <section class="author-box" aria-label="About the creator">
+      <img class="author-box-img" src="/assets/img/author-400.jpg" alt="Portrait of Tejas Waghmare, creator of Calculatorship" width="72" height="72">
+      <div class="author-box-body">
+        <h3>About the creator</h3>
+        <p>Built by Tejas Waghmare, a solo developer learning web technology by building free Indian personal-finance tools. Educational only, not financial or tax advice.</p>
+        <div class="author-box-links">
+          <a href="/author">About the creator</a>
+          <a href="mailto:tejascopywrites@gmail.com?subject=Calculatorship%20mistake%20report">Report a mistake</a>
+        </div>
+      </div>
+    </section>
   </main>
   <!-- @partial:footer -->
 <!-- footer.html — Shared site footer -->
@@ -237,6 +251,7 @@
         <h3>Company</h3>
         <ul>
           <li><a href="/about">About</a></li>
+          <li><a href="/author">About the creator</a></li>
           <li><a href="/sitemap">Sitemap</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/editorial-policy">Editorial Policy</a></li>

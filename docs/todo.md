@@ -1,25 +1,12 @@
-# Calculatorship — Pending Items & Author Phase
+# Author & Legal To-Do
 
-## AUTHOR PHASE
+## Omitted Author Statements (per AUTHOR FACTS)
+- **Spreadsheet / known-example testing:** Marked `NO` — omitted from `/author` and `/editorial-policy`.
+- **Official website rate/rule verification before publishing:** Marked `NO` — omitted from `/author` and `/editorial-policy`.
+- **Location:** Left blank — omitted from `/author` and `Person` JSON-LD.
+- **Profile links (`sameAs`):** Left blank — omitted from `Person` JSON-LD.
+- **Google Search Console token:** Left blank — kept existing `google-site-verification` tag.
 
-The following locations will need author/operator information when provided:
-
-- **`public/about.html`**
-  - **Location:** After the opening overview / before "What the Calculators Cover" (or in a dedicated "Who Runs Calculatorship" section).
-  - **What is needed:** Author name, background/bio, and reason for building Calculatorship (in plain, verifiable terms).
-- **`public/editorial-policy.html`**
-  - **Location:** Under "Formulas and Statutory Sources" / a new "Review & Maintenance" section.
-  - **What is needed:** Who reviews calculator formulas and statutory rates, and their qualifications/role.
-- **`src/partials/footer.html` & `public/index.html`**
-  - **Location:** Footer note / attribution line.
-  - **What is needed:** Author attribution if desired, and link to `/author` once `public/author.html` is created.
-- **`public/author.html`**
-  - **Location:** New page at `/author`.
-  - **What is needed:** Full author profile, `Person` JSON-LD, `sameAs` links, and links from `header.html` / `footer.html` / calculator pages if desired.
-
-## OTHER PENDING ITEMS
-
-- **`public/editorial-policy.html`**: Decide and document a review cadence (e.g., quarterly or post-Union Budget).
-- **`public/cookies.html`**: Configure Google consent message in AdSense Privacy &amp; messaging.
-- **`public/terms.html`**: Add governing law and jurisdiction clause.
-- **`vercel.json`**: Review and clean up legacy blog/guide redirects (`/advance-tax-india-guide`, `/sukanya-samriddhi-yojana-ssy-guide`).
+## Legal / AdSense Items for Owner Decision
+- **Governing law** in `terms.html`: decide whether to specify Indian jurisdiction (e.g. Maharashtra / India).
+- **Review wording** on `/author`, `/about`, `/editorial-policy`, and `/privacy` to confirm every sentence is accurate.

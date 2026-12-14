@@ -1572,7 +1572,78 @@ body.nav-open {
   color: var(--muted);
 }
 
-/* 20. Document Pages Layout (doc-*) & Print Stylesheet
+/* 21. Author Page, Byline & Author Box
+   ========================================================================== */
+.byline-strip {
+  margin: var(--space-2) 0 var(--space-3);
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.byline-strip a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.author-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5);
+  margin: var(--space-5) 0 var(--space-6);
+}
+
+.author-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.author-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin: var(--space-8) 0 var(--space-6);
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.author-box-img {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.author-box-body {
+  flex: 1 1 260px;
+}
+
+.author-box-body h3 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-lg);
+}
+
+.author-box-body p {
+  margin: 0 0 var(--space-2);
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.author-box-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  font-size: 0.9375rem;
+}
    ========================================================================== */
 .doc-header {
   padding: var(--space-6) 0 var(--space-5);
@@ -1738,5 +1809,20 @@ body.nav-open {
 @media (prefers-reduced-motion: reduce) {
   .calc-strip-link {
     transition: none;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .calc-strip,
+  .calc-actions-bar,
+  .author-box,
+  .breadcrumb {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+    color: #000000;
   }
 }

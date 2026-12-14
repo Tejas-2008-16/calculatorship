@@ -115,6 +115,7 @@
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">EPF Calculator</span>
     </nav>
     <h1>EPF Calculator</h1>
+      <p class="byline-strip">Built by <a href="/author">Tejas Waghmare</a> &middot; Last updated December 2026</p>
     <div class="callout direct-answer">The Employees’ Provident Fund (EPF) combines your 12% monthly basic salary contribution with your employer’s 3.67% EPF share, compounding at 8.25% p.a. On a ₹30,000 monthly basic salary over 25 years, the estimated corpus reaches ₹43,19,200.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
@@ -132,7 +133,7 @@
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Employee Contribution</span><strong>₹10,80,000</strong></div><div class="stat-row"><span>Employer Contribution</span><strong>₹3,30,300</strong></div><div class="stat-row"><span>Total EPF Corpus</span><strong>₹46,30,657</strong></div><p class="calc-short-note">Uses 8.25% p.a. EPF rate and excludes the employer 8.33% EPS pension share. EPFO rates are notified annually.</p><div class="calc-actions-bar"><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button><button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button><button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button><button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button></div><!-- END generated --></div>
       </div>
     </section>
 
@@ -170,6 +171,18 @@
     </section>
 
     <p class="disclaimer-note">Calculated returns and results are estimates for educational use only, are not assured, and may vary with market performance or statutory changes. Read the full <a href="/disclaimer">Disclaimer</a>.</p>
+  
+    <section class="author-box" aria-label="About the creator">
+      <img class="author-box-img" src="/assets/img/author-400.jpg" alt="Portrait of Tejas Waghmare, creator of Calculatorship" width="72" height="72">
+      <div class="author-box-body">
+        <h3>About the creator</h3>
+        <p>Built by Tejas Waghmare, a solo developer learning web technology by building free Indian personal-finance tools. Educational only, not financial or tax advice.</p>
+        <div class="author-box-links">
+          <a href="/author">About the creator</a>
+          <a href="mailto:tejascopywrites@gmail.com?subject=Calculatorship%20mistake%20report">Report a mistake</a>
+        </div>
+      </div>
+    </section>
   </main>
   <!-- @partial:footer -->
 <!-- footer.html — Shared site footer -->
@@ -217,6 +230,7 @@
         <h3>Company</h3>
         <ul>
           <li><a href="/about">About</a></li>
+          <li><a href="/author">About the creator</a></li>
           <li><a href="/sitemap">Sitemap</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/editorial-policy">Editorial Policy</a></li>
