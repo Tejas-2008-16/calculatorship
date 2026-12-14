@@ -1,0 +1,46 @@
+# Calculatorship
+
+> Free Indian personal finance calculators for educational use.
+
+Calculatorship (https://www.calculatorship.in) provides 18 free, client-side Indian personal finance calculators with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
+
+## Home & Calculator Hub
+- [SIP Calculator (Home)](https://www.calculatorship.in/): Estimate mutual fund SIP future value with optional annual step-up.
+- [All 18 Finance Calculators](https://www.calculatorship.in/calculators): Directory of all calculators.
+
+## Investing & Returns
+- [Lumpsum Calculator](https://www.calculatorship.in/lumpsum): Compounded future value of a one-time investment.
+- [CAGR Calculator](https://www.calculatorship.in/cagr-calculator): Compound Annual Growth Rate between initial and final values.
+- [Compound Interest Calculator](https://www.calculatorship.in/compound-interest-calculator): Compound interest with configurable compounding frequency.
+- [Simple Interest Calculator](https://www.calculatorship.in/simple-interest-calculator): Simple interest and maturity amount.
+- [Inflation Calculator](https://www.calculatorship.in/inflation-calculator): Future cost of living and purchasing power erosion.
+
+## Loans, Deposits & Retirement
+- [EMI Calculator](https://www.calculatorship.in/emi-calculator): Monthly loan EMI, total interest, and optional prepayment impact.
+- [FD Calculator](https://www.calculatorship.in/fd-calculator): Fixed deposit maturity amount and interest earned.
+- [SCSS Calculator](https://www.calculatorship.in/scss-calculator): Senior Citizens Savings Scheme quarterly interest and maturity.
+- [SSY Calculator](https://www.calculatorship.in/ssy-calculator): Sukanya Samriddhi Yojana 21-year maturity estimate.
+- [EPF Calculator](https://www.calculatorship.in/epf-calculator): Employee Provident Fund corpus projection.
+- [NPS Calculator](https://www.calculatorship.in/nps-calculator): National Pension System corpus, lump-sum, and annuity estimate.
+
+## Tax & Salary
+- [Income Tax Calculator](https://www.calculatorship.in/income-tax-calculator): Old vs New Tax Regime comparison for FY 2025-26 / FY 2026-27.
+- [Advance Tax Calculator](https://www.calculatorship.in/advance-tax-calculator): Quarterly advance tax instalment schedule.
+- [HRA Calculator](https://www.calculatorship.in/hra-calculator): House Rent Allowance tax exemption under Old Regime.
+- [In-Hand Salary Calculator](https://www.calculatorship.in/in-hand-salary-calculator): Monthly take-home salary from CTC.
+- [Gratuity Calculator](https://www.calculatorship.in/gratuity-calculator): Gratuity estimate under the Payment of Gratuity Act.
+- [GST Calculator](https://www.calculatorship.in/gst-calculator): GST exclusive and inclusive calculation.
+
+## Company & Legal
+- [About](https://www.calculatorship.in/about)
+- [Contact](https://www.calculatorship.in/contact)
+- [Editorial Policy](https://www.calculatorship.in/editorial-policy)
+- [Corrections Policy](https://www.calculatorship.in/corrections)
+- [Disclaimer](https://www.calculatorship.in/disclaimer)
+- [Privacy Policy](https://www.calculatorship.in/privacy)
+- [Terms of Use](https://www.calculatorship.in/terms)
+- [Cookie Policy](https://www.calculatorship.in/cookies)
+- [Sitemap](https://www.calculatorship.in/sitemap)
+
+## Sitemap
+https://www.calculatorship.in/sitemap.xml
