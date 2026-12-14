@@ -1598,9 +1598,11 @@ body.nav-open {
 .author-photo {
   width: 140px;
   height: 140px;
-  border-radius: var(--radius-md);
+  border-radius: 50%;
   object-fit: cover;
-  border: 1px solid var(--border);
+  object-position: center 20%;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
 }
 
 .author-box {
@@ -1618,8 +1620,10 @@ body.nav-open {
 .author-box-img {
   width: 72px;
   height: 72px;
-  border-radius: var(--radius-md);
+  border-radius: 50%;
   object-fit: cover;
+  object-position: center 20%;
+  border: 1px solid var(--border);
   flex-shrink: 0;
 }
 
