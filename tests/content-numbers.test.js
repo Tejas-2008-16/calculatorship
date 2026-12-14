@@ -12,7 +12,7 @@ const fmtINR = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 test('Pilot worked examples match calc-core.js', () => {
   const sip = core.sip(15000, 12, 15, 0);
   const sipHtml = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8');
-  assert.ok(sipHtml.includes(fmtINR(sip.total)), 'index.html missing engine SIP total');
+  assert.ok(sipHtml.includes(fmtINR(sip.corpus || sip.maturity || sip.total)), 'index.html missing engine SIP total');
 
   const emi = core.emi(3500000, 8.75, 20);
   const emiHtml = fs.readFileSync(path.join(PUB, 'emi-calculator.html'), 'utf8');

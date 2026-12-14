@@ -14,7 +14,7 @@ const fmtINR = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 const EXAMPLES = {
   'index.html': () => {
     const r = core.sip(15000, 12, 15, 0);
-    return `<p><strong>Worked example (engine-computed):</strong> Investing ${fmtINR(15000)}/month for 15 years at 12% p.a. gives a total invested amount of <strong>${fmtINR(r.invested)}</strong>, estimated returns of <strong>${fmtINR(r.returns)}</strong>, and a final corpus of <strong>${fmtINR(r.total)}</strong>.</p>`;
+    return `<p><strong>Worked example (engine-computed):</strong> Investing ${fmtINR(15000)}/month for 15 years at 12% p.a. gives a total invested amount of <strong>${fmtINR(r.invested)}</strong>, estimated returns of <strong>${fmtINR(r.returns)}</strong>, and a final corpus of <strong>${fmtINR(r.corpus || r.maturity || r.total)}</strong>.</p>`;
   },
   'emi-calculator.html': () => {
     const r = core.emi(3500000, 8.75, 20);
