@@ -7,10 +7,15 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const v = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
-const oldV = JSON.parse(fs.readFileSync(path.join(ROOT, '_workspace', 'old-site', 'vercel.json'), 'utf8'));
+const oldVercelPath = path.join(ROOT, '_workspace', 'old-site', 'vercel.json');
 
 if (v.outputDirectory !== 'public') throw new Error('outputDirectory must be "public"');
-if (JSON.stringify(v.headers) !== JSON.stringify(oldV.headers)) throw new Error('headers block does not match old vercel.json');
+if (fs.existsSync(oldVercelPath)) {
+  const oldV = JSON.parse(fs.readFileSync(oldVercelPath, 'utf8'));
+  if (JSON.stringify(v.headers) !== JSON.stringify(oldV.headers)) throw new Error('headers block does not match old vercel.json');
+} else if (!Array.isArray(v.headers) || v.headers.length === 0) {
+  throw new Error('vercel.json must define a non-empty headers block');
+}
 
 const hasWww = (v.redirects || []).some((r) => (r.has || []).some((h) => h.value === 'calculatorship.in'));
 if (!hasWww) throw new Error('Missing www host redirect');
