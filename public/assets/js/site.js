@@ -98,12 +98,12 @@ document.addEventListener('click', function (e) {
     var next = h2.nextElementSibling;
     if (!next || !next.classList.contains('grid')) return;
     if (filter === 'all') {
-      h2.hidden = false;
-      next.hidden = false;
+      h2.style.display = '';
+      next.style.display = '';
       return;
     }
     var hasVisible = next.querySelector('.hub-card[data-category="' + filter + '"]');
-    h2.hidden = !hasVisible;
-    next.hidden = !hasVisible;
+    h2.style.display = hasVisible ? '' : 'none';
+    next.style.display = hasVisible ? '' : 'none';
   });
 });
