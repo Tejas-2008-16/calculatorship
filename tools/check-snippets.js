@@ -4,13 +4,13 @@ const path = require('node:path');
 
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 const errors = [];
-const htmlFiles = fs.readdirSync(PUBLIC_DIR).filter(f => f.endsWith('.html'));
+const htmlFiles = fs.readdirSync(PUBLIC_DIR).filter(f => f.endsWith('.html') && f !== 'google26cdd0addde17fce.html');
 
 for (const file of htmlFiles) {
   const c = fs.readFileSync(path.join(PUBLIC_DIR, file), 'utf8');
   const is404 = file === '404.html';
 
-  const gscCount = (c.match(/name=["']google-site-verification["']\s+content=["']calculatorship-gsc["']/gi) || []).length;
+  const gscCount = (c.match(/name=["']google-site-verification["']\s+content=["']wI-yq01MPBD-S1JZtupXa2CAdSvWceD5Kv0FvPJFDM8["']/gi) || []).length;
   const ga4Count = (c.match(/gtag\(['"]config['"],\s*['"]G-0C93Q0VBQP['"]\)/gi) || []).length;
   const adsMetaCount = (c.match(/name=["']google-adsense-account["']\s+content=["']ca-pub-7598871729388798["']/gi) || []).length;
   const adsScriptCount = (c.match(/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-7598871729388798/gi) || []).length;

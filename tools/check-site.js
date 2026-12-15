@@ -10,7 +10,7 @@ const OLD_DIR = path.join(ROOT, '_workspace', 'old-site');
 const errors = [];
 const warnings = [];
 
-const htmlFiles = fs.readdirSync(PUBLIC_DIR).filter((f) => f.endsWith('.html')).sort();
+const htmlFiles = fs.readdirSync(PUBLIC_DIR).filter((f) => f.endsWith('.html') && f !== 'google26cdd0addde17fce.html').sort();
 const sitemapXml = fs.existsSync(path.join(PUBLIC_DIR, 'sitemap.xml'))
   ? fs.readFileSync(path.join(PUBLIC_DIR, 'sitemap.xml'), 'utf8')
   : '';
@@ -32,7 +32,7 @@ for (const f of htmlFiles) {
   if (!/property=["']og:title["']/i.test(html)) errors.push(`${f}: missing og:title`);
   if (!/name=["']twitter:card["']/i.test(html)) errors.push(`${f}: missing twitter:card`);
   if (!html.includes('G-0C93Q0VBQP')) errors.push(`${f}: missing GA4 snippet`);
-  if (!html.includes('calculatorship-gsc')) errors.push(`${f}: missing GSC verification`);
+  if (!html.includes('wI-yq01MPBD-S1JZtupXa2CAdSvWceD5Kv0FvPJFDM8')) errors.push(`${f}: missing GSC verification`);
   if (html.includes('TODO:')) warnings.push(`${f}: contains TODO:`);
 
   for (const m of html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
