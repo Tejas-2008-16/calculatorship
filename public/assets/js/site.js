@@ -87,3 +87,23 @@ document.addEventListener('DOMContentLoaded', function () {
     activeStripLink.scrollIntoView({ inline: 'center', block: 'nearest' });
   }
 });
+
+/* Hide empty category headings on calculators hub when filtering */
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('.hub-filter-btn');
+  if (!btn) return;
+  var filter = btn.getAttribute('data-filter');
+  var headings = document.querySelectorAll('main h2');
+  Array.prototype.forEach.call(headings, function (h2) {
+    var next = h2.nextElementSibling;
+    if (!next || !next.classList.contains('grid')) return;
+    if (filter === 'all') {
+      h2.hidden = false;
+      next.hidden = false;
+      return;
+    }
+    var hasVisible = next.querySelector('.hub-card[data-category="' + filter + '"]');
+    h2.hidden = !hasVisible;
+    next.hidden = !hasVisible;
+  });
+});
