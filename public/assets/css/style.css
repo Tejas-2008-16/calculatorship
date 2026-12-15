@@ -1999,3 +1999,26 @@ body.nav-open {
   flex-direction: column;
   gap: 6px;
 }
+
+
+/* 24. Article Page Spacing & Image Sizing
+   ========================================================================== */
+.doc-article p {
+  margin-bottom: 1.15em;
+  line-height: 1.7;
+}
+
+.doc-article h2 {
+  margin-top: 2em;
+  margin-bottom: 0.75em;
+}
+
+.doc-article img {
+  max-width: 100%;
+  max-height: 360px;
+  width: auto;
+  height: auto;
+  border-radius: var(--radius-md, 10px);
+  margin: 18px 0;
+  display: block;
+}
