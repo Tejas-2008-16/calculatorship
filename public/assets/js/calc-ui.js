@@ -151,12 +151,6 @@
         if (config.id && discMap[config.id]) {
           html += '<p class="calc-short-note">' + discMap[config.id] + '</p>';
         }
-        html += '<div class="calc-actions-bar">' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button>' +
-          '</div>';
         resultsEl.innerHTML = html;
 
         var copySummaryBtn = document.getElementById('calc-copy-summary');
