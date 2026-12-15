@@ -1,6 +1,6 @@
 # Calculatorship
 
-Free Indian personal finance calculators for educational use ([https://www.calculatorship.in](https://www.calculatorship.in)).
+Free all-purpose calculators for money, tax, salary, everyday maths, and more, with beginner-friendly guides ([https://www.calculatorship.in](https://www.calculatorship.in)).
 
 ## Folder Map
 - `public/` — Static site output served by Vercel (`outputDirectory: "public"`).
