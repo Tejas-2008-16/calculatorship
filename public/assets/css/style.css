@@ -1767,13 +1767,23 @@ body.nav-open {
 .calc-strip {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
-  height: 54px;
+  min-height: 54px;
   overflow-x: auto;
-  scrollbar-width: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
 }
 
 .calc-strip::-webkit-scrollbar {
-  display: none;
+  height: 6px;
+}
+
+.calc-strip::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.calc-strip::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
 }
 
 .calc-strip-inner {
