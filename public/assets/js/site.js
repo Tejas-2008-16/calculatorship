@@ -79,3 +79,11 @@ function initSliders() {
 initNav();
 initScrollUI();
 initSliders();
+
+/* Scroll active calculator strip link into view on load */
+document.addEventListener('DOMContentLoaded', function () {
+  var activeStripLink = document.querySelector('.calc-strip-link.is-active');
+  if (activeStripLink && typeof activeStripLink.scrollIntoView === 'function') {
+    activeStripLink.scrollIntoView({ inline: 'center', block: 'nearest' });
+  }
+});
