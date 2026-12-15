@@ -21,7 +21,7 @@
 <!-- Google AdSense: lets Google show ads on this site and verifies site ownership for AdSense -->
 <meta name="google-adsense-account" content="ca-pub-7598871729388798">
 <!-- Google Search Console: proves site ownership -->
-<meta name="google-site-verification" content="calculatorship-gsc">
+<meta name="google-site-verification" content="wI-yq01MPBD-S1JZtupXa2CAdSvWceD5Kv0FvPJFDM8">
 <!-- Google AdSense loader -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7598871729388798" crossorigin="anonymous"></script>
 <!-- Google Analytics 4: anonymous visit statistics -->
@@ -76,6 +76,9 @@
               <a href="/in-hand-salary-calculator">In-Hand Salary</a>
               <a href="/gratuity-calculator">Gratuity Calculator</a>
               <a href="/gst-calculator">GST Calculator</a>
+            </div>
+            <div class="nav-dropdown-group">
+              <h4>Everyday &amp; General</h4>
               <a href="/percentage-calculator">Percentage Calculator</a>
             </div>
           </div>
@@ -94,29 +97,46 @@
       <a href="/">Home</a> &rsaquo; <span aria-current="page">Blog</span>
     </nav>
     <h1>Calculatorship Blog</h1>
-    <p class="lead">Plain-English guides on everyday math, personal finance, and Indian tax calculations.</p>
+    <p class="lead">Plain-English guides on everyday maths, personal finance, and tax calculations.</p>
 
-    <section class="blog-grid" aria-label="Articles">
-      <article class="card blog-card">
-        <a href="/how-to-calculate-percentage">
-          <img src="/assets/img/percentage-hero.webp" alt="Student working on a percentage pie chart worksheet at a classroom desk" width="1344" height="768">
+    <div class="blog-controls">
+      <div class="blog-search-wrap">
+        <label for="blog-search" class="sr-only">Search articles</label>
+        <input id="blog-search" class="blog-search-input" type="search" placeholder="Search articles by title, topic, or category..." autocomplete="off">
+      </div>
+      <div class="hub-filters" id="blog-filters" role="group" aria-label="Filter articles by category">
+        <button type="button" class="hub-filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="hub-filter-btn" data-filter="Everyday Maths" aria-pressed="false">Everyday Maths</button>
+      </div>
+      <p id="blog-count" class="blog-count" aria-live="polite">1 article</p>
+    </div>
+
+    <section class="blog-grid" id="blog-grid" aria-label="Articles">
+      <article class="card blog-card" data-category="Everyday Maths" data-title="How to Calculate Percentage: Formula, Examples & Marks" data-summary="Learn the core percentage formulas for finding X% of a number, percentage increase or decrease, and exam marks percentage with worked examples.">
+        <a class="blog-card-thumb" href="/how-to-calculate-percentage">
+          <img src="/assets/img/percentage-hero.webp" alt="Student working on a percentage pie chart worksheet at a classroom desk" width="1344" height="768" loading="lazy">
         </a>
         <div class="blog-card-body">
-          <p class="byline-strip">December 15, 2026 &middot; By <a href="/author">Tejas Waghmare</a></p>
-          <h2><a href="/how-to-calculate-percentage">How to Calculate Percentage: Formula, Examples &amp; Marks</a></h2>
-          <p>Learn the core percentage formulas for finding X% of a number, percentage increase or decrease, and exam marks percentage with worked examples.</p>
-          <a class="btn btn-primary" href="/how-to-calculate-percentage">Read article</a>
+          <span class="blog-tag">Everyday Maths</span>
+          <h2 class="blog-card-title"><a href="/how-to-calculate-percentage">How to Calculate Percentage: Formula, Examples &amp; Marks</a></h2>
+          <p class="blog-card-summary">Learn the core percentage formulas for finding X% of a number, percentage increase or decrease, and exam marks percentage.</p>
+          <div class="blog-card-meta">
+            <span>December 15, 2026</span>
+            <a class="blog-read-link" href="/how-to-calculate-percentage">Read &rarr;</a>
+          </div>
         </div>
       </article>
     </section>
+    <p id="blog-empty" class="callout blog-empty" hidden>No articles match your search. Try clearing the search box or choosing &ldquo;All&rdquo;.</p>
   </main>
+  <script defer src="/assets/js/pages/blog.js"></script>
   <!-- @partial:footer -->
 <!-- footer.html — Shared site footer -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-top">
       <img src="/logo-white.svg" alt="Calculatorship" width="160" height="29">
-      <p>Free calculators for Indian personal finance. Educational use only.</p>
+      <p>Free calculators for money, tax, salary, everyday maths, and more, with beginner-friendly guides. Educational use only.</p>
     </div>
     <div class="footer-grid">
       <div class="footer-col">
@@ -150,6 +170,11 @@
           <li><a href="/in-hand-salary-calculator">In-Hand Salary</a></li>
           <li><a href="/gratuity-calculator">Gratuity Calculator</a></li>
           <li><a href="/gst-calculator">GST Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Everyday &amp; General</h3>
+        <ul>
           <li><a href="/percentage-calculator">Percentage Calculator</a></li>
         </ul>
       </div>

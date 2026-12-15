@@ -1,12 +1,12 @@
 # Calculatorship
 
-> Free Indian personal finance calculators for educational use.
+> Free all-purpose calculators for money, tax, salary, everyday maths, and more, with beginner-friendly guides.
 
-Calculatorship (https://www.calculatorship.in) provides 19 free, client-side Indian personal finance calculators with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
+Calculatorship (https://www.calculatorship.in) provides 19 free, client-side calculators for money, tax, salary, everyday maths, and more, with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
 
 ## Home & Calculator Hub
 - [SIP Calculator (Home)](https://www.calculatorship.in/): Estimate mutual fund SIP future value with optional annual step-up.
-- [All 18 Finance Calculators](https://www.calculatorship.in/calculators): Directory of all calculators.
+- [All 19 Calculators](https://www.calculatorship.in/calculators): Directory of all calculators.
 
 ## Investing & Returns
 - [Lumpsum Calculator](https://www.calculatorship.in/lumpsum): Compounded future value of a one-time investment.
@@ -30,6 +30,10 @@ Calculatorship (https://www.calculatorship.in) provides 19 free, client-side Ind
 - [In-Hand Salary Calculator](https://www.calculatorship.in/in-hand-salary-calculator): Monthly take-home salary from CTC.
 - [Gratuity Calculator](https://www.calculatorship.in/gratuity-calculator): Gratuity estimate under the Payment of Gratuity Act.
 - [GST Calculator](https://www.calculatorship.in/gst-calculator): GST exclusive and inclusive calculation.
+
+## Everyday & General
+- [Percentage Calculator](https://www.calculatorship.in/percentage-calculator): Find X% of a number, percentage change, ratio, and exam marks percentage.
+- [How to Calculate Percentage](https://www.calculatorship.in/how-to-calculate-percentage): Step-by-step guide to percentage formulas and worked examples.
 
 ## Company & Legal
 - [About](https://www.calculatorship.in/about)
