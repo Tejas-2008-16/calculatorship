@@ -2,7 +2,7 @@
 
 > Free Indian personal finance calculators for educational use.
 
-Calculatorship (https://www.calculatorship.in) provides 18 free, client-side Indian personal finance calculators with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
+Calculatorship (https://www.calculatorship.in) provides 19 free, client-side Indian personal finance calculators with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
 
 ## Home & Calculator Hub
 - [SIP Calculator (Home)](https://www.calculatorship.in/): Estimate mutual fund SIP future value with optional annual step-up.

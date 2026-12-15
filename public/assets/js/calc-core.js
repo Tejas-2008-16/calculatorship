@@ -397,6 +397,37 @@
     };
   }
 
+  /**
+   * 19. Percentage Calculator
+   * Modes: 'of' (X% of Y), 'whatPercent' (X is what % of Y), 'change' (% change from X to Y), 'marks' (marks X out of Y)
+   */
+  function percentage(a, b, mode) {
+    if (typeof a !== 'number' || !Number.isFinite(a)) throw new Error('First value must be a valid number');
+    if (typeof b !== 'number' || !Number.isFinite(b)) throw new Error('Second value must be a valid number');
+    if (mode === 'of') {
+      var val = (a / 100) * b;
+      return { result: round2(val), unit: '', summary: a + '% of ' + b + ' = ' + round2(val) };
+    }
+    if (mode === 'whatPercent') {
+      if (b === 0) throw new Error('Total value (Y) cannot be zero');
+      var pct = (a / b) * 100;
+      return { result: round2(pct), unit: '%', summary: a + ' is ' + round2(pct) + '% of ' + b };
+    }
+    if (mode === 'change') {
+      if (a === 0) throw new Error('Initial value cannot be zero');
+      var diff = b - a;
+      var chg = (diff / a) * 100;
+      return { result: round2(chg), diff: round2(diff), unit: '%', summary: (chg >= 0 ? 'Increase of ' : 'Decrease of ') + Math.abs(round2(chg)) + '%' };
+    }
+    if (mode === 'marks') {
+      if (b <= 0) throw new Error('Maximum marks must be greater than zero');
+      if (a < 0) throw new Error('Marks obtained cannot be negative');
+      var mpct = (a / b) * 100;
+      return { result: round2(mpct), unit: '%', summary: a + ' / ' + b + ' = ' + round2(mpct) + '%' };
+    }
+    throw new Error('Invalid percentage mode');
+  }
+
   return {
     sip: sip,
     lumpsum: lumpsum,
@@ -415,6 +446,7 @@
     hra: hra,
     inHandSalary: inHandSalary,
     gratuity: gratuity,
-    gst: gst
+    gst: gst,
+    percentage: percentage
   };
 }));
