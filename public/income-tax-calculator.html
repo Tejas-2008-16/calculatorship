@@ -34,7 +34,7 @@
 </script>
 <!-- @endpartial:snippets-ads -->
   <link rel="stylesheet" href="/assets/css/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Income Tax Calculator","url":"https://www.calculatorship.in/income-tax-calculator","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"WebPage","name":"Income Tax Calculator","url":"https://www.calculatorship.in/income-tax-calculator","description":"Calculate Indian Income Tax liability under the New Tax Regime (FY 2026-27) and Old Tax Regime with standard deduction and 4% cess."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.calculatorship.in/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.calculatorship.in/calculators"},{"@type":"ListItem","position":3,"name":"Income Tax Calculator","item":"https://www.calculatorship.in/income-tax-calculator"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the standard deduction in the New Regime?","acceptedAnswer":{"@type":"Answer","text":"₹75,000 for salaried individuals and pensioners."}},{"@type":"Question","name":"Up to what income is tax zero in the New Regime?","acceptedAnswer":{"@type":"Answer","text":"Taxable income up to ₹12,00,000 qualifies for Section 87A rebate (₹12,75,000 gross for salaried)."}},{"@type":"Question","name":"Is 4% cess added to all tax?","acceptedAnswer":{"@type":"Answer","text":"Yes, 4% Health and Education Cess is levied on the base income tax."}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Income Tax Calculator","url":"https://www.calculatorship.in/income-tax-calculator","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},{"@type":"WebPage","name":"Income Tax Calculator","url":"https://www.calculatorship.in/income-tax-calculator","description":"Calculate Indian Income Tax liability under the New Tax Regime (FY 2026-27) and Old Tax Regime with standard deduction and 4% cess."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.calculatorship.in/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.calculatorship.in/calculators"},{"@type":"ListItem","position":3,"name":"Income Tax Calculator","item":"https://www.calculatorship.in/income-tax-calculator"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the standard deduction in the New Regime?","acceptedAnswer":{"@type":"Answer","text":"?75,000 for salaried individuals and pensioners."}},{"@type":"Question","name":"Up to what income is tax zero in the New Regime?","acceptedAnswer":{"@type":"Answer","text":"Taxable income up to ?12,00,000 qualifies for Section 87A rebate (?12,75,000 gross for salaried)."}},{"@type":"Question","name":"Is 4% cess added to all tax?","acceptedAnswer":{"@type":"Answer","text":"Yes, 4% Health and Education Cess is levied on the base income tax."}}]}]}</script>
 </head>
 <body>
   <!-- @partial:header -->
@@ -121,46 +121,46 @@
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">Income Tax Calculator</span>
     </nav>
     <h1>Income Tax Calculator</h1>
-      <p class="byline-strip">Built by <a href="/author">Tejas Waghmare</a> &middot; Last updated December 2026</p>
-    <div class="callout direct-answer">Under the New Tax Regime (FY 2026-27), salaried individuals get a ₹75,000 standard deduction and Section 87A rebate up to ₹12,00,000 taxable income, resulting in zero tax up to ₹12,75,000 gross salary. Above that, slab rates from 5% to 30% plus 4% cess apply.</div>
+      <p class="byline-strip">Built by <a href="/about">Tejas Waghmare</a> &middot; Last updated December 2026</p>
+    <div class="callout direct-answer">Under the New Tax Regime (FY 2026-27), salaried individuals get a ?75,000 standard deduction and Section 87A rebate up to ?12,00,000 taxable income, resulting in zero tax up to ?12,75,000 gross salary. Above that, slab rates from 5% to 30% plus 4% cess apply.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
 
     <section class="calc-layout" aria-label="Income Tax Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-income">Annual Gross Income (₹)</label><input id="inp-income" name="income" type="number" inputmode="decimal" value="1500000" min="0" step="25000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-income" aria-label="Annual Gross Income (₹) slider" value="1500000" min="0" max="7500000" step="25000"><div class="field-limits"><span>0</span><span>7500000</span></div></div>
+        <div class="field"><label for="inp-income">Annual Gross Income (?)</label><input id="inp-income" name="income" type="number" inputmode="decimal" value="1500000" min="0" step="25000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-income" aria-label="Annual Gross Income (?) slider" value="1500000" min="0" max="7500000" step="25000"><div class="field-limits"><span>0</span><span>7500000</span></div></div>
           <div class="field"><label for="inp-regime">Tax Regime</label><select id="inp-regime" name="regime"><option value="new">New Regime (FY 2026-27)</option><option value="old">Old Regime</option></select></div>
-          <div class="field"><label for="inp-deductions">Old Regime Deductions (₹)</label><input id="inp-deductions" name="deductions" type="number" inputmode="decimal" value="0" min="0" step="10000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-deductions" aria-label="Old Regime Deductions (₹) slider" value="0" min="0" max="100000" step="10000"><div class="field-limits"><span>0</span><span>100000</span></div></div>
+          <div class="field"><label for="inp-deductions">Old Regime Deductions (?)</label><input id="inp-deductions" name="deductions" type="number" inputmode="decimal" value="0" min="0" step="10000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-deductions" aria-label="Old Regime Deductions (?) slider" value="0" min="0" max="100000" step="10000"><div class="field-limits"><span>0</span><span>100000</span></div></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
         <button type="button" id="calc-reset" class="btn btn-secondary">Reset</button>
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Taxable Income</span><strong>₹14,25,000</strong></div><div class="stat-row"><span>Base Tax</span><strong>₹93,750</strong></div><div class="stat-row"><span>4% Cess</span><strong>₹3,750</strong></div><div class="stat-row"><span>Total Tax</span><strong>₹97,500</strong></div><div class="stat-row"><span>Annual Take-Home</span><strong>₹14,02,500</strong></div><p class="calc-short-note">Based on FY 2026-27 New Regime &amp; Old Regime slabs coded in this tool. Tax laws change; verify with the Income Tax Department.</p><!-- END generated --></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Taxable Income</span><strong>?14,25,000</strong></div><div class="stat-row"><span>Base Tax</span><strong>?93,750</strong></div><div class="stat-row"><span>4% Cess</span><strong>?3,750</strong></div><div class="stat-row"><span>Total Tax</span><strong>?97,500</strong></div><div class="stat-row"><span>Annual Take-Home</span><strong>?14,02,500</strong></div><p class="calc-short-note">Based on FY 2026-27 New Regime &amp; Old Regime slabs coded in this tool. Tax laws change; verify with the Income Tax Department.</p><!-- END generated --></div>
       </div>
     </section>
 
     <section class="prose">
       <h2>How This Is Calculated</h2>
-      <div class="formula-box">Taxable Income = Gross Income − Standard Deduction − Eligible Deductions; Total Tax = Slab Tax + 4% Health & Education Cess.</div>
+      <div class="formula-box">Taxable Income = Gross Income - Standard Deduction - Eligible Deductions; Total Tax = Slab Tax + 4% Health & Education Cess.</div>
 
       <h2>Worked Example</h2>
-      <p>On ₹15,00,000 gross income under the New Regime, taxable income is ₹14,25,000, total tax (including 4% cess) is ₹97,500, and take-home is ₹14,02,500.</p>
+      <p>On ?15,00,000 gross income under the New Regime, taxable income is ?14,25,000, total tax (including 4% cess) is ?97,500, and take-home is ?14,02,500.</p>
 
       <h2>Assumptions &amp; Scope</h2>
       <p>Use this Income Tax Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>
-        <li>Uses New Regime slabs and ₹75,000 standard deduction from the existing codebase.</li>
-        <li>Does not include surcharge for incomes above ₹50 lakh.</li>
+        <li>Uses New Regime slabs and ?75,000 standard deduction from the existing codebase.</li>
+        <li>Does not include surcharge for incomes above ?50 lakh.</li>
       </ul>
 
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        <details><summary>What is the standard deduction in the New Regime?</summary><p>₹75,000 for salaried individuals and pensioners.</p></details>
-        <details><summary>Up to what income is tax zero in the New Regime?</summary><p>Taxable income up to ₹12,00,000 qualifies for Section 87A rebate (₹12,75,000 gross for salaried).</p></details>
+        <details><summary>What is the standard deduction in the New Regime?</summary><p>?75,000 for salaried individuals and pensioners.</p></details>
+        <details><summary>Up to what income is tax zero in the New Regime?</summary><p>Taxable income up to ?12,00,000 qualifies for Section 87A rebate (?12,75,000 gross for salaried).</p></details>
         <details><summary>Is 4% cess added to all tax?</summary><p>Yes, 4% Health and Education Cess is levied on the base income tax.</p></details>
       </div>
     </section>
@@ -181,9 +181,9 @@
       <img class="author-box-img" src="/assets/img/author-400.jpg" alt="Portrait of Tejas Waghmare, creator of Calculatorship" width="72" height="72">
       <div class="author-box-body">
         <h3>About the creator</h3>
-        <p>Built by Tejas Waghmare, a solo developer learning web technology by building free beginner tools. Educational only, not financial or tax advice.</p>
+        <p>Built by Tejas Waghmare, an independent web developer creating simple and useful online calculators for everyday tasks.</p>
         <div class="author-box-links">
-          <a href="/author">About the creator</a>
+          <a href="/about">About the creator</a>
           <a href="mailto:tejascopywrites@gmail.com?subject=Calculatorship%20mistake%20report">Report a mistake</a>
         </div>
       </div>
@@ -195,7 +195,7 @@
   <div class="container">
     <div class="footer-top">
       <img src="/logo-white.svg" alt="Calculatorship" width="160" height="29">
-      <p>Free calculators for money, tax, salary, everyday maths, and more, with beginner-friendly guides. Educational use only.</p>
+      <p>Simple and useful calculators for everyday tasks. Educational use only.</p>
     </div>
     <div class="footer-grid">
       <div class="footer-col">
@@ -242,7 +242,6 @@
         <ul>
           <li><a href="/about">About</a></li>
           <li><a href="/blog">Blog</a></li>
-          <li><a href="/author">About the creator</a></li>
           <li><a href="/sitemap">Sitemap</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/editorial-policy">Editorial Policy</a></li>

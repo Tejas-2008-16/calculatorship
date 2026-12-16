@@ -2022,3 +2022,312 @@ body.nav-open {
   margin: 18px 0;
   display: block;
 }
+
+/* 24. Editorial Article Page System (.content-section)
+   ========================================================================== */
+main#main-content:has(> .article-editorial-grid),
+main#main-content:has(> article.content-section) {
+  max-width: 1320px;
+  margin-inline: auto;
+  text-align: left;
+}
+
+main#main-content:has(> .article-editorial-grid) .breadcrumb,
+main#main-content:has(> .article-editorial-grid) .byline-strip,
+main#main-content:has(> article.content-section) .breadcrumb,
+main#main-content:has(> article.content-section) .byline-strip {
+  max-width: none;
+  margin-inline: 0;
+  text-align: left;
+}
+
+.article-editorial-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: start;
+  padding-bottom: var(--space-10);
+}
+
+@media (min-width: 1024px) {
+  .article-editorial-grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 40px;
+  }
+}
+
+.article-toc-title {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin: 0 0 var(--space-3);
+}
+
+.article-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.article-toc-list a {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 3px 0 3px 10px;
+  border-left: 2px solid transparent;
+}
+
+.article-toc-list a:hover,
+.article-toc-list a.is-active {
+  color: var(--primary);
+  border-left-color: var(--primary);
+}
+
+.article-toc-mobile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.article-toc-mobile summary {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.article-toc-mobile ul {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.article-toc-mobile a {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+  .article-toc-mobile {
+    display: none;
+  }
+}
+
+.article-rail-right {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .article-rail-right {
+    position: sticky;
+    top: 84px;
+    border-top: 0;
+    border-left: 1px solid var(--border);
+    padding-top: 0;
+    padding-left: var(--space-6);
+  }
+}
+
+.article-rail-box {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+
+.article-rail-box:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.article-rail-box h3 {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin: 0 0 var(--space-3);
+}
+
+.article-rail-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.article-rail-links a {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--primary);
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.article-rail-links a:hover {
+  text-decoration: underline;
+}
+
+article.content-section {
+  max-width: 960px;
+  width: 100%;
+  margin-inline: 0;
+  padding-block: var(--space-2) var(--space-8);
+  text-align: left;
+}
+
+article.content-section h1 {
+  font-size: clamp(1.75rem, 1.35rem + 1.4vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 var(--space-4);
+}
+
+article.content-section h2 {
+  font-size: clamp(1.25rem, 1.12rem + 0.48vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin: var(--space-10) 0 var(--space-3);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 84px;
+}
+
+article.content-section h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: var(--space-6) 0 var(--space-2);
+  scroll-margin-top: 84px;
+}
+
+article.content-section p {
+  font-size: var(--text-base);
+  line-height: 1.75;
+  color: var(--ink-soft);
+  margin: 0 0 var(--space-4);
+}
+
+article.content-section ul,
+article.content-section ol {
+  margin: 0 0 var(--space-5);
+  padding-left: var(--space-5);
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+
+article.content-section li {
+  margin-bottom: var(--space-2);
+}
+
+article.content-section li::marker {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+article.content-section img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  margin: var(--space-5) 0 var(--space-6);
+}
+
+article.content-section .table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: var(--space-6) 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+article.content-section .table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  min-width: 460px;
+  border: 0 !important;
+}
+
+article.content-section .table-wrap th,
+article.content-section .table-wrap td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+article.content-section .table-wrap th {
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom: 2px solid var(--border-strong);
+}
+
+article.content-section .table-wrap tbody tr:nth-child(even) {
+  background: var(--bg-soft);
+}
+
+article.content-section .callout {
+  background: var(--primary-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4) var(--space-5);
+  margin-top: var(--space-8);
+}
+
+/* 25. Navbar Logo Sizing & Button Consistency
+   ========================================================================== */
+.brand-link {
+  margin-right: auto;
+  display: inline-flex;
+  align-items: center;
+}
+
+.brand-link img {
+  height: 35px;
+  width: auto;
+}
+
+@media (max-width: 767px) {
+  .brand-link img {
+    height: 30px;
+  }
+}
+
+.btn {
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}

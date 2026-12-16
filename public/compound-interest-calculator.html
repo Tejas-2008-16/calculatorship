@@ -121,15 +121,15 @@
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">Compound Interest Calculator</span>
     </nav>
     <h1>Compound Interest Calculator</h1>
-      <p class="byline-strip">Built by <a href="/author">Tejas Waghmare</a> &middot; Last updated December 2026</p>
-    <div class="callout direct-answer">Compound interest earns interest on both the initial principal and accumulated interest from prior periods. At 10% p.a. compounded annually, ₹1,00,000 grows to ₹1,21,000 in 2 years (₹21,000 interest). More frequent compounding increases the effective yield.</div>
+      <p class="byline-strip">Built by <a href="/about">Tejas Waghmare</a> &middot; Last updated December 2026</p>
+    <div class="callout direct-answer">Compound interest earns interest on both the initial principal and accumulated interest from prior periods. At 10% p.a. compounded annually, ?1,00,000 grows to ?1,21,000 in 2 years (?21,000 interest). More frequent compounding increases the effective yield.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
 
     <section class="calc-layout" aria-label="Compound Interest Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-principal">Principal Amount (₹)</label><input id="inp-principal" name="principal" type="number" inputmode="decimal" value="100000" min="100" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-principal" aria-label="Principal Amount (₹) slider" value="100000" min="100" max="500000" step="1000"><div class="field-limits"><span>100</span><span>500000</span></div></div>
+        <div class="field"><label for="inp-principal">Principal Amount (?)</label><input id="inp-principal" name="principal" type="number" inputmode="decimal" value="100000" min="100" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-principal" aria-label="Principal Amount (?) slider" value="100000" min="100" max="500000" step="1000"><div class="field-limits"><span>100</span><span>500000</span></div></div>
           <div class="field"><label for="inp-rate">Interest Rate (% p.a.)</label><input id="inp-rate" name="rate" type="number" inputmode="decimal" value="10" min="0.5" max="30" step="0.5" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-rate" aria-label="Interest Rate (% p.a.) slider" value="10" min="0.5" max="30" step="0.5"><div class="field-limits"><span>0.5</span><span>30</span></div></div>
           <div class="field"><label for="inp-years">Time Period (Years)</label><input id="inp-years" name="years" type="number" inputmode="decimal" value="2" min="1" max="50" step="1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-years" aria-label="Time Period (Years) slider" value="2" min="1" max="50" step="1"><div class="field-limits"><span>1</span><span>50</span></div></div>
           <div class="field"><label for="inp-freq">Compounding / Year (1, 2, 4, 12)</label><input id="inp-freq" name="freq" type="number" inputmode="decimal" value="1" min="1" max="12" step="1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-freq" aria-label="Compounding / Year (1, 2, 4, 12) slider" value="1" min="1" max="12" step="1"><div class="field-limits"><span>1</span><span>12</span></div></div>
@@ -138,16 +138,16 @@
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><svg class="calc-donut" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Principal 83%, Interest 17%"><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-2)" stroke-width="12"></circle><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-1)" stroke-width="12" stroke-dasharray="186.9 226.2" transform="rotate(-90 48 48)"></circle></svg><div class="stat-row"><span>Principal</span><strong>₹1,00,000</strong></div><div class="stat-row"><span>Total Interest</span><strong>₹21,000</strong></div><div class="stat-row"><span>Total Amount</span><strong>₹1,21,000</strong></div><p class="calc-short-note">Assumes a fixed interest rate and selected compounding frequency. Does not deduct TDS or income tax.</p><!-- END generated --></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><svg class="calc-donut" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Principal 83%, Interest 17%"><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-2)" stroke-width="12"></circle><circle cx="48" cy="48" r="36" fill="none" stroke="var(--chart-1)" stroke-width="12" stroke-dasharray="186.9 226.2" transform="rotate(-90 48 48)"></circle></svg><div class="stat-row"><span>Principal</span><strong>?1,00,000</strong></div><div class="stat-row"><span>Total Interest</span><strong>?21,000</strong></div><div class="stat-row"><span>Total Amount</span><strong>?1,21,000</strong></div><p class="calc-short-note">Assumes a fixed interest rate and selected compounding frequency. Does not deduct TDS or income tax.</p><!-- END generated --></div>
       </div>
     </section>
 
     <section class="prose">
       <h2>How This Is Calculated</h2>
-      <div class="formula-box">A = P × (1 + r / n)^(n × t), where P is principal, r is annual rate, n is compounding frequency per year, and t is years.</div>
+      <div class="formula-box">A = P � (1 + r / n)^(n � t), where P is principal, r is annual rate, n is compounding frequency per year, and t is years.</div>
 
       <h2>Worked Example</h2>
-      <p>₹1,00,000 at 10% p.a. compounded annually for 2 years yields ₹21,000 in interest and ₹1,21,000 total.</p>
+      <p>?1,00,000 at 10% p.a. compounded annually for 2 years yields ?21,000 in interest and ?1,21,000 total.</p>
 
       <h2>Assumptions &amp; Scope</h2>
       <p>Use this Compound Interest Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
@@ -181,9 +181,9 @@
       <img class="author-box-img" src="/assets/img/author-400.jpg" alt="Portrait of Tejas Waghmare, creator of Calculatorship" width="72" height="72">
       <div class="author-box-body">
         <h3>About the creator</h3>
-        <p>Built by Tejas Waghmare, a solo developer learning web technology by building free beginner tools. Educational only, not financial or tax advice.</p>
+        <p>Built by Tejas Waghmare, an independent web developer creating simple and useful online calculators for everyday tasks.</p>
         <div class="author-box-links">
-          <a href="/author">About the creator</a>
+          <a href="/about">About the creator</a>
           <a href="mailto:tejascopywrites@gmail.com?subject=Calculatorship%20mistake%20report">Report a mistake</a>
         </div>
       </div>
@@ -195,7 +195,7 @@
   <div class="container">
     <div class="footer-top">
       <img src="/logo-white.svg" alt="Calculatorship" width="160" height="29">
-      <p>Free calculators for money, tax, salary, everyday maths, and more, with beginner-friendly guides. Educational use only.</p>
+      <p>Simple and useful calculators for everyday tasks. Educational use only.</p>
     </div>
     <div class="footer-grid">
       <div class="footer-col">
@@ -242,7 +242,6 @@
         <ul>
           <li><a href="/about">About</a></li>
           <li><a href="/blog">Blog</a></li>
-          <li><a href="/author">About the creator</a></li>
           <li><a href="/sitemap">Sitemap</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/editorial-policy">Editorial Policy</a></li>
