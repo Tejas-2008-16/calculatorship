@@ -1386,7 +1386,7 @@ body.nav-open {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   overflow-x: auto;
-  scrollbar-width: none;
+  scrollbar-width: thin;
 }
 
 .home-tool-strip::-webkit-scrollbar {
@@ -2330,4 +2330,22 @@ article.content-section .callout {
   font-size: var(--text-sm);
   font-weight: 600;
   border-radius: var(--radius-sm);
+}
+
+.calc-strip-inner { display: flex; align-items: center; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.calc-strip-inner::-webkit-scrollbar { height: 6px; }
+.calc-strip-inner::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 3px; }
+.calc-strip-link { white-space: nowrap; flex-shrink: 0; }
+
+.calc-strip-inner { overflow-x: auto !important; scrollbar-width: thin !important; padding-bottom: 4px; }
+
+.calc-disclaimer {
+  background: #fef3c7;
+  border: 1px solid #d97706;
+  color: #78350f;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  margin-bottom: 1rem;
 }
