@@ -480,3 +480,5 @@
   var init = new URLSearchParams(window.location.search).get('calc') || 'sip';
   if (CORE_SEO[init]) syncCoreSeo(init);
 })();
+
+document.querySelectorAll(".calc-strip-inner").forEach(function(el){ el.addEventListener("wheel", function(e){ if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { el.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false }); });
