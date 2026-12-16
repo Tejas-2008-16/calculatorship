@@ -151,55 +151,7 @@
         if (config.id && discMap[config.id]) {
           html += '<p class="calc-short-note">' + discMap[config.id] + '</p>';
         }
-        html += '<div class="calc-actions-bar">' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-copy-summary">Copy result summary</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-copy-link">Copy link with inputs</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-share">Share</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" id="calc-print">Print / Save PDF</button>' +
-          '</div>';
         resultsEl.innerHTML = html;
-
-        var copySummaryBtn = document.getElementById('calc-copy-summary');
-        if (copySummaryBtn && navigator.clipboard) {
-          copySummaryBtn.addEventListener('click', function () {
-            var primary = resultsEl.querySelector('.result-value');
-            var text = (document.querySelector('h1') ? document.querySelector('h1').textContent : 'Result') + ': ' + (primary ? primary.textContent : resultsEl.textContent.slice(0, 120));
-            navigator.clipboard.writeText(text).then(function () {
-              copySummaryBtn.textContent = 'Copied';
-              setTimeout(function () { copySummaryBtn.textContent = 'Copy result summary'; }, 1500);
-            });
-          });
-        }
-
-        var copyLinkBtn = document.getElementById('calc-copy-link');
-        if (copyLinkBtn && navigator.clipboard) {
-          copyLinkBtn.addEventListener('click', function () {
-            navigator.clipboard.writeText(buildShareUrl(form)).then(function () {
-              copyLinkBtn.textContent = 'Link copied';
-              setTimeout(function () { copyLinkBtn.textContent = 'Copy link with inputs'; }, 1500);
-            });
-          });
-        }
-        var shareBtn = document.getElementById('calc-share');
-        if (shareBtn) {
-          shareBtn.addEventListener('click', function () {
-            var shareUrl = buildShareUrl(form);
-            if (navigator.share) {
-              navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
-            } else if (navigator.clipboard) {
-              navigator.clipboard.writeText(shareUrl).then(function () {
-                shareBtn.textContent = 'Link copied';
-                setTimeout(function () { shareBtn.textContent = 'Share'; }, 1500);
-              });
-            }
-          });
-        }
-        var printBtn = document.getElementById('calc-print');
-        if (printBtn) {
-          printBtn.addEventListener('click', function () {
-            window.print();
-          });
-        }
       } catch (err) {
         if (errorEl) {
           errorEl.textContent = err.message || 'Please enter valid numbers.';

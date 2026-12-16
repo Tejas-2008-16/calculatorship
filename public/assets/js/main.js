@@ -59,25 +59,6 @@ document.addEventListener('DOMContentLoaded', function () {
     for (var m = 0; m < reveals.length; m++) reveals[m].classList.add('is-visible');
   }
 
-  /* Calculators hub category filter (progressive enhancement) */
-  var filterBtns = document.querySelectorAll('.hub-filter-btn');
-  var hubCards = document.querySelectorAll('.hub-card[data-category]');
-  if (filterBtns.length && hubCards.length) {
-    for (var f = 0; f < filterBtns.length; f++) {
-      filterBtns[f].addEventListener('click', function () {
-        var cat = this.getAttribute('data-filter');
-        for (var b = 0; b < filterBtns.length; b++) {
-          var isActive = filterBtns[b] === this;
-          filterBtns[b].classList.toggle('is-active', isActive);
-          filterBtns[b].setAttribute('aria-pressed', String(isActive));
-        }
-        for (var c = 0; c < hubCards.length; c++) {
-          var match = cat === 'all' || hubCards[c].getAttribute('data-category') === cat;
-          hubCards[c].hidden = !match;
-        }
-      });
-    }
-  }
 });
 
 window.CalculatorshipMotion = {
@@ -121,5 +102,103 @@ document.addEventListener('DOMContentLoaded', function () {
   if (strip && activeChip) {
     var left = activeChip.offsetLeft - (strip.clientWidth / 2) + (activeChip.offsetWidth / 2);
     strip.scrollLeft = Math.max(0, left);
+  }
+
+  var main = document.getElementById('main-content');
+  var article = main ? main.querySelector(':scope > article.content-section') : null;
+  if (main && article) {
+    var headings = article.querySelectorAll('h2');
+    var tocItems = [];
+    for (var i = 0; i < headings.length; i++) {
+      var h = headings[i];
+      if (!h.id) {
+        h.id = 'sec-' + (i + 1) + '-' + h.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+      }
+      tocItems.push({ id: h.id, text: h.textContent.trim() });
+    }
+
+    var grid = document.createElement('div');
+    grid.className = 'article-editorial-grid';
+
+    var rightAside = document.createElement('aside');
+    rightAside.className = 'article-rail-right';
+    rightAside.setAttribute('aria-label', 'Table of Contents and Related Calculators');
+
+    var railHtml = '';
+    if (tocItems.length) {
+      railHtml += '<div class="article-rail-box"><p class="article-toc-title">On this page</p><ul class="article-toc-list">' +
+        tocItems.map(function (item) {
+          return '<li><a href="#' + item.id + '">' + item.text + '</a></li>';
+        }).join('') + '</ul></div>';
+
+      var mobileToc = document.createElement('details');
+      mobileToc.className = 'article-toc-mobile';
+      mobileToc.innerHTML = '<summary>On this page</summary><ul>' +
+        tocItems.map(function (item) {
+          return '<li><a href="#' + item.id + '">' + item.text + '</a></li>';
+        }).join('') + '</ul>';
+      main.insertBefore(mobileToc, article);
+    }
+
+    railHtml += '<div class="article-rail-box"><h3>Related Calculators</h3><ul class="article-rail-links">' +
+      '<li><a href="/percentage-calculator">Percentage Calculator</a></li>' +
+      '<li><a href="/gst-calculator">GST Calculator</a></li>' +
+      '<li><a href="/">SIP Calculator</a></li>' +
+      '<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>' +
+      '<li><a href="/calculators">All Calculators</a></li>' +
+      '</ul></div>';
+
+    rightAside.innerHTML = railHtml;
+
+    main.insertBefore(grid, article);
+    grid.appendChild(article);
+    grid.appendChild(rightAside);
+
+    if (tocItems.length && 'IntersectionObserver' in window) {
+      var tocLinks = rightAside.querySelectorAll('.article-toc-list a');
+      var observer = new IntersectionObserver(function (entries) {
+        for (var j = 0; j < entries.length; j++) {
+          if (entries[j].isIntersecting) {
+            var activeId = entries[j].target.id;
+            for (var k = 0; k < tocLinks.length; k++) {
+              tocLinks[k].classList.toggle('is-active', tocLinks[k].getAttribute('href') === '#' + activeId);
+            }
+          }
+        }
+      }, { rootMargin: '-80px 0px -70% 0px' });
+      for (var m = 0; m < headings.length; m++) observer.observe(headings[m]);
+    }
+  }
+
+  var hubFilters = document.querySelector('.hub-filters');
+  var hubGrids = document.querySelectorAll('.hub-grid, .grid');
+  if (hubFilters && hubGrids.length) {
+    hubFilters.addEventListener('click', function (e) {
+      var btn = e.target.closest('.hub-filter-btn');
+      if (!btn) return;
+      var filter = btn.getAttribute('data-filter') || 'all';
+      var buttons = hubFilters.querySelectorAll('.hub-filter-btn');
+      for (var b = 0; b < buttons.length; b++) {
+        var active = buttons[b] === btn;
+        buttons[b].classList.toggle('is-active', active);
+        buttons[b].setAttribute('aria-pressed', String(active));
+      }
+      for (var g = 0; g < hubGrids.length; g++) {
+        var gridEl = hubGrids[g];
+        var cards = gridEl.querySelectorAll('.hub-card');
+        if (!cards.length) continue;
+        var visibleCount = 0;
+        for (var c = 0; c < cards.length; c++) {
+          var match = filter === 'all' || cards[c].getAttribute('data-category') === filter;
+          cards[c].hidden = !match;
+          if (match) visibleCount++;
+        }
+        gridEl.hidden = visibleCount === 0;
+        var prev = gridEl.previousElementSibling;
+        if (prev && prev.tagName === 'H2') {
+          prev.hidden = visibleCount === 0;
+        }
+      }
+    });
   }
 });

@@ -79,3 +79,71 @@ function initSliders() {
 initNav();
 initScrollUI();
 initSliders();
+
+(function initArticleEditorialLayout() {
+  var main = document.getElementById('main-content');
+  var article = main ? main.querySelector(':scope > article.content-section') : null;
+  if (!main || !article) return;
+
+  var headings = article.querySelectorAll('h2');
+  var tocItems = [];
+  for (var i = 0; i < headings.length; i++) {
+    var h = headings[i];
+    if (!h.id) {
+      h.id = 'sec-' + (i + 1) + '-' + h.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+    }
+    tocItems.push({ id: h.id, text: h.textContent.trim() });
+  }
+
+  var grid = document.createElement('div');
+  grid.className = 'article-editorial-grid';
+
+  var rightAside = document.createElement('aside');
+  rightAside.className = 'article-rail-right';
+  rightAside.setAttribute('aria-label', 'Table of Contents and Related Calculators');
+
+  var railHtml = '';
+  if (tocItems.length) {
+    railHtml += '<div class="article-rail-box"><p class="article-toc-title">On this page</p><ul class="article-toc-list">' +
+      tocItems.map(function (item) {
+        return '<li><a href="#' + item.id + '">' + item.text + '</a></li>';
+      }).join('') + '</ul></div>';
+
+    var mobileToc = document.createElement('details');
+    mobileToc.className = 'article-toc-mobile';
+    mobileToc.innerHTML = '<summary>On this page</summary><ul>' +
+      tocItems.map(function (item) {
+        return '<li><a href="#' + item.id + '">' + item.text + '</a></li>';
+      }).join('') + '</ul>';
+    main.insertBefore(mobileToc, article);
+  }
+
+  railHtml += '<div class="article-rail-box"><h3>Related Calculators</h3><ul class="article-rail-links">' +
+    '<li><a href="/percentage-calculator">Percentage Calculator</a></li>' +
+    '<li><a href="/gst-calculator">GST Calculator</a></li>' +
+    '<li><a href="/">SIP Calculator</a></li>' +
+    '<li><a href="/income-tax-calculator">Income Tax Calculator</a></li>' +
+    '<li><a href="/calculators">All Calculators</a></li>' +
+    '</ul></div>';
+
+  rightAside.innerHTML = railHtml;
+
+  main.insertBefore(grid, article);
+  grid.appendChild(article);
+  grid.appendChild(rightAside);
+
+  if (tocItems.length && 'IntersectionObserver' in window) {
+    var tocLinks = rightAside.querySelectorAll('.article-toc-list a');
+    var observer = new IntersectionObserver(function (entries) {
+      for (var j = 0; j < entries.length; j++) {
+        if (entries[j].isIntersecting) {
+          var activeId = entries[j].target.id;
+          for (var k = 0; k < tocLinks.length; k++) {
+            tocLinks[k].classList.toggle('is-active', tocLinks[k].getAttribute('href') === '#' + activeId);
+          }
+        }
+      }
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    for (var m = 0; m < headings.length; m++) observer.observe(headings[m]);
+  }
+})();
