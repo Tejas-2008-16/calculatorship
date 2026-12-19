@@ -187,8 +187,54 @@
       <li>Find the rate and taxable-value lines.</li>
       <li>Calculate the expected GST using the stated rate.</li>
       <li>Check that the listed amounts match the invoice total.</li>
-      <li>Account for a discount only when the stated invoice condition applies.</li>
+      <li>Account for a discount only when the stated Section 15(3) conditions apply.</li>
     </ol>
+    <h3 id="sample-invoice-breakdown">Sample illustrative invoice breakdown</h3>
+    <p>The table below illustrates how a single intra-State GST-inclusive bill of <strong>₹2,950</strong> at an assumed <strong>18%</strong> combined GST rate breaks down on an invoice. <em>This is an illustrative example, not an actual invoice.</em></p>
+    <table class="data-table">
+      <tbody>
+        <tr>
+          <th>Invoice line</th>
+          <th>Calculation</th>
+          <th>Amount</th>
+        </tr>
+        <tr>
+          <td>Total GST-inclusive bill</td>
+          <td>Given total</td>
+          <td>₹2,950</td>
+        </tr>
+        <tr>
+          <td>Applicable GST rate (illustrative)</td>
+          <td>9% CGST + 9% SGST</td>
+          <td>18%</td>
+        </tr>
+        <tr>
+          <td>Taxable value</td>
+          <td>₹2,950 × 100 ÷ 118</td>
+          <td>₹2,500</td>
+        </tr>
+        <tr>
+          <td>Total GST</td>
+          <td>₹2,950 × 18 ÷ 118</td>
+          <td>₹450</td>
+        </tr>
+        <tr>
+          <td>CGST (9%)</td>
+          <td>₹2,500 × 9 ÷ 100</td>
+          <td>₹225</td>
+        </tr>
+        <tr>
+          <td>SGST (9%)</td>
+          <td>₹2,500 × 9 ÷ 100</td>
+          <td>₹225</td>
+        </tr>
+        <tr>
+          <td>Check: Taxable value + CGST + SGST</td>
+          <td>₹2,500 + ₹225 + ₹225</td>
+          <td>₹2,950</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h2 id="gst-inclusive-and-gst-exclusive-prices-compared">GST-Inclusive and GST-Exclusive Prices Compared</h2>
     <p>A GST-exclusive quote shows the base first, while a GST-inclusive quote shows the final amount with tax already inside. <em>The two prices use different bases</em>, so compare them only after you know whether tax will be added.</p>
@@ -260,7 +306,7 @@
         </tr>
       </tbody>
     </table>
-    <p>By contrast, plain dairy Ultra-High Temperature (UHT) milk classified under <strong>HSN 0401</strong> (not concentrated and containing no added sugar or sweetening matter) moved from 5% to <strong>Nil (exempt)</strong> effective September 22, 2025 under CBIC Notification No. 10/2025–Central Tax (Rate), following the 56th GST Council meeting. Because it is exempt, plain UHT milk is not an example of a taxable CGST/SGST or IGST split. However, do not generalise this to every milk-related product—flavoured milk, condensed milk, or plant-based milk alternatives carry separate classifications and may attract different GST rates. Always verify the exact HSN entry and current notification before calculating.</p>
+    <p>By contrast, plain dairy Ultra-High Temperature (UHT) milk classified under <strong>HSN 0401</strong> (not concentrated and containing no added sugar or sweetening matter) moved from 5% to <strong>Nil (exempt)</strong> effective September 22, 2025 under CBIC Notification No. 10/2025–Central Tax (Rate) (dated September 17, 2025, superseding Notification No. 02/2017–Central Tax (Rate)), following the 56th GST Council meeting. Because it is exempt, plain UHT milk is not an example of a taxable CGST/SGST or IGST split. However, do not generalise this to every milk-related product—flavoured milk, condensed milk, or plant-based milk alternatives carry separate classifications and may attract different GST rates. Always verify the exact HSN entry and current notification before calculating.</p>
 
     <h2 id="how-to-find-the-applicable-gst-rate">How to Find the Applicable GST Rate</h2>
     <p>The reverse calculation is only as useful as the rate entered, so identify the rate for the specific goods or services first. <em>Do not apply one assumed rate to every bill</em>; product classification can affect which rate applies. The Central Board of Indirect Taxes and Customs (CBIC) publishes GST rate information through its rate schedules and notifications.</p>
@@ -305,16 +351,45 @@
         </tr>
       </tbody>
     </table>
-    <p>For the ₹5,900 total, the assumed 18% calculation gives ₹900 GST and ₹5,000 taxable value. Together, those amounts return ₹5,900. The same check works for the other rows, using each row’s own illustrative rate.</p>
-    <p>Imagine checking a larger shopping bill that lists one rate group and a single inclusive total. Enter that amount and its applicable rate to separate the GST before comparing the result with the invoice. The 18% rate in this scenario remains hypothetical.</p>
-    <p>You might also want to separate tax from a service bill that displays one total. Use its applicable rate rather than copying the rate from another bill. In that scenario, the 5% rate could be used as a practice assumption only, not as the stated rate for a named service.</p>
-    <p>For any new total, verify that the taxable value and extracted GST add back to the amount entered.</p>
+    <p>For each row, verify that the taxable value and extracted GST add back to the inclusive total (for example, ₹5,000 + ₹900 = ₹5,900).</p>
+    <h3 id="mixed-rate-bill-example">Mixed-rate bill example (5% and 18% on one bill)</h3>
+    <p>When a single bill contains items taxed at different GST rates, you <strong>must</strong> calculate GST separately for each rate group and then add the tax amounts. Never divide the combined grand total using one single rate.</p>
+    <table class="data-table">
+      <tbody>
+        <tr>
+          <th>Illustrative item</th>
+          <th>Inclusive amount</th>
+          <th>Illustrative GST rate</th>
+          <th>Taxable value</th>
+          <th>GST included</th>
+        </tr>
+        <tr>
+          <td>Item A (e.g., pre-packaged labelled cereal)</td>
+          <td>₹1,050</td>
+          <td>5%</td>
+          <td>₹1,000</td>
+          <td>₹50</td>
+        </tr>
+        <tr>
+          <td>Item B (illustrative household item)</td>
+          <td>₹2,360</td>
+          <td>18%</td>
+          <td>₹2,000</td>
+          <td>₹360</td>
+        </tr>
+        <tr>
+          <td><strong>Combined bill total</strong></td>
+          <td><strong>₹3,410</strong></td>
+          <td>Mixed (5% &amp; 18%)</td>
+          <td><strong>₹3,000</strong></td>
+          <td><strong>₹410</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Look at how far off a single-rate shortcut would be on that ₹3,410 bill: applying 18% to the full total gives <strong>₹520.17</strong> (overstating GST by ₹110.17), while applying 5% gives <strong>₹162.38</strong> (understating GST by ₹247.62). Calculating each rate group separately is the only way to match the true ₹410 GST total.</p>
 
     <h2 id="use-the-calculatorship-gst-calculator">Use the Calculatorship GST Calculator</h2>
-    <p>Once you know the amount, rate and price basis, a calculator can check the arithmetic in a few inputs. <em>Choose the right price basis</em>, then enter the amount and applicable GST rate. The result can help you compare the GST amount and taxable value with your own working.</p>
-    <p>For a quick check of an inclusive or exclusive calculation, use the <a href="/gst-calculator">Calculatorship GST Calculator</a>. Enter the amount, select whether it includes GST or excludes GST, and provide the applicable rate. The calculator then works from the details you entered.</p>
-    <p><strong>A calculator checks the calculation, not the rate classification.</strong> Use the rate that applies to the exact goods or services on the bill. For an inclusive amount, compare its result with the invoice’s taxable-value and GST lines when those lines are available.</p>
-    <p>The same tool can help a small business check a quote or review a bill before recording its figures. Keep a note of whether the entered price already includes tax. Keep the rate and inclusive-or-exclusive choice consistent with the bill you are checking.</p>
+    <p>Once you have confirmed the amount, combined GST rate, and whether the price includes or excludes tax, use the <a href="/gst-calculator">Calculatorship GST Calculator</a> to check the arithmetic instantly. A calculator checks the math, not the HSN/SAC classification—so verify the rate on an official CBIC schedule and compare the output against your invoice lines.</p>
 
     <h2 id="common-gst-calculation-mistakes">Common GST Calculation Mistakes</h2>
     <p>The most common error is taking the GST rate directly from a total that already includes tax. For an inclusive ₹1,180 bill at an assumed 18% rate, taking 18% directly gives <strong>₹212.40</strong>—overstating the tax by ₹32.40—because the actual included GST is <strong>₹180</strong> (using 18 ÷ 118, not 18 ÷ 100).</p>
@@ -328,8 +403,7 @@
     <blockquote>When a bill covers items with different GST rates, do not reverse-calculate the whole total with one rate. Separate the rate groups first.</blockquote>
 
     <h2 id="conclusion">Conclusion</h2>
-    <p>The key to extracting GST correctly is matching the inclusive formula to the right rate. <em>Use the inclusive formula</em> to separate GST from a total, and use the rate that applies to the goods or services. A GST calculator can check the arithmetic once those details are clear.</p>
-    <p><strong>Take an itemised bill and compare its taxable-value and GST lines with a manual calculation or calculator result.</strong> That gives you a practical check against the amount shown. Try the calculation on your next itemised bill, using its stated taxable value, rate and GST amount as a cross-check.</p>
+    <p>To check any GST-inclusive bill accurately, confirm the applicable combined rate first, group items separately if rates differ, and divide by <code>100 + GST rate</code> instead of taking the percentage directly from the final total. Compare your result against the invoice’s taxable-value and tax-component lines, or run the numbers quickly in our <a href="/gst-calculator">GST Calculator</a>.</p>
 
     <section class="content-section" id="faq">
       <h2>FAQ</h2>
