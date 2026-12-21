@@ -53,10 +53,16 @@ for (const f of htmlFiles) {
 }
 
 const adsPath = path.join(PUBLIC_DIR, 'ads.txt');
-const oldAdsPath = path.join(OLD_DIR, 'ads.txt');
+const cfgPath = path.join(__dirname, 'site.config.json');
 if (!fs.existsSync(adsPath)) errors.push('Missing public/ads.txt');
-else if (fs.existsSync(oldAdsPath) && !fs.readFileSync(adsPath).equals(fs.readFileSync(oldAdsPath))) {
-  errors.push('public/ads.txt is not byte-identical to _workspace/old-site/ads.txt');
+else {
+  const adsContent = fs.readFileSync(adsPath, 'utf8').trim();
+  const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+  const pubId = String(cfg.adsenseClient || '').replace(/^ca-/, '');
+  const expectedLine = `google.com, ${pubId}, DIRECT, f08c47fec0942fa0`;
+  if (!pubId || !adsContent.includes(expectedLine)) {
+    errors.push(`public/ads.txt does not contain expected AdSense record for ${pubId}`);
+  }
 }
 
 const robotsTxt = fs.existsSync(path.join(PUBLIC_DIR, 'robots.txt')) ? fs.readFileSync(path.join(PUBLIC_DIR, 'robots.txt'), 'utf8') : '';

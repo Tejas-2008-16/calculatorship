@@ -132,7 +132,7 @@
     <section class="calc-layout" aria-label="GST Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-amount">Amount (?)</label><input id="inp-amount" name="amount" type="number" inputmode="decimal" value="10000" min="0" step="100" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-amount" aria-label="Amount (?) slider" value="10000" min="0" max="100000" step="100"><div class="field-limits"><span>0</span><span>100000</span></div></div>
+        <div class="field"><label for="inp-amount">Amount (₹)</label><input id="inp-amount" name="amount" type="number" inputmode="decimal" value="10000" min="0" step="100" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-amount" aria-label="Amount (₹) slider" value="10000" min="0" max="100000" step="100"><div class="field-limits"><span>0</span><span>100000</span></div></div>
           <div class="field"><label for="inp-rate">GST Rate (%)</label><select id="inp-rate" name="rate"><option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option></select></div>
           <div class="field"><label for="inp-mode">Calculation Mode</label><select id="inp-mode" name="mode"><option value="exclusive">Add GST (Exclusive)</option><option value="inclusive">Remove GST (Inclusive)</option></select></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
@@ -152,7 +152,7 @@
       <p>Adding 18% GST to ₹10,000 gives ₹1,800 GST (CGST ₹900 + SGST ₹900) and a total of ₹11,800.</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this GST Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Splits tax into equal CGST and SGST halves (or total GST) from your entered amount, selected GST rate, and price basis (GST-exclusive vs GST-inclusive). Actual tax liability and classification depend on the specific goods or services, place of supply, and prevailing GST notifications.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>

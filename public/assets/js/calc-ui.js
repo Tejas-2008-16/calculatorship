@@ -1,4 +1,4 @@
-/* calc-ui.js — Shared UI controller for all 18 Calculatorship calculators */
+/* calc-ui.js — Shared UI controller for Calculatorship calculators (19 core + standalone gold-jewellery-calc.js) */
 (function (root) {
   var inrFormatter = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
 

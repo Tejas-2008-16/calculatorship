@@ -158,3 +158,84 @@ test('Batch C: GST calculator [UNVERIFIED-AGAINST-OLD-CODE]', () => {
   const inc = core.gst(11800, 18, 'inclusive');
   assert.equal(inc.netAmount, 10000);
 });
+
+// Phase 1 regression tests: Income Tax, In-Hand Salary, EPF, Gratuity
+test('Regression: Income Tax New Regime Sec 156 rebate, marginal relief & surcharge', () => {
+  const atLimit = core.incomeTax(1275000, 'new', 0);
+  assert.equal(atLimit.taxableIncome, 1200000);
+  assert.equal(atLimit.totalTax, 0);
+
+  const justAbove = core.incomeTax(1275100, 'new', 0);
+  assert.equal(justAbove.taxableIncome, 1200100);
+  assert.equal(justAbove.baseTax, 100);
+  assert.equal(justAbove.cess, 4);
+  assert.equal(justAbove.totalTax, 104);
+
+  // Near upper edge of Sec 156 marginal relief (taxable = ₹12,70,000 -> slab tax ₹70,500 capped at ₹70,000)
+  const nearUpperEdge = core.incomeTax(1345000, 'new', 0);
+  assert.equal(nearUpperEdge.baseTax, 70000);
+  assert.equal(nearUpperEdge.cess, 2800);
+  assert.equal(nearUpperEdge.totalTax, 72800);
+
+  // Surcharge at ₹60L taxable (10% surcharge)
+  const at60L = core.incomeTax(6075000, 'new', 0);
+  assert.equal(at60L.taxableIncome, 6000000);
+  assert.equal(at60L.baseTax, 1380000);
+  assert.equal(at60L.surcharge, 138000);
+
+  // Surcharge marginal relief just above ₹50L (₹50,01,000 taxable)
+  const at50L = core.incomeTax(5075000, 'new', 0);
+  const justAbove50L = core.incomeTax(5076000, 'new', 0);
+  const extraTax = (justAbove50L.baseTax + justAbove50L.surcharge) - (at50L.baseTax + at50L.surcharge);
+  assert.ok(extraTax <= 1000, 'Surcharge marginal relief must cap extra tax+surcharge at ₹1,000');
+
+  // Surcharge cap at 25% above ₹5Cr in New Regime (37% in Old Regime)
+  const newAbove5Cr = core.incomeTax(60075000, 'new', 0);
+  assert.equal(newAbove5Cr.surcharge, Math.round(newAbove5Cr.baseTax * 0.25));
+  const oldAbove5Cr = core.incomeTax(60050000, 'old', 0);
+  assert.equal(oldAbove5Cr.surcharge, Math.round(oldAbove5Cr.baseTax * 0.37));
+
+  // Old Regime rebate & taxable slabs
+  assert.equal(core.incomeTax(550000, 'old', 0).totalTax, 0);
+  assert.ok(core.incomeTax(1500000, 'old', 150000).totalTax > 0);
+});
+
+test('Regression: In-Hand Salary separates optional employer PF', () => {
+  const withoutEr = core.inHandSalary(1200000, 21600, 2400, 'new');
+  assert.equal(withoutEr.annualTax, 0);
+  assert.equal(withoutEr.grossTaxableSalary, 1200000);
+  assert.equal(withoutEr.monthlyInHand, 98000);
+
+  const withEr = core.inHandSalary(1200000, 21600, 2400, 'new', 21600);
+  assert.equal(withEr.employerPf, 21600);
+  assert.equal(withEr.grossTaxableSalary, 1178400);
+  assert.equal(withEr.annualInHand, 1154400);
+});
+
+test('Regression: EPF Scheme 2026 Para 42(1)(a)(iii) next-month interest accrual credited annually', () => {
+  const oneYr = core.epf(15000, 12, 3.67, 8.25, 1, 0, 0);
+  assert.equal(oneYr.employeeContribution, 21600);
+  assert.equal(oneYr.employerContribution, 6606);
+  // Under Para 42(1)(a)(iii) of EPF Scheme, 2026 (G.S.R. 525(E)), 12 equal monthly credits of ₹2,350.50 earn interest for 11+10+...+0 = 66 months
+  // Expected interest = 66 * 2350.50 * (0.0825 / 12) = ₹1,066.54 (NOT same-month 78 months = ₹1,260.46)
+  const interest = oneYr.totalCorpus - (oneYr.employeeContribution + oneYr.employerContribution);
+  assert.equal(interest, 1067, 'Expected Para 60(2) next-month interest of ₹1,067, got ' + interest);
+
+  const withOpening = core.epf(15000, 12, 3.67, 8.25, 1, 0, 100000);
+  // Opening balance ₹1,00,000 earns full 12 months = ₹8,250 on top of ₹1,066.54 = ₹9,316.54 -> ₹1,37,523 total
+  assert.equal(withOpening.totalCorpus, 137523);
+
+  // Displayed 25-year default example on public/epf-calculator.html
+  const default25 = core.epf(30000, 12, 3.67, 8.25, 25, 0, 0);
+  assert.equal(default25.employeeContribution, 1080000);
+  assert.equal(default25.employerContribution, 330300);
+  assert.equal(default25.totalCorpus, 4439495);
+});
+
+test('Regression: Gratuity exact 6-month statutory rounding rule', () => {
+  assert.equal(core.gratuity(50000, 7 + 5 / 12, true).yearsCounted, 7);
+  assert.equal(core.gratuity(50000, 7.5, true).yearsCounted, 7);
+  assert.equal(core.gratuity(50000, 7 + 7 / 12, true).yearsCounted, 8);
+  assert.equal(core.gratuity(50000, 10, true).yearsCounted, 10);
+  assert.equal(core.gratuity(50000, 7.9, false).yearsCounted, 7);
+});

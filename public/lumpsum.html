@@ -132,7 +132,7 @@
     <section class="calc-layout" aria-label="Lumpsum Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-principal">One-Time Investment (?)</label><input id="inp-principal" name="principal" type="number" inputmode="decimal" value="100000" min="1000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-principal" aria-label="One-Time Investment (?) slider" value="100000" min="1000" max="500000" step="1000"><div class="field-limits"><span>1000</span><span>500000</span></div></div>
+        <div class="field"><label for="inp-principal">One-Time Investment (₹)</label><input id="inp-principal" name="principal" type="number" inputmode="decimal" value="100000" min="1000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-principal" aria-label="One-Time Investment (₹) slider" value="100000" min="1000" max="500000" step="1000"><div class="field-limits"><span>1000</span><span>500000</span></div></div>
           <div class="field"><label for="inp-rate">Expected Return (% p.a.)</label><input id="inp-rate" name="rate" type="number" inputmode="decimal" value="12" min="1" max="30" step="0.5" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-rate" aria-label="Expected Return (% p.a.) slider" value="12" min="1" max="30" step="0.5"><div class="field-limits"><span>1</span><span>30</span></div></div>
           <div class="field"><label for="inp-years">Time Period (Years)</label><input id="inp-years" name="years" type="number" inputmode="decimal" value="10" min="1" max="40" step="1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-years" aria-label="Time Period (Years) slider" value="10" min="1" max="40" step="1"><div class="field-limits"><span>1</span><span>40</span></div></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
@@ -152,7 +152,7 @@
       <p>A one-time investment of ₹1,00,000 for 10 years at 12% p.a. grows to ₹3,10,585 (estimated gain of ₹2,10,585).</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this Lumpsum Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Assumes a single one-time deposit held for the entire entered investment period, compounding annually at the selected return rate. Results separate your original invested amount from estimated returns and exclude expense ratios, exit loads, and taxes.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>
