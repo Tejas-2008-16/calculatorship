@@ -132,8 +132,8 @@
     <section class="calc-layout" aria-label="CAGR Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-initial">Initial Value (?)</label><input id="inp-initial" name="initial" type="number" inputmode="decimal" value="100000" min="1" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-initial" aria-label="Initial Value (?) slider" value="100000" min="1" max="500000" step="1000"><div class="field-limits"><span>1</span><span>500000</span></div></div>
-          <div class="field"><label for="inp-final">Final Value (?)</label><input id="inp-final" name="final" type="number" inputmode="decimal" value="200000" min="1" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-final" aria-label="Final Value (?) slider" value="200000" min="1" max="1000000" step="1000"><div class="field-limits"><span>1</span><span>1000000</span></div></div>
+        <div class="field"><label for="inp-initial">Initial Value (₹)</label><input id="inp-initial" name="initial" type="number" inputmode="decimal" value="100000" min="1" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-initial" aria-label="Initial Value (₹) slider" value="100000" min="1" max="500000" step="1000"><div class="field-limits"><span>1</span><span>500000</span></div></div>
+          <div class="field"><label for="inp-final">Final Value (₹)</label><input id="inp-final" name="final" type="number" inputmode="decimal" value="200000" min="1" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-final" aria-label="Final Value (₹) slider" value="200000" min="1" max="1000000" step="1000"><div class="field-limits"><span>1</span><span>1000000</span></div></div>
           <div class="field"><label for="inp-years">Duration (Years)</label><input id="inp-years" name="years" type="number" inputmode="decimal" value="5" min="1" max="50" step="1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-years" aria-label="Duration (Years) slider" value="5" min="1" max="50" step="1"><div class="field-limits"><span>1</span><span>50</span></div></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
         <button type="button" id="calc-reset" class="btn btn-secondary">Reset</button>
@@ -152,7 +152,7 @@
       <p>An investment growing from ₹1,00,000 to ₹2,00,000 over 5 years has a CAGR of 14.87% and an absolute gain of ₹1,00,000.</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this CAGR Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Calculates the Compound Annual Growth Rate from your beginning value, ending value, and investment period in years. CAGR smooths growth into a single constant annual percentage and does not show actual year-by-year volatility or interim cash flows.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>

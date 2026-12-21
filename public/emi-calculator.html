@@ -132,7 +132,7 @@
     <section class="calc-layout" aria-label="EMI Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-principal">Loan Amount (?)</label><input id="inp-principal" name="principal" type="number" inputmode="decimal" value="3000000" min="10000" step="50000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-principal" aria-label="Loan Amount (?) slider" value="3000000" min="10000" max="15000000" step="50000"><div class="field-limits"><span>10000</span><span>15000000</span></div></div>
+        <div class="field"><label for="inp-principal">Loan Amount (₹)</label><input id="inp-principal" name="principal" type="number" inputmode="decimal" value="3000000" min="10000" step="50000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-principal" aria-label="Loan Amount (₹) slider" value="3000000" min="10000" max="15000000" step="50000"><div class="field-limits"><span>10000</span><span>15000000</span></div></div>
           <div class="field"><label for="inp-rate">Interest Rate (% p.a.)</label><input id="inp-rate" name="rate" type="number" inputmode="decimal" value="8.5" min="1" max="30" step="0.1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-rate" aria-label="Interest Rate (% p.a.) slider" value="8.5" min="1" max="30" step="0.1"><div class="field-limits"><span>1</span><span>30</span></div></div>
           <div class="field"><label for="inp-years">Loan Tenure (Years)</label><input id="inp-years" name="years" type="number" inputmode="decimal" value="20" min="1" max="35" step="1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-years" aria-label="Loan Tenure (Years) slider" value="20" min="1" max="35" step="1"><div class="field-limits"><span>1</span><span>35</span></div></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
@@ -152,7 +152,7 @@
       <p>A ₹30,00,000 loan at 8.5% p.a. for 20 years has a monthly EMI of ₹26,035 and total interest of ₹32,48,327.</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this EMI Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Assumes a fixed annual interest rate compounded monthly over the full loan tenure with equal monthly repayments (reducing-balance method). Processing fees, stamp duty, insurance, prepayments, and floating-rate resets are excluded.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>

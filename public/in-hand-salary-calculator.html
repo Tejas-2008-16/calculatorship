@@ -132,16 +132,16 @@
     <section class="calc-layout" aria-label="In-Hand Salary Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-ctc">Annual CTC (?)</label><input id="inp-ctc" name="ctc" type="number" inputmode="decimal" value="1200000" min="0" step="25000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-ctc" aria-label="Annual CTC (?) slider" value="1200000" min="0" max="6000000" step="25000"><div class="field-limits"><span>0</span><span>6000000</span></div></div>
-          <div class="field"><label for="inp-epf">Annual Employee EPF (?)</label><input id="inp-epf" name="epf" type="number" inputmode="decimal" value="21600" min="0" step="1200" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-epf" aria-label="Annual Employee EPF (?) slider" value="21600" min="0" max="108000" step="1200"><div class="field-limits"><span>0</span><span>108000</span></div></div>
-          <div class="field"><label for="inp-pt">Annual Professional Tax (?)</label><input id="inp-pt" name="pt" type="number" inputmode="decimal" value="2400" min="0" step="200" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-pt" aria-label="Annual Professional Tax (?) slider" value="2400" min="0" max="100000" step="200"><div class="field-limits"><span>0</span><span>100000</span></div></div>
+        <div class="field"><label for="inp-ctc">Annual CTC (₹)</label><input id="inp-ctc" name="ctc" type="number" inputmode="decimal" value="1200000" min="0" step="25000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-ctc" aria-label="Annual CTC (₹) slider" value="1200000" min="0" max="6000000" step="25000"><div class="field-limits"><span>0</span><span>6000000</span></div></div>
+          <div class="field"><label for="inp-epf">Annual Employee EPF (₹)</label><input id="inp-epf" name="epf" type="number" inputmode="decimal" value="21600" min="0" step="1200" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-epf" aria-label="Annual Employee EPF (₹) slider" value="21600" min="0" max="108000" step="1200"><div class="field-limits"><span>0</span><span>108000</span></div></div>
+          <div class="field"><label for="inp-pt">Annual Professional Tax (₹)</label><input id="inp-pt" name="pt" type="number" inputmode="decimal" value="2400" min="0" step="200" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-pt" aria-label="Annual Professional Tax (₹) slider" value="2400" min="0" max="100000" step="200"><div class="field-limits"><span>0</span><span>100000</span></div></div>
           <div class="field"><label for="inp-regime">Tax Regime</label><select id="inp-regime" name="regime"><option value="new">New Regime (FY 2026-27)</option><option value="old">Old Regime</option></select></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
         <button type="button" id="calc-reset" class="btn btn-secondary">Reset</button>
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Annual CTC</span><strong>₹12,00,000</strong></div><div class="stat-row"><span>Annual Tax</span><strong>₹0</strong></div><div class="stat-row"><span>Annual In-Hand</span><strong>₹11,76,000</strong></div><div class="stat-row"><span>Monthly Take-Home</span><strong>₹98,000</strong></div><p class="calc-short-note">Estimate based on entered CTC, EPF, Professional Tax, and Income Tax. Actual payslips depend on employer salary structure.</p><!-- END generated --></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Annual CTC</span><strong>₹12,00,000</strong></div><div class="stat-row"><span>Annual Tax</span><strong>₹0</strong></div><div class="stat-row"><span>Annual In-Hand</span><strong>₹11,76,000</strong></div><div class="stat-row"><span>Monthly Take-Home</span><strong>₹98,000</strong></div><p class="calc-short-note">Simplified estimate based on entered values; CTC does not always equal gross taxable salary or take-home pay (depends on employer PF, gratuity, insurance, variable pay, and exemptions).</p><!-- END generated --></div>
       </div>
     </section>
 
@@ -153,12 +153,13 @@
       <p>On ₹12,00,000 CTC under the New Regime, annual tax is ₹0, annual in-hand is ₹11,76,000, and monthly take-home is ₹98,000.</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this In-Hand Salary Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Provides a simplified take-home estimate by subtracting entered employee EPF, Professional Tax, and estimated income tax under the selected regime from the entered CTC figure. CTC does not automatically equal taxable gross salary or monthly take-home pay; employer PF, gratuity, insurance, variable pay, and exemptions differ by company.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>
-        <li>Assumes CTC excludes employer-side PF/gratuity or that you enter your gross taxable CTC.</li>
-        <li>Professional tax varies by state (capped at ₹2,500/year).</li>
+        <li>This tool provides a simplified <strong>estimate</strong> based on the CTC, employee EPF, and Professional Tax values you enter. Actual take-home pay depends on your employer's salary structure (employer PF, gratuity, group insurance, variable pay, perquisites, and exemptions).</li>
+        <li>CTC is not universally equal to gross taxable salary; employer contributions such as employer PF and gratuity are typically not taxable as monthly cash salary.</li>
+        <li>Professional tax varies by state (generally capped at ₹2,500/year).</li>
       </ul>
 
       <h2>Frequently Asked Questions</h2>

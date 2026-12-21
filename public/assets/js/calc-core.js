@@ -1,4 +1,4 @@
-/* calc-core.js — Pure, documented math functions for all 18 Calculatorship calculators (browser & Node) */
+/* calc-core.js — Pure, documented math functions for 19 core Calculatorship calculators (plus standalone gold-jewellery-calc.js = 20 total) */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(require('./rates.js'));
@@ -193,26 +193,35 @@
   }
 
   /**
-   * 11. EPF Calculator
+   * 11. EPF Calculator (Employees' Provident Funds Scheme, 2026, G.S.R. 525(E) dated 29 June 2026, Para 42(1)(a)(iii):
+   * contributions earn interest from 1st day of the month succeeding the month of credit; credited annually)
    */
-  function epf(basicMonthly, employeePct, employerPct, annualRate, years, salaryGrowth) {
+  function epf(basicMonthly, employeePct, employerPct, annualRate, years, salaryGrowth, openingBalance) {
     assertPositive(basicMonthly, 'Basic salary');
     var empPct = Number.isFinite(employeePct) ? employeePct : 12;
     var erPct = Number.isFinite(employerPct) ? employerPct : 3.67;
     var rate = (Number.isFinite(annualRate) ? annualRate : (rates.epfInterestRate ? rates.epfInterestRate.value : 8.25)) / 100;
     var yrs = years || 25;
     var growth = (Number.isFinite(salaryGrowth) ? salaryGrowth : 0) / 100;
-    var balance = 0;
+    var balance = Number.isFinite(openingBalance) && openingBalance > 0 ? openingBalance : 0;
     var totalEmployee = 0;
     var totalEmployer = 0;
     var salary = basicMonthly;
+    var monthlyRate = rate / 12;
 
     for (var y = 1; y <= yrs; y++) {
-      var annualEmp = salary * (empPct / 100) * 12;
-      var annualEr = salary * (erPct / 100) * 12;
-      totalEmployee += annualEmp;
-      totalEmployer += annualEr;
-      balance = (balance + annualEmp + annualEr) * (1 + rate);
+      var monthlyEmp = salary * (empPct / 100);
+      var monthlyEr = salary * (erPct / 100);
+      var yearInterest = 0;
+      for (var m = 1; m <= 12; m++) {
+        // Para 42(1)(a)(iii) of EPF Scheme, 2026 (G.S.R. 525(E)): interest accrues on the balance existing before this month's credit;
+        // current month's contribution begins earning interest from the 1st of the succeeding month.
+        yearInterest += balance * monthlyRate;
+        balance += monthlyEmp + monthlyEr;
+        totalEmployee += monthlyEmp;
+        totalEmployer += monthlyEr;
+      }
+      balance += yearInterest;
       salary = salary * (1 + growth);
     }
     return {
@@ -244,8 +253,53 @@
     };
   }
 
+  function computeSlabTax(income, slabs) {
+    var tax = 0;
+    var prev = 0;
+    for (var i = 0; i < slabs.length; i++) {
+      var cap = slabs[i][0];
+      var rate = slabs[i][1];
+      if (income > prev) {
+        tax += (Math.min(income, cap) - prev) * rate;
+        prev = cap;
+      }
+    }
+    return tax;
+  }
+
+  function getSurchargeRate(income, isNewRegime) {
+    if (income <= 5000000) return 0;
+    if (income <= 10000000) return 0.10;
+    if (income <= 20000000) return 0.15;
+    if (income <= 50000000) return 0.25;
+    return isNewRegime ? 0.25 : 0.37;
+  }
+
+  function computeSurchargeWithMarginalRelief(income, baseTax, slabs, isNewRegime) {
+    var sRate = getSurchargeRate(income, isNewRegime);
+    if (sRate === 0) return 0;
+    var surcharge = baseTax * sRate;
+    var thresholds = isNewRegime ? [5000000, 10000000, 20000000] : [5000000, 10000000, 20000000, 50000000];
+    var threshold = 0;
+    for (var i = 0; i < thresholds.length; i++) {
+      if (income > thresholds[i]) threshold = thresholds[i];
+    }
+    if (threshold > 0) {
+      var taxAtT = computeSlabTax(threshold, slabs);
+      var surAtT = taxAtT * getSurchargeRate(threshold, isNewRegime);
+      var totalAtT = taxAtT + surAtT;
+      var maxTotal = totalAtT + (income - threshold);
+      if (baseTax + surcharge > maxTotal) {
+        surcharge = Math.max(0, maxTotal - baseTax);
+      }
+    }
+    return surcharge;
+  }
+
   /**
-   * 13. Income Tax Calculator (FY 2026-27 New Regime & Old Regime)
+   * 13. Income Tax Calculator (FY 2026-27 under Income-tax Act, 2025)
+   * Order: Slab tax -> Section 156 rebate & marginal relief (erstwhile Sec 87A) -> Surcharge & marginal relief -> 4% Cess.
+   * Limitation: Models ordinary slab-rate income for resident individuals only; excludes special-rate income (e.g., equity STCG/LTCG).
    */
   function incomeTax(annualIncome, regime, deductions) {
     assertPositive(annualIncome, 'Annual income');
@@ -253,48 +307,33 @@
     var stdDed = reg === 'new' ? (rates.newRegimeStdDeduction ? rates.newRegimeStdDeduction.value : 75000) : 50000;
     var extraDed = reg === 'old' ? (deductions || 0) : 0;
     var taxable = Math.max(0, annualIncome - stdDed - extraDed);
-    var tax = 0;
+    var slabs = reg === 'new'
+      ? (rates.newRegimeSlabs ? rates.newRegimeSlabs.value : [
+          [400000, 0], [800000, 0.05], [1200000, 0.10],
+          [1600000, 0.15], [2000000, 0.20], [2400000, 0.25], [Infinity, 0.30]
+        ])
+      : [[250000, 0], [500000, 0.05], [1000000, 0.20], [Infinity, 0.30]];
 
+    var tax = computeSlabTax(taxable, slabs);
     if (reg === 'new') {
       var rebateLimit = rates.newRegimeRebateLimit ? rates.newRegimeRebateLimit.value : 1200000;
       if (taxable <= rebateLimit) {
         tax = 0;
-      } else {
-        var slabs = rates.newRegimeSlabs ? rates.newRegimeSlabs.value : [
-          [400000, 0], [800000, 0.05], [1200000, 0.10],
-          [1600000, 0.15], [2000000, 0.20], [2400000, 0.25], [Infinity, 0.30]
-        ];
-        var prev = 0;
-        for (var i = 0; i < slabs.length; i++) {
-          var cap = slabs[i][0];
-          var rate = slabs[i][1];
-          if (taxable > prev) {
-            tax += (Math.min(taxable, cap) - prev) * rate;
-            prev = cap;
-          }
-        }
+      } else if (tax > taxable - rebateLimit) {
+        // Section 156 marginal relief (erstwhile Sec 87A): tax cannot exceed income above ₹12,00,000
+        tax = taxable - rebateLimit;
       }
-    } else {
-      if (taxable <= 500000) {
-        tax = 0;
-      } else {
-        var oldSlabs = [[250000, 0], [500000, 0.05], [1000000, 0.20], [Infinity, 0.30]];
-        var prevOld = 0;
-        for (var j = 0; j < oldSlabs.length; j++) {
-          var oCap = oldSlabs[j][0];
-          var oRate = oldSlabs[j][1];
-          if (taxable > prevOld) {
-            tax += (Math.min(taxable, oCap) - prevOld) * oRate;
-            prevOld = oCap;
-          }
-        }
-      }
+    } else if (taxable <= 500000) {
+      tax = 0;
     }
-    var cess = tax * (rates.healthEducationCess ? rates.healthEducationCess.value : 0.04);
-    var totalTax = round0(tax + cess);
+
+    var surcharge = computeSurchargeWithMarginalRelief(taxable, tax, slabs, reg === 'new');
+    var cess = (tax + surcharge) * (rates.healthEducationCess ? rates.healthEducationCess.value : 0.04);
+    var totalTax = round0(tax + surcharge + cess);
     return {
       taxableIncome: round0(taxable),
       baseTax: round0(tax),
+      surcharge: round0(surcharge),
       cess: round0(cess),
       totalTax: totalTax,
       takeHome: round0(annualIncome - totalTax)
@@ -338,16 +377,20 @@
   }
 
   /**
-   * 16. In-Hand Salary Calculator
+   * 16. In-Hand Salary Calculator (separates optional employer PF from gross taxable salary)
    */
-  function inHandSalary(annualCtc, epfAnnual, professionalTax, regime) {
+  function inHandSalary(annualCtc, epfAnnual, professionalTax, regime, employerPfAnnual) {
     assertPositive(annualCtc, 'Annual CTC');
     var epfAmt = Number.isFinite(epfAnnual) ? epfAnnual : 21600;
     var ptAmt = Number.isFinite(professionalTax) ? professionalTax : 2400;
-    var taxRes = incomeTax(annualCtc, regime || 'new', 0);
-    var annualInHand = Math.max(0, annualCtc - epfAmt - ptAmt - taxRes.totalTax);
+    var erPfAmt = Number.isFinite(employerPfAnnual) && employerPfAnnual > 0 ? employerPfAnnual : 0;
+    var grossTaxableSalary = Math.max(0, annualCtc - erPfAmt);
+    var taxRes = incomeTax(grossTaxableSalary, regime || 'new', 0);
+    var annualInHand = Math.max(0, grossTaxableSalary - epfAmt - ptAmt - taxRes.totalTax);
     return {
       annualCtc: round0(annualCtc),
+      employerPf: round0(erPfAmt),
+      grossTaxableSalary: round0(grossTaxableSalary),
       annualTax: taxRes.totalTax,
       annualInHand: round0(annualInHand),
       monthlyInHand: round0(annualInHand / 12)
@@ -355,13 +398,15 @@
   }
 
   /**
-   * 17. Gratuity Calculator
+   * 17. Gratuity Calculator (Payment of Gratuity Act, 1972: >6 months rounds up; exactly 6 months does NOT)
    */
   function gratuity(lastDrawnBasicPlusDa, yearsOfService, coveredUnderAct) {
     assertPositive(lastDrawnBasicPlusDa, 'Last drawn salary');
     assertPositive(yearsOfService, 'Years of service');
     var covered = coveredUnderAct !== false;
-    var yrs = covered ? Math.round(yearsOfService) : Math.floor(yearsOfService);
+    var whole = Math.floor(yearsOfService);
+    var frac = yearsOfService - whole;
+    var yrs = covered ? (frac > 0.5 + 1e-9 ? whole + 1 : whole) : whole;
     var divisor = covered ? 26 : 30;
     var amount = (lastDrawnBasicPlusDa * 15 * yrs) / divisor;
     return {

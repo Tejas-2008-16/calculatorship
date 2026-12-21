@@ -132,7 +132,7 @@
     <section class="calc-layout" aria-label="SSY Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-deposit">Yearly Deposit (?)</label><input id="inp-deposit" name="deposit" type="number" inputmode="decimal" value="150000" min="250" max="150000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-deposit" aria-label="Yearly Deposit (?) slider" value="150000" min="250" max="150000" step="1000"><div class="field-limits"><span>250</span><span>150000</span></div></div>
+        <div class="field"><label for="inp-deposit">Yearly Deposit (₹)</label><input id="inp-deposit" name="deposit" type="number" inputmode="decimal" value="150000" min="250" max="150000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-deposit" aria-label="Yearly Deposit (₹) slider" value="150000" min="250" max="150000" step="1000"><div class="field-limits"><span>250</span><span>150000</span></div></div>
           <div class="field"><label for="inp-rate">Interest Rate (% p.a.)</label><input id="inp-rate" name="rate" type="number" inputmode="decimal" value="8.2" min="1" max="15" step="0.1" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-rate" aria-label="Interest Rate (% p.a.) slider" value="8.2" min="1" max="15" step="0.1"><div class="field-limits"><span>1</span><span>15</span></div></div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
         <button type="button" id="calc-reset" class="btn btn-secondary">Reset</button>
@@ -151,7 +151,7 @@
       <p>Depositing ₹1,50,000/year for 15 years at 8.2% p.a. totals ₹22,50,000 invested and matures at ₹71,82,119 after 21 years.</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this SSY Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Models yearly contributions made at the start of each year for 15 years with annual compounding through a 21-year maturity period at the entered rate (default 8.2% p.a., Q3 FY 2026-27). Actual SSY returns follow quarterly notified government rates and scheme rules.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>

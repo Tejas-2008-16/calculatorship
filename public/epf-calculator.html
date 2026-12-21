@@ -124,7 +124,7 @@
     </nav>
     <h1>EPF Calculator</h1>
       <p class="byline-strip">Built by <a href="/about">Tejas Waghmare</a> &middot; Last updated December 2026</p>
-    <div class="callout direct-answer">The Employees’ Provident Fund (EPF) combines your 12% monthly basic salary contribution with your employer’s 3.67% EPF share, compounding at 8.25% p.a. On a ₹30,000 monthly basic salary over 25 years, the estimated corpus reaches ₹43,19,200.</div>
+    <div class="callout direct-answer">The Employees’ Provident Fund (EPF) combines your 12% monthly basic salary contribution with your employer’s 3.67% EPF share, using the latest notified 8.25% p.a. FY 2025-26 rate (FY 2026-27 pending). On a ₹30,000 monthly basic salary over 25 years under Para 42(1)(a)(iii) next-month accrual, the estimated corpus reaches ₹44,39,495.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
 
@@ -132,7 +132,7 @@
     <section class="calc-layout" aria-label="EPF Calculator">
       <form id="calc-form" class="card">
         <h2>Inputs</h2>
-        <div class="field"><label for="inp-basic">Monthly Basic + DA (?)</label><input id="inp-basic" name="basic" type="number" inputmode="decimal" value="30000" min="1000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-basic" aria-label="Monthly Basic + DA (?) slider" value="30000" min="1000" max="150000" step="1000"><div class="field-limits"><span>1000</span><span>150000</span></div></div>
+        <div class="field"><label for="inp-basic">Monthly Basic + DA (₹)</label><input id="inp-basic" name="basic" type="number" inputmode="decimal" value="30000" min="1000" step="1000" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-basic" aria-label="Monthly Basic + DA (₹) slider" value="30000" min="1000" max="150000" step="1000"><div class="field-limits"><span>1000</span><span>150000</span></div></div>
           <div class="field"><label for="inp-empPct">Employee Contribution (%)</label><input id="inp-empPct" name="empPct" type="number" inputmode="decimal" value="12" min="1" max="100" step="0.5" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-empPct" aria-label="Employee Contribution (%) slider" value="12" min="1" max="100" step="0.5"><div class="field-limits"><span>1</span><span>100</span></div></div>
           <div class="field"><label for="inp-erPct">Employer EPF (%)</label><input id="inp-erPct" name="erPct" type="number" inputmode="decimal" value="3.67" min="0" max="12" step="0.01" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-erPct" aria-label="Employer EPF (%) slider" value="3.67" min="0" max="12" step="0.01"><div class="field-limits"><span>0</span><span>12</span></div></div>
           <div class="field"><label for="inp-rate">EPF Interest Rate (% p.a.)</label><input id="inp-rate" name="rate" type="number" inputmode="decimal" value="8.25" min="1" max="15" step="0.05" aria-describedby="calc-error" required><input type="range" class="range-slider" data-sync="inp-rate" aria-label="EPF Interest Rate (% p.a.) slider" value="8.25" min="1" max="15" step="0.05"><div class="field-limits"><span>1</span><span>15</span></div></div>
@@ -142,24 +142,26 @@
       </form>
       <div class="card calc-results-card">
         <h2>Your result</h2>
-        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Employee Contribution</span><strong>₹10,80,000</strong></div><div class="stat-row"><span>Employer Contribution</span><strong>₹3,30,300</strong></div><div class="stat-row"><span>Total EPF Corpus</span><strong>₹46,30,657</strong></div><p class="calc-short-note">Uses 8.25% p.a. EPF rate and excludes the employer 8.33% EPS pension share. EPFO rates are notified annually.</p><!-- END generated --></div>
+        <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Employee Contribution</span><strong>₹10,80,000</strong></div><div class="stat-row"><span>Employer Contribution</span><strong>₹3,30,300</strong></div><div class="stat-row"><span>Total EPF Corpus</span><strong>₹44,39,495</strong></div><p class="calc-short-note">Uses 8.25% p.a. (notified FY 2025-26 EPFO rate; FY 2026-27 pending), Para 42(1)(a)(iii) next-month accrual (EPF Scheme, 2026, G.S.R. 525(E)), and excludes the employer 8.33% EPS pension share. Note: statutory wage ceiling rose to ₹25,000/month w.e.f. 17 Sep 2026 (S.O. 5109(E)).</p><!-- END generated --></div>
       </div>
     </section>
 
     <section class="prose">
       <h2>How This Is Calculated</h2>
-      <div class="formula-box">Annual Balance = (Previous Balance + Employee Annual Contribution + Employer EPF Contribution) × (1 + r).</div>
+      <div class="formula-box">Monthly Running Balance (EPF Scheme, 2026, G.S.R. 525(E), Para 42(1)(a)(iii)): each month accrues interest on the prior balance at r/12 (new contributions earn interest from the 1st of the succeeding month); accumulated interest is credited annually.</div>
 
       <h2>Worked Example</h2>
-      <p>With ₹30,000 monthly basic salary over 25 years at 8.25% p.a., employee contribution is ₹10,80,000, employer contribution is ₹3,30,300, and total corpus is ₹46,30,657.</p>
+      <p>With ₹30,000 monthly basic salary over 25 years at 8.25% p.a. (using next-month accrual), employee contribution is ₹10,80,000, employer contribution is ₹3,30,300, and total corpus is ₹44,39,495.</p>
 
       <h2>Assumptions &amp; Scope</h2>
-      <p>Use this EPF Calculator to compare scenarios by adjusting the inputs or sliders above. Small changes in tenure, rate, or contribution can significantly change the final estimate over time. Always verify statutory rates and tax rules against official portals before making financial decisions.</p>
+      <p>Estimates employee EPF and employer EPF contributions on the entered basic wage using monthly running-balance interest with next-month accrual under Paragraph 42(1)(a)(iii) of the EPF Scheme, 2026 (G.S.R. 525(E)), credited annually at the selected rate (default 8.25%, latest notified FY 2025-26 rate). Employer EPS (8.33%), EDLI, and automatic statutory wage-ceiling capping are not modelled.</p>
 
       <h2>Assumptions &amp; Limitations</h2>
       <ul>
-        <li>Uses 8.25% p.a. EPF rate from the existing codebase.</li>
-        <li>Employer 8.33% EPS pension share is excluded from the EPF corpus calculation.</li>
+        <li>Uses 8.25% p.a. (notified FY 2025-26 EPFO rate via Circular No. INV-11/2/2021-INV/E-41960/2519 dated July 1, 2026; FY 2026-27 rate pending).</li>
+        <li>Follows Paragraph 42(1)(a)(iii) of the Employees' Provident Funds Scheme, 2026 (G.S.R. 525(E), dated June 29, 2026): monthly contributions begin earning interest from the 1st day of the succeeding month, credited annually.</li>
+        <li>Statutory EPF/EPS/EDLI coverage wage ceiling increased from ₹15,000 to ₹25,000/month effective September 17, 2026 (S.O. 5109(E), superseding S.O. 2702(E)). Note that the Central Government’s 1.16% EPS subsidy remains anchored to ₹15,000/month (₹174/month). Actual capped vs full-basic contributions depend on employer policy and member coverage status.</li>
+        <li><strong>What is excluded:</strong> Employer 8.33% EPS pension share, EDLI insurance, administrative charges, government EPS subsidy, and automatic wage-ceiling caps are not modelled—enter the exact basic wage and contribution percentages that apply to you.</li>
       </ul>
 
       <h2>Frequently Asked Questions</h2>
