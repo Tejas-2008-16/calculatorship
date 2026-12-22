@@ -97,8 +97,7 @@
   </div>
 </header>
 <!-- @endpartial:header -->
-  <!-- @partial:calc-strip -->
-<nav class="calc-strip" aria-label="Calculators">
+  <nav class="calc-strip" aria-label="Calculators">
   <div class="container calc-strip-inner">
     <a class="calc-strip-link" href="/calculators">All</a>
     <a class="calc-strip-link" href="/">SIP</a>
@@ -124,10 +123,9 @@
     <a class="calc-strip-link" href="/age-calculator">Age</a>
     <a class="calc-strip-link" href="/discount-calculator">Discount</a>
     <a class="calc-strip-link" href="/fuel-cost-calculator">Fuel Cost</a>
-    <a class="calc-strip-link" href="/date-difference-calculator">Date Difference</a>
+    <a class="calc-strip-link is-active" href="/date-difference-calculator" aria-current="page">Date Difference</a>
   </div>
 </nav>
-<!-- @endpartial:calc-strip -->
   <main id="main-content" class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">Date Difference Calculator</span>
@@ -150,10 +148,13 @@
           <input id="inp-end-date" name="endDate" type="date" value="2024-12-31" required>
         </div>
         <div class="field">
-          <label for="inp-inclusive">
-            <input id="inp-inclusive" name="inclusive" type="checkbox"> Include end date (+1 day)
+          <label class="toggle-card" for="inp-inclusive">
+            <input id="inp-inclusive" name="inclusive" type="checkbox">
+            <span class="toggle-card-text">
+              <span>Include end date (+1 day)</span>
+              <span class="toggle-card-sub">Unchecked counts elapsed days (exclusive). Check to count both start and end dates.</span>
+            </span>
           </label>
-          <small class="field-help">Unchecked counts elapsed days (exclusive of end date). Check to count both start and end dates.</small>
         </div>
         <p id="calc-error" class="field-error" role="alert" hidden></p>
         <button type="button" id="calc-reset" class="btn btn-secondary">Reset</button>

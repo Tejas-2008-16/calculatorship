@@ -97,8 +97,7 @@
   </div>
 </header>
 <!-- @endpartial:header -->
-  <!-- @partial:calc-strip -->
-<nav class="calc-strip" aria-label="Calculators">
+  <nav class="calc-strip" aria-label="Calculators">
   <div class="container calc-strip-inner">
     <a class="calc-strip-link" href="/calculators">All</a>
     <a class="calc-strip-link" href="/">SIP</a>
@@ -123,11 +122,10 @@
     <a class="calc-strip-link" href="/gold-jewellery-price-calculator">Gold Jewellery</a>
     <a class="calc-strip-link" href="/age-calculator">Age</a>
     <a class="calc-strip-link" href="/discount-calculator">Discount</a>
-    <a class="calc-strip-link" href="/fuel-cost-calculator">Fuel Cost</a>
+    <a class="calc-strip-link is-active" href="/fuel-cost-calculator" aria-current="page">Fuel Cost</a>
     <a class="calc-strip-link" href="/date-difference-calculator">Date Difference</a>
   </div>
 </nav>
-<!-- @endpartial:calc-strip -->
   <main id="main-content" class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Home</a> &rsaquo; <a href="/calculators">Calculators</a> &rsaquo; <span aria-current="page">Fuel Cost Calculator</span>
@@ -145,13 +143,20 @@
           <label for="inp-distance">Distance (km)</label>
           <input id="inp-distance" name="distance" type="number" inputmode="decimal" value="150" min="0.1" step="any" required>
         </div>
-        <div class="field">
-          <label for="inp-trip-type">Trip Type</label>
-          <select id="inp-trip-type" name="tripType">
-            <option value="one-way">One-way (use entered distance)</option>
-            <option value="round-trip" selected>Round trip (double distance)</option>
-          </select>
-        </div>
+        <fieldset class="field" style="border:0;padding:0;margin-inline:0;">
+          <legend style="font-weight:600;font-size:var(--text-sm);color:var(--ink);margin-bottom:var(--space-2);padding:0;">Trip Type</legend>
+          <div class="segmented-control" role="radiogroup" aria-label="Trip Type">
+            <label class="segmented-option">
+              <input type="radio" name="tripType" value="one-way">
+              <span>One-way</span>
+            </label>
+            <label class="segmented-option">
+              <input type="radio" name="tripType" value="round-trip" checked>
+              <span>Round trip (&times;2)</span>
+            </label>
+          </div>
+          <small class="field-help">Select round trip to automatically double the entered distance.</small>
+        </fieldset>
         <div class="field">
           <label for="inp-mileage">Vehicle Mileage (km / litre)</label>
           <input id="inp-mileage" name="mileage" type="number" inputmode="decimal" value="15" min="0.1" step="any" required>

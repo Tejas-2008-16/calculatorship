@@ -6,7 +6,6 @@
   var ui = window.CalculatorshipUI;
   var form = document.getElementById('calc-form');
   var distEl = document.getElementById('inp-distance');
-  var tripEl = document.getElementById('inp-trip-type');
   var mileageEl = document.getElementById('inp-mileage');
   var priceEl = document.getElementById('inp-fuel-price');
   var resultsEl = document.getElementById('calc-results');
@@ -14,6 +13,11 @@
   var resetBtn = document.getElementById('calc-reset');
 
   if (!calc || !ui || !form || !resultsEl) return;
+
+  function isRoundTripSelected() {
+    var checked = form.querySelector('input[name="tripType"]:checked');
+    return checked ? checked.value === 'round-trip' : false;
+  }
 
   function showError(msg) {
     if (!errorEl) return;
@@ -27,7 +31,7 @@
         parseFloat(distEl.value),
         parseFloat(mileageEl.value),
         parseFloat(priceEl.value),
-        tripEl.value === 'round-trip'
+        isRoundTripSelected()
       );
       showError('');
       var fmt = ui.formatINRPaise;
