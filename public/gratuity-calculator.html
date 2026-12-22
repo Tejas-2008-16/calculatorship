@@ -124,7 +124,7 @@
     </nav>
     <h1>Gratuity Calculator</h1>
       <p class="byline-strip">Built by <a href="/about">Tejas Waghmare</a> &middot; Last updated December 2026</p>
-    <div class="callout direct-answer">Under the Payment of Gratuity Act, 1972, employees completing 5 years of continuous service receive gratuity calculated as (15 — Last Drawn Basic + DA — Years of Service) / 26. For ₹50,000 monthly Basic + DA and 10 years, gratuity is ₹2,88,462.</div>
+    <div class="callout direct-answer">Under the Payment of Gratuity Act, 1972, employees completing 5 years of continuous service receive gratuity calculated as (15 &times; Last Drawn Basic + DA &times; Years of Service) / 26. For ₹50,000 monthly Basic + DA and 10 years, gratuity is ₹2,88,462.</div>
 
     <noscript><p class="callout">JavaScript is required to run this interactive calculator. Please enable JavaScript in your browser.</p></noscript>
 
@@ -140,6 +140,7 @@
       <div class="card calc-results-card">
         <h2>Your result</h2>
         <div id="calc-results" class="stat-grid" aria-live="polite"><!-- BEGIN generated: default result --><div class="stat-row"><span>Years Counted</span><strong>10</strong></div><div class="stat-row"><span>Gratuity Amount</span><strong>₹2,88,462</strong></div><p class="calc-short-note">Uses the Payment of Gratuity Act (15/26) formula for covered employees with 5+ years of service.</p><!-- END generated --></div>
+        <p class="calc-short-note" id="gratuity-eligibility-note"><strong>Eligibility note:</strong> This numerical estimate is based only on the entered service period and does not confirm legal entitlement. Under the Payment of Gratuity Act, 1972, gratuity is generally payable after 5 years of continuous service, though statutory exceptions (such as death or disablement) may apply.</p>
       </div>
     </section>
 
@@ -156,7 +157,7 @@
       <h2>Assumptions &amp; Limitations</h2>
       <ul>
         <li>Assumes eligibility after 5 years of continuous service (exception: death or disablement).</li>
-        <li>For covered employees, 6 months or more in the final year is rounded up to the next full year.</li>
+        <li>For covered employees, a final-year period strictly exceeding 6 months is rounded up to the next full year (exactly 6 months does not round up), per Section 4(2) of the Payment of Gratuity Act, 1972.</li>
       </ul>
 
       <h2>Frequently Asked Questions</h2>
