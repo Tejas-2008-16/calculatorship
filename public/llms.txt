@@ -2,11 +2,11 @@
 
 > Free all-purpose calculators for money, tax, salary, everyday maths, and more, with beginner-friendly guides.
 
-Calculatorship (https://www.calculatorship.in) provides 19 free, client-side calculators for money, tax, salary, everyday maths, and more, with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
+Calculatorship (https://www.calculatorship.in) provides 24 free, client-side calculators for money, tax, salary, everyday maths, and daily utilities, with stated formulas, assumptions, and worked examples. All results are estimates for educational use only and do not constitute financial, tax, or investment advice.
 
 ## Home & Calculator Hub
 - [SIP Calculator (Home)](https://www.calculatorship.in/): Estimate mutual fund SIP future value with optional annual step-up.
-- [All 19 Calculators](https://www.calculatorship.in/calculators): Directory of all calculators.
+- [All 24 Calculators](https://www.calculatorship.in/calculators): Directory of all calculators.
 
 ## Investing & Returns
 - [Lumpsum Calculator](https://www.calculatorship.in/lumpsum): Compounded future value of a one-time investment.
@@ -33,7 +33,17 @@ Calculatorship (https://www.calculatorship.in) provides 19 free, client-side cal
 
 ## Everyday & General
 - [Percentage Calculator](https://www.calculatorship.in/percentage-calculator): Find X% of a number, percentage change, ratio, and exam marks percentage.
+- [Gold Jewellery Price Calculator](https://www.calculatorship.in/gold-jewellery-price-calculator): Estimate gold jewellery bills with purity rate, net weight, making charges, and GST.
+- [Age Calculator](https://www.calculatorship.in/age-calculator): Calculate age in years, months, and days with next birthday countdown.
+- [Discount Calculator](https://www.calculatorship.in/discount-calculator): Calculate discount amount, final price, and optional stacked extra discount.
+- [Fuel Cost Calculator](https://www.calculatorship.in/fuel-cost-calculator): Estimate fuel needed and trip fuel cost from distance, mileage, and fuel price.
+- [Date Difference Calculator](https://www.calculatorship.in/date-difference-calculator): Count years, months, weeks, and days between two dates.
+
+## Guides & Articles
 - [How to Calculate Percentage](https://www.calculatorship.in/how-to-calculate-percentage): Step-by-step guide to percentage formulas and worked examples.
+- [How to Calculate Gold Jewellery Price](https://www.calculatorship.in/how-to-calculate-gold-jewellery-price): Guide to 22K vs 24K purity, making charges, and GST.
+- [How to Calculate GST from a Total Bill Amount](https://www.calculatorship.in/how-to-calculate-gst-from-total-bill-amount): Inclusive GST formula, taxable value checks, and invoice examples.
+- [Post Office Time Deposit Calculator Guide](https://www.calculatorship.in/post-office-time-deposit-calculator): Quarterly compounding, annual payouts, Q3 FY 2026-27 rates, and rules.
 
 ## Company & Legal
 - [About](https://www.calculatorship.in/about)
