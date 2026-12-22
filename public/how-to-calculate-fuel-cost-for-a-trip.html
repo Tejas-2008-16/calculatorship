@@ -105,200 +105,319 @@
     </nav>
     <article class="content-section">
       <h1>How to Calculate Fuel Cost for a Trip in India (With Formula and Examples)</h1>
-      <p class="byline-strip">By <a href="/about">Tejas Waghmare</a> &middot; Published December 22, 2026 &middot; Last reviewed December 22, 2026 &middot; 6 min read</p>
-      <p>To calculate fuel cost for a trip in India, divide your total trip distance (in km) by your vehicle's mileage (in km/litre) to find the fuel required, then multiply that number by your local fuel price per litre. The formula is: <code>Fuel cost = (Total distance &divide; Mileage) &times; Fuel price per litre</code>.</p>
-      <p>This guide explains the petrol, diesel, and round-trip calculations step by step, shows worked examples using clearly labelled hypothetical prices, and explains how real-world driving conditions affect your final expense.</p>
-      <p class="disclaimer-note">Educational information only. All fuel prices in the examples below are hypothetical and illustrative, not live city rates. Read our <a href="/disclaimer">full disclaimer</a>.</p>
+      <p class="byline-strip">By <a href="/about">Tejas Waghmare</a> &middot; Published December 22, 2026 &middot; Last reviewed December 22, 2026 &middot; 11 min read</p>
+      <p>To calculate fuel cost for a trip in India, divide your total trip distance (in km) by your vehicle's real-world mileage (in km/litre) to find the fuel required, then multiply by your local fuel price per litre: <code>Fuel cost = (Total distance &divide; Mileage) &times; Fuel price per litre</code>. The result estimates fuel expense only, excluding tolls, parking, food, and accommodation.</p>
+      <p class="disclaimer-note">Educational information only. All distances, mileage figures, and rupee prices in the examples below are hypothetical and illustrative, not live city fuel rates. Read our <a href="/disclaimer">full disclaimer</a>.</p>
 
-      <h3 id="key-takeaways">Key Takeaways</h3>
+      <h2 id="key-takeaways">Key Takeaways</h2>
       <ul>
-        <li>You need three inputs: total trip distance (km), realistic vehicle mileage (km/L), and your local fuel price (₹/L).</li>
-        <li>Fuel required equals <code>Total distance &divide; Mileage</code>; total fuel cost equals <code>Fuel required &times; Price per litre</code>.</li>
-        <li>Fuel cost per kilometre is simply <code>Fuel price &divide; Mileage</code>, which makes comparing vehicles easy.</li>
-        <li>For a round trip using the same route, double the one-way distance before calculating fuel required.</li>
-        <li>Real-world mileage is typically lower than laboratory-tested brochure claims due to traffic, AC use, load, and terrain.</li>
+        <li>Your own <strong>tank-to-tank mileage</strong> measured over 2 to 3 full tanks gives a steadier budget input than brochure/ARAI figures or a single short refill.</li>
+        <li>For mixed city and highway trips, calculate fuel required for each segment separately instead of averaging the two km/L numbers.</li>
+        <li>On inter-state journeys where you refuel at different state prices, multiply the actual litres bought at each stop by that stop's price.</li>
+        <li>CNG (<code>km/kg</code>, <code>₹/kg</code>) and EVs (<code>km/kWh</code>, <code>₹/kWh</code>) use different units and cannot be plugged into a petrol/diesel litre formula.</li>
       </ul>
 
       <nav class="toc callout" aria-label="Table of Contents">
         <strong>Table of Contents</strong>
         <ul>
-          <li><a href="#how-to-calculate-fuel-cost-for-a-trip">How to Calculate Fuel Cost for a Trip</a></li>
-          <li><a href="#formula">What Is the Formula for Calculating Fuel Cost?</a></li>
-          <li><a href="#cost-per-km">How to Calculate Fuel Cost Per Kilometre</a></li>
-          <li><a href="#petrol-example">Example: Calculate Petrol Cost for a 200 km Trip</a></li>
-          <li><a href="#round-trip-example">How to Calculate Fuel Cost for a Round Trip</a></li>
-          <li><a href="#diesel-example">How to Calculate Diesel Cost for a Trip</a></li>
-          <li><a href="#real-world-mileage">How Does Real-World Vehicle Mileage Affect Fuel Cost?</a></li>
-          <li><a href="#check-local-prices">How to Check Petrol and Diesel Prices in Your City</a></li>
+          <li><a href="#formula">Fuel Cost Formula Explained (and Unit Rules)</a></li>
+          <li><a href="#actual-mileage">How to Calculate Your Vehicle's Actual Mileage</a></li>
+          <li><a href="#mixed-driving">Estimating Fuel Cost for City, Highway, and Mixed Trips</a></li>
+          <li><a href="#petrol-example">Worked Example: One-Way Petrol Trip</a></li>
+          <li><a href="#round-trip-and-detours">Round Trips, Different Return Routes, and Detours</a></li>
+          <li><a href="#diesel-example">Diesel Cost for a Trip</a></li>
+          <li><a href="#real-world-mileage">Why Actual Fuel Expenses Differ From Your Estimate</a></li>
+          <li><a href="#fuel-prices">How Fuel Prices Affect a Long-Distance Journey</a></li>
+          <li><a href="#road-trip-budget">How to Estimate Your Complete Road-Trip Budget</a></li>
           <li><a href="#use-calculator">How to Use the Calculatorship Fuel Cost Calculator</a></li>
-          <li><a href="#not-included">What Is Not Included in Fuel Cost?</a></li>
           <li><a href="#faq">Frequently Asked Questions</a></li>
           <li><a href="#sources">Sources</a></li>
         </ul>
       </nav>
 
-      <h2 id="how-to-calculate-fuel-cost-for-a-trip">How to Calculate Fuel Cost for a Trip</h2>
-      <p>Estimating fuel expenses before a drive takes three quick steps:</p>
-      <ol>
-        <li><strong>Find your trip distance:</strong> Check the route distance in kilometres. If you are returning the same way, double the one-way distance.</li>
-        <li><strong>Use realistic mileage:</strong> Enter the average km/litre your car, bike, or scooter gives in similar driving conditions (city, highway, or mixed).</li>
-        <li><strong>Multiply by your local fuel price:</strong> Use today's petrol or diesel price per litre in your city rather than an old figure from another state.</li>
-      </ol>
-      <p>If you want an instant estimate without doing the division by hand, use our <a href="/fuel-cost-calculator">Fuel Cost Calculator</a>.</p>
-
-      <h2 id="formula">What Is the Formula for Calculating Fuel Cost?</h2>
-      <p>Three linked formulas cover almost every petrol or diesel trip calculation:</p>
+      <h2 id="formula">Fuel Cost Formula Explained (and Unit Rules)</h2>
+      <p>Three linked equations cover petrol and diesel trip calculations:</p>
       <div class="formula-box">
-        Fuel required (L) = Total distance (km) &divide; Vehicle mileage (km/L)<br>
-        Fuel cost (₹) = Fuel required (L) &times; Fuel price per litre (₹/L)<br>
-        Fuel cost per kilometre (₹/km) = Fuel price per litre (₹/L) &divide; Vehicle mileage (km/L)
+        Fuel required (L) = Total distance (km) &divide; Mileage (km/L)<br>
+        Total fuel cost (₹) = Fuel required (L) &times; Fuel price (₹/L)<br>
+        Fuel cost per km (₹/km) = Fuel price (₹/L) &divide; Mileage (km/L)
       </div>
-      <p>These formulas work for any liquid fuel priced per litre (petrol or diesel) across cars, hatchbacks, SUVs, motorcycles, and scooters. They do not apply directly to CNG, which is measured in kg and priced per kg, or to electric vehicles measured in kWh.</p>
-
-      <h2 id="cost-per-km">How to Calculate Fuel Cost Per Kilometre</h2>
-      <p>Knowing your fuel cost per kilometre helps you budget any route length quickly. Divide the fuel price per litre by your vehicle's mileage:</p>
-      <ul>
-        <li>At a hypothetical <strong>₹100/L</strong> and <strong>20 km/L</strong>, fuel cost is <code>100 &divide; 20 = ₹5.00/km</code>.</li>
-        <li>At a hypothetical <strong>₹100/L</strong> and <strong>15 km/L</strong>, fuel cost is <code>100 &divide; 15 = ₹6.67/km</code>.</li>
-        <li>At a hypothetical <strong>₹100/L</strong> and <strong>10 km/L</strong>, fuel cost is <code>100 &divide; 10 = ₹10.00/km</code>.</li>
-      </ul>
-      <p>Notice that a lower-mileage vehicle costs twice as much per kilometre as a vehicle with double its mileage, even at the exact same fuel price.</p>
-
-      <h2 id="petrol-example">Example: Calculate Petrol Cost for a 200 km Trip</h2>
-      <p>Suppose you plan a one-way car trip with the following hypothetical inputs:</p>
-      <ul>
-        <li><strong>Distance:</strong> 200 km (one-way)</li>
-        <li><strong>Vehicle mileage:</strong> 20 km/L</li>
-        <li><strong>Fuel price (hypothetical):</strong> ₹100/L</li>
-      </ul>
-      <p>Applying the formulas:</p>
-      <ol>
-        <li>Fuel required = <code>200 &divide; 20 = 10.00 litres</code></li>
-        <li>Fuel cost = <code>10.00 &times; ₹100 = ₹1,000.00</code></li>
-        <li>Cost per km = <code>₹1,000 &divide; 200 = ₹5.00/km</code></li>
-      </ol>
-
-      <h3>Longer Trip Example (420 km, Lower Mileage)</h3>
-      <p>For a longer highway drive with a heavier car or SUV (hypothetical values):</p>
-      <ul>
-        <li><strong>Distance:</strong> 420 km (one-way)</li>
-        <li><strong>Vehicle mileage:</strong> 14 km/L</li>
-        <li><strong>Fuel price (hypothetical):</strong> ₹102/L</li>
-      </ul>
-      <p>Fuel required = <code>420 &divide; 14 = 30.00 litres</code>. Estimated fuel cost = <code>30.00 &times; ₹102 = ₹3,060.00</code>. Cost per km = <code>₹3,060 &divide; 420 = ₹7.29/km</code> (rounded to the nearest paisa).</p>
-
-      <h2 id="round-trip-example">How to Calculate Fuel Cost for a Round Trip</h2>
-      <p>For a return journey along the same route, double the one-way distance before dividing by mileage. If your one-way distance is <strong>150 km</strong>, a round trip covers <strong>300 km</strong> (assuming the return route is the same length).</p>
+      <p>These equations apply to any petrol or diesel car, SUV, motorcycle, or scooter as long as every input matches its unit. Keep unrounded litres during intermediate steps and round only the final rupee total to avoid small rounding drift. For non-liquid fuels, keep the same structure but swap the units:</p>
       <div class="table-wrap"><table class="data-table">
         <thead>
           <tr>
-            <th>Trip Option</th>
-            <th>Total Distance</th>
-            <th>Mileage</th>
-            <th>Fuel Price (Hypothetical)</th>
-            <th>Fuel Required</th>
-            <th>Cost per km</th>
-            <th>Estimated Fuel Cost</th>
+            <th>Fuel / Energy Type</th>
+            <th>Efficiency Unit</th>
+            <th>Price Unit</th>
+            <th>Consumption Formula</th>
+            <th>Cost Formula</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>One-way</td>
-            <td>150 km</td>
-            <td>15 km/L</td>
-            <td>₹100/L</td>
-            <td>10.00 L</td>
-            <td>₹6.67 / km</td>
-            <td>₹1,000.00</td>
+            <td>Petrol / Diesel</td>
+            <td>km/L</td>
+            <td>₹/L</td>
+            <td><code>km &divide; (km/L)</code> &rarr; L</td>
+            <td><code>L &times; (₹/L)</code></td>
           </tr>
           <tr>
-            <td>Round trip (&times;2)</td>
-            <td>300 km</td>
-            <td>15 km/L</td>
-            <td>₹100/L</td>
-            <td>20.00 L</td>
-            <td>₹6.67 / km</td>
-            <td>₹2,000.00</td>
+            <td>CNG</td>
+            <td>km/kg</td>
+            <td>₹/kg</td>
+            <td><code>km &divide; (km/kg)</code> &rarr; kg</td>
+            <td><code>kg &times; (₹/kg)</code></td>
+          </tr>
+          <tr>
+            <td>Electric Vehicle (EV)</td>
+            <td>km/kWh</td>
+            <td>₹/kWh</td>
+            <td><code>km &divide; (km/kWh)</code> &rarr; kWh</td>
+            <td><code>kWh &times; (₹/kWh)</code></td>
           </tr>
         </tbody>
       </table></div>
-      <p>Notice that the fuel cost per kilometre stays the same (<code>₹6.67/km</code>), while both the fuel required and total fuel cost double. If you plan detours or a different return route, add those extra kilometres manually.</p>
+      <p>For EVs, actual billed electricity can be higher than battery-side consumption because of charging losses, and home tariffs differ from public fast-charger rates.</p>
 
-      <h2 id="diesel-example">How to Calculate Diesel Cost for a Trip</h2>
-      <p>The formula for calculating diesel cost is identical to petrol—only the mileage and fuel price per litre change. Consider this hypothetical diesel car example:</p>
-      <ul>
-        <li><strong>Distance:</strong> 360 km (one-way)</li>
-        <li><strong>Vehicle mileage:</strong> 18 km/L</li>
-        <li><strong>Diesel price (hypothetical):</strong> ₹90/L</li>
-      </ul>
+      <h2 id="actual-mileage">How to Calculate Your Vehicle's Actual Mileage</h2>
+      <p>Before trusting a trip estimate, replace the manufacturer's brochure figure with your own <strong>tank-to-tank (full-tank)</strong> measurement. Unlike dashboard fuel-gauge needles (which are non-linear) or onboard MID readouts (which estimate consumption from engine sensors rather than measuring poured volume), tank-to-tank records actual fuel replaced over a known distance.</p>
       <ol>
-        <li>Fuel required = <code>360 &divide; 18 = 20.00 litres</code></li>
-        <li>Fuel cost = <code>20.00 &times; ₹90 = ₹1,800.00</code></li>
-        <li>Cost per km = <code>₹1,800 &divide; 360 = ₹5.00/km</code></li>
+        <li><strong>Baseline fill:</strong> Fill the tank to the <strong>first pump auto-cutoff</strong> (do not brim the tank). Note the starting odometer reading or reset Trip A to <code>0.0 km</code>. Do not include this baseline fill's litres in your calculation.</li>
+        <li><strong>Drive normally:</strong> Use at least half to three-quarters of a tank so small pump-cutoff differences stay small relative to total litres.</li>
+        <li><strong>Refill to first auto-cutoff:</strong> Note the ending odometer (or trip distance) and the exact litres shown on the fuel receipt. For bikes and scooters, instead of relying on auto-cutoff, keep the vehicle upright on its centre stand and fill to the same visible reference mark on level ground (never above the filler neck or max mark).</li>
+        <li><strong>Divide distance by litres filled:</strong> <code>Mileage (km/L) = Distance travelled (km) &divide; Fuel filled (L)</code>.</li>
+      </ol>
+      <p>This hypothetical three-tank log for an Indian petrol car (baseline fill at odometer <code>18,420.0 km</code>) shows why repeating the check matters:</p>
+      <div class="table-wrap"><table class="data-table">
+        <thead>
+          <tr>
+            <th>Fill-up</th>
+            <th>Start Odometer</th>
+            <th>End Odometer</th>
+            <th>Distance (km)</th>
+            <th>Fuel Filled (L)</th>
+            <th>Mileage (km/L)</th>
+            <th>Driving Mix (Hypothetical)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fill-up 1</td>
+            <td>18,420.0</td>
+            <td>18,815.0</td>
+            <td>395.0</td>
+            <td>26.80</td>
+            <td>14.74</td>
+            <td>Mixed city + weekend highway</td>
+          </tr>
+          <tr>
+            <td>Fill-up 2</td>
+            <td>18,815.0</td>
+            <td>19,162.0</td>
+            <td>347.0</td>
+            <td>27.15</td>
+            <td>12.78</td>
+            <td>Mostly city traffic with AC</td>
+          </tr>
+          <tr>
+            <td>Fill-up 3</td>
+            <td>19,162.0</td>
+            <td>19,584.0</td>
+            <td>422.0</td>
+            <td>26.45</td>
+            <td>15.95</td>
+            <td>Mostly open highway</td>
+          </tr>
+          <tr>
+            <td><strong>3-Fill Total</strong></td>
+            <td><strong>18,420.0</strong></td>
+            <td><strong>19,584.0</strong></td>
+            <td><strong>1,164.0</strong></td>
+            <td><strong>80.40</strong></td>
+            <td><strong>14.48</strong></td>
+            <td><strong>Cumulative baseline</strong></td>
+          </tr>
+        </tbody>
+      </table></div>
+      <p>Individual tanks swung from <code>12.78 km/L</code> to <code>15.95 km/L</code> (a <code>3.17 km/L</code> spread). Always calculate the combined average using <code>Total distance &divide; Total fuel filled</code> (<code>1,164.0 &divide; 80.40 = 14.48 km/L</code>), not by averaging the individual ratios.</p>
+      <p><strong>Why short top-ups mislead:</strong> Pump nozzles shut off slightly differently depending on flow rate, foaming, and ground slope. Suppose a car's true mileage is a hypothetical <code>15.00 km/L</code> and a pump trips &plusmn;1.0 L early or late. Over a short <code>120 km</code> top-up (true fuel <code>8.0 L</code>), that &plusmn;1.0 L error swings the reading from <code>13.33 km/L</code> (9 L) to <code>17.14 km/L</code> (7 L), a <strong>3.81 km/L</strong> distortion. Over a full <code>390 km</code> cycle (true fuel <code>26.0 L</code>), the same &plusmn;1.0 L variation swings the result only from <code>14.44 km/L</code> (27 L) to <code>15.60 km/L</code> (25 L), a <strong>1.16 km/L</strong> spread.</p>
+
+      <h2 id="mixed-driving">Estimating Fuel Cost for City, Highway, and Mixed Trips</h2>
+      <p>A single mileage figure works for uniform drives, but real trips often mix congested city exits with steady highway stretches. To estimate a mixed trip accurately, calculate fuel used in each segment separately and add the litres together.</p>
+      <p><strong>Hypothetical mixed-trip example (405 km total, petrol ₹104/L):</strong></p>
+      <ul>
+        <li>City segment: <code>85 km &divide; 11 km/L = 7.73 L</code> (exact <code>7.7273 L</code>) &rarr; <strong>₹803.64</strong></li>
+        <li>Highway segment: <code>320 km &divide; 18 km/L = 17.78 L</code> (exact <code>17.7778 L</code>) &rarr; <strong>₹1,848.89</strong></li>
+        <li><strong>Combined total:</strong> <code>25.51 L</code> (unrounded sum <code>25.5051 L</code>) &rarr; <strong>₹2,652.53</strong> (blended mileage <strong>15.88 km/L</strong>, cost per km <strong>₹6.55/km</strong>).</li>
+      </ul>
+      <p>If you had simply averaged <code>11</code> and <code>18 km/L</code> to <code>14.5 km/L</code>, you would have estimated <code>405 &divide; 14.5 = 27.93 L</code> (<strong>₹2,904.83</strong>), overstating the cost by <strong>₹252.30</strong> because most of the distance was highway. Conversely, for city-only drives, heavy passenger/luggage loads, or ghat roads, budget using the lower end of your tank-to-tank logs. If you are driving a new or borrowed car with no logs yet, choose a conservative figure below the brochure claim and check actual consumption on your first full tank.</p>
+
+      <h2 id="petrol-example">Worked Example: One-Way Petrol Trip</h2>
+      <p>For a straightforward one-way petrol car trip using hypothetical values (<code>180 km</code> distance, <code>16 km/L</code> mileage, <code>₹104/L</code> petrol price):</p>
+      <ol>
+        <li>Fuel required = <code>180 &divide; 16 = 11.25 litres</code></li>
+        <li>Total fuel cost = <code>11.25 &times; ₹104 = ₹1,170.00</code></li>
+        <li>Fuel cost per km = <code>₹104 &divide; 16 = ₹6.50/km</code></li>
       </ol>
 
-      <h2 id="real-world-mileage">How Does Real-World Vehicle Mileage Affect Fuel Cost?</h2>
-      <p>Brochure or advertised mileage figures in India are typically certified under controlled laboratory test cycles, such as those conducted by the <a href="https://www.araiindia.com/" target="_blank" rel="noopener noreferrer">Automotive Research Association of India (ARAI)</a>. Those tests do not replicate bumper-to-bumper city traffic, steep hill climbs, or variable summer temperatures.</p>
-      <p>Several everyday factors reduce real-world fuel efficiency and raise your trip fuel cost:</p>
-      <ul>
-        <li><strong>Traffic and idling:</strong> Stop-and-go congestion forces repeated acceleration and idling, where fuel is burned while covering zero distance.</li>
-        <li><strong>Air conditioning:</strong> Running the AC puts an extra load on the engine, increasing fuel consumption during hot weather.</li>
-        <li><strong>Passenger and luggage load:</strong> Heavier payloads require more engine power, especially on inclines or ghat sections.</li>
-        <li><strong>Speed and driving habits:</strong> Aggressive acceleration, harsh braking, and driving at very high highway speeds lower mileage.</li>
-        <li><strong>Tyre pressure and maintenance:</strong> Under-inflated tyres increase rolling resistance, and overdue servicing can reduce efficiency.</li>
-      </ul>
-      <p>When budgeting a long road trip, using your vehicle's observed real-world average (from tank-to-tank fills) produces a more realistic fuel expense estimate than using the manufacturer's headline figure.</p>
+      <h2 id="round-trip-and-detours">Round Trips, Different Return Routes, and Detours</h2>
+      <p>Doubling your one-way distance works only when you return along the exact same route with no side trips. If you take an alternate return route or add viewpoint detours and local driving at the destination, add every leg separately before dividing by mileage. All rows below use hypothetical values:</p>
+      <div class="table-wrap"><table class="data-table">
+        <thead>
+          <tr>
+            <th>Trip Scenario</th>
+            <th>Distance Breakdown</th>
+            <th>Mileage</th>
+            <th>Price (Hyp.)</th>
+            <th>Fuel Used</th>
+            <th>Cost/km</th>
+            <th>Total Fuel Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Same-route round trip</td>
+            <td>180 &times; 2 = 360 km</td>
+            <td>16 km/L</td>
+            <td>₹104/L</td>
+            <td>22.50 L</td>
+            <td>₹6.50</td>
+            <td>₹2,340.00</td>
+          </tr>
+          <tr>
+            <td>Different return route</td>
+            <td>210 + 265 = 475 km</td>
+            <td>15 km/L</td>
+            <td>₹102/L</td>
+            <td>31.67 L</td>
+            <td>₹6.80</td>
+            <td>₹3,230.00</td>
+          </tr>
+          <tr>
+            <td>Round trip + stops/detours</td>
+            <td>(240 &times; 2) + 28 + 35 + 12 = 555 km</td>
+            <td>15 km/L</td>
+            <td>₹105/L</td>
+            <td>37.00 L</td>
+            <td>₹7.00</td>
+            <td>₹3,885.00</td>
+          </tr>
+        </tbody>
+      </table></div>
+      <p>In the detour scenario, the extra <code>75 km</code> of off-highway viewpoints, food stops, and local driving adds <code>5.00 L</code> and <strong>₹525.00</strong> compared to the direct <code>480 km</code> round trip (<code>₹3,360.00</code>). On the different-return-route row, keeping unrounded litres gives <code>(475 &divide; 15) &times; ₹102 = ₹3,230.00</code> exactly; multiplying the rounded <code>31.67 L</code> would give <code>₹3,230.34</code>.</p>
 
-      <h2 id="check-local-prices">How to Check Petrol and Diesel Prices in Your City</h2>
-      <p>Petrol and diesel prices vary across Indian states and cities because of differences in state Value Added Tax (VAT), local levies, and freight charges. Public sector oil marketing companies revise retail fuel prices daily at 6:00 AM.</p>
-      <p>Instead of relying on an outdated online price table, check the current rate for your city through official channels such as <a href="https://www.iocl.com/petrol-diesel-price" target="_blank" rel="noopener noreferrer">IndianOil's petrol and diesel price lookup</a>:</p>
+      <h2 id="diesel-example">Diesel Cost for a Trip</h2>
+      <p>Diesel uses the same litre-based formula as petrol—only your vehicle's mileage and local diesel price change. For a hypothetical <code>450 km</code> SUV drive at <code>14 km/L</code> and <code>₹92/L</code> diesel: fuel required is <code>450 &divide; 14 = 32.14 L</code> (unrounded <code>32.1429 L</code>), exact fuel cost is <strong>₹2,957.14</strong>, and cost per km is <strong>₹6.57/km</strong>.</p>
+
+      <h2 id="real-world-mileage">Why Actual Fuel Expenses Differ From Your Estimate</h2>
+      <p>Indian brochure mileage numbers are certified on laboratory chassis dynamometers—such as tests conducted by the <a href="https://www.araiindia.com/" target="_blank" rel="noopener noreferrer">Automotive Research Association of India (ARAI)</a> under AIS-137 (Part 3) and the Modified Indian Driving Cycle (MIDC). Those controlled runs use prescribed speed traces, reference weights, and level rollers with no traffic or headwinds, and historically ran with air conditioning switched off. Under the Ministry of Road Transport and Highways (MoRTH) framework, <strong>AIS-213</strong> sets the test procedure for M1 passenger vehicles with the air-conditioning system in operation; MoRTH initially proposed October 1, 2026 in draft notification G.S.R. 26(E) (January 13, 2026) and later notified <strong>April 1, 2027</strong> as the effective date under S.O. 2747(E) (May 29, 2026) amending CMVR Rule 124. Even with AC-on figures added alongside AC-off numbers, lab cycles cannot replicate every road condition. Fleet-wide CAFE standards (S.O. 1072(E), S.O. 5020(E), and S.O. 5346(E)) overseen by the <a href="https://www.beeindia.gov.in/" target="_blank" rel="noopener noreferrer">Bureau of Energy Efficiency (BEE)</a> set sales-weighted manufacturer targets rather than guaranteeing an individual car's mileage.</p>
+      <p>In everyday driving, several factors move fuel consumption away from lab figures (the exact effect varies by vehicle, weather, and route rather than following a fixed universal percentage):</p>
       <ul>
-        <li><strong>IndianOil SMS service:</strong> Send <code>RSP &lt;Dealer Code&gt;</code> to <code>92249 92249</code> (dealer codes are displayed at petrol stations).</li>
-        <li><strong>Official mobile apps:</strong> Check city-specific daily rates through the IndianOil ONE app (or equivalent official apps from BPCL and HPCL).</li>
-        <li><strong>State-wise crossings on long trips:</strong> On inter-state drives, fuel prices can differ across state borders, so leaving a small buffer in your budget helps.</li>
+        <li><strong>Traffic and idling:</strong> Stationary idling burns fuel for zero kilometres covered, while stop-and-go crawling forces frequent low-gear acceleration.</li>
+        <li><strong>Air conditioning:</strong> Running the AC compressor puts extra load on the engine (or battery in an EV), especially in peak Indian summers.</li>
+        <li><strong>Passenger and luggage load:</strong> Added weight increases inertia and rolling resistance, requiring more fuel to accelerate and climb.</li>
+        <li><strong>Speed and aerodynamic drag:</strong> Drag rises with the square of speed; fast highway cruising and roof racks increase fuel burn noticeably.</li>
+        <li><strong>Terrain and elevation:</strong> Uphill ghat climbs consume extra fuel that descents do not fully recover in combustion vehicles.</li>
+        <li><strong>Tyre pressure and maintenance:</strong> Under-inflated tyres raise rolling resistance; clogged air filters, worn plugs, or poor alignment reduce efficiency.</li>
+        <li><strong>Ethanol-blended petrol (E20):</strong> Because ethanol has lower energy density than pure petrol, mileage impact depends on what fuel a vehicle was designed and calibrated for. According to official MoPNG/PIB clarifications (including the December 21, 2026 Rajya Sabha written reply), any drop in fuel efficiency for certain vehicles designed for E10 running on E20 is generally limited to 3–5%, with real-world results varying by driving habits, traffic, tyre pressure, and maintenance. Vehicles calibrated for E20 see a smaller difference: the June 2021 <a href="https://niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf" target="_blank" rel="noopener noreferrer">NITI Aayog ethanol roadmap</a> estimated 1–2% for E10-designed four-wheelers calibrated for E20, versus 6–7% for E0-designed four-wheelers and 3–4% for E0-designed two-wheelers calibrated for E10.</li>
       </ul>
+
+      <h2 id="fuel-prices">How Fuel Prices Affect a Long-Distance Journey</h2>
+      <p>India does not have one nationwide petrol or diesel price. Under Section 9(2) of the <a href="https://cbic-gst.gov.in/gst-acts.html" target="_blank" rel="noopener noreferrer">Central Goods and Services Tax Act, 2017</a> (Act No. 12 of 2017), GST on petroleum crude, high speed diesel, motor spirit (petrol), natural gas, and aviation turbine fuel is deferred until notified by the Government on the GST Council's recommendation. Until then, per the <a href="https://ppac.gov.in/prices/retail-selling-price" target="_blank" rel="noopener noreferrer">Petroleum Planning and Analysis Cell (PPAC) price build-up</a>, retail pump prices combine base/refinery gate price and freight, Central Excise Duty (uniform nationwide), dealer commission, and state VAT/sales tax (including VAT on dealer commission where applicable). Because state VAT and local freight vary by state and district, pump prices shift across borders.</p>
+      <p>Public sector oil marketing companies revise retail prices on a daily cycle at <strong>6:00 AM IST</strong> (though pump rates may remain unchanged on days when inputs hold steady). Before starting a trip, check current city rates through official sources instead of relying on outdated price tables:</p>
+      <ul>
+        <li><strong>IndianOil (IOCL):</strong> Visit <a href="https://iocl.com/petrol-diesel-price" target="_blank" rel="noopener noreferrer">IndianOil's petrol and diesel price page</a>, use the <strong>IndianOil ONE</strong> app, or text <code>RSP &lt;Dealer Code&gt;</code> to <code>92249 92249</code> (dealer codes are displayed at petrol stations).</li>
+        <li><strong>BPCL &amp; HPCL:</strong> Check station-level prices inside the official <a href="https://www.bharatpetroleum.in/Our-Businesses/HelloBPCL.aspx" target="_blank" rel="noopener noreferrer">Hello BPCL</a> app (which also integrates SmartDrive) and the <strong>HP Pay</strong> app via <a href="https://www.hpretail.in/" target="_blank" rel="noopener noreferrer">HP Retail</a>. Avoid relying on third-party SMS short codes not published on an OMC's own website.</li>
+      </ul>
+      <p><strong>Refuelling at two different prices (hypothetical inter-state trip):</strong> Suppose a <code>560 km</code> journey at <code>16 km/L</code> needs <code>35.00 L</code> total. If you buy <code>20 L</code> in State A at <code>₹106/L</code> (<strong>₹2,120.00</strong>) and <code>15 L</code> in State B at <code>₹98/L</code> (<strong>₹1,470.00</strong>), your total spend is <strong>₹3,590.00</strong> (weighted average <strong>₹102.57/L</strong>, cost per km <strong>₹6.41/km</strong>). Using a simple average of <code>₹102/L</code> would give <code>₹3,570.00</code>, underestimating the cost by <strong>₹20.00</strong> because more fuel was purchased at the higher price.</p>
+
+      <h2 id="road-trip-budget">How to Estimate Your Complete Road-Trip Budget</h2>
+      <p>Fuel is only one line item in a full road-trip budget. Combine it with tolls (verify NHAI/FASTag charges separately via official highway apps), parking, food, stay, and a practical buffer for detours or heavy traffic. This hypothetical weekend budget builds on the <code>555 km</code> detour scenario above:</p>
+      <div class="table-wrap"><table class="data-table">
+        <thead>
+          <tr>
+            <th>Expense Category</th>
+            <th>Hypothetical Amount (₹)</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fuel (555 km, 15 km/L, ₹105/L)</td>
+            <td>₹3,885.00</td>
+            <td>From the 555 km detour scenario above (fuel only)</td>
+          </tr>
+          <tr>
+            <td>Highway tolls (FASTag)</td>
+            <td>₹640.00</td>
+            <td>Check actual route plazas separately</td>
+          </tr>
+          <tr>
+            <td>Parking fees</td>
+            <td>₹250.00</td>
+            <td>Destination, viewpoint, or hotel parking</td>
+          </tr>
+          <tr>
+            <td>Food &amp; rest stops</td>
+            <td>₹1,200.00</td>
+            <td>Meals, tea, and water en route</td>
+          </tr>
+          <tr>
+            <td>Accommodation (1 night)</td>
+            <td>₹2,500.00</td>
+            <td>Hypothetical stay cost</td>
+          </tr>
+          <tr>
+            <td><strong>Subtotal</strong></td>
+            <td><strong>₹8,475.00</strong></td>
+            <td>Before contingency buffer</td>
+          </tr>
+          <tr>
+            <td>Contingency buffer (10%)</td>
+            <td>₹847.50</td>
+            <td>Covers jams, extra idling, or price shifts</td>
+          </tr>
+          <tr>
+            <td><strong>Estimated Total Budget</strong></td>
+            <td><strong>₹9,322.50</strong></td>
+            <td><strong>₹2,330.63 per person</strong> (split 4 ways)</td>
+          </tr>
+        </tbody>
+      </table></div>
 
       <h2 id="use-calculator">How to Use the Calculatorship Fuel Cost Calculator</h2>
-      <p>The <a href="/fuel-cost-calculator">Calculatorship Fuel Cost Calculator</a> lets you run these calculations immediately in your browser without creating an account:</p>
+      <p>For single-rate petrol or diesel estimates, use the <a href="/fuel-cost-calculator">Calculatorship Fuel Cost Calculator</a>:</p>
       <ol>
         <li>Enter your <strong>Distance (km)</strong>.</li>
-        <li>Select <strong>One-way</strong> or <strong>Round trip (&times;2)</strong> using the segmented control.</li>
+        <li>Choose <strong>One-way</strong> or <strong>Round trip (&times;2)</strong> using the segmented control.</li>
         <li>Enter your vehicle's <strong>Mileage (km/litre)</strong>.</li>
-        <li>Enter your local <strong>Fuel price (₹/litre)</strong> (the default ₹100 is illustrative only—this tool does not pull live fuel rates).</li>
+        <li>Replace the illustrative default <strong>₹100/L</strong> with your local petrol or diesel price (this tool does not fetch live fuel prices).</li>
       </ol>
-      <p>The calculator immediately shows your estimated total fuel cost, total trip distance, fuel required in litres, cost per km, a step-by-step calculation breakdown, and a side-by-side comparison table across 10, 15, and 20 km/L using your entered distance and fuel price.</p>
-
-      <h2 id="not-included">What Is Not Included in Fuel Cost?</h2>
-      <p>Fuel expense is only one part of a total road-trip budget. A basic fuel cost calculation does <strong>not</strong> include:</p>
-      <ul>
-        <li>Highway toll plaza charges (including FASTag deductions)</li>
-        <li>Parking fees at destinations, malls, or hotels</li>
-        <li>Food, water, and rest-stop expenses</li>
-        <li>Accommodation and sightseeing costs</li>
-        <li>Vehicle wear and tear, tyre wear, or servicing</li>
-        <li>Extra fuel burned during unexpected traffic jams, detours, or idling</li>
-      </ul>
-      <p>For route-specific toll expenses on Indian national highways and expressways, check official highway or FASTag apps separately and add those totals to your fuel estimate.</p>
+      <p>It displays your estimated total fuel cost, total distance, fuel required, cost per km, a step-by-step calculation breakdown, and a dynamic comparison table at <code>10</code>, <code>15</code>, and <code>20 km/L</code>. For mixed city/highway mileage, unequal return routes, multi-price inter-state fills, tolls, or CNG/EV units, calculate those segments manually using the tables above.</p>
 
       <h2 id="faq">Frequently Asked Questions</h2>
       <div class="faq-list">
-        <details><summary>How do I calculate fuel cost for a trip manually?</summary><p>Divide total trip distance (in km) by your vehicle's mileage (in km/L) to get litres required, then multiply by your local fuel price per litre. For a round trip on the same route, double the one-way distance first.</p></details>
-        <details><summary>How do I calculate petrol cost per km?</summary><p>Divide the petrol price per litre by your vehicle's mileage. For example, at a hypothetical ₹100/L and 20 km/L, petrol cost per km is ₹5.00.</p></details>
-        <details><summary>Why does the calculator default to ₹100/L?</summary><p>₹100/L is a round, illustrative default so the example math is easy to follow. It is not a live city price—always replace it with the current rate in your city.</p></details>
-        <details><summary>Can I use the same formula for a bike or scooter?</summary><p>Yes. The formula works for motorcycles, scooters, hatchbacks, sedans, and SUVs using petrol or diesel, as long as distance is in km, mileage is in km/L, and fuel price is in ₹/L.</p></details>
-        <details><summary>Should I add a buffer to my trip fuel estimate?</summary><p>Yes. Adding a practical buffer helps cover city traffic, AC use, hill climbs, slight detours, or state-to-state fuel price differences on longer journeys.</p></details>
+        <details><summary>Why does my car's dashboard MID show higher mileage than tank-to-tank?</summary><p>A dashboard Multi-Information Display (MID) estimates mileage from engine sensor data (injector pulses and speed) rather than physically measuring fuel poured into the tank, so it can often read optimistic (or differ from pump measurements) compared to full-tank calculations.</p></details>
+        <details><summary>Why shouldn't I average my city and highway mileage directly?</summary><p>A simple average treats both driving styles as equal distance. On a trip with 85 km city and 320 km highway, most of the journey is on the highway—calculating litres for each leg separately prevents over- or under-estimating fuel needed.</p></details>
+        <details><summary>How do I calculate fuel cost if the return route is longer?</summary><p>Leave the calculator on One-way and enter the sum of both legs (outbound + return + any detours). If the two legs have different road conditions, calculate each leg with its own mileage and add the results.</p></details>
+        <details><summary>What if petrol prices differ between my start and destination states?</summary><p>Calculate each refuelling stop separately as <code>litres purchased &times; pump price at that stop</code>, then add the bills together. Avoid using a simple midpoint of the two prices unless you bought the exact same number of litres at both rates.</p></details>
+        <details><summary>Can I calculate CNG or EV trip cost with the same formula?</summary><p>Only if you swap every unit to match: CNG uses <code>km &divide; (km/kg) &times; (₹/kg)</code>, and EVs use <code>km &divide; (km/kWh) &times; (₹/kWh)</code>. Do not enter CNG or EV figures into a liquid-fuel (km/L, ₹/L) calculator.</p></details>
+        <details><summary>How do I split road-trip fuel and toll costs fairly among friends?</summary><p>For shared driving costs alone, add fuel bills, FASTag tolls, and parking fees first, then divide by the number of riders (in the budget example above: <code>₹3,885 + ₹640 + ₹250 = ₹4,775.00</code>, or <strong>₹1,193.75 per person</strong> across 4 people). If food, stay, and the 10% buffer are also shared equally, the full total is <code>₹9,322.50 &divide; 4 = ₹2,330.63</code> per person.</p></details>
       </div>
 
       <h2 id="sources">Sources</h2>
       <ul>
-        <li><a href="https://www.iocl.com/petrol-diesel-price" target="_blank" rel="noopener noreferrer">Indian Oil Corporation Limited (IOCL) — Petrol &amp; Diesel Price Lookup</a> (daily 6:00 AM revision and SMS lookup guidance, accessed December 22, 2026)</li>
-        <li><a href="https://www.araiindia.com/" target="_blank" rel="noopener noreferrer">Automotive Research Association of India (ARAI)</a> (vehicle testing and fuel-efficiency certification context, accessed December 22, 2026)</li>
-        <li><a href="https://ppac.gov.in/" target="_blank" rel="noopener noreferrer">Petroleum Planning and Analysis Cell (PPAC)</a>, Ministry of Petroleum and Natural Gas (India petroleum sector reference, accessed December 22, 2026)</li>
-        <li><a href="https://beeindia.gov.in/" target="_blank" rel="noopener noreferrer">Bureau of Energy Efficiency (BEE)</a> (energy-efficiency and fuel-conservation context, accessed December 22, 2026)</li>
+        <li><a href="https://iocl.com/petrol-diesel-price" target="_blank" rel="noopener noreferrer">Indian Oil Corporation Ltd (IOCL) — Petrol and Diesel Price</a> (6:00 AM daily revision cycle and SMS <code>RSP &lt;Dealer Code&gt;</code> to <code>92249 92249</code>, accessed December 22, 2026)</li>
+        <li><a href="https://ppac.gov.in/prices/retail-selling-price" target="_blank" rel="noopener noreferrer">Petroleum Planning and Analysis Cell (PPAC) — Retail Selling Price (RSP) of Petrol, Diesel and Domestic LPG</a> (price build-up components, central excise, state VAT, and dealer commission, accessed December 22, 2026)</li>
+        <li><a href="https://cbic-gst.gov.in/gst-acts.html" target="_blank" rel="noopener noreferrer">Central Board of Indirect Taxes &amp; Customs (CBIC) — CGST Act, 2017</a> (Section 9(2) statutory exclusion/deferral for petrol and high speed diesel, accessed December 22, 2026)</li>
+        <li><a href="https://www.bharatpetroleum.in/Our-Businesses/HelloBPCL.aspx" target="_blank" rel="noopener noreferrer">Bharat Petroleum (BPCL) — Hello BPCL</a> &amp; <a href="https://www.hpretail.in/" target="_blank" rel="noopener noreferrer">HP Retail (HPCL)</a> (official OMC app and station-locator portals, accessed December 22, 2026)</li>
+        <li><a href="https://niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf" target="_blank" rel="noopener noreferrer">NITI Aayog &amp; MoPNG — Roadmap for Ethanol Blending in India 2020–25 (PDF, June 2021)</a> (E0/E10/E20 calibration mileage estimates, accessed December 22, 2026)</li>
+        <li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155558" target="_blank" rel="noopener noreferrer">PIB / MoPNG — Response to concerns on 20% blending of ethanol in petrol and beyond (August 12, 2025)</a> (official E20 blending clarification, accessed December 22, 2026)</li>
+        <li><a href="https://www.araiindia.com/" target="_blank" rel="noopener noreferrer">Automotive Research Association of India (ARAI)</a> &amp; <a href="https://www.beeindia.gov.in/" target="_blank" rel="noopener noreferrer">Bureau of Energy Efficiency (BEE)</a> (AIS-137/MIDC, MoRTH AIS-213 notification S.O. 2747(E), and CAFE notifications S.O. 1072(E), S.O. 5020(E), S.O. 5346(E), accessed December 22, 2026)</li>
       </ul>
 
       <div class="callout">
-        <strong>Ready to calculate your own trip?</strong> Use the <a href="/fuel-cost-calculator">Calculatorship Fuel Cost Calculator</a> to estimate fuel needed, cost per km, and compare mileage scenarios in seconds.
+        Need a quick single-rate estimate? Open the <a href="/fuel-cost-calculator">Calculatorship Fuel Cost Calculator</a> to check fuel required, cost per km, and compare 10, 15, and 20 km/L scenarios.
       </div>
     </article>
 

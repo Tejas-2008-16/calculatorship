@@ -1,35 +1,51 @@
-# Research Log — How to Calculate Fuel Cost for a Trip in India
+# Research Synthesis — How to Calculate Fuel Cost for a Trip in India
 
 - **Slug:** `how-to-calculate-fuel-cost-for-a-trip`
 - **URL:** `https://www.calculatorship.in/how-to-calculate-fuel-cost-for-a-trip`
-- **Date researched:** 2026-12-22
-- **Primary keyword:** `how to calculate fuel cost for a trip`
-- **Secondary keywords:** `how to calculate petrol cost for a trip`, `fuel cost per km`, `fuel cost calculator India`, `trip fuel cost calculator`, `petrol cost calculator`, `fuel required for a trip`, `round trip fuel cost`, `car trip fuel cost calculation`, `diesel fuel cost calculator`, `how to calculate fuel expenses`
+- **Date researched / updated:** 2026-12-22
+- **Research method:** Multi-agent Swarm research (6 workers: `fuel-pricing`, `real-mileage`, `mileage-method`, `trip-scenarios`, `competitor-seo`, `editorial-audit`) plus coordinator verification of `ARAI / MIDC / AIS-213 / BEE / CAFE` and Node-verified math.
 
-## Reader Questions Identified
-1. How do I calculate fuel cost for a trip using distance, mileage, and fuel price?
-2. What is the formula for fuel required and fuel cost per km?
-3. How do one-way and round-trip fuel calculations differ?
-4. Why do petrol and diesel prices differ across Indian cities, and where can I check my local rate?
-5. Why does real-world mileage differ from advertised ARAI figures?
-6. What other expenses are not included in a fuel cost estimate?
+---
 
-## Sources Consulted (Accessed 2026-12-22)
-1. **Indian Oil Corporation Limited (IOCL) — Daily Petrol & Diesel Price Lookup**
-   - URL: `https://www.iocl.com/petrol-diesel-price`
-   - Used for: Daily retail price revision at 6:00 AM, city/dealer-specific pricing variation, SMS lookup (`RSP <Dealer Code>` to `92249 92249`), and IndianOil ONE mobile app reference.
-2. **Automotive Research Association of India (ARAI) — Testing / Fuel Efficiency Context**
-   - URL: `https://www.araiindia.com/`
-   - Used for: Explanation that brochure mileage figures are measured under controlled laboratory test cycles (e.g. MIDC) rather than live city traffic, AC load, or full payload conditions.
-3. **Petroleum Planning and Analysis Cell (PPAC), Ministry of Petroleum & Natural Gas**
-   - URL: `https://ppac.gov.in/`
-   - Used for: Official India petroleum consumption and pricing context (no fabricated live fuel prices included).
-4. **Bureau of Energy Efficiency (BEE) & MoPNG Conservation Guidance**
-   - URL: `https://beeindia.gov.in/`
-   - Used for: Fuel-efficiency awareness and general factors affecting real-world consumption (tyre pressure, idling, air conditioning, load, driving speed).
+## 1. Evidence Synthesis Table
 
-## Important Honesty & Compliance Notes
-- All rupee fuel prices used in worked examples (`₹100/L`, `₹102/L`, `₹90/L`) are explicitly labeled as **hypothetical / illustrative** — not live city fuel rates.
-- No outdated city-wise petrol/diesel price table is included.
-- Search-intent/keyword analysis is qualitative; no search volume or difficulty numbers are invented.
-- All worked examples are computed and verified via `public/assets/js/everyday-calc.js`.
+| Proposed Information | Source | Verified? | Where It Belongs |
+|---|---|---|---|
+| Petrol deregulated June 2010; diesel October 2014; daily dynamic pricing nationwide June 2017 (6:00 AM IST revision cycle) | PIB / IOCL (`https://iocl.com/petrol-diesel-price`) | Yes (note: daily revision cycle does not guarantee price changes every morning) | Section 9 — Fuel Prices on Long-Distance Trips |
+| IOCL SMS format `RSP <Dealer Code>` to `92249 92249` + IndianOil ONE app | IOCL (`https://iocl.com/petrol-diesel-price`, `https://iocl.com/indian-oil-one`) | Yes | Section 9 — Checking Current City Prices |
+| BPCL (`Hello BPCL`) and HPCL (`HP Pay`) official apps for checking station-level prices | BPCL (`https://www.bharatpetroleum.in`), HPCL (`https://www.hpcl.co.in`) | Yes (SMS codes for BPCL/HPCL appeared only in secondary sources → **EXCLUDED**) | Section 9 |
+| 5 retail fuel price components: base/refinery gate price, freight, uniform central excise duty, dealer commission, state VAT/local cess; petrol & diesel excluded from GST under Section 9(2) CGST Act, 2017 | PPAC (`https://ppac.gov.in`), CBIC (`https://cbic.gov.in`) | Yes | Section 9 |
+| ARAI certifies vehicle efficiency under controlled laboratory cycles (MIDC); MoRTH mandated dual AC-off / AC-on testing disclosures under AIS-213; BEE oversees CAFE framework | ARAI (`https://www.araiindia.com/`), BEE (`https://www.beeindia.gov.in/`), PIB (`https://pib.gov.in/`) | Yes | Section 8 — Why Real-World Fuel Expense Differs |
+| Tank-to-tank (first auto-cutoff) method beats fuel-gauge needles and short partial fills; cumulative `total km ÷ total L` beats simple average of ratios | Standard automotive/consumer method (`fueleconomy.gov`, PCRA/BEE driving-efficiency guidance) | Yes (practical method derived from standard odometer/volume math) | Section 3 — Actual Mileage |
+| CNG uses `km/kg` & `₹/kg`; EVs use `km/kWh` & `₹/kWh` (cannot be plugged into liquid-fuel `km/L` formula) | Dimensional analysis / unit consistency | Yes | Section 2 & FAQ |
+| All hypothetical examples (`180 km`, `210+265 km`, `480+75 km`, `85+320 km`, `20 L @ ₹106 + 15 L @ ₹98`, `450 km` diesel, tank-to-tank 3-fill table, sample road-trip budget) | Verified via Node script (`EverydayCalc.calculateFuelCost` + exact arithmetic) | Yes — **explicitly labeled hypothetical** | Sections 3–7, 9–10 |
+
+---
+
+## 2. Claims Explicitly Rejected / Excluded
+
+- **Live city-by-city petrol/diesel price tables** — excluded because prices vary daily and would go stale.
+- **BPCL SMS `9223112222` & HPCL SMS `HPPRICE` to `9222201122`** — surfaced only in secondary sites, not primary OMC pages → excluded.
+- **Fixed universal percentage mileage penalties** (e.g., "AC always reduces mileage by 15%") — excluded because real-world impact varies heavily by vehicle, climate, speed, and load.
+- **Invented search volume, keyword difficulty, or traffic numbers** — excluded.
+- **Claims of testing vehicles, surveying drivers, or driving specific routes** — excluded.
+- **Fixed tax share claims** ("taxes are always X% of pump price") — excluded because shares shift with crude prices and duty/VAT changes.
+- **Unverified per-km toll guesses** — excluded; readers are directed to check official FASTag/highway apps separately.
+
+
+---
+
+## 3. Final Fact-Check Evidence Table (2026-12-22 — Swarm Round 2)
+
+| Existing Claim | Exact Supporting Source | Evidence Status | Required Action |
+|---|---|---|---|
+| AIS-213 AC-on testing disclosures for M1 passenger vehicles | MoRTH draft `G.S.R. 26(E)` (Jan 13, 2026) & notification `S.O. 2747(E)` (May 29, 2026) amending CMVR Rule 124 (effective **April 1, 2027**, NOT Oct 1, 2026) | **Verified with qualification** | **Corrected tense & effective date** (not yet in force as of Dec 22, 2026) |
+| ARAI/MIDC historical AC-off testing & CAFE targets | `AIS-137 (Part 3)` / `MIDC`; BEE CAFE notifications `S.O. 1072(E)`, `S.O. 5020(E)`, `S.O. 5346(E)` (corrigendum `S.O. 5436(E)`) | **Verified with qualification** | Clarified CAFE sets sales-weighted fleet targets; exact Gazette PDF URLs not dereferenced in sandbox |
+| E20 3–5% impact on E10-designed vehicles; E20-optimised smaller difference | Dec 21, 2026 Rajya Sabha reply (PRID not retrievable inside sandbox); [PIB PRID 2155558](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155558) (Aug 12, 2025); [NITI Aayog Roadmap PDF](https://niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf) (June 2021: 1–2%, 3–4%, 6–7%) | **Verified with qualification** | Distinguished E0/E10/E20 calibration & `optimised` spelling; added both deep URLs |
+| Section 9(2) CGST Act exclusion/deferral for petrol & diesel | [CBIC GST Acts](https://cbic-gst.gov.in/gst-acts.html) / India Code `https://www.indiacode.nic.in/handle/123456789/15689` | **Verified** | Upgraded link to deep CBIC page & exact statutory deferral wording |
+| Retail fuel price build-up components | [PPAC RSP Build-up](https://ppac.gov.in/prices/retail-selling-price) | **Verified** | Upgraded link from bare homepage to PPAC RSP deep page |
+| Daily 6:00 AM revision & IOCL SMS `RSP <Dealer Code>` to `92249 92249` | [IOCL Petrol & Diesel Price](https://iocl.com/petrol-diesel-price) | **Verified** | Retained (already deep link) |
+| BPCL & HPCL official app/retail links | [Hello BPCL](https://www.bharatpetroleum.in/Our-Businesses/HelloBPCL.aspx), [HP Retail](https://www.hpretail.in/) | **Verified** | Upgraded from bare homepages; no secondary SMS codes added |
+| FAQ 6 shared driving cost example (`₹9,322.50 ÷ 4`) | Article budget table (`₹3,885 + ₹640 + ₹250 = ₹4,775`) | **Incorrect** | **Fixed:** separated driving costs (`₹4,775 ÷ 4 = ₹1,193.75`) from full trip total (`₹9,322.50 ÷ 4 = ₹2,330.63`) |
+| Mixed driving `"25.51 L unrounded sum"` | Exact sum `25.5051 L` | **Incorrect (imprecision)** | **Fixed:** `25.51 L (unrounded sum 25.5051 L)` |
+| EV charging losses `"slightly higher"`, MID `"slightly optimistic"`, bike auto-cutoff tension, read time `9 min` | Independent editorial audit (`fc-article-audit`) | **Verified with qualification** | **Fixed** phrasing, added filler-neck safety note, updated read time to `11 min read` |
