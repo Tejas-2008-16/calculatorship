@@ -100,3 +100,58 @@ test('Date Difference: leap year exclusive vs inclusive and reverse order', () =
   assert.throws(() => calc.calculateDateDifference('2025-02-29', '2025-03-01', false), /valid start date/);
   assert.throws(() => calc.calculateDateDifference('2024-01-01', 'invalid', false), /valid end date/);
 });
+
+test('Date Difference & Age: month-end and leap-year boundary regression (I-01)', () => {
+  // 1. 2025-01-31 to 2025-03-01 (non-leap year; previously returned 0y 1m -2d)
+  const r1 = calc.calculateDateDifference('2025-01-31', '2025-03-01', false);
+  assert.deepEqual(
+    { y: r1.years, m: r1.months, d: r1.days, total: r1.totalDays },
+    { y: 0, m: 1, d: 1, total: 29 }
+  );
+
+  // 2. 2025-01-31 to 2025-02-28 (clamped month-end)
+  const r2 = calc.calculateDateDifference('2025-01-31', '2025-02-28', false);
+  assert.deepEqual(
+    { y: r2.years, m: r2.months, d: r2.days, total: r2.totalDays },
+    { y: 0, m: 1, d: 0, total: 28 }
+  );
+
+  // 3. 2024-01-31 to 2024-03-01 (leap year)
+  const r3 = calc.calculateDateDifference('2024-01-31', '2024-03-01', false);
+  assert.deepEqual(
+    { y: r3.years, m: r3.months, d: r3.days, total: r3.totalDays },
+    { y: 0, m: 1, d: 1, total: 30 }
+  );
+
+  // 4. 2024-02-29 to 2025-03-01 (leap day across non-leap year)
+  const r4 = calc.calculateDateDifference('2024-02-29', '2025-03-01', false);
+  assert.deepEqual(
+    { y: r4.years, m: r4.months, d: r4.days, total: r4.totalDays },
+    { y: 1, m: 0, d: 1, total: 366 }
+  );
+
+  // 5. Reverse order
+  const r5 = calc.calculateDateDifference('2025-03-01', '2025-01-31', false);
+  assert.equal(r5.reversed, true);
+  assert.deepEqual(
+    { y: r5.years, m: r5.months, d: r5.days, total: r5.totalDays },
+    { y: 0, m: 1, d: 1, total: 29 }
+  );
+
+  // 6. Inclusive vs exclusive on 2025-01-31 to 2025-03-01
+  const r6 = calc.calculateDateDifference('2025-01-31', '2025-03-01', true);
+  assert.deepEqual(
+    { y: r6.years, m: r6.months, d: r6.days, total: r6.totalDays },
+    { y: 0, m: 1, d: 2, total: 30 }
+  );
+
+  // 7. Same-day exclusive and inclusive
+  const r7Ex = calc.calculateDateDifference('2026-12-22', '2026-12-22', false);
+  assert.deepEqual({ y: r7Ex.years, m: r7Ex.months, d: r7Ex.days, total: r7Ex.totalDays }, { y: 0, m: 0, d: 0, total: 0 });
+  const r7In = calc.calculateDateDifference('2026-12-22', '2026-12-22', true);
+  assert.deepEqual({ y: r7In.years, m: r7In.months, d: r7In.days, total: r7In.totalDays }, { y: 0, m: 0, d: 1, total: 1 });
+
+  // Age calculator parity (no negative days)
+  const age = calc.calculateAge('2025-01-31', '2025-03-01');
+  assert.deepEqual({ y: age.years, m: age.months, d: age.days, total: age.totalDays }, { y: 0, m: 1, d: 1, total: 29 });
+});

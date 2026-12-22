@@ -239,3 +239,13 @@ test('Regression: Gratuity exact 6-month statutory rounding rule', () => {
   assert.equal(core.gratuity(50000, 10, true).yearsCounted, 10);
   assert.equal(core.gratuity(50000, 7.9, false).yearsCounted, 7);
 });
+
+test('Regression: GST special, current, exempt, and custom rates', () => {
+  assert.equal(core.gst(10000, 0, 'exclusive').gstAmount, 0);
+  assert.equal(core.gst(10000, 0.25, 'exclusive').gstAmount, 25);
+  assert.equal(core.gst(10000, 3, 'exclusive').gstAmount, 300);
+  assert.equal(core.gst(10000, 5, 'exclusive').gstAmount, 500);
+  assert.equal(core.gst(10000, 40, 'exclusive').totalAmount, 14000);
+  assert.equal(core.gst(14000, 40, 'inclusive').netAmount, 10000);
+  assert.equal(core.gst(10000, 7.5, 'exclusive').gstAmount, 750);
+});

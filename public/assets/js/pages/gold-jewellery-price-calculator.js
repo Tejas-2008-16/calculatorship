@@ -17,9 +17,17 @@
   var otherEl = document.getElementById('inp-other');
   var purchaseTypeEl = document.getElementById('inp-purchase-type');
   var gstEl = document.getElementById('inp-gst');
+  var jobWorkNoteEl = document.getElementById('job-work-note');
+
+  function syncJobWorkState() {
+    var isJobWork = purchaseTypeEl.value === 'job-work';
+    if (jobWorkNoteEl) jobWorkNoteEl.hidden = !isJobWork;
+    gstEl.placeholder = isJobWork ? 'Enter invoice rate (e.g. 5 or 18)' : '3';
+  }
 
   purchaseTypeEl.addEventListener('change', function () {
-    gstEl.value = purchaseTypeEl.value === 'job-work' ? '5' : '3';
+    gstEl.value = purchaseTypeEl.value === 'job-work' ? '' : '3';
+    syncJobWorkState();
     update();
   });
 
@@ -95,9 +103,11 @@
     resetBtn.addEventListener('click', function () {
       form.reset();
       gstEl.value = '3';
+      syncJobWorkState();
       update();
     });
   }
 
+  syncJobWorkState();
   update();
 })();

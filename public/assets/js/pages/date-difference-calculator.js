@@ -19,14 +19,18 @@
     errorEl.hidden = !msg;
   }
 
+  function plural(n, one, many) {
+    return n + ' ' + (n === 1 ? one : many);
+  }
+
   function run() {
     try {
       var out = calc.calculateDateDifference(startEl.value, endEl.value, Boolean(incEl && incEl.checked));
       showError('');
       var html = '';
-      html += '<div class="stat-row"><span>Date Difference</span><strong class="result-value">' + out.years + ' yrs, ' + out.months + ' mos, ' + out.days + ' days</strong></div>';
-      html += '<div class="stat-row"><span>Total Calendar Days</span><strong>' + out.totalDays.toLocaleString('en-IN') + ' days</strong></div>';
-      html += '<div class="stat-row"><span>In Weeks</span><strong>' + out.weeks + ' weeks, ' + out.remainingDays + ' days</strong></div>';
+      html += '<div class="stat-row"><span>Date Difference</span><strong class="result-value">' + plural(out.years, 'yr', 'yrs') + ', ' + plural(out.months, 'mo', 'mos') + ', ' + plural(out.days, 'day', 'days') + '</strong></div>';
+      html += '<div class="stat-row"><span>Total Calendar Days</span><strong>' + out.totalDays.toLocaleString('en-IN') + ' ' + (out.totalDays === 1 ? 'day' : 'days') + '</strong></div>';
+      html += '<div class="stat-row"><span>In Weeks</span><strong>' + plural(out.weeks, 'week', 'weeks') + ', ' + plural(out.remainingDays, 'day', 'days') + '</strong></div>';
       html += '<div class="stat-row"><span>End Date Counting</span><strong>' + (out.inclusive ? 'Inclusive (+1 day)' : 'Exclusive') + '</strong></div>';
       if (out.reversed) {
         html += '<p class="calc-short-note">Note: End date was earlier than start date, so the absolute difference between the two dates is shown.</p>';

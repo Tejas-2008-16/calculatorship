@@ -23,6 +23,11 @@
   if (!asOfEl.value) {
     asOfEl.value = todayLocalISO();
   }
+  dobEl.max = asOfEl.value || todayLocalISO();
+
+  function plural(n, one, many) {
+    return n + ' ' + (n === 1 ? one : many);
+  }
 
   function showError(msg) {
     if (!errorEl) return;
@@ -41,10 +46,10 @@
       var out = calc.calculateAge(dobEl.value, asOfEl.value);
       showError('');
       var html = '';
-      html += '<div class="stat-row"><span>Age</span><strong class="result-value">' + out.years + ' yrs, ' + out.months + ' mos, ' + out.days + ' days</strong></div>';
-      html += '<div class="stat-row"><span>Total Days Lived</span><strong>' + out.totalDays.toLocaleString('en-IN') + ' days</strong></div>';
+      html += '<div class="stat-row"><span>Age</span><strong class="result-value">' + plural(out.years, 'yr', 'yrs') + ', ' + plural(out.months, 'mo', 'mos') + ', ' + plural(out.days, 'day', 'days') + '</strong></div>';
+      html += '<div class="stat-row"><span>Total Days Lived</span><strong>' + out.totalDays.toLocaleString('en-IN') + ' ' + (out.totalDays === 1 ? 'day' : 'days') + '</strong></div>';
       html += '<div class="stat-row"><span>Next Birthday</span><strong>' + formatDisplayDate(out.nextBirthday) + '</strong></div>';
-      html += '<div class="stat-row"><span>Time Until Next Birthday</span><strong>' + out.daysUntilNextBirthday + ' days</strong></div>';
+      html += '<div class="stat-row"><span>Time Until Next Birthday</span><strong>' + plural(out.daysUntilNextBirthday, 'day', 'days') + '</strong></div>';
       if (out.nextBirthdayAdjustedLeapDay) {
         html += '<p class="calc-short-note">Note: Since the next year is not a leap year, a 29 Feb birthday is shown as 28 Feb.</p>';
       }

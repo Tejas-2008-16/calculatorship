@@ -46,22 +46,30 @@
     return a.d - b.d;
   }
 
-  function diffCalendarYMD(start, end) {
-    // Assumes start <= end
-    var y = end.y - start.y;
-    var m = end.m - start.m;
-    var d = end.d - start.d;
+  function addMonthsClamped(date, totalMonths) {
+    var zeroBasedMonth = (date.m - 1) + totalMonths;
+    var y = date.y + Math.floor(zeroBasedMonth / 12);
+    var m = (zeroBasedMonth % 12) + 1;
+    var maxDay = daysInMonth(y, m);
+    var d = date.d > maxDay ? maxDay : date.d;
+    return { y: y, m: m, d: d };
+  }
 
-    if (d < 0) {
-      m -= 1;
-      var prevMonth = end.m === 1 ? 12 : end.m - 1;
-      var prevYear = end.m === 1 ? end.y - 1 : end.y;
-      d += daysInMonth(prevYear, prevMonth);
+  function diffCalendarYMD(start, end) {
+    // Assumes start <= end. Uses forward month stepping with end-of-month clamping
+    // so month-end spans (e.g., 2025-01-31 -> 2025-03-01) never yield negative days.
+    var totalMonths = (end.y - start.y) * 12 + (end.m - start.m);
+    if (totalMonths < 0) totalMonths = 0;
+
+    var anchor = addMonthsClamped(start, totalMonths);
+    while (totalMonths > 0 && compareDates(anchor, end) > 0) {
+      totalMonths -= 1;
+      anchor = addMonthsClamped(start, totalMonths);
     }
-    if (m < 0) {
-      y -= 1;
-      m += 12;
-    }
+
+    var y = Math.floor(totalMonths / 12);
+    var m = totalMonths % 12;
+    var d = toUtcDayNumber(end) - toUtcDayNumber(anchor);
     return { years: y, months: m, days: d };
   }
 
