@@ -37,7 +37,11 @@
     var makingValue = input && input.makingValue !== '' && input.makingValue !== undefined ? Number(input.makingValue) : 0;
     var otherCharges = input && input.otherCharges !== '' && input.otherCharges !== undefined ? Number(input.otherCharges) : 0;
     var purchaseType = (input && input.purchaseType) === 'job-work' ? 'job-work' : 'ready-made';
-    var gstRate = input && input.gstRate !== '' && input.gstRate !== undefined ? Number(input.gstRate) : (purchaseType === 'ready-made' ? 3 : 5);
+    var hasExplicitGst = input && input.gstRate !== '' && input.gstRate !== null && input.gstRate !== undefined;
+    if (purchaseType === 'job-work' && !hasExplicitGst) {
+      return { valid: false, empty: false, error: 'Please enter the applicable GST rate (%) for job work or custom remaking. Statutory 5% applies only to qualifying job work for a GST-registered owner under CGST Act Section 2(68).' };
+    }
+    var gstRate = hasExplicitGst ? Number(input.gstRate) : 3;
 
     if (
       input.rate === '' || input.rate === null || input.rate === undefined ||

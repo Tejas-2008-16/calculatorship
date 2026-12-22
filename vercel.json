@@ -69,6 +69,11 @@
       "source": "/sukanya-samriddhi-yojana-ssy-guide",
       "destination": "/ssy-calculator",
       "permanent": true
+    },
+    {
+      "source": "/post-office-time-deposit-calculator",
+      "destination": "/how-to-calculate-post-office-time-deposit-interest-and-maturity",
+      "permanent": true
     }
   ],
   "headers": [

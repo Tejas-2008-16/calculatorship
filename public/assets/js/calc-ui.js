@@ -1,10 +1,16 @@
 /* calc-ui.js — Shared UI controller for Calculatorship calculators (19 core + standalone gold-jewellery-calc.js) */
 (function (root) {
   var inrFormatter = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
+  var inrPaiseFormatter = new Intl.NumberFormat('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
   function formatINR(num) {
     if (!Number.isFinite(num)) return '—';
     return '\u20B9' + inrFormatter.format(Math.round(num));
+  }
+
+  function formatINRPaise(num) {
+    if (!Number.isFinite(num)) return '—';
+    return '\u20B9' + inrPaiseFormatter.format(Math.round(num * 100) / 100);
   }
 
   function formatMagnitude(num) {
@@ -186,6 +192,7 @@
 
   root.CalculatorshipUI = {
     formatINR: formatINR,
+    formatINRPaise: formatINRPaise,
     formatMagnitude: formatMagnitude,
     init: initCalculator,
     initCalculator: initCalculator

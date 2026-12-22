@@ -93,6 +93,41 @@ test('Gold Jewellery: job-work GST applies only to making + other charges', () =
   assert.equal(res.finalPrice, 7875);
 });
 
+test('Gold Jewellery: job-work without explicit GST rate returns validation error', () => {
+  const res = calculateGoldJewelleryPrice({
+    purity: '22K',
+    rate: 7000,
+    use24kRate: false,
+    netWeight: 10,
+    makingType: 'percent',
+    makingValue: 10,
+    otherCharges: 500,
+    purchaseType: 'job-work',
+    gstRate: ''
+  });
+  assert.equal(res.valid, false);
+  assert.equal(res.empty, false);
+  assert.match(res.error, /Section 2\(68\)/);
+});
+
+test('Gold Jewellery: job-work with explicit 18% GST applies only to making + other charges', () => {
+  const res = calculateGoldJewelleryPrice({
+    purity: '22K',
+    rate: 7000,
+    use24kRate: false,
+    netWeight: 10,
+    makingType: 'percent',
+    makingValue: 10,
+    otherCharges: 500,
+    purchaseType: 'job-work',
+    gstRate: 18
+  });
+  assert.equal(res.valid, true);
+  assert.equal(res.taxableAmount, 7500);
+  assert.equal(res.gstAmount, 1350);
+  assert.equal(res.finalPrice, 8850);
+});
+
 test('Gold Jewellery: zero and empty inputs return empty state', () => {
   const empty = calculateGoldJewelleryPrice({ purity: '22K', rate: '', netWeight: '' });
   assert.equal(empty.valid, false);
