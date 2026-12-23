@@ -110,7 +110,7 @@ test('Fuel cost article HTML, blog link, sitemap, llms.txt, and bidirectional li
   assert.ok(bc, 'must have BreadcrumbList schema');
   assert.equal(art.mainEntityOfPage, 'https://www.calculatorship.in/how-to-calculate-fuel-cost-for-a-trip');
   assert.equal(art.datePublished, '2026-12-22');
-  assert.equal(art.dateModified, '2026-12-22');
+  assert.equal(art.dateModified, '2026-12-23');
 
   // Bidirectional link from calculator to article
   const calcHtml = fs.readFileSync(path.join(PUBLIC_DIR, 'fuel-cost-calculator.html'), 'utf8');

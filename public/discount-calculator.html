@@ -52,7 +52,7 @@
           <a href="/calculators">Calculators</a>
           <div class="nav-dropdown-menu" aria-label="Calculator categories">
             <div class="nav-dropdown-group">
-              <h4>Investing</h4>
+              <p class="nav-dropdown-title">Investing</p>
               <a href="/">SIP Calculator</a>
               <a href="/lumpsum">Lumpsum Calculator</a>
               <a href="/cagr-calculator">CAGR Calculator</a>
@@ -61,7 +61,7 @@
               <a href="/inflation-calculator">Inflation Calculator</a>
             </div>
             <div class="nav-dropdown-group">
-              <h4>Loans &amp; Deposits</h4>
+              <p class="nav-dropdown-title">Loans &amp; Deposits</p>
               <a href="/emi-calculator">EMI Calculator</a>
               <a href="/fd-calculator">FD Calculator</a>
               <a href="/scss-calculator">SCSS Calculator</a>
@@ -70,7 +70,7 @@
               <a href="/nps-calculator">NPS Calculator</a>
             </div>
             <div class="nav-dropdown-group">
-              <h4>Tax &amp; Salary</h4>
+              <p class="nav-dropdown-title">Tax &amp; Salary</p>
               <a href="/income-tax-calculator">Income Tax</a>
               <a href="/advance-tax-calculator">Advance Tax</a>
               <a href="/hra-calculator">HRA Calculator</a>
@@ -79,7 +79,7 @@
               <a href="/gst-calculator">GST Calculator</a>
             </div>
             <div class="nav-dropdown-group">
-              <h4>Everyday &amp; General</h4>
+              <p class="nav-dropdown-title">Everyday &amp; General</p>
               <a href="/percentage-calculator">Percentage Calculator</a>
               <a href="/gold-jewellery-price-calculator">Gold Jewellery Price Calculator</a>
               <a href="/age-calculator">Age Calculator</a>
@@ -171,7 +171,7 @@
     <section class="prose">
       <h2>How Discount Is Calculated</h2>
       <div class="formula-box">Discount Amount = Original Price &times; (Discount % / 100); Final Price = Original Price &minus; Discount Amount. For stacked discounts: Final Price = Original &times; (1 &minus; d1/100) &times; (1 &minus; d2/100).</div>
-      <p>Sequential (&ldquo;extra&rdquo;) discounts always apply to the reduced price left after the first discount—never added directly together.</p>
+      <p>Sequential (&ldquo;extra&rdquo;) discounts, such as a festival sale followed by a coupon or bank offer, always apply to the reduced price left after the first discount—never added directly together.</p>
 
       <h2>Worked Example</h2>
       <p>Suppose a jacket priced at <strong>₹2,000</strong> has a <strong>20% discount</strong> plus an <strong>extra 10% off</strong>:</p>
@@ -180,6 +180,13 @@
         <li>Additional discount (10% of ₹1,600): <strong>₹160.00</strong></li>
         <li>Total savings: <strong>₹560.00</strong> (effective combined discount: <strong>28.00%</strong>)</li>
         <li>Final price: <strong>₹1,440.00</strong></li>
+      </ul>
+
+      <h2>Assumptions &amp; Limitations</h2>
+      <ul>
+        <li>Calculations apply percentage discounts to the price entered (such as MRP or listed sale price) before any separate GST, convenience fee, or delivery charges.</li>
+        <li>Sequential discounts multiply rather than add directly; check merchant terms for minimum-cart conditions or cashback caps.</li>
+        <li>All results are rounded to two decimal places (rupees and paise).</li>
       </ul>
 
       <h2>Frequently Asked Questions</h2>
