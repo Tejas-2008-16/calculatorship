@@ -110,3 +110,18 @@ All unrelated calculators, other articles, `public/privacy.html`, and historical
 
 ### Remaining Source Limitation (Honest Note)
 - Exact raw Gazette PDF URLs for MoRTH `S.O. 2747(E)` / BEE `S.O. 5346(E)` and the Dec 21, 2026 Rajya Sabha reply PRID were hidden behind search redirects inside the offline sandbox, so no guessed deep URLs were pasted; official notification numbers/dates are cited accurately alongside `araiindia.com/` and `beeindia.gov.in/`.
+
+---
+
+## 10. Final Verification & Editorial Polish Pass (2026-12-23 — Multi-Agent Round 3)
+
+- **Independently verified by Agent 1 (Fact-Checker):** Confirmed Dec 21, 2026 Rajya Sabha written reply by MoS Suresh Gopi (MoPNG, 3–5% for certain E10-designed vehicles on E20), `G.S.R. 26(E)` (Jan 13, 2026), `S.O. 2747(E)` (May 29, 2026, effective April 1, 2027), BEE CAFE notifications `S.O. 1072(E)`, `S.O. 5020(E)`, `S.O. 5346(E)`, and corrigendum `S.O. 5436(E)` (Oct 2, 2026), `PIB PRID=2155558`, NITI Aayog June 2021 PDF, Section 9(2) CGST Act, PPAC, IOCL, Hello BPCL, and HP Retail.
+- **Refinements applied:**
+  1. Trimmed `<title>`, `og:title`, and `twitter:title` from 63 → 56 chars (`How to Calculate Trip Fuel Cost in India | Calculatorship`).
+  2. Explicitly labelled the `±1.0 L` auto-cutoff swing as a hypothetical illustration (not a universal or measured pump-nozzle error).
+  3. Clarified `S.O. 2747(E)` amends principal notification `S.O. 1365(E)` issued under CMVR Rule 124 and simplified the MIDC/AIS-213/CAFE prose for ordinary trip planners.
+  4. Added inline `PIB PRID 2155558` link, added `"when running on E20"` to the NITI Aayog sentence, and aligned wording with the Dec 21, 2026 Rajya Sabha written reply (`"driving habits, driving conditions, and vehicle maintenance"`).
+  5. Qualified the 6:00 AM IST daily fuel-price review sentence without assuming prices only pause when inputs hold steady.
+  6. Changed `"exact 7.7273 L"` / `"exact 17.7778 L"` to `"unrounded"`, removed 3 em dashes, split ARAI/BEE and BPCL/HPCL source bullets, added contextual `/percentage-calculator` link on the 10% buffer line, and synced `hpcl.co.in` → `hpretail.in` in `research/how-to-calculate-fuel-cost-for-a-trip.md`.
+  7. Updated `dateModified` and `Last reviewed` to `December 23, 2026`.
+- **Remaining limitation:** No direct `sansad.in` / PIB URL surfaced for the Dec 21, 2026 Rajya Sabha written reply; ARAI, BEE, and HP Retail links point to official organisation/retail portals rather than individual Gazette PDFs.

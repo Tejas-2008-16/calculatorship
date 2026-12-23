@@ -40,6 +40,7 @@ Calculatorship (https://www.calculatorship.in) provides 24 free, client-side cal
 - [Date Difference Calculator](https://www.calculatorship.in/date-difference-calculator): Count years, months, weeks, and days between two dates.
 
 ## Guides & Articles
+- [Blog Index](https://www.calculatorship.in/blog): Hub of all Calculatorship everyday and personal finance guides.
 - [How to Calculate Percentage](https://www.calculatorship.in/how-to-calculate-percentage): Step-by-step guide to percentage formulas and worked examples.
 - [How to Calculate Gold Jewellery Price](https://www.calculatorship.in/how-to-calculate-gold-jewellery-price): Guide to 22K vs 24K purity, making charges, and GST.
 - [How to Calculate GST from a Total Bill Amount](https://www.calculatorship.in/how-to-calculate-gst-from-total-bill-amount): Inclusive GST formula, taxable value checks, and invoice examples.
